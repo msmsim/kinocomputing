@@ -16,6 +16,11 @@
       "title": "Reading",
       "page": "reading",
       "feed": "feeds/reading.xml"
+    },
+    {
+      "title": "Roadmap",
+      "page": "roadmap",
+      "feed": "feeds/roadmap.xml"
     }
   ],
   "updated": "2026-11-28T05:12:28Z"

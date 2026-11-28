@@ -109,18 +109,24 @@ Each headline shows when it was added and last moved, its links
 or `lab@abc1234`; an item in Now shows its outline, folded.
 
 How it's worked: Matt gives a headline and any links, and it goes in at
-Future. He moves items between buckets; moving one to **Now** is the
+Future, with a **note**: a sentence or two of context, written by whoever
+adds it (what Matt meant, what it connects to, what's still to decide), so
+the headline can stay one short sentence. Every item still to do has one,
+of at most 400 characters; it shows under the headline, and leads the
+item's feed entries. He moves items between buckets; moving one to **Now** is the
 go-ahead, and it is then done without asking, in a session or by the lab's
 night shift: whoever does it sets the type and tags, writes the outline
 first (outline, fill it in fast, polish last), does the work, and moves it
-to Done with its commits. Two in Now at once is the usual pace, not a rule.
+to Done with its commits. The outline starts from the note.
+Two in Now at once is the usual pace, not a rule.
 The lab's daily brief names what moved to Done; the week in review sums the
 week's.
 
 It is `notes/_roadmap.json`, one item per line, edited with its tool, which
 keeps the ids and dates:
 
-    node tools/roadmap.mjs add "Headline" [--tags feature,site] [--type internal] [--link URL --title T]
+    node tools/roadmap.mjs add "Headline" --note "Context, a sentence or two." [--tags feature,site] [--type internal] [--link URL --title T]
+    node tools/roadmap.mjs note r3 "Context, rewritten."
     node tools/roadmap.mjs move r3 now
     node tools/roadmap.mjs outline r3 "First step" "  a detail" "Second step"
     node tools/roadmap.mjs link r3 https://github.com/msmsim/kinocomputing/commit/<sha>
@@ -128,7 +134,7 @@ keeps the ids and dates:
     node tools/roadmap.mjs check
 
 The build shows whatever parses and warns about the rest; the tests hold the
-file to its rules (an item in Now has an outline, one in Done links a commit,
+file to its rules (an item still to do has a short note, one in Now has an outline, one in Done links a commit,
 the status is the last move, moves in order), so a broken roadmap fails the
 tests, not the deploy. It's the second hopper: presentation, not blyg items,
 and its feed, `feeds/roadmap.xml`, has an entry each time a headline arrives

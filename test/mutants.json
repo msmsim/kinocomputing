@@ -115,6 +115,14 @@
     "file": "test/roadmap.test.mjs",
     "site": "b875dbec68cc"
   },
+  "roadmap-note-hidden": {
+    "file": "test/roadmap.test.mjs",
+    "site": "be5281409691"
+  },
+  "roadmap-notes-sprawl": {
+    "file": "test/roadmap.test.mjs",
+    "site": "9f6a761089d2"
+  },
   "roadmap-now-unplanned": {
     "file": "test/roadmap.test.mjs",
     "site": "d04cd2431d0d"
@@ -126,6 +134,10 @@
   "roadmap-status-drifts": {
     "file": "test/roadmap.test.mjs",
     "site": "f2cb52e2f34f"
+  },
+  "roadmap-unexplained": {
+    "file": "test/roadmap.test.mjs",
+    "site": "ffbf89f026bc"
   },
   "selection-unchecked": {
     "file": "test/threads.test.mjs",

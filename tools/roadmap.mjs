@@ -5,9 +5,11 @@
 // highest-order bit: what a reader could be told once it has shipped.
 //
 // Matt supplies a headline (and links, if any) and moves items between
-// buckets; whoever does the work — a session, or the night shift — sets the
-// type and tags, writes the outline when an item reaches Now, and adds the
-// commits when it's done. Moving an item to Now is the go-ahead: it is then
+// buckets. Whoever adds it writes its note: a sentence or two of context —
+// what Matt meant, what it connects to, what's still to decide — so the
+// headline can stay short. Whoever does the work — a session, or the night
+// shift — sets the type and tags, writes the outline when the item reaches
+// Now (starting from its note), and adds the commits when it's done. Moving an item to Now is the go-ahead: it is then
 // done without asking.
 //
 // An item, one per line in the file:
@@ -17,13 +19,16 @@
 //   type      external (a reader would notice it) or internal (the machinery)
 //   tags      words to filter by: what it is (bug, feature, improvement) and
 //             where (site, lab, both), and any others
+//   note      context, a sentence or two (at most NOTE_MOST characters):
+//             every item still to do has one
 //   created   the day it was added
 //   moves     [{ to, on }]: each move between buckets, oldest first
 //   outline   the plan, written when it reaches Now: lines, two spaces of
 //             indent per level
 //   links     [{ title, url }]: inspirations, references, and the commits
 //
-//   node tools/roadmap.mjs add "Headline" [--tags a,b] [--type internal] [--link URL [--title T]]
+//   node tools/roadmap.mjs add "Headline" --note "Context." [--tags a,b] [--type internal] [--link URL [--title T]]
+//   node tools/roadmap.mjs note r3 "Context, rewritten."
 //   node tools/roadmap.mjs move r3 now
 //   node tools/roadmap.mjs outline r3 "First step" "  a detail" "Second step"
 //   node tools/roadmap.mjs link r3 URL [--title T]
@@ -42,6 +47,7 @@ export const TYPES = ["external", "internal"];
 export const PATH = "notes/_roadmap.json";
 export const REPOS = { site: "https://github.com/msmsim/kinocomputing", lab: "https://github.com/msmsim/kinocomputing-lab" };
 
+export const NOTE_MOST = 400;
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
 const ID = /^r[1-9]\d*$/;
 const TAG = /^[a-z0-9][a-z0-9-]*$/;
@@ -68,6 +74,7 @@ export function parseRoadmap(text) {
       id: raw.id, headline: String(raw.headline).trim(), status: raw.status,
       type: TYPES.includes(raw.type) ? raw.type : "external",
       tags: Array.isArray(raw.tags) ? raw.tags.map(String) : [],
+      note: String(raw.note ?? "").trim(),
       created: String(raw.created ?? ""),
       moves: (Array.isArray(raw.moves) ? raw.moves : []).map((m) => ({ to: String(m?.to ?? ""), on: String(m?.on ?? "") })),
       outline: Array.isArray(raw.outline) ? raw.outline.map(String) : [],
@@ -98,6 +105,8 @@ export function checkRoadmap({ items, errors }) {
     const where = item.moves.at(-1)?.to ?? "future";
     if (where !== item.status) broken.push(`${item.id} is in ${item.status} but its last move was to ${where}`);
     if (item.status === "now" && !item.outline.length) broken.push(`${item.id} is in Now with no outline`);
+    if (item.status !== "done" && !item.note) broken.push(`${item.id} has no note`);
+    if (item.note.length > NOTE_MOST) broken.push(`${item.id}'s note is ${item.note.length} characters; at most ${NOTE_MOST}`);
     if (item.status === "done" && !item.links.some((l) => commitOf(l.url))) broken.push(`${item.id} is done with no commit linked`);
   }
   return broken;
@@ -135,16 +144,16 @@ export function events(items) {
 
 /** The file's text: one item per line, fields in a fixed order, empty ones left out. */
 export function formatRoadmap(items) {
-  const keys = ["id", "headline", "status", "type", "tags", "created", "moves", "outline", "links"];
+  const keys = ["id", "headline", "status", "type", "tags", "note", "created", "moves", "outline", "links"];
   const line = (item) => JSON.stringify(Object.fromEntries(keys
-    .filter((k) => item[k] != null && !(Array.isArray(item[k]) && !item[k].length))
+    .filter((k) => item[k] != null && item[k] !== "" && !(Array.isArray(item[k]) && !item[k].length))
     .map((k) => [k, item[k]])));
   return `{"items": [\n${ordered(items).map(line).join(",\n")}\n]}\n`;
 }
 
 export const nextId = (items) => `r${Math.max(0, ...items.map((item) => Number(item.id.slice(1)))) + 1}`;
 
-const USAGE = "usage: roadmap.mjs add HEADLINE [--tags a,b] [--type T] [--link URL [--title T]] | move ID STATUS | outline ID LINE… | link ID URL [--title T] | tag ID a,b [--type T] | check";
+const USAGE = "usage: roadmap.mjs add HEADLINE --note TEXT [--tags a,b] [--type T] [--link URL [--title T]] | note ID TEXT | move ID STATUS | outline ID LINE… | link ID URL [--title T] | tag ID a,b [--type T] | check";
 
 function options(args) {
   const named = {};
@@ -176,7 +185,7 @@ export function command(args, { path = PATH, on = today() } = {}) {
     case "add": {
       if (!plain[0]) throw new Error("add needs a headline");
       item = { id: nextId(roadmap.items), headline: plain[0], status: "future", type: named.type ?? "external",
-        tags: tagsOf(named.tags), created: on, moves: [], outline: [], links: [] };
+        tags: tagsOf(named.tags), note: String(named.note ?? "").trim(), created: on, moves: [], outline: [], links: [] };
       if (named.link) item.links.push({ title: named.title ?? named.link, url: named.link });
       roadmap.items.push(item);
       said = `added ${item.id}: ${item.headline}`;
@@ -191,6 +200,12 @@ export function command(args, { path = PATH, on = today() } = {}) {
       said = `moved ${item.id} to ${item.status}: ${item.headline}`;
       break;
     }
+    case "note":
+      item = find(plain[0]);
+      if (!plain[1]?.trim()) throw new Error("note needs its text");
+      item.note = plain[1].trim();
+      said = `noted ${item.id}`;
+      break;
     case "outline":
       item = find(plain[0]);
       item.outline = plain.slice(1);

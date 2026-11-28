@@ -1723,8 +1723,8 @@ function outlineHtml(lines) {
 }
 
 /**
- * One headline: its bucket and the sentence; under it, small and grey, its
- * type and tags, when it was added and last moved, and its links, commits
+ * One headline: its bucket and the sentence; under it its note, the context;
+ * then, small and grey, its type and tags, when it was added and last moved, and its links, commits
  * by repository and short hash; its outline folded away beneath.
  */
 function roadmapRow(item) {
@@ -1733,10 +1733,11 @@ function roadmapRow(item) {
     const c = commitOf(l.url);
     return `<a href="${esc(l.url)}"${c ? ' class="commit"' : ""}>${esc(c ? `${c.repo}@${c.sha.slice(0, 7)}` : l.title)}</a>`;
   });
-  const searchable = [item.headline, item.type, ...item.tags, ...item.links.map((l) => l.title)].join(" ").toLowerCase();
+  const searchable = [item.headline, item.note, item.type, ...item.tags, ...item.links.map((l) => l.title)].join(" ").toLowerCase();
   return [
     `<li id="${esc(item.id)}" data-status="${item.status}" data-type="${item.type}" data-tags="${esc(item.tags.join(" "))}" data-text="${esc(searchable)}">`,
     `<span class="status status-${item.status}">${STATUS_NAMES[item.status]}</span> <span class="headline">${esc(item.headline)}</span>`,
+    ...(item.note ? [`<br><span class="note">${esc(item.note)}</span>`] : []),
     `<br><span class="meta">${[item.type, ...item.tags].map((t) => `<span class="tag">${esc(t)}</span>`).join(" ")} · added <time datetime="${esc(item.created)}">${dayOf(item.created)}</time>${moved}${links.length ? ` · ${links.join(" ")}` : ""}</span>`,
     ...(item.outline.length ? [`<details class="outline"><summary>Outline</summary>${outlineHtml(item.outline)}</details>`] : []),
     "</li>",
@@ -1826,7 +1827,7 @@ function renderRoadmapFeed() {
       `      <title>${xml(`${e.to ? STATUS_NAMES[e.to] : "Added"}: ${e.item.headline}`)}</title>`,
       `      <link>${page}#${xml(e.item.id)}</link>`,
       `      <guid isPermaLink="false">${page}#${xml(e.item.id)}-${e.n}</guid>`,
-      `      <description>${xml([e.item.type, ...e.item.tags].join(", "))}</description>`,
+      `      <description>${xml([e.item.note, [e.item.type, ...e.item.tags].join(", ")].filter(Boolean).join(" "))}</description>`,
       `      <pubDate>${new Date(`${e.on}T12:00:00Z`).toUTCString()}</pubDate>`,
       "    </item>",
     ].join("\n")),

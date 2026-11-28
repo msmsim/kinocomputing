@@ -348,7 +348,8 @@ ul.reading .tag + .tag::before {
 /* ROADMAP
 
    The same list again: each headline after its bucket, in small capitals,
-   Now in the blue; its type, tags, dates and commits on the small grey line;
+   Now in the blue; its note under it, a little smaller; its type, tags,
+   dates and commits on the small grey line;
    its outline folded away under it. */
 ul.roadmap .status {
   font-size: 0.75em;
@@ -361,6 +362,11 @@ ul.roadmap .status {
 ul.roadmap .status-now {
   color: var(--blue);
   font-weight: 600;
+}
+
+ul.roadmap .note {
+  font-size: 0.9em;
+  color: var(--ink-2);
 }
 
 ul.roadmap .meta {

@@ -16,7 +16,7 @@ const { parseRoadmap, checkRoadmap, formatRoadmap, command, events } = await imp
 
 const COMMIT = "https://github.com/msmsim/kinocomputing/commit/0123456789abcdef0123456789abcdef01234567";
 const LAB_COMMIT = "https://github.com/msmsim/kinocomputing-lab/commit/fedcba9";
-const item = (over = {}) => ({ id: "r1", headline: "A headline", status: "future", type: "external", tags: ["feature", "site"], created: "2026-11-20", ...over });
+const item = (over = {}) => ({ id: "r1", headline: "A headline", status: "future", type: "external", tags: ["feature", "site"], note: "Why it matters.", created: "2026-11-20", ...over });
 const rulesOf = (...items) => checkRoadmap(parseRoadmap(JSON.stringify({ items })));
 
 test("the roadmap keeps every rule", () => {
@@ -30,11 +30,16 @@ test("roadmap rules: each broken one is named", () => {
   const done = { status: "done", moves: [{ to: "done", on: "2026-11-21" }], links: [{ title: "x", url: COMMIT }] };
   assert.deepEqual(rulesOf(item(done)), []);
   assert.deepEqual(rulesOf(item({ ...done, links: [{ title: "x", url: LAB_COMMIT }] })), [], "a lab commit counts");
+  assert.deepEqual(rulesOf(item({ ...done, note: "" })), [], "what's done needs no note");
+  assert.deepEqual(rulesOf(item({ note: "x".repeat(400) })), []);
 
   const cases = [
     [[item(), item()], /r1 is used twice/],
     [[item({ created: "20 Nov" })], /r1 needs the day it was created/],
     [[item({ tags: ["Big Thing"] })], /tag "Big Thing" isn't a lower-case word/],
+    [[item({ note: "" })], /r1 has no note/],
+    [[item({ note: "  " })], /r1 has no note/],
+    [[item({ note: "x".repeat(401) })], /r1's note is 401 characters; at most 400/],
     [[item({ status: "now", moves: [{ to: "now", on: "2026-11-21" }] })], /r1 is in Now with no outline/],
     [[item({ ...done, links: [{ title: "x", url: "https://example.org/" }] })], /r1 is done with no commit linked/],
     [[item({ status: "next" })], /r1 is in next but its last move was to future/],
@@ -56,11 +61,15 @@ test("roadmap tool: add, tag, move, outline and link keep the dates, the ids and
   const path = join(dir, "_roadmap.json");
   try {
     const run = (args, on = "2026-11-28") => command(args, { path, on });
-    assert.match(run(["add", "The tracker has a layout of its own", "--link", "https://example.org/a", "--title", "An idea"]), /^added r1: /);
-    assert.match(run(["add", "Readers can suggest a headline"]), /^added r2: /);
+    assert.match(run(["add", "The tracker has a layout of its own", "--note", " Matt wants cards. ", "--link", "https://example.org/a", "--title", "An idea"]), /^added r1: /);
+    assert.match(run(["add", "Readers can suggest a headline"]), /^added r2: [^\n]*\n  still to do: r2 has no note$/);
+    assert.equal(run(["note", "r2", "From a reader's email."]), "noted r2");
+    assert.throws(() => run(["note", "r2", " "]), /note needs its text/);
     let [first, second] = parseRoadmap(readFileSync(path, "utf8")).items.sort((a, b) => a.id.localeCompare(b.id));
     assert.equal(first.status, "future", "a headline starts in Future");
     assert.equal(first.created, "2026-11-28");
+    assert.equal(first.note, "Matt wants cards.");
+    assert.equal(second.note, "From a reader's email.");
     assert.deepEqual(first.moves, []);
     assert.deepEqual(first.links, [{ title: "An idea", url: "https://example.org/a" }]);
     assert.equal(second.id, "r2");
@@ -113,7 +122,7 @@ test("roadmap page: one flat list by bucket, filterable, outlines folded, commit
     const tree = site.deploy();
     const page = tree.get("roadmap.html");
     assert.deepEqual([...page.matchAll(/<li id="(r\d+)"/g)].map((m) => m[1]), ["r3", "r2", "r1"], "Now first, Done last; a broken item never shows");
-    assert.match(page, /<li id="r3" data-status="now" data-type="external" data-tags="feature site" data-text="under way external feature site"><span class="status status-now">Now<\/span> <span class="headline">Under way<\/span><br><span class="meta"><span class="tag">external<\/span> <span class="tag">feature<\/span> <span class="tag">site<\/span> · added <time datetime="2026-11-23">23 Nov 2026<\/time> · now <time datetime="2026-11-24">24 Nov 2026<\/time><\/span><details class="outline"><summary>Outline<\/summary><ul><li>One<ul><li>one a<ul><li>one a i<\/li><\/ul><\/li><\/ul><\/li><li>Two<\/li><\/ul><\/details><\/li>/);
+    assert.match(page, /<li id="r3" data-status="now" data-type="external" data-tags="feature site" data-text="under way why it matters\. external feature site"><span class="status status-now">Now<\/span> <span class="headline">Under way<\/span><br><span class="note">Why it matters\.<\/span><br><span class="meta"><span class="tag">external<\/span> <span class="tag">feature<\/span> <span class="tag">site<\/span> · added <time datetime="2026-11-23">23 Nov 2026<\/time> · now <time datetime="2026-11-24">24 Nov 2026<\/time><\/span><details class="outline"><summary>Outline<\/summary><ul><li>One<ul><li>one a<ul><li>one a i<\/li><\/ul><\/li><\/ul><\/li><li>Two<\/li><\/ul><\/details><\/li>/);
     assert.match(page, /<span class="headline">Old &amp; done<\/span>.* · done <time datetime="2026-11-21">21 Nov 2026<\/time> · <a href="https:\/\/github\.com\/msmsim\/kinocomputing-lab\/commit\/fedcba9" class="commit">lab@fedcba9<\/a> <a href="https:\/\/example\.org\/\?a=1&amp;b=2">An &lt;idea&gt;<\/a><\/span><\/li>/);
     assert.match(page, /<li id="r2"[^>]*>.*added <time datetime="2026-11-22">22 Nov 2026<\/time><\/span><\/li>/, "never moved: no second date");
     assert.match(page, /<form id="roadmap-filter" class="filter" role="search" hidden/);
@@ -130,6 +139,7 @@ test("roadmap page: one flat list by bucket, filterable, outlines folded, commit
       "Done: Old &amp; done https://www.kinocomputing.com/roadmap#r1-1",
       "Added: Old &amp; done https://www.kinocomputing.com/roadmap#r1-0",
     ]);
+    assert.match(feed, /<title>Now: Under way<\/title>[\s\S]*?<description>Why it matters\. external, feature, site<\/description>/, "the note leads the entry");
     assert.ok(!/xmlns:blyg/.test(feed), "a hopper's feed is plain RSS");
     assert.deepEqual(JSON.parse(tree.get("blyg.json")).hoppers.map((h) => h.page), ["reading", "roadmap"]);
     assert.match(tree.get("llms.txt"), /## Roadmap\n\n- \[Roadmap\]\(https:\/\/www\.kinocomputing\.com\/roadmap\)/);

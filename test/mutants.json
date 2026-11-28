@@ -1,31 +1,118 @@
 {
-  "change-note-dropped": "test/examples.test.mjs",
-  "feed-keeps-withdrawn-history": "test/oracle.test.mjs",
-  "fragments-quote": "test/threads.test.mjs",
-  "frozen-title-not-promoted": "test/oracle.test.mjs",
-  "generated-not-wrapped": "test/oracle.test.mjs",
-  "generated-sticks-across-versions": "test/examples.test.mjs",
-  "hash-of-html": "test/oracle.test.mjs",
-  "kind-follows-the-page": "test/threads.test.mjs",
-  "no-frozen-page": "test/oracle.test.mjs",
-  "no-head-links": "test/oracle.test.mjs",
-  "no-mass-withdrawal-guard": "test/examples.test.mjs",
-  "no-registration-order": "test/threads.test.mjs",
-  "no-retitle-redirect": "test/examples.test.mjs",
-  "no-tombstone": "test/oracle.test.mjs",
-  "partial-as-whole": "test/threads.test.mjs",
-  "pin-doc-time-drifts": "test/oracle.test.mjs",
-  "pin-not-on-unchanged": "test/examples.test.mjs",
-  "placeholder-ships": "test/threads.test.mjs",
-  "quotes-follow-the-source": "test/threads.test.mjs",
-  "quotes-not-baked": "test/threads.test.mjs",
-  "quotes-unnamed": "test/threads.test.mjs",
-  "relative-urls-kept": "test/oracle.test.mjs",
-  "republish-keeps-old-snapshot": "test/threads.test.mjs",
-  "requests-ship": "test/oracle.test.mjs",
-  "selection-unchecked": "test/threads.test.mjs",
-  "site-links-open-new-tabs": "test/threads.test.mjs",
-  "threads-quotable": "test/threads.test.mjs",
-  "version-on-rerender": "test/oracle.test.mjs",
-  "version-time-always-page": "test/examples.test.mjs"
+  "change-note-dropped": {
+    "file": "test/examples.test.mjs",
+    "site": "873d76056452"
+  },
+  "feed-keeps-withdrawn-history": {
+    "file": "test/threads.test.mjs",
+    "site": "54e28bf10f2f"
+  },
+  "fragments-quote": {
+    "file": "test/threads.test.mjs",
+    "site": "024b0c299826"
+  },
+  "frozen-title-not-promoted": {
+    "file": "test/oracle.test.mjs",
+    "site": "4aa450558866"
+  },
+  "generated-not-wrapped": {
+    "file": "test/oracle.test.mjs",
+    "site": "8fb90cd104fc"
+  },
+  "generated-sticks-across-versions": {
+    "file": "test/examples.test.mjs",
+    "site": "de918173f53e"
+  },
+  "hash-of-html": {
+    "file": "test/oracle.test.mjs",
+    "site": "cabb3c206aca"
+  },
+  "kind-follows-the-page": {
+    "file": "test/threads.test.mjs",
+    "site": "0e4415c21c40"
+  },
+  "no-frozen-page": {
+    "file": "test/oracle.test.mjs",
+    "site": "ed52c63036ef"
+  },
+  "no-head-links": {
+    "file": "test/oracle.test.mjs",
+    "site": "370fe453a4f3"
+  },
+  "no-mass-withdrawal-guard": {
+    "file": "test/examples.test.mjs",
+    "site": "fb5c9dd5be10"
+  },
+  "no-registration-order": {
+    "file": "test/threads.test.mjs",
+    "site": "1d33473c92c6"
+  },
+  "no-retitle-redirect": {
+    "file": "test/examples.test.mjs",
+    "site": "83569a9bae14"
+  },
+  "no-tombstone": {
+    "file": "test/oracle.test.mjs",
+    "site": "ee47c9c9801a"
+  },
+  "partial-as-whole": {
+    "file": "test/threads.test.mjs",
+    "site": "484291d75d36"
+  },
+  "pin-doc-time-drifts": {
+    "file": "test/oracle.test.mjs",
+    "site": "1a312520c0b3"
+  },
+  "pin-not-on-unchanged": {
+    "file": "test/oracle.test.mjs",
+    "site": "e5e40ed39456"
+  },
+  "placeholder-ships": {
+    "file": "test/threads.test.mjs",
+    "site": "a96b1b2bfe45"
+  },
+  "quotes-follow-the-source": {
+    "file": "test/threads.test.mjs",
+    "site": "026a5c6d6eef"
+  },
+  "quotes-not-baked": {
+    "file": "test/threads.test.mjs",
+    "site": "31eefa7dd153"
+  },
+  "quotes-unnamed": {
+    "file": "test/threads.test.mjs",
+    "site": "422a7b1cab97"
+  },
+  "relative-urls-kept": {
+    "file": "test/oracle.test.mjs",
+    "site": "36a91955eac3"
+  },
+  "republish-keeps-old-snapshot": {
+    "file": "test/threads.test.mjs",
+    "site": "23bc3ac2927b"
+  },
+  "requests-ship": {
+    "file": "test/oracle.test.mjs",
+    "site": "db60b043d949"
+  },
+  "selection-unchecked": {
+    "file": "test/threads.test.mjs",
+    "site": "e188efc6d9e6"
+  },
+  "site-links-open-new-tabs": {
+    "file": "test/threads.test.mjs",
+    "site": "b12040f6f3b2"
+  },
+  "threads-quotable": {
+    "file": "test/threads.test.mjs",
+    "site": "2e6232aabd81"
+  },
+  "version-on-rerender": {
+    "file": "test/examples.test.mjs",
+    "site": "9b37545ad09b"
+  },
+  "version-time-always-page": {
+    "file": "test/examples.test.mjs",
+    "site": "cf6438762807"
+  }
 }

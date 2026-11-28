@@ -3,6 +3,15 @@
 // a hole in the oracle, not a pass. Run by hand.
 //
 //   node test/mutants.mjs [name…]
+//   node test/mutants.mjs --since origin/main   those this change could affect
+//
+// --since REF picks, against REF (the working tree included): mutants whose
+// code is on or beside a changed line in tools/; mutants that are new or whose
+// mutation changed; mutants whose killing file changed; and all of them if
+// the oracle itself (oracle.mjs, model.mjs, twin.mjs, conformance.mjs,
+// histories.mjs) did. The Tests workflow runs this on every push, and every
+// mutant weekly. Before any mutant, the files that will judge them must pass
+// against the real tools, or the run stops: a kill by a failing test is none.
 //
 // The oracle's files run side by side, and a mutant stops at the first file
 // that fails. test/mutants.json remembers which file killed each mutant; that
@@ -11,7 +20,8 @@
 // mutant is capped at MUTANT_TIMEOUT_MS (default 300 s); one that hits the
 // cap counts as survived.
 
-import { spawn } from "node:child_process";
+import { execFileSync, spawn } from "node:child_process";
+import { createHash } from "node:crypto";
 import { cpSync, existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { availableParallelism, tmpdir } from "node:os";
 import { join } from "node:path";
@@ -22,7 +32,10 @@ const FILES = ["test/oracle.test.mjs", "test/examples.test.mjs", "test/threads.t
 const JOBS = Math.max(1, Number(process.env.MUTANT_JOBS ?? availableParallelism()));
 const TIMEOUT_MS = Number(process.env.MUTANT_TIMEOUT_MS ?? 300_000);
 const KILLERS_PATH = join(REPO, "test/mutants.json");
+// name → { file, site }: the file that killed it, and a hash of the mutation.
 const killers = existsSync(KILLERS_PATH) ? JSON.parse(readFileSync(KILLERS_PATH, "utf8")) : {};
+const siteOf = (file, from, to) => createHash("sha256").update(`${file}\0${from}\0${to}`).digest("hex").slice(0, 12);
+const ORACLE = ["test/oracle.mjs", "test/model.mjs", "test/twin.mjs", "test/conformance.mjs", "test/histories.mjs"];
 
 const MUTANTS = {
   "version-time-always-page": ["blyg.mjs", "const at = paged > last.at ? paged : toUtc(now);", "const at = paged;"],
@@ -65,11 +78,11 @@ const MUTANTS = {
 };
 
 /** One oracle file against a mutant's tools: resolves true if it passes. */
-function runFile(tools, file, stops) {
+function runFile(tools, file, stops, runs = RUNS) {
   return new Promise((resolve) => {
     // Its own process group, so a stop takes the builds it started with it.
     const child = spawn(process.execPath, ["--test", "--test-reporter=tap", file], {
-      cwd: REPO, detached: true, stdio: ["ignore", "pipe", "ignore"], env: { ...process.env, ORACLE_TOOLS: tools, ORACLE_RUNS: RUNS },
+      cwd: REPO, detached: true, stdio: ["ignore", "pipe", "ignore"], env: { ...process.env, ORACLE_TOOLS: tools, ORACLE_RUNS: runs },
     });
     const stop = () => { try { process.kill(-child.pid, "SIGKILL"); } catch {} };
     stops.push(stop);
@@ -84,14 +97,14 @@ function runFile(tools, file, stops) {
 }
 
 /** Files side by side until one fails: that file, null if all passed, or "timed out". */
-function firstFailure(tools, files) {
+function firstFailure(tools, files, runs = RUNS) {
   return new Promise((resolve) => {
     const stops = [];
     let done = false;
     let left = files.length;
     const finish = (value) => { if (done) return; done = true; clearTimeout(timer); stops.forEach((s) => s()); resolve(value); };
     const timer = setTimeout(() => finish("timed out"), TIMEOUT_MS);
-    for (const file of files) runFile(tools, file, stops).then((passed) => (!passed ? finish(file) : --left === 0 && finish(null)));
+    for (const file of files) runFile(tools, file, stops, runs).then((passed) => (!passed ? finish(file) : --left === 0 && finish(null)));
   });
 }
 
@@ -110,25 +123,92 @@ async function worker(queue, results) {
       }
       writeFileSync(path, source.replace(from, to));
       const started = Date.now();
-      const known = FILES.includes(killers[name]) ? killers[name] : null;
+      const known = FILES.includes(killers[name]?.file) ? killers[name].file : null;
       let killer = known ? await firstFailure(dir, [known]) : null;
       if (!killer) killer = await firstFailure(dir, FILES.filter((f) => f !== known));
       const killed = killer && killer !== "timed out";
-      if (killed) killers[name] = killer;
+      if (killed) killers[name] = { file: killer, site: siteOf(file, from, to) };
       results.push([name, killed ? `killed by ${killer.slice(5)}` : killer === "timed out" ? "TIMED OUT" : "SURVIVED"]);
-      console.log(`${name}: ${results.at(-1)[1]} (${((Date.now() - started) / 1000).toFixed(1)}s)`);
+      console.log(`${name}: ${results.at(-1)[1]} (${((Date.now() - started) / 1000).toFixed(1)}s)${reasons.has(name) ? ` [${reasons.get(name)}]` : ""}`);
     } finally {
       rmSync(dir, { recursive: true, force: true });
     }
   }
 }
 
-const only = process.argv.slice(2);
-const queue = Object.entries(MUTANTS).filter(([name]) => !only.length || only.includes(name));
+/** Lines changed since `ref`, by file, numbered as they are now. */
+function changedLines(ref) {
+  const diff = execFileSync("git", ["diff", "-U0", "--no-color", ref, "--", "."], { cwd: REPO, encoding: "utf8", maxBuffer: 64 << 20 });
+  const changed = new Map();
+  let file = null;
+  for (const line of diff.split("\n")) {
+    const f = line.match(/^\+\+\+ (?:b\/(.*)|\/dev\/null)$/);
+    if (f) { file = f[1] ?? null; if (file && !changed.has(file)) changed.set(file, new Set()); continue; }
+    const h = line.match(/^@@ -\d+(?:,\d+)? \+(\d+)(?:,(\d+))? @@/);
+    if (h && file) {
+      const start = Number(h[1]);
+      const count = h[2] === undefined ? 1 : Number(h[2]);
+      for (let n = Math.max(1, start); n < start + Math.max(count, 1); n++) changed.get(file).add(n);
+    }
+  }
+  return changed;
+}
+
+/** Why a mutant needs running for these changes, or null. */
+function reasonFor(name, [file, from, to], changed) {
+  const known = killers[name];
+  if (!known?.file || known.site !== siteOf(file, from, to)) return "new or changed";
+  if (ORACLE.some((f) => changed.has(f))) return "the oracle changed";
+  const lines = changed.get(`tools/${file}`);
+  if (lines) {
+    const source = readFileSync(join(REPO, "tools", file), "utf8");
+    const at = source.indexOf(from);
+    if (at === -1) return "its code changed";
+    const first = source.slice(0, at).split("\n").length;
+    const last = first + from.split("\n").length - 1;
+    for (let n = first - 3; n <= last + 3; n++) if (lines.has(n)) return "its code changed";
+  }
+  if (changed.has(known.file)) return "its test changed";
+  return null;
+}
+
+const args = process.argv.slice(2);
+const since = args.includes("--since") ? args[args.indexOf("--since") + 1] : null;
+const only = args.filter((a, i) => a !== "--since" && args[i - 1] !== "--since");
+let queue = Object.entries(MUTANTS).filter(([name]) => !only.length || only.includes(name));
+const reasons = new Map();
+if (since) {
+  const changed = changedLines(since);
+  queue = queue.filter(([name, m]) => {
+    const why = reasonFor(name, m, changed);
+    if (why) reasons.set(name, why);
+    return why;
+  });
+  const counts = {};
+  for (const why of reasons.values()) counts[why] = (counts[why] ?? 0) + 1;
+  console.log(`${queue.length} of ${Object.keys(MUTANTS).length} mutants for changes since ${since}${queue.length ? `: ${Object.entries(counts).map(([w, n]) => `${n} ${w}`).join(", ")}` : ""}`);
+}
 const results = [];
 const started = Date.now();
+// First, with no mutant: the files that will judge them must pass against
+// the real tools, or every "kill" means nothing.
+if (queue.length) {
+  const dir = mkdtempSync(join(tmpdir(), "mutant-baseline-"));
+  try {
+    cpSync(join(REPO, "tools"), dir, { recursive: true });
+    const judges = queue.every(([name]) => FILES.includes(killers[name]?.file)) ? [...new Set(queue.map(([name]) => killers[name].file))] : FILES;
+    // The suite's own number of histories: enough to show the oracle passes.
+    const failing = await firstFailure(dir, judges, "25");
+    if (failing) {
+      console.log(`The oracle fails with no mutant (${failing}); fix that before judging mutants.`);
+      process.exit(2);
+    }
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+}
 await Promise.all(Array.from({ length: Math.min(JOBS, queue.length) }, () => worker(queue, results)));
-writeFileSync(KILLERS_PATH, `${JSON.stringify(Object.fromEntries(Object.entries(killers).filter(([n]) => n in MUTANTS).sort()), null, 2)}\n`);
+writeFileSync(KILLERS_PATH, `${JSON.stringify(Object.fromEntries(Object.entries(killers).filter(([n, k]) => n in MUTANTS && typeof k === "object").sort(([a], [b]) => a.localeCompare(b))), null, 2)}\n`);
 const survived = results.filter(([, r]) => !r.startsWith("killed"));
 console.log(`\n${results.length - survived.length}/${results.length} mutants killed in ${((Date.now() - started) / 1000).toFixed(0)}s`);
 process.exit(survived.length ? 1 : 0);

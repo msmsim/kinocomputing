@@ -89,8 +89,10 @@ function runFile(tools, file, stops, runs = RUNS) {
     let failed = false;
     let tail = "";
     child.stdout.on("data", (chunk) => {
-      tail = (tail + chunk).slice(-4000);
-      if (!failed && /^\s*not ok /m.test(tail)) { failed = true; stop(); }
+      // Matched before trimming: a big chunk can carry the line well back.
+      const seen = tail + chunk;
+      if (!failed && /^\s*not ok /m.test(seen)) { failed = true; stop(); }
+      tail = seen.slice(-4000);
     });
     child.on("close", (code) => resolve(!failed && code === 0));
   });

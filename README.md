@@ -140,9 +140,13 @@ tests, not the deploy. It's the second hopper: presentation, not blyg items,
 and its feed, `feeds/roadmap.xml`, has an entry each time a headline arrives
 or moves, so a follower sees it go from Next to Now to Done.
 
-## Emphases on About
+## The mission and the emphases on About
 
-What the lab is concentrating on for now: two to five emphases Matt sets for
+About ends with the lab's **mission**, Matt's paragraph from the lab's
+charter (`notes/_mission.json`, which the lab writes every night), linked to
+its source; then its emphases.
+
+The emphases: what the lab is concentrating on for now, two to five Matt sets for
 a few weeks at a time, kept in the lab (`emphases/` there, past ones
 included). The lab writes the list to `notes/_emphases.json` every night,
 and About ends with a short section naming the current ones, until when,

@@ -85,6 +85,7 @@ const MUTANTS = {
   "emphases-no-nod": ["build-stream.mjs", "note.fileSlug === \"about\" ? `${note.content}${emphasesNod()}` : note.content", "note.content"],
   // Not "emphases-in-the-note": the blyg versions a note's source, never the
   // content drawn on its page, so the nod can't make a version — equivalent.
+  "mission-unsaid": ["build-stream.mjs", "${note.content}${missionSection()}${emphasesNod()}", "${note.content}${emphasesNod()}"],
   "emphases-no-home": ["build-stream.mjs", "...(EMPHASES.kept ? [", "...(false ? ["],
   "roadmap-status-drifts": ["roadmap.mjs", "if (where !== item.status)", "if (false)"],
   "roadmap-moves-unordered": ["roadmap.mjs", "else if (move.on < last)", "else if (false)"],

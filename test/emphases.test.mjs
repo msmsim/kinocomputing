@@ -29,3 +29,19 @@ test("About nods to the lab's current emphases, with where they're kept; a chang
     site.dispose();
   }
 });
+
+test("About states the lab's mission, from its charter, above the emphases; none, nothing", () => {
+  const site = makeSite({ tools: process.env.ORACLE_TOOLS || null });
+  try {
+    site.publish("about", { body: "<p><strong>About</strong></p>\n<p>What happens here.</p>", iso: "2026-11-01T10:00:00Z" });
+    site.action("2026-11-01T11:00:00Z");
+    assert.ok(!site.deploy().get("about.html").includes('class="mission"'));
+    writeFileSync(join(site.root, "notes", "_mission.json"), JSON.stringify({ mission: "Find what comes next & act on it.", source: "https://github.com/msmsim/kinocomputing-lab/blob/main/CHARTER.md#mission" }));
+    writeFileSync(join(site.root, "notes", "_emphases.json"), JSON.stringify({ kept: "https://example.org/e", current: [{ title: "One", until: "2027-01-10" }] }));
+    const about = site.deploy().get("about.html");
+    assert.match(about, /<section class="mission" id="mission">\n<h2>The lab’s mission<\/h2>\n<p>Find what comes next &amp; act on it\.<\/p>\n<p class="source">From <a href="https:\/\/github\.com\/msmsim\/kinocomputing-lab\/blob\/main\/CHARTER\.md#mission"[^>]*>the lab’s charter<\/a>\.<\/p>\n<\/section>\n<section class="emphases"/, "the mission, then the emphases under it");
+    assert.equal(JSON.parse(readFileSync(join(site.root, "blyg", "_registry.json"), "utf8")).items.about.changelog.length, 1, "drawn on the page, not a new version");
+  } finally {
+    site.dispose();
+  }
+});

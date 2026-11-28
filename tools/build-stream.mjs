@@ -1108,6 +1108,11 @@ const EMPHASES = await readFile(join(SOURCE_DIR, "_emphases.json"), "utf8").then
       .map((e) => ({ title: String(e.title).trim(), until: /^\d{4}-\d{2}-\d{2}$/.test(String(e.until ?? "")) ? e.until : null })),
   }));
 
+// The lab's mission (notes/_mission.json, from its charter, every night),
+// which About shows above the emphases.
+const MISSION = await readFile(join(SOURCE_DIR, "_mission.json"), "utf8").then(JSON.parse, () => null)
+  .then((data) => ({ text: String(data?.mission ?? "").trim(), source: /^https:\/\//.test(String(data?.source ?? "")) ? data.source : null }));
+
 const notes = [];
 // Anything in the source folder that isn't a note still owns its name, so a
 // title can't be slugified onto the path of a file the scan left alone.
@@ -1261,6 +1266,20 @@ if (stateMode) {
 // Presentation only: the items carry the quote, not this line.
 const titleBySlug = new Map(notes.map((note) => [note.fileSlug, note.title ? asText(note.title) : null]));
 const quotedTitle = (slug, page) => titleBySlug.get(slug) ?? page;
+/** About's statement of the lab's mission, from its charter; nothing without one. */
+function missionSection() {
+  if (!MISSION.text) return "";
+  const esc = (text) => String(text).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  return [
+    "",
+    '<section class="mission" id="mission">',
+    "<h2>The lab’s mission</h2>",
+    `<p>${esc(MISSION.text)}</p>`,
+    ...(MISSION.source ? [`<p class="source">From <a href="${esc(MISSION.source)}">the lab’s charter</a>.</p>`] : []),
+    "</section>",
+  ].join("\n");
+}
+
 /**
  * About's nod to the lab's current emphases: what it's concentrating on, until
  * when, and where they're kept with the past ones. Added as the page is drawn,
@@ -1405,7 +1424,7 @@ notes.forEach((note, i) => {
   updated = withDescription(updated, describe(note), note.title ? asText(note.title) : "");
   updated = withStructuredData(updated, noteGraph(note, registry.items[note.fileSlug],
     updated.match(/<meta name="description" content="([^"]*)">/)?.[1] ?? ""));
-  updated = withMain(updated, note.fileSlug === "about" ? `${note.content}${emphasesNod()}` : note.content);
+  updated = withMain(updated, note.fileSlug === "about" ? `${note.content}${missionSection()}${emphasesNod()}` : note.content);
   updated = removeBlock(updated, '<nav class="back">', "</nav>");
   updated = removeBlock(updated, '<footer class="masthead">', "</footer>");
   updated = withNotefoot(updated, renderNotefoot(

@@ -1099,6 +1099,15 @@ const HOPPER = await readFile(join(SOURCE_DIR, "_hopper.json"), "utf8").then(JSO
 const ROADMAP_DATA = await readFile(ROADMAP_PATH, "utf8").then(parseRoadmap, () => ({ items: [], errors: [] }));
 for (const error of ROADMAP_DATA.errors) console.warn(`roadmap: ${error}`);
 
+// The lab's emphases (notes/_emphases.json, written by the lab every night):
+// what it's concentrating on for now, which About gives a nod.
+const EMPHASES = await readFile(join(SOURCE_DIR, "_emphases.json"), "utf8").then(JSON.parse, () => null)
+  .then((data) => ({
+    kept: /^https:\/\//.test(String(data?.kept ?? "")) ? data.kept : null,
+    current: (Array.isArray(data?.current) ? data.current : []).filter((e) => String(e?.title ?? "").trim())
+      .map((e) => ({ title: String(e.title).trim(), until: /^\d{4}-\d{2}-\d{2}$/.test(String(e.until ?? "")) ? e.until : null })),
+  }));
+
 const notes = [];
 // Anything in the source folder that isn't a note still owns its name, so a
 // title can't be slugified onto the path of a file the scan left alone.
@@ -1252,6 +1261,29 @@ if (stateMode) {
 // Presentation only: the items carry the quote, not this line.
 const titleBySlug = new Map(notes.map((note) => [note.fileSlug, note.title ? asText(note.title) : null]));
 const quotedTitle = (slug, page) => titleBySlug.get(slug) ?? page;
+/**
+ * About's nod to the lab's current emphases: what it's concentrating on, until
+ * when, and where they're kept with the past ones. Added as the page is drawn,
+ * not to the note, so a change of emphasis isn't a new version of About.
+ */
+function emphasesNod() {
+  if (!EMPHASES.current.length) return "";
+  const esc = (text) => String(text).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  const ends = [...new Set(EMPHASES.current.map((e) => e.until).filter(Boolean))];
+  const day = (date) => new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(`${date}T12:00:00Z`));
+  const until = ends.length === 1 ? `, until ${day(ends[0])}` : "";
+  const count = ["", "one thing", "two things", "three things", "four things", "five things"][EMPHASES.current.length] ?? `${EMPHASES.current.length} things`;
+  return [
+    "",
+    '<section class="emphases" id="emphases">',
+    "<h2>Current emphases</h2>",
+    `<p>For now${until}, the lab is concentrating on ${count}:</p>`,
+    `<ul>${EMPHASES.current.map((e) => `<li>${esc(e.title)}</li>`).join("")}</ul>`,
+    ...(EMPHASES.kept ? [`<p>What each is for, and the past ones, are kept <a href="${esc(EMPHASES.kept)}">in the lab’s repository</a>.</p>`] : []),
+    "</section>",
+  ].join("\n");
+}
+
 const quotedFrom = (slug, version) => {
   const target = registry.items[slug];
   if (!target?.page) return "";
@@ -1373,7 +1405,7 @@ notes.forEach((note, i) => {
   updated = withDescription(updated, describe(note), note.title ? asText(note.title) : "");
   updated = withStructuredData(updated, noteGraph(note, registry.items[note.fileSlug],
     updated.match(/<meta name="description" content="([^"]*)">/)?.[1] ?? ""));
-  updated = withMain(updated, note.content);
+  updated = withMain(updated, note.fileSlug === "about" ? `${note.content}${emphasesNod()}` : note.content);
   updated = removeBlock(updated, '<nav class="back">', "</nav>");
   updated = removeBlock(updated, '<footer class="masthead">', "</footer>");
   updated = withNotefoot(updated, renderNotefoot(

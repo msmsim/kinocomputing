@@ -140,6 +140,16 @@ tests, not the deploy. It's the second hopper: presentation, not blyg items,
 and its feed, `feeds/roadmap.xml`, has an entry each time a headline arrives
 or moves, so a follower sees it go from Next to Now to Done.
 
+## Emphases on About
+
+What the lab is concentrating on for now: two to five emphases Matt sets for
+a few weeks at a time, kept in the lab (`emphases/` there, past ones
+included). The lab writes the list to `notes/_emphases.json` every night,
+and About ends with a short section naming the current ones, until when,
+and linking to where they're kept. It's drawn on the page as it's built,
+not written into the note, so a change of emphasis is never a new version
+of About; with none current, there's no section.
+
 ## Maths
 
 Write TeX between dollars — `$e^{i\pi}+1=0$` inline, `$$…$$` on a line of its

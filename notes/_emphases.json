@@ -1,0 +1,54 @@
+{
+  "updated": "2026-11-29",
+  "kept": "https://github.com/msmsim/kinocomputing-lab/tree/main/emphases",
+  "current": [
+    {
+      "id": "weather-forecasting-regimes",
+      "title": "The regimes of weather forecasting, as one picture",
+      "from": "2026-11-29",
+      "until": "2027-01-10",
+      "why": "Weather forecasting runs in several regimes at once: the Met Office counts five, from solving the physics alone, through hybrids, to models trained only on past weather, and older ones sit beneath them, the single trained observer and the weather lore a community passes down. Bring them together into one picture: how each works, what it costs, where each wins, and where new kinds of computing could fit.",
+      "links": [
+        {
+          "title": "The NWP horseshoe",
+          "url": "https://www.kinocomputing.com/the-nwp-horseshoe"
+        },
+        {
+          "title": "Thermodynamic computing doesn’t shortcut numerical weather prediction yet",
+          "url": "https://www.kinocomputing.com/thermodynamic-computing-doesnt-shortcut-numerical-weather-pr"
+        }
+      ]
+    },
+    {
+      "id": "descendability",
+      "title": "A theory of descendability",
+      "from": "2026-11-29",
+      "until": "2027-01-10",
+      "why": "In bodies, experience at the top writes itself down through every layer below, from the mind to the muscles; in today's language models, nothing learned in a conversation reaches the weights. Grow that observation into a theory of descendability: what makes a system's lower layers learn from what happens at the top, what it costs, and where it shows up in computing and in living things.",
+      "links": [
+        {
+          "title": "Descending to liveness",
+          "url": "https://www.kinocomputing.com/descending-to-liveness"
+        },
+        {
+          "title": "Grown, not imagined",
+          "url": "https://www.kinocomputing.com/grown-not-imagined"
+        }
+      ]
+    },
+    {
+      "id": "discrete-continuous-seam",
+      "title": "Where the discrete meets the continuous",
+      "from": "2026-11-29",
+      "until": "2027-01-10",
+      "why": "Some things are best described as discrete and others as continuous, and at some point one becomes the other, in either direction. Explore that seam: why and how the change happens, and under what conditions, in physics, in computing machines and in living systems.",
+      "links": [
+        {
+          "title": "Discreteness as a choice made within a continuous world",
+          "url": "https://www.kinocomputing.com/discreteness-as-a-choice-made-within-a-continuous-world"
+        }
+      ]
+    }
+  ],
+  "past": []
+}

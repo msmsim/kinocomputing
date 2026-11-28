@@ -3,6 +3,14 @@
     "file": "test/examples.test.mjs",
     "site": "873d76056452"
   },
+  "emphases-no-home": {
+    "file": "test/emphases.test.mjs",
+    "site": "48efc3bcaee6"
+  },
+  "emphases-no-nod": {
+    "file": "test/emphases.test.mjs",
+    "site": "8000e174188c"
+  },
   "feed-keeps-withdrawn-history": {
     "file": "test/threads.test.mjs",
     "site": "54e28bf10f2f"

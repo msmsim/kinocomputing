@@ -82,7 +82,7 @@ const MUTANTS = {
   "roadmap-notes-sprawl": ["roadmap.mjs", "if (item.note.length > NOTE_MOST) broken.push", "if (false) broken.push"],
   "roadmap-note-hidden": ["build-stream.mjs", "...(item.note ? [`<br><span class=\"note\">${esc(item.note)}</span>`] : []),", ""],
   // About's nod to the emphases: killed by emphases.test.mjs.
-  "emphases-no-nod": ["build-stream.mjs", "note.fileSlug === \"about\" ? `${note.content}${emphasesNod()}` : note.content", "note.content"],
+  "emphases-no-nod": ["build-stream.mjs", "${note.content}${missionSection()}${emphasesNod()}", "${note.content}${missionSection()}"],
   // Not "emphases-in-the-note": the blyg versions a note's source, never the
   // content drawn on its page, so the nod can't make a version — equivalent.
   "mission-unsaid": ["build-stream.mjs", "${note.content}${missionSection()}${emphasesNod()}", "${note.content}${emphasesNod()}"],

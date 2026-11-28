@@ -28,7 +28,7 @@ import { join } from "node:path";
 
 const REPO = new URL("..", import.meta.url).pathname;
 const RUNS = process.env.ORACLE_RUNS ?? "120";
-const FILES = ["test/oracle.test.mjs", "test/examples.test.mjs", "test/threads.test.mjs"];
+const FILES = ["test/oracle.test.mjs", "test/examples.test.mjs", "test/threads.test.mjs", "test/roadmap.test.mjs"];
 const JOBS = Math.max(1, Number(process.env.MUTANT_JOBS ?? availableParallelism()));
 const TIMEOUT_MS = Number(process.env.MUTANT_TIMEOUT_MS ?? 300_000);
 const KILLERS_PATH = join(REPO, "test/mutants.json");
@@ -75,6 +75,15 @@ const MUTANTS = {
   // and a return re-resolves them, so an endcap has none to keep — equivalent.
   "partial-as-whole": ["blyg.mjs", "        resolved[i].exact = exact;\n", "\n"],
   "placeholder-ships": ["build-stream.mjs", "  note.content = baked ?? note.content.replace(", "  note.content = note.content ?? note.content.replace("],
+  // The roadmap (tools/roadmap.mjs): killed by roadmap.test.mjs.
+  "roadmap-now-unplanned": ["roadmap.mjs", "if (item.status === \"now\" && !item.outline.length)", "if (false)"],
+  "roadmap-done-uncommitted": ["roadmap.mjs", "if (item.status === \"done\" && !item.links.some((l) => commitOf(l.url)))", "if (false)"],
+  "roadmap-status-drifts": ["roadmap.mjs", "if (where !== item.status)", "if (false)"],
+  "roadmap-moves-unordered": ["roadmap.mjs", "else if (move.on < last)", "else if (false)"],
+  "roadmap-arrival-doubled": ["roadmap.mjs", "...(item.moves[0]?.on === item.created ? [] : [", "...(false ? [] : ["],
+  "roadmap-moves-forgotten": ["roadmap.mjs", "      item.moves.push({ to: plain[1], on });\n", ""],
+  "roadmap-outline-flat": ["build-stream.mjs", "if (level > depth) { html += \"<ul><li>\".repeat(level - depth); depth = level; }", "if (depth === 0) { html += \"<ul><li>\"; depth = 1; }"],
+  "roadmap-not-a-hopper": ["build-stream.mjs", "BLYG.hoppers = [READING, ROADMAP].map(", "BLYG.hoppers = [READING].map("],
 };
 
 /** One oracle file against a mutant's tools: resolves true if it passes. */

@@ -95,6 +95,38 @@
     "file": "test/oracle.test.mjs",
     "site": "db60b043d949"
   },
+  "roadmap-arrival-doubled": {
+    "file": "test/roadmap.test.mjs",
+    "site": "4aa08e7b0248"
+  },
+  "roadmap-done-uncommitted": {
+    "file": "test/roadmap.test.mjs",
+    "site": "278d0300eff5"
+  },
+  "roadmap-moves-forgotten": {
+    "file": "test/roadmap.test.mjs",
+    "site": "7afd0ccf6829"
+  },
+  "roadmap-moves-unordered": {
+    "file": "test/roadmap.test.mjs",
+    "site": "cefc2dc3a87e"
+  },
+  "roadmap-not-a-hopper": {
+    "file": "test/roadmap.test.mjs",
+    "site": "b875dbec68cc"
+  },
+  "roadmap-now-unplanned": {
+    "file": "test/roadmap.test.mjs",
+    "site": "d04cd2431d0d"
+  },
+  "roadmap-outline-flat": {
+    "file": "test/roadmap.test.mjs",
+    "site": "f255e705c1df"
+  },
+  "roadmap-status-drifts": {
+    "file": "test/roadmap.test.mjs",
+    "site": "f2cb52e2f34f"
+  },
   "selection-unchecked": {
     "file": "test/threads.test.mjs",
     "site": "e188efc6d9e6"

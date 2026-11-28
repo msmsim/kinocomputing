@@ -345,6 +345,55 @@ ul.reading .tag + .tag::before {
   content: "";
 }
 
+/* ROADMAP
+
+   The same list again: each headline after its bucket, in small capitals,
+   Now in the blue; its type, tags, dates and commits on the small grey line;
+   its outline folded away under it. */
+ul.roadmap .status {
+  font-size: 0.75em;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--grey);
+  margin-right: 0.3em;
+}
+
+ul.roadmap .status-now {
+  color: var(--blue);
+  font-weight: 600;
+}
+
+ul.roadmap .meta {
+  font-size: 0.85em;
+  color: var(--grey);
+}
+
+ul.roadmap .meta time {
+  font-size: inherit;
+}
+
+ul.roadmap .tag,
+ul.roadmap .commit {
+  white-space: nowrap;
+}
+
+ul.roadmap details.outline {
+  font-size: 0.9em;
+  color: var(--ink-2);
+  margin: 0.2em 0 0;
+}
+
+ul.roadmap details.outline summary {
+  cursor: pointer;
+  color: var(--grey);
+  font-size: 0.95em;
+}
+
+ul.roadmap details.outline ul {
+  margin: 0.2em 0;
+  padding-left: 1.2em;
+}
+
 form.filter {
   display: flex;
   flex-wrap: wrap;

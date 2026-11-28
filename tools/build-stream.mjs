@@ -32,6 +32,7 @@ import { stubTarget, resolveStub } from "./stub.mjs";
 import { withMaths } from "./maths.mjs";
 import { glyph, glyphsFor } from "./glyph.mjs";
 import { CARD, cardKey, plainText } from "./card.mjs";
+import { STATUSES, PATH as ROADMAP_PATH, parseRoadmap, ordered as roadmapOrder, events as roadmapEvents, commitOf, movedOn } from "./roadmap.mjs";
 
 // Notes are published into a folder of their own and served from the site root:
 // a note written as notes/001-teal-voles.html is served at /001-teal-voles, and
@@ -140,6 +141,7 @@ const MENU = [
   { id: "notes", title: "Notes", path: INDEX_PATH },
   { id: "tracker", title: "Tracker", path: `${INDEX_PATH}tracker` },
   { id: "reading", title: "Reading", path: `${INDEX_PATH}reading` },
+  { id: "roadmap", title: "Roadmap", path: `${INDEX_PATH}roadmap` },
   { id: "about", title: "About", path: `${INDEX_PATH}about` },
 ];
 // The hopper (spec 0.4 §6.1): the lab's reading list — every link the PI
@@ -150,7 +152,15 @@ const READING = {
   id: "reading", title: "Reading",
   blurb: "What the lab is reading: every link Matt sends it, and every source the lab itself found worth keeping, each with a line on what it is and why it matters, and the notes that used it, how often and when last. Newest first, or sorted by use.",
 };
-BLYG.hoppers = [{ title: READING.title, page: READING.id, feed: `feeds/${READING.id}.xml` }];
+// The roadmap (tools/roadmap.mjs): what the site and the lab are building, as
+// headlines in buckets. A second hopper: its page, and a feed in which an
+// item appears each time it moves, so a reader following it sees a headline
+// go from next to now to done.
+const ROADMAP = {
+  id: "roadmap", title: "Roadmap",
+  blurb: "What the site and the lab are building, as headlines: one short sentence each, worked on a few at a time, the ones in Now. Everything is here, the machinery as well as what a reader would notice, and what’s done links to the change that did it.",
+};
+BLYG.hoppers = [READING, ROADMAP].map((h) => ({ title: h.title, page: h.id, feed: `feeds/${h.id}.xml` }));
 
 /** The menu, with where you are marked. */
 const sectionNav = (current) => `<nav class="sections" aria-label="Sections">${MENU
@@ -711,6 +721,7 @@ function renderSitemap(notes) {
     url(`${SITE_BASE}/`, newest),
     url(`${SITE_BASE}${INDEX_PATH}${TRACKER.id}`, notes.filter((note) => note.section === "tracker").map(lastOf).sort().at(-1)),
     url(`${SITE_BASE}${INDEX_PATH}${READING.id}`, HOPPER.items[0] ? `${HOPPER.items.map((i) => i.added).sort().at(-1)}T00:00:00Z` : null),
+    url(`${SITE_BASE}${INDEX_PATH}${ROADMAP.id}`, ROADMAP_DATA.items[0] ? `${ROADMAP_DATA.items.map(movedOn).sort().at(-1)}T00:00:00Z` : null),
     ...[...notes].sort((a, b) => a.path.localeCompare(b.path)).map((note) => url(`${SITE_BASE}${note.path}`, lastOf(note))),
     "</urlset>",
     "",
@@ -752,6 +763,10 @@ function renderLlmsTxt(notes) {
     "## Reading",
     "",
     `- [${READING.title}](${SITE_BASE}${INDEX_PATH}${READING.id}): ${plain(READING.blurb)} Feed: ${SITE_BASE}${INDEX_PATH}feeds/${READING.id}.xml`,
+    "",
+    "## Roadmap",
+    "",
+    `- [${ROADMAP.title}](${SITE_BASE}${INDEX_PATH}${ROADMAP.id}): ${plain(ROADMAP.blurb)} Feed: ${SITE_BASE}${INDEX_PATH}feeds/${ROADMAP.id}.xml`,
     "",
     "## Machine-readable",
     "",
@@ -1079,10 +1094,15 @@ const HOPPER = await readFile(join(SOURCE_DIR, "_hopper.json"), "utf8").then(JSO
   .then((data) => ({ items: (Array.isArray(data?.items) ? data.items : []).filter((i) => /^https?:\/\//.test(String(i?.url ?? "")) && /^[\w-]+$/.test(String(i?.id ?? "")) && /^\d{4}-\d{2}-\d{2}$/.test(String(i?.added ?? "")))
     .map((i) => ({ ...i, title: String(i.title || i.url), why: String(i.why ?? ""), site: String(i.site ?? ""), paradigms: Array.isArray(i.paradigms) ? i.paradigms.map(String) : [], used_in: Array.isArray(i.used_in) ? i.used_in.map(String) : [] })) }));
 
+// The roadmap: what parses is shown; what doesn't is said here, and the
+// tests hold the file to its rules.
+const ROADMAP_DATA = await readFile(ROADMAP_PATH, "utf8").then(parseRoadmap, () => ({ items: [], errors: [] }));
+for (const error of ROADMAP_DATA.errors) console.warn(`roadmap: ${error}`);
+
 const notes = [];
 // Anything in the source folder that isn't a note still owns its name, so a
 // title can't be slugified onto the path of a file the scan left alone.
-const reserved = new Set(["index", "404", "feeds", "fonts", "media", TRACKER.id, READING.id, ...RETIRED_VIEWS, ...ASSETS, ...SURFACE_NAMES]);
+const reserved = new Set(["index", "404", "feeds", "fonts", "media", TRACKER.id, READING.id, ROADMAP.id, ...RETIRED_VIEWS, ...ASSETS, ...SURFACE_NAMES]);
 // Every name with a file at it, note or not: what tells a withdrawn note (no
 // file) from one that has merely stopped parsing.
 const present = new Set();
@@ -1678,6 +1698,146 @@ function renderReadingFeed() {
 
 site.set(`${READING.id}.html`, await renderReading());
 site.set(`feeds/${READING.id}.xml`, renderReadingFeed());
+
+// THE ROADMAP
+
+const STATUS_NAMES = { now: "Now", next: "Next", later: "Later", future: "Future", done: "Done" };
+const dayOf = (date) => dateOnly(`${date}T12:00:00Z`);
+
+/** An outline's lines, two spaces of indent per level, as nested lists. */
+function outlineHtml(lines) {
+  let html = "";
+  let depth = 0;
+  for (const raw of lines) {
+    const level = Math.floor((raw.match(/^ */)[0].length) / 2) + 1;
+    const text = esc(raw.trim());
+    if (level > depth) { html += "<ul><li>".repeat(level - depth); depth = level; }
+    else {
+      html += "</li></ul>".repeat(depth - level);
+      depth = level;
+      html += "</li><li>";
+    }
+    html += text;
+  }
+  return html + "</li></ul>".repeat(depth);
+}
+
+/**
+ * One headline: its bucket and the sentence; under it, small and grey, its
+ * type and tags, when it was added and last moved, and its links, commits
+ * by repository and short hash; its outline folded away beneath.
+ */
+function roadmapRow(item) {
+  const moved = item.moves.length ? ` · ${STATUS_NAMES[item.status].toLowerCase()} <time datetime="${movedOn(item)}">${dayOf(movedOn(item))}</time>` : "";
+  const links = item.links.map((l) => {
+    const c = commitOf(l.url);
+    return `<a href="${esc(l.url)}"${c ? ' class="commit"' : ""}>${esc(c ? `${c.repo}@${c.sha.slice(0, 7)}` : l.title)}</a>`;
+  });
+  const searchable = [item.headline, item.type, ...item.tags, ...item.links.map((l) => l.title)].join(" ").toLowerCase();
+  return [
+    `<li id="${esc(item.id)}" data-status="${item.status}" data-type="${item.type}" data-tags="${esc(item.tags.join(" "))}" data-text="${esc(searchable)}">`,
+    `<span class="status status-${item.status}">${STATUS_NAMES[item.status]}</span> <span class="headline">${esc(item.headline)}</span>`,
+    `<br><span class="meta">${[item.type, ...item.tags].map((t) => `<span class="tag">${esc(t)}</span>`).join(" ")} · added <time datetime="${esc(item.created)}">${dayOf(item.created)}</time>${moved}${links.length ? ` · ${links.join(" ")}` : ""}</span>`,
+    ...(item.outline.length ? [`<details class="outline"><summary>Outline</summary>${outlineHtml(item.outline)}</details>`] : []),
+    "</li>",
+  ].join("");
+}
+
+// A filter by words, bucket, type and tag. The page is complete without it:
+// the script only hides rows, and only when someone types or picks.
+const ROADMAP_SCRIPT = `<script>
+(() => {
+  const q = document.getElementById("roadmap-q"), s = document.getElementById("roadmap-s");
+  const ty = document.getElementById("roadmap-t"), tg = document.getElementById("roadmap-g");
+  const rows = [...document.querySelectorAll("ul.roadmap > li")];
+  const count = document.getElementById("roadmap-count");
+  const apply = () => {
+    const words = q.value.toLowerCase().split(/\\s+/).filter(Boolean);
+    let shown = 0;
+    for (const row of rows) {
+      const ok = (!s.value || row.dataset.status === s.value) && (!ty.value || row.dataset.type === ty.value)
+        && (!tg.value || row.dataset.tags.split(" ").includes(tg.value))
+        && words.every((w) => row.dataset.text.includes(w));
+      row.hidden = !ok;
+      if (ok) shown += 1;
+    }
+    count.textContent = shown === rows.length ? "" : \`\${shown} of \${rows.length}\`;
+  };
+  document.getElementById("roadmap-filter").hidden = false;
+  q.addEventListener("input", apply);
+  for (const select of [s, ty, tg]) select.addEventListener("change", apply);
+})();
+</script>`;
+
+async function renderRoadmap() {
+  const items = roadmapOrder(ROADMAP_DATA.items);
+  const url = `${SITE_BASE}${INDEX_PATH}${ROADMAP.id}`;
+  const count = (status) => items.filter((i) => i.status === status).length;
+  const tags = [...new Set(items.flatMap((i) => i.tags))].sort();
+  const options = (values, all, name = (v) => v) => `<option value="">${all}</option>${values.map((v) => `<option value="${esc(v)}">${esc(name(v))}</option>`).join("")}`;
+  const filter = items.length ? [
+    '<form id="roadmap-filter" class="filter" role="search" hidden onsubmit="return false">',
+    '<input id="roadmap-q" type="search" placeholder="Filter" aria-label="Filter by words">',
+    `<select id="roadmap-s" aria-label="Filter by bucket">${options(STATUSES.filter(count), "Every bucket", (v) => `${STATUS_NAMES[v]} (${count(v)})`)}</select>`,
+    `<select id="roadmap-t" aria-label="Filter by type">${options(["external", "internal"], "Both types")}</select>`,
+    `<select id="roadmap-g" aria-label="Filter by tag">${options(tags, "Every tag")}</select>`,
+    '<span id="roadmap-count" class="count"></span>',
+    "</form>",
+  ].join("\n") : "";
+  const body = [
+    `<p>${ROADMAP.blurb}</p>`,
+    `<p><a href="${INDEX_PATH}feeds/${ROADMAP.id}.xml" target="_self">Follow it by RSS</a>: each headline as it moves.</p>`,
+    filter,
+    items.length ? `<ul class="listing roadmap">\n${items.map(roadmapRow).join("\n")}\n</ul>` : "<p>Nothing yet.</p>",
+  ].filter(Boolean).join("\n");
+  let html = fill(bareTemplate(noteTemplate), {
+    slug: ROADMAP.title, description: ROADMAP.blurb, url, path: `${INDEX_PATH}${ROADMAP.id}`, index_path: INDEX_PATH,
+    content: `<h1 class="title">${ROADMAP.title}</h1>\n${body}`, datetime_iso: "", datetime: "",
+  });
+  html = normaliseHead(html, { title: "Roadmap: what the site and the lab are building", url, type: "website" });
+  html = withDescription(html, asText(ROADMAP.blurb));
+  html = html.replace("</head>", `    <link rel="alternate" type="application/rss+xml" title="${SITE_NAME}: ${ROADMAP.title}" href="${INDEX_PATH}feeds/${ROADMAP.id}.xml">\n</head>`);
+  if (items.length) html = html.replace("</main>", `</main>\n${ROADMAP_SCRIPT}`);
+  html = withStructuredData(html, [{
+    "@type": "CollectionPage", "@id": url, url, name: `${ROADMAP.title} | ${SITE_NAME}`,
+    description: plain(ROADMAP.blurb), isPartOf: { "@id": IDS.website }, inLanguage: "en",
+  }, ...GRAPH]);
+  html = withNotefoot(html, renderNotefoot(noteTemplate, null, null, null));
+  return finishPage(withSiteFoot(withNoteHead(html, ROADMAP.id)));
+}
+
+/** The roadmap's feed: plain RSS 2.0, an entry each time a headline arrives or moves, newest first. */
+function renderRoadmapFeed() {
+  const xml = (text) => String(text ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const all = roadmapEvents(ROADMAP_DATA.items).slice(0, 100);
+  const page = `${SITE_BASE}${INDEX_PATH}${ROADMAP.id}`;
+  return [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">',
+    "  <channel>",
+    `    <title>${xml(`${SITE_NAME}: ${ROADMAP.title}`)}</title>`,
+    `    <link>${page}</link>`,
+    `    <description>${xml(plain(ROADMAP.blurb))}</description>`,
+    "    <language>en</language>",
+    ...(all.length ? [`    <lastBuildDate>${new Date(`${all[0].on}T12:00:00Z`).toUTCString()}</lastBuildDate>`] : []),
+    `    <atom:link href="${SITE_BASE}${INDEX_PATH}feeds/${ROADMAP.id}.xml" rel="self" type="application/rss+xml"/>`,
+    ...all.map((e) => [
+      "    <item>",
+      `      <title>${xml(`${e.to ? STATUS_NAMES[e.to] : "Added"}: ${e.item.headline}`)}</title>`,
+      `      <link>${page}#${xml(e.item.id)}</link>`,
+      `      <guid isPermaLink="false">${page}#${xml(e.item.id)}-${e.n}</guid>`,
+      `      <description>${xml([e.item.type, ...e.item.tags].join(", "))}</description>`,
+      `      <pubDate>${new Date(`${e.on}T12:00:00Z`).toUTCString()}</pubDate>`,
+      "    </item>",
+    ].join("\n")),
+    "  </channel>",
+    "</rss>",
+    "",
+  ].join("\n");
+}
+
+site.set(`${ROADMAP.id}.html`, await renderRoadmap());
+site.set(`feeds/${ROADMAP.id}.xml`, renderRoadmapFeed());
 
 const position = new Map(notes.map((note, i) => [note.fileSlug, i]));
 for (const [fileSlug, entry] of Object.entries(registry.items)) {

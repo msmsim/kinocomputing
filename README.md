@@ -60,7 +60,7 @@ than being cut at the first `</p>` inside it.
 Everything the site publishes is a note — a thread or a fragment, in the one
 stream and the one feed (`feed.xml`). Every page carries a small menu under
 the mark (the stream under its subtitle): **Notes** (the stream itself),
-**Tracker**, **Reading** and **About**, with where you are marked.
+**Tracker**, **Reading**, **Roadmap** and **About**, with where you are marked.
 
 The **Tracker** is the one page with a layout of its own, in the notes' own
 column: a table per group of every paradigm the lab follows, whether or not
@@ -79,11 +79,11 @@ their addresses redirect home and to `feed.xml`.
 
 ## Reading
 
-The lab's reading list, and the site's one **hopper** (spec 0.4 §6.1): every
+The lab's reading list, and the first of the site's two **hoppers** (spec 0.4 §6.1): every
 link Matt shares to the lab from Subset, and every source the lab itself
 found worth keeping, each with one line from the lab on what it is and why
 it matters, its paradigms, and the notes that used it. Newest first, with a
-filter by words and by paradigm. The filter is the site's only script; the
+filter by words and by paradigm. The filter (and the roadmap's) is the site's only script; the
 page is complete without it, and the form stays hidden until the script
 shows it.
 
@@ -97,6 +97,42 @@ Subset's receiver for the lab tells Subset that a share lives at
 `/reading/<share>`; `_redirects` sends any such address to
 `/reading#<share>`, its row on the page (or the top of it, until the lab has
 weighed the share).
+
+## Roadmap
+
+What the site and the lab are building, as **headlines**: one short sentence
+each, what a reader could be told once it has shipped. One flat list in
+buckets (Now, Next, Later, Future, Done), with a filter by words, bucket,
+type (external: a reader would notice it; internal: the machinery) and tag.
+Each headline shows when it was added and last moved, its links
+(inspirations and references) and, once done, its commits, as `site@abc1234`
+or `lab@abc1234`; an item in Now shows its outline, folded.
+
+How it's worked: Matt gives a headline and any links, and it goes in at
+Future. He moves items between buckets; moving one to **Now** is the
+go-ahead, and it is then done without asking, in a session or by the lab's
+night shift: whoever does it sets the type and tags, writes the outline
+first (outline, fill it in fast, polish last), does the work, and moves it
+to Done with its commits. Two in Now at once is the usual pace, not a rule.
+The lab's daily brief names what moved to Done; the week in review sums the
+week's.
+
+It is `notes/_roadmap.json`, one item per line, edited with its tool, which
+keeps the ids and dates:
+
+    node tools/roadmap.mjs add "Headline" [--tags feature,site] [--type internal] [--link URL --title T]
+    node tools/roadmap.mjs move r3 now
+    node tools/roadmap.mjs outline r3 "First step" "  a detail" "Second step"
+    node tools/roadmap.mjs link r3 https://github.com/msmsim/kinocomputing/commit/<sha>
+    node tools/roadmap.mjs tag r3 bug,lab --type internal
+    node tools/roadmap.mjs check
+
+The build shows whatever parses and warns about the rest; the tests hold the
+file to its rules (an item in Now has an outline, one in Done links a commit,
+the status is the last move, moves in order), so a broken roadmap fails the
+tests, not the deploy. It's the second hopper: presentation, not blyg items,
+and its feed, `feeds/roadmap.xml`, has an entry each time a headline arrives
+or moves, so a follower sees it go from Next to Now to Done.
 
 ## Maths
 

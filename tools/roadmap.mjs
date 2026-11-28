@@ -34,7 +34,8 @@
 // the real file to checkRoadmap's rules, so a broken roadmap fails the tests,
 // not the deploy.
 
-import { readFileSync, writeFileSync } from "node:fs";
+import { readFileSync, realpathSync, writeFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
 
 export const STATUSES = ["now", "next", "later", "future", "done"];
 export const TYPES = ["external", "internal"];
@@ -220,7 +221,8 @@ export function command(args, { path = PATH, on = today() } = {}) {
   return [said, ...broken.map((b) => `  still to do: ${b}`)].join("\n");
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+// Run as a script, wherever it was copied to (a temporary folder may be behind a link).
+if (process.argv[1] && realpathSync(process.argv[1]) === realpathSync(fileURLToPath(import.meta.url))) {
   try {
     console.log(command(process.argv.slice(2)));
   } catch (e) {

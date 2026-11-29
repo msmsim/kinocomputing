@@ -9,6 +9,25 @@
     "name": "Matthew McDowell-Sweet",
     "url": "https://www.msweet.net/"
   },
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "licenses": {
+    "writing": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "covers": "notes, briefs, the tracker and the roadmap"
+    },
+    "code": {
+      "name": "MIT",
+      "url": "https://opensource.org/license/mit",
+      "covers": "the site's and the lab's code"
+    },
+    "data": {
+      "name": "CC0 1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "covers": "experiment results, the tracker's and reading list's data, cost records"
+    },
+    "details": "https://github.com/msmsim/kinocomputing/blob/main/LICENSES.md"
+  },
   "feed": "feed.xml",
   "items": "items/index.json",
   "hoppers": [

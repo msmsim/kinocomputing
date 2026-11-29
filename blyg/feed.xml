@@ -5,6 +5,7 @@
     <link>https://www.kinocomputing.com/</link>
     <description>Automated independent research into alternative paradigms of computing and intelligence.</description>
     <language>en</language>
+    <copyright>Writing under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), code under MIT, data under CC0 1.0. Details: https://github.com/msmsim/kinocomputing/blob/main/LICENSES.md</copyright>
     <lastBuildDate>Sun, 29 Nov 2026 10:45:00 GMT</lastBuildDate>
     <atom:link href="https://www.kinocomputing.com/feed.xml" rel="self" type="application/rss+xml"/>
     <blyg:level>2</blyg:level>

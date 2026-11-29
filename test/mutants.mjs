@@ -28,7 +28,7 @@ import { join } from "node:path";
 
 const REPO = new URL("..", import.meta.url).pathname;
 const RUNS = process.env.ORACLE_RUNS ?? "120";
-const FILES = ["test/oracle.test.mjs", "test/examples.test.mjs", "test/threads.test.mjs", "test/roadmap.test.mjs", "test/emphases.test.mjs"];
+const FILES = ["test/oracle.test.mjs", "test/examples.test.mjs", "test/threads.test.mjs", "test/roadmap.test.mjs", "test/emphases.test.mjs", "test/licences.test.mjs"];
 const JOBS = Math.max(1, Number(process.env.MUTANT_JOBS ?? availableParallelism()));
 const TIMEOUT_MS = Number(process.env.MUTANT_TIMEOUT_MS ?? 300_000);
 const KILLERS_PATH = join(REPO, "test/mutants.json");
@@ -81,6 +81,9 @@ const MUTANTS = {
   "roadmap-unexplained": ["roadmap.mjs", "if (item.status !== \"done\" && !item.note) broken.push", "if (false) broken.push"],
   "roadmap-notes-sprawl": ["roadmap.mjs", "if (item.note.length > NOTE_MOST) broken.push", "if (false) broken.push"],
   "roadmap-note-hidden": ["build-stream.mjs", "...(item.note ? [`<br><span class=\"note\">${esc(item.note)}</span>`] : []),", ""],
+  // The licences, said in the footer and the manifest: killed by licences.test.mjs.
+  "licence-footer-gone": ["build-stream.mjs", "    `<a class=\"licence\" href=\"${LICENSE_DOC}\">Writing CC BY 4.0 · code MIT · data CC0</a>`,\n", ""],
+  "manifest-licence-gone": ["blyg.mjs", "    ...(site.licenses ? { license: site.licenses.writing.url, licenses: site.licenses } : {}),\n", ""],
   // About's nod to the emphases: killed by emphases.test.mjs.
   "emphases-no-nod": ["build-stream.mjs", "${note.content}${missionSection()}${emphasesNod()}", "${note.content}${missionSection()}"],
   // Not "emphases-in-the-note": the blyg versions a note's source, never the

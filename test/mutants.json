@@ -39,6 +39,14 @@
     "file": "test/threads.test.mjs",
     "site": "0e4415c21c40"
   },
+  "licence-footer-gone": {
+    "file": "test/licences.test.mjs",
+    "site": "9f1a23771f5d"
+  },
+  "manifest-licence-gone": {
+    "file": "test/licences.test.mjs",
+    "site": "3d44cdf506ac"
+  },
   "mission-unsaid": {
     "file": "test/emphases.test.mjs",
     "site": "1797c9f32f1f"

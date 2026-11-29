@@ -19,7 +19,7 @@ test("licence files say which licence covers what", () => {
 });
 
 test("the licences are in the manifest, the feeds, each note's structured data and llms.txt", () => {
-  const site = makeSite();
+  const site = makeSite({ tools: process.env.ORACLE_TOOLS || null });
   try {
     site.publish("001-ash-eels", { body: "<p><strong>A title</strong></p>\n<p>Body.</p>", iso: "2026-11-01T10:01:00Z" });
     site.action("2026-11-01T10:02:00Z");

@@ -2164,7 +2164,7 @@
     "lab-2026-11-29-week-in-review-controls": {
       "id": "2kxebbe88eew8pckwjdvkv9bbj",
       "created": "2026-11-29T10:45:00Z",
-      "hash": "sha256:c82130315a75d5fb1f064b5defd81cb7dc1202809869b14de41f52ce01528385",
+      "hash": "sha256:dc69b7db4e73e09745fd8d09cb46509750a4fd3e78261227243e2c88edb27ccd",
       "kind": "thread",
       "quotes": [
         {
@@ -2206,16 +2206,21 @@
       ],
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-11-29T10:45:00Z"
+        "at": "2026-11-29T14:39:47Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-11-29T10:45:00Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-11-29T14:39:47Z",
+          "note": "The emphases began on the day of this review, so they weren't neglected during the week; this morning's notes take up all three."
         }
       ],
-      "seen": "0e556b3ac3d2b9a0",
+      "seen": "e9a9861fc35c4587",
       "page": "week-in-review-every-headline-number-met-a-control"
     }
   }

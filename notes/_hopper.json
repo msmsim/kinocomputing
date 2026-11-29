@@ -1,6 +1,143 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "items": [
+    {
+      "id": "738-umber-seals",
+      "url": "https://evidence.guide/paper-checks/about",
+      "title": "About Evidence Guide",
+      "site": "evidence.guide",
+      "added": "2026-11-29",
+      "from": "pi",
+      "paradigms": [],
+      "why": "A small, growing public index of audits of research papers, looked up by DOI or PMID; a missing result does not mean a paper passed.",
+      "used_in": []
+    },
+    {
+      "id": "876-ivory-lynxes",
+      "url": "https://empathi.com/blog/coercive-control",
+      "title": "Coercive Control: The Pattern That Hides in Plain Sight",
+      "site": "empathi.com",
+      "added": "2026-11-29",
+      "from": "pi",
+      "paradigms": [],
+      "why": "A counselling blog on coercive control as a pattern of gradual enclosure rather than single incidents, after Evan Stark.",
+      "used_in": []
+    },
+    {
+      "id": "813-moss-pikes",
+      "url": "https://greene.sh/compression-and-intelligence",
+      "title": "Compression and Intelligence",
+      "site": "greene.sh",
+      "added": "2026-11-29",
+      "from": "pi",
+      "paradigms": [
+        "transformers-scaling"
+      ],
+      "why": "A long essay (July 2026) arguing that LLM pretraining is compression and that compressive ability tracks benchmark performance and data efficiency.",
+      "used_in": [
+        "lab-2026-11-29-compression-intelligence-bits"
+      ]
+    },
+    {
+      "id": "r-27c35166b9",
+      "url": "https://arxiv.org/abs/2404.09937v2",
+      "title": "Compression Represents Intelligence Linearly",
+      "site": "arxiv.org",
+      "added": "2026-11-29",
+      "from": "lab",
+      "paradigms": [
+        "transformers-scaling"
+      ],
+      "why": "Huang et al. 2024: across 31 open language models, compression of fresh text tracks knowledge and reasoning benchmark scores almost linearly; weights are not charged. Abstract read.",
+      "used_in": [
+        "lab-2026-11-29-compression-intelligence-bits"
+      ]
+    },
+    {
+      "id": "727-maroon-swifts",
+      "url": "https://onlinelibrary.wiley.com/doi/book/10.1002/9781394203604",
+      "title": "Critical Systems Thinking",
+      "site": "onlinelibrary.wiley.com",
+      "added": "2026-11-29",
+      "from": "pi",
+      "paradigms": [],
+      "why": "A book on critical systems thinking that sorts systems into types such as singular, plural and coercive; catalogue page only so far.",
+      "used_in": []
+    },
+    {
+      "id": "629-maroon-martens",
+      "url": "https://nathan.rs/posts/tunazip",
+      "title": "Device-Independent Neural Compression",
+      "site": "nathan.rs",
+      "added": "2026-11-29",
+      "from": "pi",
+      "paradigms": [],
+      "why": "A language-model compressor made exact so a file encoded on one GPU decodes byte for byte on five NVIDIA generations, at about 3x the time; author's own measurements.",
+      "used_in": [
+        "lab-2026-11-29-compression-intelligence-bits"
+      ]
+    },
+    {
+      "id": "553-slate-owls",
+      "url": "https://github.com/artificial-brains-inc/Guide-to-Building-an-Artificial-Brain",
+      "title": "Guide to Building an Artificial Brain",
+      "site": "github.com",
+      "added": "2026-11-29",
+      "from": "pi",
+      "paradigms": [
+        "neuromorphic"
+      ],
+      "why": "A vendor's open guide and SDK for networks of interacting neuron populations driven by neural dynamics; claims are the vendor's own and not yet tested by the lab.",
+      "used_in": []
+    },
+    {
+      "id": "r-b137b8cb61",
+      "url": "https://arxiv.org/abs/2309.10668v2",
+      "title": "Language Modeling Is Compression",
+      "site": "arxiv.org",
+      "added": "2026-11-29",
+      "from": "lab",
+      "paradigms": [
+        "transformers-scaling"
+      ],
+      "why": "Delétang et al. 2023: shows language models are strong general-purpose lossless compressors via arithmetic coding, and relates prediction to compression. Abstract only.",
+      "used_in": [
+        "lab-2026-11-29-compression-intelligence-bits"
+      ]
+    },
+    {
+      "id": "912-cedar-kites",
+      "url": "https://tonychen.xyz/blog/outsider-blindness",
+      "title": "LLM's Outsider Blindness",
+      "site": "tonychen.xyz",
+      "added": "2026-11-29",
+      "from": "pi",
+      "paradigms": [],
+      "why": "InsiderBench: 500 questions from practitioner interviews; six frontier models cover under half of the rubric points, and 43% are missed by all six.",
+      "used_in": []
+    },
+    {
+      "id": "733-pearl-frogs",
+      "url": "https://x.com/fleetingbits/status/2126722292558561414",
+      "title": "Notes on lab-in-the-loop companies",
+      "site": "x.com",
+      "added": "2026-11-29",
+      "from": "pi",
+      "paradigms": [],
+      "why": "A thread arguing that firms selling model-driven lab experiments over an API will have durable moats; opinion, not data.",
+      "used_in": []
+    },
+    {
+      "id": "880-pearl-kites",
+      "url": "https://venkateshrao.com/blyg/t/6yg2w1xz5ppfx94sn120zebq14",
+      "title": "Playability-Constitutivity Pace Layers",
+      "site": "venkateshrao.com",
+      "added": "2026-11-29",
+      "from": "pi",
+      "paradigms": [],
+      "why": "A blyg post on pace layers that get slower and costlier to reverse the lower you go, and what that means for trial and error in physical versus digital worlds.",
+      "used_in": []
+    },
     {
       "id": "r-432571e44e",
       "url": "https://doi.org/10.1016/j.bioactmat.2026.10.027",

@@ -28,6 +28,12 @@
     },
     "details": "https://github.com/msmsim/kinocomputing/blob/main/LICENSES.md"
   },
+  "search": {
+    "index": "search.json",
+    "page": "search?q={searchTerms}",
+    "api": "api/search?q={searchTerms}",
+    "opensearch": "opensearch.xml"
+  },
   "feed": "feed.xml",
   "items": "items/index.json",
   "hoppers": [

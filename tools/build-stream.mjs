@@ -82,7 +82,19 @@ const OG_IMAGE_ALT =
 // not surface, and are never deployed.
 const STATE_DIR = "blyg";
 const REGISTRY = join(STATE_DIR, "_registry.json");
+// The licences: writing CC BY 4.0, code MIT, data CC0. Said in the footer, the
+// manifest, the feeds, each note's structured data and llms.txt, from here.
+const LICENSE_DOC = "https://github.com/msmsim/kinocomputing/blob/main/LICENSES.md";
+const LICENSES = {
+  writing: { name: "CC BY 4.0", url: "https://creativecommons.org/licenses/by/4.0/", covers: "notes, briefs, the tracker and the roadmap" },
+  code: { name: "MIT", url: "https://opensource.org/license/mit", covers: "the site's and the lab's code" },
+  data: { name: "CC0 1.0", url: "https://creativecommons.org/publicdomain/zero/1.0/", covers: "experiment results, the tracker's and reading list's data, cost records" },
+  details: LICENSE_DOC,
+};
+const COPYRIGHT = `Writing under CC BY 4.0 (${LICENSES.writing.url}), code under MIT, data under CC0 1.0. Details: ${LICENSE_DOC}`;
 const BLYG = {
+  licenses: LICENSES,
+  copyright: COPYRIGHT,
   origin: `${SITE_BASE}/`,
   title: SITE_NAME,
   description: "Automated independent research into alternative paradigms of computing and intelligence.",
@@ -114,6 +126,7 @@ const SITE_FOOT = [
     BLYG.description.replace(/\.$/, ""),
     `Orchestrated by <a href="${BLYG.author.url}">${BLYG.author.name}</a>`,
     "Reachable via matt@thisdomain",
+    `<a class="licence" href="${LICENSE_DOC}">Writing CC BY 4.0 · code MIT · data CC0</a>`,
     THEME_BUTTON,
   ].map((part) => `<span class="part">${part}</span>`).join(FOOT_SEP)}</p>`,
   THEME_SCRIPT,
@@ -661,7 +674,7 @@ const IDS = {
 };
 const GRAPH = [
   { "@type": "WebSite", "@id": IDS.website, url: `${SITE_BASE}/`, name: SITE_NAME,
-    description: BLYG.description, inLanguage: "en", publisher: { "@id": IDS.project } },
+    description: BLYG.description, inLanguage: "en", publisher: { "@id": IDS.project }, license: LICENSES.writing.url },
   { "@type": "ResearchProject", "@id": IDS.project, name: SITE_NAME, url: `${SITE_BASE}/`,
     description: BLYG.description, founder: { "@id": IDS.author },
     sameAs: [BLYG.generatorUrl, LAB_REPO] },
@@ -693,6 +706,7 @@ function noteGraph(note, entry, description) {
   const changelog = entry?.changelog ?? [];
   const page = {
     "@type": note.fileSlug === "about" ? "AboutPage" : "BlogPosting",
+    license: LICENSES.writing.url,
     "@id": url,
     url,
     mainEntityOfPage: url,
@@ -773,6 +787,7 @@ function renderLlmsTxt(notes) {
     `- [Blyg manifest](${SITE_BASE}/blyg.json): every note, its versions and its JSON`,
     `- [Feed](${SITE_BASE}/feed.xml): RSS of the latest notes`,
     `- [Sitemap](${SITE_BASE}/sitemap.xml): every page`,
+    `- [Licences](${LICENSE_DOC}): writing CC BY 4.0, code MIT, data CC0`,
     `- [The lab's repository](${LAB_REPO}): its charter, its researcher's instructions, every experiment with code and data`,
     "",
     ...(paradigms.length ? ["## The paradigm tracker's entries", "", ...paradigms.map(line), ""] : []),
@@ -1730,6 +1745,7 @@ function renderReadingFeed() {
     `    <link>${SITE_BASE}${INDEX_PATH}${READING.id}</link>`,
     `    <description>${xml(plain(READING.blurb))}</description>`,
     "    <language>en</language>",
+    `    <copyright>${xml(`The reading list's data is CC0 1.0 (${LICENSES.data.url}); the links are other people's pages. Details: ${LICENSE_DOC}`)}</copyright>`,
     ...(items.length ? [`    <lastBuildDate>${new Date(`${items[0].added}T12:00:00Z`).toUTCString()}</lastBuildDate>`] : []),
     `    <atom:link href="${SITE_BASE}${INDEX_PATH}feeds/${READING.id}.xml" rel="self" type="application/rss+xml"/>`,
     ...items.map((item) => [
@@ -1871,6 +1887,7 @@ function renderRoadmapFeed() {
     `    <link>${page}</link>`,
     `    <description>${xml(plain(ROADMAP.blurb))}</description>`,
     "    <language>en</language>",
+    `    <copyright>${xml(`The roadmap is writing under CC BY 4.0 (${LICENSES.writing.url}). Details: ${LICENSE_DOC}`)}</copyright>`,
     ...(all.length ? [`    <lastBuildDate>${new Date(`${all[0].on}T12:00:00Z`).toUTCString()}</lastBuildDate>`] : []),
     `    <atom:link href="${SITE_BASE}${INDEX_PATH}feeds/${ROADMAP.id}.xml" rel="self" type="application/rss+xml"/>`,
     ...all.map((e) => [

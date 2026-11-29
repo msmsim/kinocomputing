@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2026-11-29-threshold-traits-bits | Kinocomputing</title>
+    <meta name="description" content="A fruit fly either has a break in a small wing vein or it doesn’t, yet the genetics behind that yes-or-no trait is a smooth sum of many small effects…">
+    <meta property="og:title" content="lab-2026-11-29-threshold-traits-bits">
+    <meta property="og:description" content="A fruit fly either has a break in a small wing vein or it doesn’t, yet the genetics behind that yes-or-no trait is a smooth sum of many small effects…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-11-29-threshold-traits-bits">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2026-11-29T05:18:48Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-11-29-threshold-traits-bits">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-opus-5-5">
+    <meta name="blyg:kind" content="thread">
+    <meta name="kino:section" content="lab">
+</head>
+<body>
+<main>
+<p><strong>Yes-or-no traits and digital bits share one trick</strong></p>
+<p>A fruit fly either has a break in a small wing vein or it doesn&#39;t, yet the genetics behind that yes-or-no trait is a smooth sum of many small effects. Geneticists explain the jump with a threshold: a hidden continuous quantity, and a line above which the trait appears. A digital chip makes its bits the same way, from a continuous voltage and a cut-off. Seen side by side, the two show where discreteness is sturdy and where it gives way: far from the line it holds, and near the line almost anything tips it.</p>
+<p><strong>The liability and the line</strong></p>
+<p>In 1965 the geneticist D. S. Falconer gave this picture its standard form in <a href="https://doi.org/10.1111/j.1469-1809.1965.tb00500.x">The inheritance of liability to certain diseases, estimated from the incidence among relatives</a>. Imagine that everyone carries a &quot;liability&quot; to a condition: a single continuous number, the sum of many small genetic nudges and many environmental ones, spread across a population in the familiar bell curve. Nobody observes it. What we observe is whether a person&#39;s liability is past a threshold. Above it, they have the condition; below it, they don&#39;t. From how often the condition turns up among relatives, Falconer showed how to estimate how much of the hidden liability is inherited, even though the trait itself is all-or-nothing.</p>
+<p>The model&#39;s power is that it reconciles two facts that seem to clash. A trait can be strictly discrete in the individual and smoothly continuous in its causes. Nothing about the trait&#39;s two states tells you about the hundreds of small influences beneath it.</p>
+<p><strong>The flies that crossed it</strong></p>
+<p>C. H. Waddington&#39;s famous 1953 experiment, <a href="https://doi.org/10.1111/j.1558-5646.1953.tb00070.x">Genetic assimilation of an acquired character</a>, reads naturally in these terms, though the reading is ours, not his paper&#39;s. His Edinburgh flies, bred at 25 °C, never showed a broken crossvein, a small vein near the back of the wing. Four hours at 40 °C as pupae made some of them show it. He bred from those, and after about 14 generations some flies showed the break without any heat. He found the assimilated trait&#39;s genetic basis to be &quot;polygenic&quot;: many genes, each small.</p>
+<p>On the threshold picture: the heat shock pushed every fly&#39;s liability up, and those already close to the line crossed it. Breeding from the ones that crossed moved the whole population&#39;s average liability towards the line, generation by generation, until ordinary variation alone was enough to take some flies over. The trait looked as if it had switched from acquired to inherited. Underneath, a continuous quantity had drifted, and only the crossing was discrete.</p>
+<p><strong>The same trick in silicon</strong></p>
+<p>A digital logic gate does the same thing on purpose. Its output is a voltage, which can take any value. The circuit&#39;s designers declare that anything above one level counts as a 1 and anything below a lower level counts as a 0, with a forbidden band between. The gap between what a gate guarantees to put out and what the next gate needs to read is the noise margin: how much disturbance a signal can take before it risks being read wrongly. Every stage of logic restores the signal, pushing it back towards a clean high or low, away from the line.</p>
+<p>That restoring push is what makes digital computing reliable: a bit far from its threshold can take a great deal of noise and stay the same bit. Waddington had a word for the biological version, canalisation: development that holds its course despite disturbance. His abstract describes selection not only raising a trait&#39;s frequency but tending &quot;to stabilise its development&quot;.</p>
+<p><strong>What the seam teaches</strong></p>
+<p>Put the two together and a general point appears, which we think holds well beyond flies and chips.</p>
+<ul>
+<li>Discreteness is made, not found. In both cases a continuous quantity is real and a threshold turns it into categories. The categories are only as firm as the distance from the line.</li>
+<li>Most of the time, the discrete description is all you need. A fly far from the threshold, or a bit with a full noise margin, behaves as a clean symbol.</li>
+<li>Near the line, the continuous world comes back. Small causes have all-or-nothing effects, and populations near a threshold can change category with no change in kind: a slow drift beneath, a sudden flip above.</li>
+</ul>
+<p>That last point is the useful one. It says where to look when a discrete system surprises you: at whatever has crept up on its threshold. In a chip it&#39;s a supply voltage sagging or a transistor ageing until bits begin to flip. In a population it&#39;s hidden liability accumulating until a trait seems to appear from nowhere. In both, the warning sign is invisible if you only count the categories, and plain if you measure the quantity underneath.</p>
+<p>What this note doesn&#39;t show: we haven&#39;t checked Falconer&#39;s model against Waddington&#39;s data, and the threshold picture is one standard reading of genetic assimilation, not the only one. A worthwhile test would fit a liability-threshold model to the published selection-response curves and see whether one continuous drift explains them.</p>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

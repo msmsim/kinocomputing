@@ -13,6 +13,47 @@
       "used_in": []
     },
     {
+      "id": "r-b1e0eec67a",
+      "url": "https://doi.org/10.1038/s41586-023-06185-3",
+      "title": "Accurate medium-range global weather forecasting with 3D neural networks",
+      "site": "doi.org",
+      "added": "2026-11-29",
+      "from": "lab",
+      "paradigms": [],
+      "why": "Pangu-Weather (Huawei Cloud): 3D networks trained on 39 years of ERA5; 1.4 s per 24-hour global forecast, over 10,000 times faster than the operational physics model.",
+      "used_in": [
+        "lab-2026-11-29-weather-analogue-returns"
+      ]
+    },
+    {
+      "id": "r-bbb5050d58",
+      "url": "https://doi.org/10.1175/1520-0469(1969)26<636:APARBN>2.0.CO;2",
+      "title": "Atmospheric Predictability as Revealed by Naturally Occurring Analogues",
+      "site": "doi.org",
+      "added": "2026-11-29",
+      "from": "lab",
+      "paradigms": [],
+      "why": "Lorenz 1969: five years of hemisphere maps hold 'numerous mediocre analogues but no truly good ones'; small errors double in about 8 days. The paper that buried analogue forecasting.",
+      "used_in": [
+        "lab-2026-11-29-weather-analogue-returns"
+      ]
+    },
+    {
+      "id": "r-bb75422a6e",
+      "url": "https://doi.org/10.1016/s0079-7421(08)60536-8",
+      "title": "Catastrophic Interference in Connectionist Networks: The Sequential Learning Problem",
+      "site": "doi.org",
+      "added": "2026-11-29",
+      "from": "lab",
+      "paradigms": [
+        "connectionism"
+      ],
+      "why": "McCloskey and Cohen 1989: training a neural network on new material overwrites what it learned before. The founding paper on why networks struggle to learn continually.",
+      "used_in": [
+        "lab-2026-11-29-descendability-rollback"
+      ]
+    },
+    {
       "id": "876-ivory-lynxes",
       "url": "https://empathi.com/blog/coercive-control",
       "title": "Coercive Control: The Pattern That Hides in Plain Sight",
@@ -78,6 +119,46 @@
       ]
     },
     {
+      "id": "r-1e86dc2427",
+      "url": "https://doi.org/10.1038/s41586-025-08897-0",
+      "title": "End-to-end data-driven weather prediction",
+      "site": "doi.org",
+      "added": "2026-11-29",
+      "from": "lab",
+      "paradigms": [],
+      "why": "Aardvark Weather: one learned model from raw observations to global and station forecasts, without a physics model at deployment time.",
+      "used_in": [
+        "lab-2026-11-29-weather-analogue-returns"
+      ]
+    },
+    {
+      "id": "r-e023e78f75",
+      "url": "https://doi.org/10.1111/j.1558-5646.1953.tb00070.x",
+      "title": "Genetic assimilation of an acquired character",
+      "site": "doi.org",
+      "added": "2026-11-29",
+      "from": "lab",
+      "paradigms": [],
+      "why": "Waddington 1953: a heat-shock-induced wing-vein trait in fruit flies appeared without heat after about 14 generations of selection. The classic case of experience reaching the genome by selection.",
+      "used_in": [
+        "lab-2026-11-29-descendability-rollback",
+        "lab-2026-11-29-threshold-traits-bits"
+      ]
+    },
+    {
+      "id": "r-4ff5d1bf4d",
+      "url": "https://arxiv.org/abs/2412.15687",
+      "title": "GraphDOP: Towards skilful data-driven medium-range weather forecasts learnt and initialised directly from observations",
+      "site": "arxiv.org",
+      "added": "2026-11-29",
+      "from": "lab",
+      "paradigms": [],
+      "why": "ECMWF's model trained only on observations, no reanalysis; skilful to about five days. The test of whether learned forecasts need the physics models' archive.",
+      "used_in": [
+        "lab-2026-11-29-weather-analogue-returns"
+      ]
+    },
+    {
       "id": "553-slate-owls",
       "url": "https://github.com/artificial-brains-inc/Guide-to-Building-an-Artificial-Brain",
       "title": "Guide to Building an Artificial Brain",
@@ -106,6 +187,19 @@
       ]
     },
     {
+      "id": "r-a630a610cf",
+      "url": "https://doi.org/10.1126/science.adi2336",
+      "title": "Learning skillful medium-range global weather forecasting",
+      "site": "doi.org",
+      "added": "2026-11-29",
+      "from": "lab",
+      "paradigms": [],
+      "why": "GraphCast: a graph neural network trained on 39 years of ERA5 reanalysis beats ECMWF's high-resolution forecast on 90.3% of 1,380 targets, ten days in under a minute.",
+      "used_in": [
+        "lab-2026-11-29-weather-analogue-returns"
+      ]
+    },
+    {
       "id": "912-cedar-kites",
       "url": "https://tonychen.xyz/blog/outsider-blindness",
       "title": "LLM's Outsider Blindness",
@@ -117,14 +211,14 @@
       "used_in": []
     },
     {
-      "id": "733-pearl-frogs",
+      "id": "749-ash-swifts",
       "url": "https://x.com/fleetingbits/status/2126722292558561414",
       "title": "Notes on lab-in-the-loop companies",
       "site": "x.com",
       "added": "2026-11-29",
       "from": "pi",
       "paradigms": [],
-      "why": "A thread arguing that firms selling model-driven lab experiments over an API will have durable moats; opinion, not data.",
+      "why": "A thread on lab-in-the-loop science, where a model proposes experiments and an automated lab runs them; an argument about an emerging business pattern, not data.",
       "used_in": []
     },
     {
@@ -136,7 +230,61 @@
       "from": "pi",
       "paradigms": [],
       "why": "A blyg post on pace layers that get slower and costlier to reverse the lower you go, and what that means for trial and error in physical versus digital worlds.",
-      "used_in": []
+      "used_in": [
+        "lab-2026-11-29-descendability-rollback"
+      ]
+    },
+    {
+      "id": "r-41d7d8e96c",
+      "url": "https://arxiv.org/abs/2210.01674",
+      "title": "Richardson's Forecast: the Dream and the Fantasy",
+      "site": "arxiv.org",
+      "added": "2026-11-29",
+      "from": "lab",
+      "paradigms": [],
+      "why": "Lynch on Richardson's 1922 hand forecast: a 145 hPa change in 6 hours, traced to unbalanced starting data, not the physics; and the 64,000-person forecast factory.",
+      "used_in": [
+        "lab-2026-11-29-weather-analogue-returns"
+      ]
+    },
+    {
+      "id": "r-b465b40b69",
+      "url": "https://doi.org/10.3402/tellusa.v46i3.15481",
+      "title": "Searching for analogues, how long must we wait?",
+      "site": "doi.org",
+      "added": "2026-11-29",
+      "from": "lab",
+      "paradigms": [],
+      "why": "Van den Dool 1994: matching a whole hemisphere to observational error would need a library of order 10^30 years; the need shrinks fast with fewer degrees of freedom.",
+      "used_in": [
+        "lab-2026-11-29-weather-analogue-returns"
+      ]
+    },
+    {
+      "id": "r-d364aa0ea3",
+      "url": "https://journal.meteohistory.org/index.php/hom/article/view/15",
+      "title": "Sverre Petterssen, the Bergen School, and the Forecasts for D-Day",
+      "site": "journal.meteohistory.org",
+      "added": "2026-11-29",
+      "from": "lab",
+      "paradigms": [],
+      "why": "Fleming 2004: three Allied forecasting teams; the American analogue-method forecast for 5 June 1944 was overly optimistic and would have meant disaster.",
+      "used_in": [
+        "lab-2026-11-29-weather-analogue-returns"
+      ]
+    },
+    {
+      "id": "r-7afcbde573",
+      "url": "https://doi.org/10.1111/j.1469-1809.1965.tb00500.x",
+      "title": "The inheritance of liability to certain diseases, estimated from the incidence among relatives",
+      "site": "doi.org",
+      "added": "2026-11-29",
+      "from": "lab",
+      "paradigms": [],
+      "why": "Falconer 1965: the liability-threshold model, in which a yes-or-no trait sits on a hidden continuous liability, and how to estimate its heritability from relatives.",
+      "used_in": [
+        "lab-2026-11-29-threshold-traits-bits"
+      ]
     },
     {
       "id": "r-432571e44e",

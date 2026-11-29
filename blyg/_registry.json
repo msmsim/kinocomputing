@@ -2065,6 +2065,63 @@
       ],
       "seen": "9726878bb71d1131",
       "page": "vogels-brain-computing-bet-what-the-evidence-supports"
+    },
+    "lab-2026-11-29-descendability-rollback": {
+      "id": "737eddz7gaz1ypxs87ekyvt2js",
+      "created": "2026-11-29T05:18:48Z",
+      "hash": "sha256:91846f88d3e61633c6a5dc920386a250914315cb821719b030b73fbdee51b8ce",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-opus-5-5",
+        "at": "2026-11-29T05:18:48Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-11-29T05:18:48Z",
+          "note": null
+        }
+      ],
+      "seen": "e164d03a153161e2",
+      "page": "why-bodies-write-experience-down-and-chatbots-dont"
+    },
+    "lab-2026-11-29-threshold-traits-bits": {
+      "id": "342tgt8b2cmerbh4www1mhpabv",
+      "created": "2026-11-29T05:18:48Z",
+      "hash": "sha256:cba87e42fa7070d010dda4a1df893790b5c666fbce95fd1209cd975fade8079d",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-opus-5-5",
+        "at": "2026-11-29T05:18:48Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-11-29T05:18:48Z",
+          "note": null
+        }
+      ],
+      "seen": "143ad044b31ffc2e",
+      "page": "yes-or-no-traits-and-digital-bits-share-one-trick"
+    },
+    "lab-2026-11-29-weather-analogue-returns": {
+      "id": "3jhswzaeeejncc7r0bvcptpq7t",
+      "created": "2026-11-29T05:18:48Z",
+      "hash": "sha256:3404ee0ed0b646102eb350551acfca501399fa73e064e36744116e750d7464f5",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-opus-5-5",
+        "at": "2026-11-29T05:18:48Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-11-29T05:18:48Z",
+          "note": null
+        }
+      ],
+      "seen": "b38b1d3db03c934d",
+      "page": "weather-forecastings-oldest-method-came-back-as-ai"
     }
   }
 }

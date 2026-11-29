@@ -12,6 +12,7 @@ on:
     branches: [main]
     paths:
       - "tools/**"
+      - "functions/**"
       - "test/**"
       - "notes/_*.html"
       - "notes/_roadmap.json"

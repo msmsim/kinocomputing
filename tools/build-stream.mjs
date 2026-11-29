@@ -32,6 +32,7 @@ import { stubTarget, resolveStub } from "./stub.mjs";
 import { withMaths } from "./maths.mjs";
 import { glyph, glyphsFor } from "./glyph.mjs";
 import { CARD, cardKey, plainText } from "./card.mjs";
+import { SCOPES as SEARCH_SCOPES } from "./search.mjs";
 import { STATUSES, PATH as ROADMAP_PATH, parseRoadmap, ordered as roadmapOrder, events as roadmapEvents, commitOf, movedOn } from "./roadmap.mjs";
 
 // Notes are published into a folder of their own and served from the site root:
@@ -101,6 +102,15 @@ const BLYG = {
   author: { name: "Matthew McDowell-Sweet", url: "https://www.msweet.net/" },
   generator: "kinocomputing-build/0.1",
   generatorUrl: "https://github.com/msmsim/kinocomputing",
+  // Search (README, "Search"): the index, rebuilt with every deploy, for
+  // programs to fetch and search themselves; the page and the API, a query
+  // in the address; and the OpenSearch description that names them both.
+  search: {
+    index: "search.json",
+    page: "search?q={searchTerms}",
+    api: "api/search?q={searchTerms}",
+    opensearch: "opensearch.xml",
+  },
 };
 // The site's mark, □◇, as the masthead draws it (notes/_stream.html).
 const MARK_SVG = '<svg class="mark" viewBox="2 9.3 28 13.4" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3.6" y="11.4" width="9.2" height="9.2"/><path d="M22.6 10.2 L28.4 16 L22.6 21.8 L16.8 16 Z" stroke-linejoin="round"/></g></svg>';
@@ -117,6 +127,9 @@ const FOOT_SEP = '<span class="sep" aria-hidden="true"> | </span>';
 // never shows the wrong one first. Without scripts the button stays hidden
 // and the system decides.
 const THEME_HEAD = `<script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>`;
+// Search from anywhere: "/" (as on most sites with search) goes to the
+// search page, or to its field when you're on it; not while typing.
+const SEARCH_KEY = `<script>document.addEventListener("keydown",function(e){var t=e.target;if(e.key!=="/"||e.metaKey||e.ctrlKey||e.altKey||(t&&(t.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))))return;var q=document.getElementById("q");e.preventDefault();if(q)q.focus();else location.href="${INDEX_PATH}search"});</script>`;
 const THEME_BUTTON = '<button class="theme" type="button" hidden>Theme: Auto</button>';
 const THEME_SCRIPT = `<script>(function(){var b=document.querySelector("button.theme"),r=document.documentElement,order=["auto","light","dark"],name={auto:"Auto",light:"Light",dark:"Dark"};if(!b)return;function now(){return r.dataset.theme||"auto"}function show(){var t=now();b.textContent="Theme: "+name[t];b.setAttribute("aria-label","Theme: "+name[t]+". Change to "+name[order[(order.indexOf(t)+1)%3]]);var dark=t==="dark"||(t==="auto"&&matchMedia("(prefers-color-scheme: dark)").matches);document.querySelectorAll('meta[name="theme-color"]').forEach(function(m){m.setAttribute("content",dark?"${"#0f1a28"}":"${"#cbdff7"}")})}b.hidden=false;show();b.addEventListener("click",function(){var t=order[(order.indexOf(now())+1)%3];if(t==="auto")delete r.dataset.theme;else r.dataset.theme=t;try{if(t==="auto")localStorage.removeItem("theme");else localStorage.setItem("theme",t)}catch(e){}show()})})();</script>`;
 const SITE_FOOT = [
@@ -130,6 +143,7 @@ const SITE_FOOT = [
     THEME_BUTTON,
   ].map((part) => `<span class="part">${part}</span>`).join(FOOT_SEP)}</p>`,
   THEME_SCRIPT,
+  SEARCH_KEY,
   "</footer>",
 ].join("\n");
 
@@ -156,6 +170,7 @@ const MENU = [
   { id: "reading", title: "Reading", path: `${INDEX_PATH}reading` },
   { id: "roadmap", title: "Roadmap", path: `${INDEX_PATH}roadmap` },
   { id: "about", title: "About", path: `${INDEX_PATH}about` },
+  { id: "search", title: "Search", path: `${INDEX_PATH}search` },
 ];
 // The hopper (spec 0.4 §6.1): the lab's reading list — every link the PI
 // shares from Subset and every source the lab keeps — as a page and an RSS
@@ -674,7 +689,8 @@ const IDS = {
 };
 const GRAPH = [
   { "@type": "WebSite", "@id": IDS.website, url: `${SITE_BASE}/`, name: SITE_NAME,
-    description: BLYG.description, inLanguage: "en", publisher: { "@id": IDS.project }, license: LICENSES.writing.url },
+    description: BLYG.description, inLanguage: "en", publisher: { "@id": IDS.project }, license: LICENSES.writing.url,
+    potentialAction: { "@type": "SearchAction", target: { "@type": "EntryPoint", urlTemplate: `${SITE_BASE}${INDEX_PATH}search?q={search_term_string}` }, "query-input": "required name=search_term_string" } },
   { "@type": "ResearchProject", "@id": IDS.project, name: SITE_NAME, url: `${SITE_BASE}/`,
     description: BLYG.description, founder: { "@id": IDS.author },
     sameAs: [BLYG.generatorUrl, LAB_REPO] },
@@ -782,6 +798,13 @@ function renderLlmsTxt(notes) {
     "",
     `- [${ROADMAP.title}](${SITE_BASE}${INDEX_PATH}${ROADMAP.id}): ${plain(ROADMAP.blurb)} Feed: ${SITE_BASE}${INDEX_PATH}feeds/${ROADMAP.id}.xml`,
     "",
+    "## Search",
+    "",
+    `- [Search index](${SITE_BASE}/search.json): every note, tracker entry, reading-list link and roadmap headline, with its text, as JSON; rebuilt with every publish, so it grows each night. Fetch it and search it yourself.`,
+    `- [Search API](${SITE_BASE}/api/search?q=thermodynamic): ${SITE_BASE}/api/search?q={words}&in={all|notes|tracker|reading|roadmap}, the results as JSON, best first`,
+    `- [Search page](${SITE_BASE}/search?q=thermodynamic): ${SITE_BASE}/search?q={words}, the same results as a page`,
+    `- [OpenSearch description](${SITE_BASE}/opensearch.xml)`,
+    "",
     "## Machine-readable",
     "",
     `- [Blyg manifest](${SITE_BASE}/blyg.json): every note, its versions and its JSON`,
@@ -843,7 +866,15 @@ function renderSecurityTxt() {
 
 /** A page's last step before it is written. */
 function finishPage(html) {
-  return withAnalytics(withSameSiteLinks(withThemeHead(html)));
+  return withAnalytics(withSameSiteLinks(withThemeHead(withSearchHead(html))));
+}
+
+/** The OpenSearch description, named in every page's head, once: a browser offers the site's search from its address bar. */
+const SEARCH_HEAD = `<link rel="search" type="application/opensearchdescription+xml" title="${SITE_NAME}" href="${INDEX_PATH}opensearch.xml">`;
+function withSearchHead(html) {
+  const out = html.replace(/[ \t]*<link rel="search"[^>]*>\n?/g, "");
+  const end = out.indexOf("</head>");
+  return end === -1 ? out : `${out.slice(0, end)}    ${SEARCH_HEAD}\n${out.slice(end)}`;
 }
 
 /** The theme's line in the head (THE THEME), once, ahead of the stylesheet. */
@@ -1131,7 +1162,7 @@ const MISSION = await readFile(join(SOURCE_DIR, "_mission.json"), "utf8").then(J
 const notes = [];
 // Anything in the source folder that isn't a note still owns its name, so a
 // title can't be slugified onto the path of a file the scan left alone.
-const reserved = new Set(["index", "404", "feeds", "fonts", "media", TRACKER.id, READING.id, ROADMAP.id, ...RETIRED_VIEWS, ...ASSETS, ...SURFACE_NAMES]);
+const reserved = new Set(["index", "404", "feeds", "fonts", "media", "search", "opensearch", "api", "functions", TRACKER.id, READING.id, ROADMAP.id, ...RETIRED_VIEWS, ...ASSETS, ...SURFACE_NAMES]);
 // Every name with a file at it, note or not: what tells a withdrawn note (no
 // file) from one that has merely stopped parsing.
 const present = new Set();
@@ -1907,6 +1938,198 @@ function renderRoadmapFeed() {
 
 site.set(`${ROADMAP.id}.html`, await renderRoadmap());
 site.set(`feeds/${ROADMAP.id}.xml`, renderRoadmapFeed());
+
+// SEARCH (README, "Search"): the index, the page, the engine the page and the
+// edge share, and what tells browsers and agents where they are.
+const SEARCH = {
+  id: "search", title: "Search",
+  blurb: "Every note, tracker entry, link on the reading list and headline on the roadmap.",
+};
+const textOf = (html) => plain(String(html ?? "").replace(/<annotation\b[^>]*>[\s\S]*?<\/annotation>/g, "").replace(/<[^>]*>/g, " ")).replace(/\s+/g, " ").trim();
+
+const withoutTitle = (text, title) => (text.startsWith(title) ? text.slice(title.length).trim() : text);
+
+/** Everything a search can find, newest first: each a { id, scope, kind, title, url, date, summary, tags, text } (tools/search.mjs). */
+async function searchIndex() {
+  const items = [];
+  for (const note of notes) {
+    const scope = sectionOf(note) === "tracker" ? "tracker" : "notes";
+    const kind = note.fileSlug === "about" ? "About"
+      : /-brief$/.test(note.fileSlug) ? "Brief"
+      : scope === "tracker" ? "Tracker entry"
+      : note.generated ? "Note from the lab" : "Note from Matt";
+    items.push({
+      id: note.fileSlug, scope, kind, title: plain(titleOf(note).replace(/&quot;/g, '"')), url: `${SITE_BASE}${note.path}`,
+      date: new Date(note.time).toISOString().slice(0, 10), summary: plain(describe(note)), tags: [], text: withoutTitle(textOf(note.content), plain(titleOf(note).replace(/&quot;/g, '"'))),
+    });
+  }
+  const listed = await readFile(join(SOURCE_DIR, "_tracker.json"), "utf8").then(JSON.parse, () => null);
+  for (const group of listed?.groups ?? []) {
+    for (const p of group.paradigms) {
+      if (p.entry && noteByFile.has(p.entry)) continue;
+      items.push({ id: `paradigm-${p.id}`, scope: "tracker", kind: "Paradigm, not yet looked at", title: p.name, url: `${SITE_BASE}${INDEX_PATH}${TRACKER.id}`, date: p.last_checked ?? "", summary: `On the tracker, in ${group.name}; the lab hasn’t written its entry yet.`, tags: [group.name], text: "" });
+    }
+  }
+  for (const item of HOPPER.items) {
+    items.push({ id: `reading-${item.id}`, scope: "reading", kind: "Reading", title: item.title, url: `${SITE_BASE}${INDEX_PATH}${READING.id}#${item.id}`, link: item.url, date: item.added, summary: item.why, tags: item.paradigms.map((id) => paradigmNames.get(id) ?? id), text: item.site });
+  }
+  for (const item of ROADMAP_DATA.items) {
+    items.push({ id: `roadmap-${item.id}`, scope: "roadmap", kind: `Roadmap · ${STATUS_NAMES[item.status]}`, title: item.headline, url: `${SITE_BASE}${INDEX_PATH}${ROADMAP.id}#${item.id}`, date: movedOn(item) ?? item.created, summary: item.note ?? "", tags: [item.type, ...item.tags], text: item.outline.map((l) => l.trim()).join(" ") });
+  }
+  items.sort((a, b) => String(b.date).localeCompare(String(a.date)) || a.id.localeCompare(b.id));
+  const updated = items.reduce((m, i) => (i.date > m ? i.date : m), "");
+  return {
+    about: `${SITE_NAME}'s search index: ${SEARCH.blurb} Rebuilt with every publish. Search it yourself, or ask ${SITE_BASE}${INDEX_PATH}api/search?q={words}&in={scope}.`,
+    license: LICENSES.writing.url,
+    updated,
+    page: `${SITE_BASE}${INDEX_PATH}search?q={searchTerms}`,
+    api: `${SITE_BASE}${INDEX_PATH}api/search?q={searchTerms}`,
+    scopes: SEARCH_SCOPES.map((s) => s.id),
+    count: items.length,
+    items,
+  };
+}
+
+// The page's behaviour (Apple's Human Interface Guidelines, "Search fields"
+// and "Scope bars"): results as you type; the scope bar, each scope with its
+// count; the query and scope kept in the address, so a search can be shared
+// and Back works; Escape clears; arrow keys walk the results; before you type,
+// your recent searches (kept in this browser only) and some to try. Without
+// scripts, the edge function answers the form (functions/search.js).
+const SEARCH_SCRIPT = (engine) => `<script type="module">
+import { prepare, search, resultsHtml, statusOf, termsOf } from "${engine}";
+const form = document.getElementById("search"), q = document.getElementById("q"), scopeInput = document.getElementById("in");
+const status = document.getElementById("search-status"), out = document.getElementById("search-results");
+const start = document.getElementById("search-start"), recentBox = document.getElementById("search-recent");
+const buttons = [...document.querySelectorAll(".scopes button")];
+let engine = null, timer = 0, saveTimer = 0;
+const RECENT = "kino-search-recent";
+const recent = () => { try { return JSON.parse(localStorage.getItem(RECENT) || "[]"); } catch { return []; } };
+const remember = (query) => { try { localStorage.setItem(RECENT, JSON.stringify([query, ...recent().filter((r) => r !== query)].slice(0, 6))); } catch {} };
+const esc = (t) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
+function showRecent() {
+  const list = recent();
+  recentBox.hidden = !list.length;
+  recentBox.querySelector("ul").innerHTML = list.map((r) => \`<li><a href="?q=\${encodeURIComponent(r)}" target="_self" data-q="\${esc(r)}">\${esc(r)}</a></li>\`).join("");
+}
+function run({ push = false } = {}) {
+  const query = q.value, scope = scopeInput.value;
+  const url = new URL(location.href);
+  if (query.trim()) url.searchParams.set("q", query); else url.searchParams.delete("q");
+  if (scope !== "all") url.searchParams.set("in", scope); else url.searchParams.delete("in");
+  history[push ? "pushState" : "replaceState"](null, "", url);
+  const typed = termsOf(query).length > 0;
+  start.hidden = typed;
+  if (!typed) { out.innerHTML = ""; status.textContent = ""; buttons.forEach((b) => { b.querySelector(".n").textContent = ""; }); showRecent(); return; }
+  if (!engine) { status.textContent = "Loading the index…"; return; }
+  const found = search(engine, query, { scope });
+  out.innerHTML = resultsHtml(found, query, scope);
+  status.textContent = statusOf(query, found, scope);
+  for (const b of buttons) b.querySelector(".n").textContent = found.counts[b.value] ? String(found.counts[b.value]) : "";
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(() => { if (found.counts.all) remember(query.trim()); }, 1500);
+}
+function setScope(value) {
+  scopeInput.value = value;
+  for (const b of buttons) b.setAttribute("aria-pressed", String(b.value === value));
+}
+const params = new URL(location.href).searchParams;
+q.value = params.get("q") ?? q.value;
+setScope(buttons.some((b) => b.value === params.get("in")) ? params.get("in") : "all");
+document.documentElement.classList.add("search-live");
+for (const b of buttons) b.addEventListener("click", () => { setScope(b.value); run({ push: true }); q.focus(); });
+q.addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(run, 60); });
+form.addEventListener("submit", (e) => { e.preventDefault(); run({ push: true }); if (q.value.trim()) remember(q.value.trim()); out.querySelector("a.result")?.focus(); });
+q.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && q.value) { e.preventDefault(); q.value = ""; run(); }
+  if (e.key === "ArrowDown") { const first = out.querySelector("a.result"); if (first) { e.preventDefault(); first.focus(); } }
+});
+out.addEventListener("keydown", (e) => {
+  if (e.key !== "ArrowDown" && e.key !== "ArrowUp") return;
+  const links = [...out.querySelectorAll("a.result")], i = links.indexOf(document.activeElement);
+  if (i === -1) return;
+  e.preventDefault();
+  if (e.key === "ArrowUp" && i === 0) q.focus(); else links[Math.max(0, Math.min(links.length - 1, i + (e.key === "ArrowDown" ? 1 : -1)))].focus();
+});
+document.addEventListener("click", (e) => {
+  const a = e.target.closest("a[data-q]");
+  if (!a) return;
+  e.preventDefault(); q.value = a.dataset.q; run({ push: true }); q.focus();
+});
+document.getElementById("search-forget")?.addEventListener("click", () => { try { localStorage.removeItem(RECENT); } catch {} showRecent(); q.focus(); });
+addEventListener("popstate", () => { const p = new URL(location.href).searchParams; q.value = p.get("q") ?? ""; setScope(p.get("in") ?? "all"); run(); });
+showRecent();
+run();
+fetch("${INDEX_PATH}search.json").then((r) => r.json()).then((index) => { engine = prepare(index); run(); })
+  .catch(() => { status.textContent = "The search index couldn’t be loaded. Try again in a moment."; });
+</script>`;
+
+/** The search page: the field, the scope bar, where results go, and something to start from. */
+function renderSearch(engineUrl) {
+  const url = `${SITE_BASE}${INDEX_PATH}${SEARCH.id}`;
+  // To start from, before a word is typed: the lab's current emphases.
+  const tries = EMPHASES.current.map((e) => e.title);
+  const body = [
+    `<form id="search" class="search" role="search" action="${INDEX_PATH}search" method="get">`,
+    '<label for="q" class="visually-hidden">Search Kinocomputing</label>',
+    '<input id="q" name="q" type="search" placeholder="Notes, paradigms, reading, roadmap" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="search" autofocus>',
+    '<input id="in" name="in" type="hidden" value="all">',
+    '<button type="submit" class="go">Search</button>',
+    `<div class="scopes" role="group" aria-label="Search in">${SEARCH_SCOPES.map((s) => `<button type="button" value="${s.id}" aria-pressed="${s.id === "all"}">${s.title} <span class="n"></span></button>`).join("")}</div>`,
+    "</form>",
+    '<p id="search-status" class="count" role="status" aria-live="polite"><!-- status --></p>',
+    '<div id="search-results"><!-- results --></div>',
+    '<div id="search-start">',
+    '<div id="search-recent" hidden><h2>Recent searches</h2><ul class="suggestions"></ul><button type="button" id="search-forget" class="link">Clear recent searches</button></div>',
+    ...(tries.length ? [`<h2>Try</h2><ul class="suggestions">${tries.map((t) => `<li><a href="?q=${encodeURIComponent(t)}" data-q="${esc(t)}">${esc(t)}</a></li>`).join("")}</ul>`] : []),
+    `<p class="aside">Press <kbd>/</kbd> on any page to search. For programs: <a href="${INDEX_PATH}search.json">the whole index</a> as JSON, rebuilt with every publish, and <a href="${INDEX_PATH}api/search?q=memory">results as JSON</a> at <code>/api/search?q=…</code>.</p>`,
+    "</div>",
+  ].join("\n");
+  let html = fill(bareTemplate(noteTemplate), {
+    slug: SEARCH.title, description: SEARCH.blurb, url, path: `${INDEX_PATH}${SEARCH.id}`, index_path: INDEX_PATH,
+    content: `<h1 class="title">${SEARCH.title}</h1>\n${body}`, datetime_iso: "", datetime: "",
+  });
+  html = normaliseHead(html, { title: "Search Kinocomputing", url, type: "website" });
+  html = withDescription(html, `Search ${SITE_NAME}: ${SEARCH.blurb.charAt(0).toLowerCase()}${SEARCH.blurb.slice(1)}`);
+  html = html.replace("</head>", `    <link rel="modulepreload" href="${engineUrl}">\n</head>`);
+  html = html.replace("</main>", `</main>\n${SEARCH_SCRIPT(engineUrl)}`);
+  html = withStructuredData(html, [{
+    "@type": "SearchResultsPage", "@id": url, url, name: `${SEARCH.title} | ${SITE_NAME}`,
+    description: SEARCH.blurb, isPartOf: { "@id": IDS.website }, inLanguage: "en",
+  }, ...GRAPH]);
+  html = withNotefoot(html, renderNotefoot(noteTemplate, null, null, null));
+  return finishPage(withSiteFoot(withNoteHead(html, SEARCH.id)));
+}
+
+/** The OpenSearch description: the page for people, the API for programs. */
+const renderOpenSearch = () => [
+  '<?xml version="1.0" encoding="UTF-8"?>',
+  '<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">',
+  `  <ShortName>${SITE_NAME}</ShortName>`,
+  `  <Description>Search ${SITE_NAME}: ${SEARCH.blurb.charAt(0).toLowerCase()}${SEARCH.blurb.slice(1)}</Description>`,
+  "  <InputEncoding>UTF-8</InputEncoding>",
+  `  <Image height="16" width="16" type="image/x-icon">${SITE_BASE}/favicon.ico</Image>`,
+  `  <Url type="text/html" method="get" template="${SITE_BASE}${INDEX_PATH}search?q={searchTerms}"/>`,
+  `  <Url type="application/json" method="get" template="${SITE_BASE}${INDEX_PATH}api/search?q={searchTerms}"/>`,
+  `  <Url type="application/opensearchdescription+xml" rel="self" template="${SITE_BASE}${INDEX_PATH}opensearch.xml"/>`,
+  "</OpenSearchDescription>",
+  "",
+].join("\n");
+
+{
+  const engine = await readFile(join("tools", "search.mjs"));
+  const engineUrl = `${INDEX_PATH}search.mjs?v=${createHash("sha256").update(engine).digest("hex").slice(0, 8)}`;
+  site.set("search.mjs", engine);
+  site.set("search.json", `${JSON.stringify(await searchIndex())}\n`);
+  site.set(`${SEARCH.id}.html`, renderSearch(engineUrl));
+  site.set("opensearch.xml", renderOpenSearch());
+  // Pages runs functions/ only for these; everything else is served as it is.
+  site.set("_routes.json", `${JSON.stringify({ version: 1, include: [`${INDEX_PATH}search`, `${INDEX_PATH}api/*`], exclude: [] })}\n`);
+  site.set("_headers", [
+    `${INDEX_PATH}search.json`, "  Access-Control-Allow-Origin: *", "  Cache-Control: public, max-age=300",
+    `${INDEX_PATH}opensearch.xml`, "  Content-Type: application/opensearchdescription+xml", "",
+  ].join("\n"));
+}
 
 const position = new Map(notes.map((note, i) => [note.fileSlug, i]));
 for (const [fileSlug, entry] of Object.entries(registry.items)) {

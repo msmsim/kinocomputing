@@ -28,7 +28,7 @@ import { join } from "node:path";
 
 const REPO = new URL("..", import.meta.url).pathname;
 const RUNS = process.env.ORACLE_RUNS ?? "120";
-const FILES = ["test/oracle.test.mjs", "test/examples.test.mjs", "test/threads.test.mjs", "test/roadmap.test.mjs", "test/emphases.test.mjs", "test/licences.test.mjs"];
+const FILES = ["test/oracle.test.mjs", "test/examples.test.mjs", "test/threads.test.mjs", "test/roadmap.test.mjs", "test/emphases.test.mjs", "test/licences.test.mjs", "test/search.test.mjs"];
 const JOBS = Math.max(1, Number(process.env.MUTANT_JOBS ?? availableParallelism()));
 const TIMEOUT_MS = Number(process.env.MUTANT_TIMEOUT_MS ?? 300_000);
 const KILLERS_PATH = join(REPO, "test/mutants.json");
@@ -52,7 +52,7 @@ const MUTANTS = {
   // write-once rule is checked through what a rewrite would change: the time.
   "pin-doc-time-drifts": ["blyg.mjs", "        at: event.at,\n        note: event.note,", "        at: toUtc(Date.now() + 1000),\n        note: event.note,"],
   "version-on-rerender": ["blyg.mjs", "} else if (entry.hash !== hash || entry.withdrawn) {", "} else if (entry.hash !== hash || entry.withdrawn || fresh) {"],
-  "site-links-open-new-tabs": ["build-stream.mjs", "return withAnalytics(withSameSiteLinks(withThemeHead(html)));", "return withAnalytics(withThemeHead(html));"],
+  "site-links-open-new-tabs": ["build-stream.mjs", "return withAnalytics(withSameSiteLinks(withThemeHead(withSearchHead(html))));", "return withAnalytics(withThemeHead(withSearchHead(html)));"],
   "quotes-unnamed": ["build-stream.mjs", "From <a href=\"${href}\">${quotedTitle(slug, target.page)}</a>", "<a href=\"${href}\">quoted</a>"],
   "no-frozen-page": ["build-stream.mjs", "    site.set(name, renderPinned(entry, page, JSON.parse(source),", "    if (0) site.set(name, renderPinned(entry, page, JSON.parse(source),"],
   "frozen-title-not-promoted": ["build-stream.mjs", "    content, datetime_iso: pin.at, datetime: displayTime(pin.at),", "    content: pin.content_html, datetime_iso: pin.at, datetime: displayTime(pin.at),"],
@@ -81,6 +81,13 @@ const MUTANTS = {
   "roadmap-unexplained": ["roadmap.mjs", "if (item.status !== \"done\" && !item.note) broken.push", "if (false) broken.push"],
   "roadmap-notes-sprawl": ["roadmap.mjs", "if (item.note.length > NOTE_MOST) broken.push", "if (false) broken.push"],
   "roadmap-note-hidden": ["build-stream.mjs", "...(item.note ? [`<br><span class=\"note\">${esc(item.note)}</span>`] : []),", ""],
+  // Search: killed by search.test.mjs.
+  "search-typos-everywhere": ["search.mjs", "      if (spelt && quality === TYPO) continue;\n", ""],
+  "search-any-word": ["search.mjs", "  let found = gather(terms.length);", "  let found = gather(1);"],
+  "search-unescaped": ["search.mjs", "    out += escapeHtml(source.slice(at, m.index)) + `<mark>", "    out += source.slice(at, m.index) + `<mark>"],
+  "search-no-roadmap": ["build-stream.mjs", "    items.push({ id: `roadmap-${item.id}`", "    void ({ id: `roadmap-${item.id}`"],
+  "search-no-head-link": ["build-stream.mjs", "withThemeHead(withSearchHead(html))", "withThemeHead(html)"],
+  "search-not-in-manifest": ["blyg.mjs", "    ...(site.search ? { search: site.search } : {}),\n", ""],
   // The licences, said in the footer and the manifest: killed by licences.test.mjs.
   "licence-footer-gone": ["build-stream.mjs", "    `<a class=\"licence\" href=\"${LICENSE_DOC}\">Writing CC BY 4.0 · code MIT · data CC0</a>`,\n", ""],
   "manifest-licence-gone": ["blyg.mjs", "    ...(site.licenses ? { license: site.licenses.writing.url, licenses: site.licenses } : {}),\n", ""],

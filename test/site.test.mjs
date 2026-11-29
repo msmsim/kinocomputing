@@ -63,7 +63,7 @@ test("every page carries the site footer once: mark and name home | what it is |
       if (heads.length) {
         assert.ok(heads[0].startsWith(`<header class="notehead"><a href="/" target="_self" rel="home" aria-label="Kinocomputing: home">${MARK}</a>\n<nav class="sections" aria-label="Sections">`), `${path}: note head`);
         assert.deepEqual([...heads[0].matchAll(/<a href="([^"]+)" target="_self"[^>]*>([^<]+)<\/a>/g)].map((m) => `${m[1]} ${m[2]}`),
-          ["/ Notes", "/tracker Tracker", "/reading Reading", "/roadmap Roadmap", "/about About"], `${path}: the menu`);
+          ["/ Notes", "/tracker Tracker", "/reading Reading", "/roadmap Roadmap", "/about About", "/search Search"], `${path}: the menu`);
         assert.match(html, /<body[^>]*>\n<header class="notehead">/, `${path}: note head isn't first in the body`);
       }
       // After the page's own content and footer, before the counter script.
@@ -316,7 +316,7 @@ test("one stream, one feed; the menu is Notes, Tracker, About; the tracker is a 
 
     // One feed of notes: the site's own. No view of the notes has one; the
     // others are the hoppers': the reading list's links and the roadmap's headlines.
-    assert.deepEqual([...tree.keys()].filter((k) => k.endsWith(".xml") && k !== "sitemap.xml").sort(), ["feed.xml", "feeds/reading.xml", "feeds/roadmap.xml"]);
+    assert.deepEqual([...tree.keys()].filter((k) => k.endsWith(".xml") && k !== "sitemap.xml" && k !== "opensearch.xml").sort(), ["feed.xml", "feeds/reading.xml", "feeds/roadmap.xml"]);
     assert.ok(!/rel="alternate" type="application\/rss\+xml"[^>]*feeds\//.test(tracker));
     assert.deepEqual(JSON.parse(tree.get("blyg.json")).hoppers, [{ title: "Reading", page: "reading", feed: "feeds/reading.xml" }, { title: "Roadmap", page: "roadmap", feed: "feeds/roadmap.xml" }]);
     for (const gone of ["notes", "lab", "audits", "briefs"]) {

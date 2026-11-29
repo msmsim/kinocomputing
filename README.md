@@ -154,6 +154,44 @@ and linking to where they're kept. It's drawn on the page as it's built,
 not written into the note, so a change of emphasis is never a new version
 of About; with none current, there's no section.
 
+## Search
+
+`/search` searches everything the site holds: every live note, the tracker
+(its entries, and the paradigms not yet looked at), the reading list and the
+roadmap. The index, `search.json`, is built with the site, so every publish
+(each night's notes, the reading list, a roadmap move) is in it by the next
+deploy; withdrawn notes never are. One engine, `tools/search.mjs`, with no
+dependencies, runs in all three places a search can happen, so a query finds
+the same things wherever it's asked:
+
+- **The page**, in the reader's browser (published as `/search.mjs`). It
+  follows Apple's Human Interface Guidelines on search fields and scope bars:
+  one field at the top saying what it searches, results as you type, a scope
+  bar (All, Notes, Tracker, Reading, Roadmap) with each scope's count, the
+  words marked in each result's line, the query and scope in the address (so
+  a search can be shared, and Back works), Escape to clear, arrow keys
+  through the results, and, before anything's typed, recent searches (kept in
+  that browser only) and the lab's current emphases to try. When nothing
+  matches it says so and suggests what to do; when nothing has every word, it
+  shows what has most of them, and says that too. `/` on any page searches.
+- **The edge**: Cloudflare Pages functions (`functions/`, routed by the
+  build's `_routes.json`). `/search?q=…&in=…` returns the page with its
+  results already in it, for readers without scripts and agents that read
+  pages; `/api/search?q=…&in=…&limit=…` returns them as JSON, best first.
+- **Programs that would rather search themselves**: `search.json`, every
+  item as `{ id, scope, kind, title, url, date, summary, tags, text }`
+  (and `link` for a reading-list item: the page it points at).
+
+Ranking: every word must match (stop words aside); a word matches exactly,
+as the start of a longer one, as a longer form of a shorter one, or, for a
+word the index doesn't know, with a typo. The title counts most, then tags
+and summary, then the text; a title holding the whole query comes first;
+newer breaks near-ties. Agents find all of it in `llms.txt` ("Search"), the
+blyg manifest (`search`), the OpenSearch description (`opensearch.xml`,
+linked from every page's head) and the site's structured data (a
+`SearchAction`). `test/search.test.mjs` holds the engine, the index, the
+entry points and both functions.
+
 ## Licences
 
 Writing CC BY 4.0, code MIT, data CC0 (`LICENSES.md`, `LICENSE`). The build

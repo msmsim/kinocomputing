@@ -432,6 +432,180 @@ form.filter .count {
   color: var(--grey);
 }
 
+/* SEARCH
+
+   Apple's way (Human Interface Guidelines, "Search fields", "Scope bars"):
+   one wide field at the top saying what it searches, a scope bar under it
+   whose buttons carry their counts, results as you type, each a title, what
+   it is and when, and a line around the match with the words marked. Before
+   anything is typed: recent searches and some to try. The submit button is
+   for readers without scripts; with them, results come as you type. */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+form.search {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+  margin: 1em 0 0.25em;
+}
+
+form.search input[type="search"] {
+  flex: 1 1 14em;
+  font: inherit;
+  font-size: 1.05em;
+  color: var(--ink);
+  background: var(--paper-3);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  padding: 0.45em 0.7em;
+  min-height: 44px;
+  box-sizing: border-box;
+}
+
+form.search input[type="search"]::placeholder {
+  color: var(--grey);
+}
+
+form.search button {
+  font: inherit;
+  font-size: 0.9em;
+  color: var(--ink);
+  background: var(--paper-3);
+  border: 1px solid var(--rule-faint);
+  border-radius: 6px;
+  padding: 0.3em 0.8em;
+  min-height: 44px;
+  cursor: pointer;
+}
+
+.search-live form.search button.go {
+  display: none;
+}
+
+form.search .scopes {
+  flex: 1 1 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35em;
+}
+
+form.search .scopes button {
+  min-height: 36px;
+  border-radius: 999px;
+  color: var(--grey);
+}
+
+form.search .scopes button[aria-pressed="true"] {
+  color: var(--paper);
+  background: var(--blue);
+  border-color: var(--blue);
+}
+
+form.search .scopes .n {
+  font-variant-numeric: tabular-nums;
+  opacity: 0.8;
+}
+
+form.search .scopes .n:empty {
+  display: none;
+}
+
+html:not(.search-live) form.search .scopes {
+  display: none;
+}
+
+#search-status {
+  font-size: 0.85em;
+  color: var(--grey);
+  min-height: 1.3em;
+  margin: 0.4em 0;
+}
+
+ol.search-results {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+ol.search-results li {
+  padding: 0.7em 0;
+  border-bottom: 1px solid var(--rule-faint);
+}
+
+ol.search-results a.result {
+  font-weight: 600;
+}
+
+ol.search-results .meta,
+ol.search-results a.away {
+  font-size: 0.8em;
+  color: var(--grey);
+}
+
+ol.search-results .snippet {
+  font-size: 0.92em;
+}
+
+ol.search-results mark {
+  background: var(--hover);
+  color: inherit;
+  border-radius: 2px;
+  padding: 0 0.1em;
+}
+
+#search-start h2 {
+  font-size: 0.85em;
+  color: var(--grey);
+  margin: 1.4em 0 0.3em;
+}
+
+ul.suggestions {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+ul.suggestions li {
+  padding: 0.25em 0;
+}
+
+ul.search-tips {
+  color: var(--grey);
+  padding-left: 1.2em;
+}
+
+button.link {
+  font: inherit;
+  font-size: 0.8em;
+  color: var(--grey);
+  background: none;
+  border: 0;
+  padding: 0.3em 0;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+#search-start .aside {
+  font-size: 0.8em;
+  color: var(--grey);
+  margin-top: 2em;
+}
+
+kbd {
+  font-family: var(--mono);
+  font-size: 0.9em;
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+  padding: 0 0.3em;
+}
+
 /* TABLES
 
    Plain rules under the rows, no boxes, no zebra: the eye follows the

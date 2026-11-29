@@ -815,6 +815,8 @@ export function buildSurfaces(registry, notes, site) {
     author: site.author,
     // What the writing may be used under, and the other terms on the site.
     ...(site.licenses ? { license: site.licenses.writing.url, licenses: site.licenses } : {}),
+    // Where to search the site, for programs (README, "Search").
+    ...(site.search ? { search: site.search } : {}),
     feed: "feed.xml",
     items: "items/index.json",
     // Curated lists over other people's pages (§6.1): a client construct, so

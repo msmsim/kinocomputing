@@ -662,6 +662,7 @@ function renderFeed(published, site) {
     `    <link>${escapeXml(site.origin)}</link>`,
     `    <description>${escapeXml(site.description)}</description>`,
     "    <language>en</language>",
+    ...(site.copyright ? [`    <copyright>${escapeXml(site.copyright)}</copyright>`] : []),
     ...(events.length ? [`    <lastBuildDate>${new Date(events[0].event.at).toUTCString()}</lastBuildDate>`] : []),
     `    <atom:link href="${escapeXml(`${site.origin}feed.xml`)}" rel="self" type="application/rss+xml"/>`,
     "    <blyg:level>2</blyg:level>",
@@ -812,6 +813,8 @@ export function buildSurfaces(registry, notes, site) {
     site: site.origin,
     title: site.title,
     author: site.author,
+    // What the writing may be used under, and the other terms on the site.
+    ...(site.licenses ? { license: site.licenses.writing.url, licenses: site.licenses } : {}),
     feed: "feed.xml",
     items: "items/index.json",
     // Curated lists over other people's pages (§6.1): a client construct, so

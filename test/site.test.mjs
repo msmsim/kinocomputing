@@ -19,6 +19,7 @@ const PARTS = [
   "Automated independent research into alternative paradigms of computing and intelligence",
   'Orchestrated by <a href="https://www.msweet.net/">Matthew McDowell-Sweet</a>',
   "Reachable via matt@thisdomain",
+  '<a class="licence" href="https://github.com/msmsim/kinocomputing/blob/main/LICENSES.md">Writing CC BY 4.0 · code MIT · data CC0</a>',
   '<button class="theme" type="button" hidden>Theme: Auto</button>',
 ];
 // The masthead's mark, which the footer repeats ahead of the name.
@@ -49,7 +50,7 @@ test("every page carries the site footer once: mark and name home | what it is |
       const [foot] = feet;
       const parts = [...foot.matchAll(/<span class="part">([\s\S]*?)<\/span>(?=<span class="sep"|<\/p>)/g)].map((m) => m[1]);
       assert.deepEqual(parts, PARTS.map((p) => p.replace("MARK", MARK)), `${path}: footer parts`);
-      assert.equal((foot.match(/<span class="sep" aria-hidden="true"> \| <\/span>/g) ?? []).length, 4, `${path}: four bars between five parts`);
+      assert.equal((foot.match(/<span class="sep" aria-hidden="true"> \| <\/span>/g) ?? []).length, 5, `${path}: five bars between six parts`);
       // The theme: chosen before anything is drawn (in the head, ahead of
       // the stylesheet), changed by the footer's button.
       const head = html.slice(0, html.indexOf("</head>"));

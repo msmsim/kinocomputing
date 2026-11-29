@@ -154,6 +154,14 @@ and linking to where they're kept. It's drawn on the page as it's built,
 not written into the note, so a change of emphasis is never a new version
 of About; with none current, there's no section.
 
+## Licences
+
+Writing CC BY 4.0, code MIT, data CC0 (`LICENSES.md`, `LICENSE`). The build
+says so in the footer of every page, the blyg manifest (`license`,
+`licenses`), a `<copyright>` in each feed, `license` in each note's structured
+data, and llms.txt. The values live together in `LICENSES` in
+`tools/build-stream.mjs`; `test/licences.test.mjs` holds them.
+
 ## Maths
 
 Write TeX between dollars — `$e^{i\pi}+1=0$` inline, `$$…$$` on a line of its

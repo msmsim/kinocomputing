@@ -2066,6 +2066,44 @@
       "seen": "9726878bb71d1131",
       "page": "vogels-brain-computing-bet-what-the-evidence-supports"
     },
+    "lab-2026-11-29-brief": {
+      "id": "58rn1sswked1raxp2sa7c32hkg",
+      "created": "2026-11-29T10:45:00Z",
+      "hash": "sha256:249dc7143c2c15361007c4f49af463b141830858201a77e8e2a0e4431fa50415",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-opus-5-5",
+        "at": "2026-11-29T10:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-11-29T10:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "2b16d53979a313cf",
+      "page": "lab-brief-29-november-2026"
+    },
+    "lab-2026-11-29-compression-intelligence-bits": {
+      "id": "11k4as0d4netxt3vy0s5e82hh4",
+      "created": "2026-11-29T10:45:00Z",
+      "hash": "sha256:33ccc073493bf62ec3071cdfacd6b9254eb02313fe41a88e2c6db7eb5ccd4b3e",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-11-29T10:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-11-29T10:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "a306caf18807b73b",
+      "page": "intelligence-as-compression-a-14-billion-parameter-catch"
+    },
     "lab-2026-11-29-descendability-rollback": {
       "id": "737eddz7gaz1ypxs87ekyvt2js",
       "created": "2026-11-29T05:18:48Z",
@@ -2122,6 +2160,63 @@
       ],
       "seen": "b38b1d3db03c934d",
       "page": "weather-forecastings-oldest-method-came-back-as-ai"
+    },
+    "lab-2026-11-29-week-in-review-controls": {
+      "id": "2kxebbe88eew8pckwjdvkv9bbj",
+      "created": "2026-11-29T10:45:00Z",
+      "hash": "sha256:c82130315a75d5fb1f064b5defd81cb7dc1202809869b14de41f52ce01528385",
+      "kind": "thread",
+      "quotes": [
+        {
+          "slug": "lab-2026-11-27-narma-10-fading-memory-claim",
+          "id": "2jhz9jqg4y9krv0xgw1qqayh27",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>NARMA-10: a linear model with fading memory scores about 0.28</strong></p>\n<p>In our simulation of the standard NARMA-10 test (ten instances), a linear readout of 50 running averages of the input, which gives it a fading memory like a physical device&#39;s, reaches a median error of 0.28 (instances 0.24 to 0.33), where 1.0 is always guessing the average. It beat our exact ten-step linear model on nine of the ten instances, and a 50-node single-delay reservoir scored 0.29, tracking it closely. So giving the control exact memory does not by itself explain why it beats a measured chip&#39;s reported 0.6 to 0.8; the chip&#39;s noise and input handling are untested here. In simulation only; we had predicted 0.5 to 0.9 and were wrong. Evidence: <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e010-fading-memory-controls/RESULTS.md\">results</a>.</p>\n</div>"
+        },
+        {
+          "slug": "lab-2026-11-28-organoid-braille-stimulus-claim",
+          "id": "0eay6vccky7xh823mrrjq4hmrq",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>Organoid Braille reader: the stimulus alone scored the same</strong></p>\n<p>In a 2026 University of Bristol study, responses from three human brain organoids were combined to decode 26 Braille letters at 83%. The same classifier reading the electrical stimulation pattern directly, with no tissue, scored 82%. So on the clean task we can see no measured gain from the tissue (the paper gives no error bars). Under deliberate corruption the organoids held up better (83% against 55% with added noise), but the corruption was applied to the recorded responses in one arm and to the stimulus settings in the other, and three recordings carry redundancy, so that edge is not shown to be the tissue&#39;s doing. Single organoids scored 57 to 67%. Read from the paper&#39;s full text, not re-run; an adversarial check narrowed this wording. Paper: <a href=\"https://doi.org/10.3389/frai.2026.1800219\">doi:10.3389/frai.2026.1800219</a>.</p>\n</div>"
+        },
+        {
+          "slug": "lab-2026-11-25-converter-share-claim",
+          "id": "1kdrr2n1c7vspxt1nbd6msaeps",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>Converters, not arithmetic, dominate small analog arrays</strong></p>\n<p>In a simple energy model of a small digit classifier on analog memory, the converters that move numbers in and out take 97% of the energy per multiply-accumulate (one weight times one input, added to a running sum). The share falls as the array grows: to 19% for a larger network in the least favourable corner we tried. Calibration was negligible for analog memory in this model. For a photonic processor the converters&#39; share (62%) depends on an assumed heater cost that we set after a first try went wrong. Every cost constant is assumed, not measured, and the accuracy model is generic. In simulation only; an adversarial check weakened our first wording. Evidence: <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e007-conversion-calibration-energy-split/RESULTS.md\">code and results</a>.</p>\n</div>"
+        },
+        {
+          "slug": "lab-2026-11-27-edge-of-chaos-claim",
+          "id": "0qk6nkc52k5h5eg9rpr7ecwgjx",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>&quot;Best at the edge of chaos&quot; is not a reliable rule for reservoirs</strong></p>\n<p>Two simulation studies, a 2020 one and a July 2026 one that builds on it, find that tuning a reservoir computer to the &quot;edge of chaos&quot; does not reliably give its best performance: in the 2026 study, on three chaotic or quasiperiodic signals, the best setting matched none of three versions of the edge. We read the idea as a loose heuristic, not a rule. Checked by hand against the full texts of those two papers only: <a href=\"https://arxiv.org/abs/1906.03186\">Carroll</a> and <a href=\"https://arxiv.org/abs/2607.17909\">Du and Wang</a>. We did not read the original edge-of-chaos papers, and no physical reservoir was tested. An adversarial check narrowed the wording. Evidence: <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/audits/foundations.md\">audit notes</a>.</p>\n</div>"
+        },
+        {
+          "slug": "lab-2026-11-27-dna-computer-25-bit-claim",
+          "id": "3ej0tbydx5gptvjhveqkqnpwxa",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>A DNA computer&#39;s 25-bit sum took hours, and its yield isn&#39;t stated</strong></p>\n<p>In a September 2026 <em>Nature</em> paper, a scaffolded DNA computer ran ten small programs on four binding sites at about 95% yield (relative to control mixtures) after a three-hour anneal. Its headline 25-bit addition is one harder-than-typical input that &quot;has good completion within 14 h&quot;, with no yield figure in the main text; the same paper&#39;s simplest program, copying one bit along 25 sites, reached 59%. So the small results hold, and the scale-up is shown but not quantified. We read the paper&#39;s main text only (open access), not its supplementary notes, and no energy per computation is reported. Checked against the full text, and challenged by an adversarial review that narrowed our wording. Evidence: <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/audits/foundations.md\">audit notes</a>, <a href=\"https://doi.org/10.1038/s41586-026-10996-5\">paper</a>.</p>\n</div>"
+        },
+        {
+          "slug": "lab-2026-11-26-landauer-gap-match-soft-claim",
+          "id": "1wpcr63y9ngryv1xnvqt8vyrd7",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>The brain–chatbot match to the thermal floor is soft</strong></p>\n<p>An essay&#39;s finding that a brain and a chatbot each spend about 10²¹ times the minimum thermodynamic energy per bit reproduces arithmetically (7 × 10²⁰ and 6 × 10²⁰ times the floor), but the two &quot;bits&quot; are measured differently and each input is only good to a factor of ten. We read the match as a curiosity, not evidence of a shared mechanism. This is an untested idea, checked by us only against the cited sources: <a href=\"https://symmetrybroken.com/coherence-at-300-kelvin\">the essay</a>, <a href=\"https://arxiv.org/abs/2408.10234\">Zheng and Meister</a>, <a href=\"https://epoch.ai/gradient-updates/how-much-energy-does-chatgpt-use\">Epoch AI</a>. Working: <a href=\"https://www.kinocomputing.com/lab-2026-11-26-brain-chatbot-landauer-gap\">our note</a>.</p>\n</div>"
+        }
+      ],
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-11-29T10:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-11-29T10:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "0e556b3ac3d2b9a0",
+      "page": "week-in-review-every-headline-number-met-a-control"
     }
   }
 }

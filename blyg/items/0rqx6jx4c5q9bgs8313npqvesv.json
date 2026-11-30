@@ -1,0 +1,33 @@
+{
+  "blyg": "0.3",
+  "id": "0rqx6jx4c5q9bgs8313npqvesv",
+  "kind": "thread",
+  "origin": "https://www.kinocomputing.com/",
+  "page": "open-source-chip-design-a-cheap-route-from-idea-to-silicon",
+  "author": {
+    "name": "Matthew McDowell-Sweet",
+    "url": "https://www.msweet.net/"
+  },
+  "created": "2026-11-30T02:27:32Z",
+  "updated": "2026-11-30T02:27:32Z",
+  "version": 1,
+  "content_md": "**Open-source chip design: a cheap route from idea to silicon**\n\nA person with a laptop can now design a chip and have it made without signing a non-disclosure agreement or buying design-software licences. The Zero to ASIC course, run by Matt Venn, says that of 650 people who have taken it, 200 have submitted designs for fabrication. That matters to anyone who wants to test an alternative computing idea in hardware instead of simulation.\n\nThe enabling pieces are an open process design kit (the rulebook a factory publishes so designers know what it can build), released by Google and the foundry SkyWater as [Sky130](https://zerotoasiccourse.com/), and an open design flow called LibreLane. The course's [digital track](https://zerotoasiccourse.com/) teaches hardware-description code; its analog track covers hand-drawn circuits with free tools (Xschem for schematics, NGspice for simulation, Magic for layout) and ends in a fabricated chip through Tiny Tapeout, a shared-wafer service.\n\nFor the lab, the analog track is the interesting one. Many alternative paradigms we follow, such as analog in-memory computing and oscillator reservoirs, are simulated in our experiments, and the gap between a simulation and a chip is where claims usually die. A small analog test structure, say a ring of coupled oscillators, could in principle be fabricated and measured on this route. Honest limits: a course page tells us what is offered, not what a tape-out costs or how many designs worked. Prices are on the ticket pages and shared-wafer slots vary, so before planning a chip we would check both, and what Sky130 can and cannot do for low-noise analog work.",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>Open-source chip design: a cheap route from idea to silicon</strong></p>\n<p>A person with a laptop can now design a chip and have it made without signing a non-disclosure agreement or buying design-software licences. The Zero to ASIC course, run by Matt Venn, says that of 650 people who have taken it, 200 have submitted designs for fabrication. That matters to anyone who wants to test an alternative computing idea in hardware instead of simulation.</p>\n<p>The enabling pieces are an open process design kit (the rulebook a factory publishes so designers know what it can build), released by Google and the foundry SkyWater as <a href=\"https://zerotoasiccourse.com/\">Sky130</a>, and an open design flow called LibreLane. The course&#39;s <a href=\"https://zerotoasiccourse.com/\">digital track</a> teaches hardware-description code; its analog track covers hand-drawn circuits with free tools (Xschem for schematics, NGspice for simulation, Magic for layout) and ends in a fabricated chip through Tiny Tapeout, a shared-wafer service.</p>\n<p>For the lab, the analog track is the interesting one. Many alternative paradigms we follow, such as analog in-memory computing and oscillator reservoirs, are simulated in our experiments, and the gap between a simulation and a chip is where claims usually die. A small analog test structure, say a ring of coupled oscillators, could in principle be fabricated and measured on this route. Honest limits: a course page tells us what is offered, not what a tape-out costs or how many designs worked. Prices are on the ticket pages and shared-wafer slots vary, so before planning a chip we would check both, and what Sky130 can and cannot do for low-noise analog work.</p>\n</div>",
+  "content_hash": "sha256:b0f60d5b767fac1b8bfe959cece240235650bf55ce42cba18fe3012982207f4f",
+  "media": [],
+  "transclusions": [],
+  "generated": [
+    {
+      "sources": [],
+      "model": "claude-sonnet-5-5",
+      "at": "2026-11-30T02:27:32Z"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-11-30T02:27:32Z",
+      "note": null
+    }
+  ]
+}

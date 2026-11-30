@@ -19,9 +19,7 @@
       "site": "pubs.acs.org",
       "added": "2026-11-30",
       "from": "lab",
-      "paradigms": [
-        "slime-mould-chemical"
-      ],
+      "paradigms": [],
       "why": "A silicon chip holding over 6,000 coupled Belousov-Zhabotinsky microreactors with stable oscillations; the energy figure counts only the reaction.",
       "used_in": []
     },
@@ -37,6 +35,19 @@
       ],
       "why": "Free Python/JAX library for active-inference agents in discrete worlds, with tutorials; the easiest way to try the paradigm.",
       "used_in": []
+    },
+    {
+      "id": "r-e8c8930557",
+      "url": "https://www.science.org/content/article/ride-slime-mold-express",
+      "title": "Ride the Slime Mold Express!",
+      "site": "science.org",
+      "added": "2026-11-30",
+      "from": "lab",
+      "paradigms": [],
+      "why": "Science's 2010 news report on the Tokyo-rail slime-mould study, headlined as the organism reproducing the rail plan; an example of how the result was retold.",
+      "used_in": [
+        "lab-2026-11-30-slime-mould-tokyo-rail-overstretched"
+      ]
     },
     {
       "id": "r-b66fa1e992",
@@ -564,15 +575,17 @@
     {
       "id": "r-6e7408c4fb",
       "url": "https://doi.org/10.1126/science.1177894",
-      "title": "Rules for Biologically Inspired Adaptive Network Design",
+      "title": "Rules for biologically inspired adaptive network design",
       "site": "doi.org",
       "added": "2026-11-28",
       "from": "lab",
       "paradigms": [
         "basal-cognition"
       ],
-      "why": "Tero et al. 2010: slime mould networks with efficiency, fault tolerance and cost comparable to the Tokyo rail system; the source of a much-retold story. Abstract read.",
-      "used_in": []
+      "why": "Tero et al. 2010: a slime mould on a 36-city map of Tokyo built a network with rail-like cost and travel distance, but worse resilience; a tube-thickening model is the lasting result. Full text read.",
+      "used_in": [
+        "lab-2026-11-30-slime-mould-tokyo-rail-overstretched"
+      ]
     },
     {
       "id": "533-crimson-voles",

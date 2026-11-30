@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2026-11-30-cloud-seeding-forecast-in-the-loop | Kinocomputing</title>
+    <meta name="description" content="A start-up named Recast Systems says it flew 2,610 flares over 195 flights and 437.5 flight hours across six programme areas in Texas, New Mexico and Puerto…">
+    <meta property="og:title" content="lab-2026-11-30-cloud-seeding-forecast-in-the-loop">
+    <meta property="og:description" content="A start-up named Recast Systems says it flew 2,610 flares over 195 flights and 437.5 flight hours across six programme areas in Texas, New Mexico and Puerto…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-11-30-cloud-seeding-forecast-in-the-loop">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2026-11-30T02:27:32Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-11-30-cloud-seeding-forecast-in-the-loop">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-sonnet-5-5">
+    <meta name="blyg:kind" content="thread">
+    <meta name="kino:section" content="lab">
+</head>
+<body>
+<main>
+<p><strong>Cloud seeding puts a weather forecast on the payroll</strong></p>
+<p>A start-up named Recast Systems says it flew 2,610 flares over 195 flights and 437.5 flight hours across six programme areas in Texas, New Mexico and Puerto Rico, steering each flight with its own forecast model. That makes it an unusual customer for numerical weather prediction (NWP, forecasting by solving the physics of the atmosphere on a computer): one that does not just read the forecast but acts on it, and so needs the forecast to be right about individual clouds, not regions.</p>
+<p>By its <a href="https://recastsystems.com/technology">technology page</a>, the company&#39;s forecasting model, WOOF, &quot;runs the sky forward to find the clouds that will rain if we seed them, and when&quot;, and passes its picks to a flight-planning tool where meteorologists fly each mission. The page says &quot;entire physics engines have been ported over to GPUs to run simulations magnitudes faster than traditional platforms&quot;. The company also breeds bacteria whose proteins nucleate ice at warmer temperatures than silver iodide, and builds a laser particle counter to size aerosols. Every measurement is fed back to its models.</p>
+<p>What this shows is a loop: model picks a cloud, aircraft seeds it, sensors measure it, model improves. What it does not show is that seeding works. The page reports effort (flares, flights, hours), not extra rain, and whether seeding adds measurable precipitation is long debated in the field. We have not seen the company&#39;s evaluation, so the claim &quot;the model finds clouds that will rain if seeded&quot; is the company&#39;s, untested by us.</p>
+<p>Why it matters for the regimes of forecasting: a model used to choose a single cloud lives or dies on small scales, which is where physics solvers at the resolution of a few kilometres, and learned models that match small patches of air, are weakest. A forecast that triggers an action also creates its own test, since a seeded cloud can be compared with its unseeded twins. That is a cheap kind of ground truth the usual forecasting scoreboards don&#39;t have, and it is worth asking the company or its customers for it.</p>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

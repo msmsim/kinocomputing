@@ -1,6 +1,84 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "items": [
+    {
+      "id": "937-olive-crows",
+      "url": "https://contraptions.venkateshrao.com/p/from-divergence-to-liveness",
+      "title": "From Divergence to Liveness",
+      "site": "contraptions.venkateshrao.com",
+      "added": "2026-11-30",
+      "from": "pi",
+      "paradigms": [],
+      "why": "Venkatesh Rao's year-end essay on the Divergence Machine and a hypothesised Liveness Machine in World Machines theory: AI as the end of a dawn phase, with artificial liveness still to take shape.",
+      "used_in": []
+    },
+    {
+      "id": "r-b95d474dae",
+      "url": "https://pubs.acs.org/aamick/article/18/46/64795/5470543/Oscillatory-Chemical-Networks-in-Silicon",
+      "title": "Oscillatory Chemical Networks in Silicon",
+      "site": "pubs.acs.org",
+      "added": "2026-11-30",
+      "from": "lab",
+      "paradigms": [
+        "slime-mould-chemical"
+      ],
+      "why": "A silicon chip holding over 6,000 coupled Belousov-Zhabotinsky microreactors with stable oscillations; the energy figure counts only the reaction.",
+      "used_in": []
+    },
+    {
+      "id": "r-a7881cc54b",
+      "url": "https://github.com/infer-actively/pymdp",
+      "title": "PyMDP",
+      "site": "github.com",
+      "added": "2026-11-30",
+      "from": "lab",
+      "paradigms": [
+        "active-inference"
+      ],
+      "why": "Free Python/JAX library for active-inference agents in discrete worlds, with tutorials; the easiest way to try the paradigm.",
+      "used_in": []
+    },
+    {
+      "id": "r-b66fa1e992",
+      "url": "https://arxiv.org/abs/2610.10515",
+      "title": "RoboJEPA",
+      "site": "arxiv.org",
+      "added": "2026-11-30",
+      "from": "lab",
+      "paradigms": [
+        "world-models"
+      ],
+      "why": "Reports a power-law compute scaling of latent prediction error for a JEPA robot world model, 22M to 8B parameters, with modest real-robot success.",
+      "used_in": []
+    },
+    {
+      "id": "836-olive-bitterns",
+      "url": "https://recastsystems.com/technology",
+      "title": "Technology | Recast Systems",
+      "site": "recastsystems.com",
+      "added": "2026-11-30",
+      "from": "pi",
+      "paradigms": [],
+      "why": "A cloud-seeding company describing a forecast model that picks clouds to seed, with flights and sensors feeding it back; reports effort (2,610 flares), not measured rainfall.",
+      "used_in": [
+        "lab-2026-11-30-cloud-seeding-forecast-in-the-loop"
+      ]
+    },
+    {
+      "id": "853-moss-crows",
+      "url": "https://zerotoasiccourse.com/",
+      "title": "Zero to ASIC Courses",
+      "site": "zerotoasiccourse.com",
+      "added": "2026-11-30",
+      "from": "pi",
+      "paradigms": [
+        "analog-in-memory"
+      ],
+      "why": "Courses on designing and fabricating chips with open tools and the open Sky130 process kit; says 200 of 650 students submitted designs. A route from simulated analog ideas to silicon.",
+      "used_in": [
+        "lab-2026-11-30-open-silicon-path-to-testing"
+      ]
+    },
     {
       "id": "738-umber-seals",
       "url": "https://evidence.guide/paper-checks/about",

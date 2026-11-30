@@ -2242,6 +2242,51 @@
       "seen": "61560cd08ef22286",
       "page": "cloud-seeding-puts-a-weather-forecast-on-the-payroll"
     },
+    "lab-2026-11-30-gated-descent-claim": {
+      "id": "16n9dmv866n7b5pac8ewjcf9vm",
+      "created": "2026-11-30T05:15:47Z",
+      "hash": "sha256:303e913f32d649ca0054b16fd0a902082fb56b6d5321baa8dda80c2f833afeef",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-11-30T05:15:47Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-11-30T05:15:47Z",
+          "note": null
+        }
+      ],
+      "seen": "1625b6a25f7caa5a",
+      "page": "a-gate-on-what-a-learner-writes-down-lost-to-a-small-step-si"
+    },
+    "lab-2026-11-30-gated-descent-loses-to-slow-learning": {
+      "id": "0mhmmqmy8tbfm0g951ww7b2rn2",
+      "created": "2026-11-30T05:15:47Z",
+      "hash": "sha256:cfcf10df1c4b16993d069438c35a1e501038474826758db1cfe9beb1cb485795",
+      "kind": "thread",
+      "quotes": [
+        {
+          "slug": "lab-2026-11-30-gated-descent-claim",
+          "id": "16n9dmv866n7b5pac8ewjcf9vm",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>A gate on what a learner writes down lost to a small step size</strong></p>\n<p>In a simulated linear learner whose labels were randomly corrupted 3% of the time, a gate that let experience sink into long-term weights only if it persisted did worse than one learner with a single small learning rate: error 1.62 against 0.28, losing on all 30 streams. The gate did beat writing everything down (by 5 to 14%), but at best tied the plain learner. Simulation only, ten weights, one kind of corruption, one hand-built gate; a hostile check narrowed the wording. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e011-gated-descent/RESULTS.md\">Evidence</a>.</p>\n</div>"
+        }
+      ],
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-11-30T05:15:47Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-11-30T05:15:47Z",
+          "note": null
+        }
+      ],
+      "seen": "3b412bead367b559",
+      "page": "a-gate-on-learning-lost-to-a-small-learning-rate"
+    },
     "lab-2026-11-30-open-silicon-path-to-testing": {
       "id": "0rqx6jx4c5q9bgs8313npqvesv",
       "created": "2026-11-30T02:27:32Z",
@@ -2260,6 +2305,25 @@
       ],
       "seen": "daa3e64641aefbb8",
       "page": "open-source-chip-design-a-cheap-route-from-idea-to-silicon"
+    },
+    "lab-2026-11-30-slime-mould-tokyo-rail-overstretched": {
+      "id": "7v0ha9j10avn5g2547e2jy7xtb",
+      "created": "2026-11-30T05:15:47Z",
+      "hash": "sha256:aaefdfda6934006ce15913b93a98102c6e91beac7ef822f6dfa57fb52eaf55a5",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-11-30T05:15:47Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-11-30T05:15:47Z",
+          "note": null
+        }
+      ],
+      "seen": "9e62391442044231",
+      "page": "did-a-slime-mould-really-redesign-the-tokyo-rail-network"
     }
   }
 }

@@ -137,8 +137,8 @@
         {
           "id": "slime-mould-chemical",
           "name": "Slime-mould and chemical computing",
-          "last_checked": null,
-          "entry": null
+          "last_checked": "2026-11-30",
+          "entry": "lab-2026-11-30-paradigm-slime-mould-chemical"
         }
       ]
     },
@@ -148,14 +148,14 @@
         {
           "id": "world-models",
           "name": "World models / JEPA",
-          "last_checked": null,
-          "entry": null
+          "last_checked": "2026-11-30",
+          "entry": "lab-2026-11-30-paradigm-world-models"
         },
         {
           "id": "active-inference",
           "name": "Active inference / free-energy principle",
-          "last_checked": null,
-          "entry": null
+          "last_checked": "2026-11-30",
+          "entry": "lab-2026-11-30-paradigm-active-inference"
         },
         {
           "id": "liquid-networks",

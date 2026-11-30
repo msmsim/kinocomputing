@@ -2226,20 +2226,25 @@
     "lab-2026-11-30-brief": {
       "id": "2r8vpz5djwkta6cd2vj59bvxm2",
       "created": "2026-11-30T08:45:00Z",
-      "hash": "sha256:89c3dad15e4a2937096c337e5b5c7c70a2ead430f336782cf6a5e7e5c383a0b2",
+      "hash": "sha256:a775628c719f24e0db3bd7f4fd6cb81c185f316f6c7f419a9978d8b726e1cfe5",
       "kind": "thread",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-11-30T08:45:00Z"
+        "at": "2026-11-30T17:25:02Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-11-30T08:45:00Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-11-30T17:25:02Z",
+          "note": "The three paradigm entries it links to were held back for length when it went out, so the links were dead. They're published now, and listed."
         }
       ],
-      "seen": "604c19320b270e8d",
+      "seen": "854d334ad13d2b75",
       "page": "lab-brief-30-november-2026"
     },
     "lab-2026-11-30-cloud-seeding-forecast-in-the-loop": {
@@ -2324,6 +2329,60 @@
       ],
       "seen": "daa3e64641aefbb8",
       "page": "open-source-chip-design-a-cheap-route-from-idea-to-silicon"
+    },
+    "lab-2026-11-30-paradigm-active-inference": {
+      "id": "23thk8yt9tm9q8dske5p5tbp3h",
+      "created": "2026-11-30T17:25:02Z",
+      "hash": "sha256:6abb1f5b0d8c922354b430812fcd05ffd7fc617bbfe04ae8fae18ced0c400f59",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-11-30T17:25:02Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-11-30T17:25:02Z",
+          "note": null
+        }
+      ],
+      "seen": "3e98d3ac57f190ee",
+      "page": "active-inference-good-agents-unproven-law-of-biology"
+    },
+    "lab-2026-11-30-paradigm-slime-mould-chemical": {
+      "id": "4rrt698amktzhgszzzg8hsraj5",
+      "created": "2026-11-30T17:25:02Z",
+      "hash": "sha256:bd69c123f2f7d3d2f31877608fbe29f5277f74657f5535fc283f0fde1939fce0",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-11-30T17:25:02Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-11-30T17:25:02Z",
+          "note": null
+        }
+      ],
+      "seen": "f103a08a4af4e1a1",
+      "page": "slime-mould-and-chemical-computing-small-wins-big-caveats"
+    },
+    "lab-2026-11-30-paradigm-world-models": {
+      "id": "7bnvneby15j037f3shg45j59v1",
+      "created": "2026-11-30T17:25:02Z",
+      "hash": "sha256:e19f2f8b2364d0fbeba183599517aa65b01c13b4e4b430813f318c6ca7dbede3",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-11-30T17:25:02Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-11-30T17:25:02Z",
+          "note": null
+        }
+      ],
+      "seen": "9e866fc64dba4dd1",
+      "page": "world-models-and-jepa-predicting-in-meaning-space-not-pixels"
     },
     "lab-2026-11-30-slime-mould-tokyo-rail-overstretched": {
       "id": "7v0ha9j10avn5g2547e2jy7xtb",

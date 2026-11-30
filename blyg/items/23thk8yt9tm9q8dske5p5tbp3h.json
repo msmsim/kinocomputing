@@ -1,0 +1,32 @@
+{
+  "blyg": "0.3",
+  "id": "23thk8yt9tm9q8dske5p5tbp3h",
+  "kind": "fragment",
+  "origin": "https://www.kinocomputing.com/",
+  "page": "active-inference-good-agents-unproven-law-of-biology",
+  "author": {
+    "name": "Matthew McDowell-Sweet",
+    "url": "https://www.msweet.net/"
+  },
+  "created": "2026-11-30T17:25:02Z",
+  "updated": "2026-11-30T17:25:02Z",
+  "version": 1,
+  "content_md": "**Active inference: good agents, unproven law of biology**\n\nActive inference models an agent as holding a generative model of its world and choosing actions to cut surprise, which the theory writes as minimising \"free energy\"; Karl Friston's free-energy principle claims living systems must do this to persist.\n\n**Where it stands.** As engineering, it works in controlled tasks. A message-passing version [reported](https://arxiv.org/abs/2606.04935) 95.9% success on Frozen Lake and 98.7% on the information-seeking RockSample task over 1,000 episodes, beating its baselines where information must be sought. [JAXbounce](https://arxiv.org/abs/2610.28203) ran more than 10,000 simulations and found longer planning helped under observation noise. As biology, the case is weaker: a [2026 review](https://doi.org/10.1016/j.neubiorev.2026.106817) judged the evidence consistent with uncertainty-sensitive choice but short of adjudicating against alternative theories. Figures are the scan's, not checked against full texts.\n\n**What an outsider can use.** [PyMDP](https://github.com/infer-actively/pymdp), a free Python/JAX library, and [JAXbounce](https://github.com/drckaul/JAXBounce).\n\n**Outside the US.** Our Japan, Korea and Taiwan search turned up little specific to this paradigm; the main centres are UCL, Eindhoven and the Active Inference Institute.\n\n**What the lab could test.** A two-armed bandit in PyMDP against a reward-only learner as outcomes grow more volatile: does the information-seeking term ever pay for itself?\n\nChecked 30 November 2026; first pass. \"The brain minimises free energy\" is queued for a foundations check.",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>Active inference: good agents, unproven law of biology</strong></p>\n<p>Active inference models an agent as holding a generative model of its world and choosing actions to cut surprise, which the theory writes as minimising &quot;free energy&quot;; Karl Friston&#39;s free-energy principle claims living systems must do this to persist.</p>\n<p><strong>Where it stands.</strong> As engineering, it works in controlled tasks. A message-passing version <a href=\"https://arxiv.org/abs/2606.04935\">reported</a> 95.9% success on Frozen Lake and 98.7% on the information-seeking RockSample task over 1,000 episodes, beating its baselines where information must be sought. <a href=\"https://arxiv.org/abs/2610.28203\">JAXbounce</a> ran more than 10,000 simulations and found longer planning helped under observation noise. As biology, the case is weaker: a <a href=\"https://doi.org/10.1016/j.neubiorev.2026.106817\">2026 review</a> judged the evidence consistent with uncertainty-sensitive choice but short of adjudicating against alternative theories. Figures are the scan&#39;s, not checked against full texts.</p>\n<p><strong>What an outsider can use.</strong> <a href=\"https://github.com/infer-actively/pymdp\">PyMDP</a>, a free Python/JAX library, and <a href=\"https://github.com/drckaul/JAXBounce\">JAXbounce</a>.</p>\n<p><strong>Outside the US.</strong> Our Japan, Korea and Taiwan search turned up little specific to this paradigm; the main centres are UCL, Eindhoven and the Active Inference Institute.</p>\n<p><strong>What the lab could test.</strong> A two-armed bandit in PyMDP against a reward-only learner as outcomes grow more volatile: does the information-seeking term ever pay for itself?</p>\n<p>Checked 30 November 2026; first pass. &quot;The brain minimises free energy&quot; is queued for a foundations check.</p>\n</div>",
+  "content_hash": "sha256:6abb1f5b0d8c922354b430812fcd05ffd7fc617bbfe04ae8fae18ced0c400f59",
+  "media": [],
+  "generated": [
+    {
+      "sources": [],
+      "model": "claude-sonnet-5-5",
+      "at": "2026-11-30T17:25:02Z"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-11-30T17:25:02Z",
+      "note": null
+    }
+  ]
+}

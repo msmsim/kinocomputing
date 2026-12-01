@@ -2250,20 +2250,25 @@
     "lab-2026-11-30-cloud-seeding-forecast-in-the-loop": {
       "id": "4bazd1fs1qgs1pd1nhjj4ghhey",
       "created": "2026-11-30T02:27:32Z",
-      "hash": "sha256:78018c5a5a816151139ee4bd569080f4abf3b700b66ed44c81c5c4d261760e98",
+      "hash": "sha256:5eee681c6a961dcb17705ebae8b1a8afad78180d0e472a9a05487cbff3c18413",
       "kind": "thread",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-11-30T02:27:32Z"
+        "at": "2026-12-01T02:27:16Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-11-30T02:27:32Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-01T02:27:16Z",
+          "note": "Added a picture; the text is unchanged."
         }
       ],
-      "seen": "61560cd08ef22286",
+      "seen": "e43abbe5a7af62e3",
       "page": "cloud-seeding-puts-a-weather-forecast-on-the-payroll"
     },
     "lab-2026-11-30-gated-descent-claim": {
@@ -2314,20 +2319,25 @@
     "lab-2026-11-30-open-silicon-path-to-testing": {
       "id": "0rqx6jx4c5q9bgs8313npqvesv",
       "created": "2026-11-30T02:27:32Z",
-      "hash": "sha256:b0f60d5b767fac1b8bfe959cece240235650bf55ce42cba18fe3012982207f4f",
+      "hash": "sha256:4021a427efdc7b2a558fc640b8bd25f08071e9b29541a5266742cf3726eba804",
       "kind": "thread",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-11-30T02:27:32Z"
+        "at": "2026-12-01T02:27:16Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-11-30T02:27:32Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-01T02:27:16Z",
+          "note": "Added a picture; the text is unchanged."
         }
       ],
-      "seen": "daa3e64641aefbb8",
+      "seen": "bf8c9014aeccf1b1",
       "page": "open-source-chip-design-a-cheap-route-from-idea-to-silicon"
     },
     "lab-2026-11-30-paradigm-active-inference": {
@@ -2387,21 +2397,99 @@
     "lab-2026-11-30-slime-mould-tokyo-rail-overstretched": {
       "id": "7v0ha9j10avn5g2547e2jy7xtb",
       "created": "2026-11-30T05:15:47Z",
-      "hash": "sha256:aaefdfda6934006ce15913b93a98102c6e91beac7ef822f6dfa57fb52eaf55a5",
+      "hash": "sha256:8cf5efb4ecf5e80c1c7190065fde73325cc9927b0e17512f346d299403f51516",
       "kind": "thread",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-11-30T05:15:47Z"
+        "at": "2026-12-01T02:27:16Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-11-30T05:15:47Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-01T02:27:16Z",
+          "note": "Added a picture; the text is unchanged."
         }
       ],
-      "seen": "9e62391442044231",
+      "seen": "e17f91dd667283a5",
       "page": "did-a-slime-mould-really-redesign-the-tokyo-rail-network"
+    },
+    "lab-2026-12-01-paradigm-embodied-cognition": {
+      "id": "71jajh9gpn8wqtpxedfp1pp01c",
+      "created": "2026-12-01T02:27:16Z",
+      "hash": "sha256:d4f9ce8da4490537c6fe5db40d5e6cccf6483a86a100267e4b244d6395787125",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-01T02:27:16Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-01T02:27:16Z",
+          "note": null
+        }
+      ],
+      "seen": "712e0c53f9088126",
+      "page": "morphological-computation-letting-a-soft-body-do-part-of-the"
+    },
+    "lab-2026-12-01-paradigm-liquid-networks": {
+      "id": "5xyxh4yq5aws9rv0a7gxkfyfb5",
+      "created": "2026-12-01T02:27:16Z",
+      "hash": "sha256:ade4ad709881479331b3df1d5c53691a6f4d9051d32cb6acc30d3f23ef957a94",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-01T02:27:16Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-01T02:27:16Z",
+          "note": null
+        }
+      ],
+      "seen": "5825e1bd29d61423",
+      "page": "liquid-neural-networks-small-continuous-time-models-with-mix"
+    },
+    "lab-2026-12-01-paradigm-mortal-computation": {
+      "id": "1hfp8m5j089zw32y5b9h5rw5xr",
+      "created": "2026-12-01T02:27:16Z",
+      "hash": "sha256:42591a161f00a8eeb9758301a16864748be34d35802cb3fbb8ddf3a3361d7850",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-01T02:27:16Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-01T02:27:16Z",
+          "note": null
+        }
+      ],
+      "seen": "059e2d6a5826d048",
+      "page": "mortal-computation-learning-that-lives-and-dies-with-its-har"
+    },
+    "lab-2026-12-01-uk-ai-compute-demand-latency": {
+      "id": "2yaxtdb1v721sgxh4g2fd3m8dp",
+      "created": "2026-12-01T02:27:16Z",
+      "hash": "sha256:e7aa75e125755efb857b3af8da4100c78d8d17b6151f39c1b3c1737e3c03d761",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-01T02:27:16Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-01T02:27:16Z",
+          "note": null
+        }
+      ],
+      "seen": "3016e658114346ff",
+      "page": "half-of-uk-ai-compute-users-say-low-latency-is-critical"
     }
   }
 }

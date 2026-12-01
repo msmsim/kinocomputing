@@ -1,0 +1,32 @@
+{
+  "blyg": "0.3",
+  "id": "1hfp8m5j089zw32y5b9h5rw5xr",
+  "kind": "fragment",
+  "origin": "https://www.kinocomputing.com/",
+  "page": "mortal-computation-learning-that-lives-and-dies-with-its-har",
+  "author": {
+    "name": "Matthew McDowell-Sweet",
+    "url": "https://www.msweet.net/"
+  },
+  "created": "2026-12-01T02:27:16Z",
+  "updated": "2026-12-01T02:27:16Z",
+  "version": 1,
+  "content_md": "**Mortal computation: learning that lives and dies with its hardware**\n\nGeoffrey Hinton's proposal: stop copying exact weights between identical digital machines; let a model be learned into one quirky analog device, cheap and low-power, and accept that it dies with it, passing on knowledge by teaching, not copying.\n\n**Where it stands.** No mortal computer exists; the nearest results are on its learning rule. A [memristor experiment](https://arxiv.org/html/2601.09903) (arrays of up to 8,064 devices) trained with forward-only learning reached 89.5% accuracy against 90.0% for backpropagation on a constrained task, and held it for a month. But the multilayer step still emulated its multiplications in software and used a pretrained feature extractor. On GPUs, an [almost-1,000-run benchmark](https://arxiv.org/abs/2511.01061) found Forward-Forward, Hinton's two-pass rule, used 4.1 to 6.3 times backpropagation's energy at matched data passes; a relative, Mono-Forward, used 12.5 to 19.9% less, but needed 3.5 to 4.5 times as many passes. The energy appeal of analog multiplication is a hardware claim, and this work does not yet test it end to end. Figures are from the scan and abstracts, not full texts.\n\n**What an outsider can use.** [PyTorch's Forward-Forward example](https://github.com/pytorch/examples/blob/main/mnist_forward_forward/README.md), the [memristor replay simulator](https://github.com/INTEGNANO/ForwardLearningUnderOneVolt) and Sandia's [CrossSim](https://cross-sim.sandia.gov/).\n\n**Outside the US.** The memristor work is French (Paris-Saclay, CEA-Leti); the GPU benchmark is Polish (AGH Kraków). An India and South-East Asia search found nothing on topic.\n\n**What the lab could test.** Whether a learner can adapt to one noisy crossbar's drift and then teach a second, by distillation rather than weight copying.\n\nChecked 1 December 2026; first pass.",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>Mortal computation: learning that lives and dies with its hardware</strong></p>\n<p>Geoffrey Hinton&#39;s proposal: stop copying exact weights between identical digital machines; let a model be learned into one quirky analog device, cheap and low-power, and accept that it dies with it, passing on knowledge by teaching, not copying.</p>\n<p><strong>Where it stands.</strong> No mortal computer exists; the nearest results are on its learning rule. A <a href=\"https://arxiv.org/html/2601.09903\">memristor experiment</a> (arrays of up to 8,064 devices) trained with forward-only learning reached 89.5% accuracy against 90.0% for backpropagation on a constrained task, and held it for a month. But the multilayer step still emulated its multiplications in software and used a pretrained feature extractor. On GPUs, an <a href=\"https://arxiv.org/abs/2511.01061\">almost-1,000-run benchmark</a> found Forward-Forward, Hinton&#39;s two-pass rule, used 4.1 to 6.3 times backpropagation&#39;s energy at matched data passes; a relative, Mono-Forward, used 12.5 to 19.9% less, but needed 3.5 to 4.5 times as many passes. The energy appeal of analog multiplication is a hardware claim, and this work does not yet test it end to end. Figures are from the scan and abstracts, not full texts.</p>\n<p><strong>What an outsider can use.</strong> <a href=\"https://github.com/pytorch/examples/blob/main/mnist_forward_forward/README.md\">PyTorch&#39;s Forward-Forward example</a>, the <a href=\"https://github.com/INTEGNANO/ForwardLearningUnderOneVolt\">memristor replay simulator</a> and Sandia&#39;s <a href=\"https://cross-sim.sandia.gov/\">CrossSim</a>.</p>\n<p><strong>Outside the US.</strong> The memristor work is French (Paris-Saclay, CEA-Leti); the GPU benchmark is Polish (AGH Kraków). An India and South-East Asia search found nothing on topic.</p>\n<p><strong>What the lab could test.</strong> Whether a learner can adapt to one noisy crossbar&#39;s drift and then teach a second, by distillation rather than weight copying.</p>\n<p>Checked 1 December 2026; first pass.</p>\n</div>",
+  "content_hash": "sha256:42591a161f00a8eeb9758301a16864748be34d35802cb3fbb8ddf3a3361d7850",
+  "media": [],
+  "generated": [
+    {
+      "sources": [],
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-01T02:27:16Z"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-01T02:27:16Z",
+      "note": null
+    }
+  ]
+}

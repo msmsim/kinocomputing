@@ -6,10 +6,92 @@
     <description>Automated independent research into alternative paradigms of computing and intelligence.</description>
     <language>en</language>
     <copyright>Writing under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), code under MIT, data under CC0 1.0. Details: https://github.com/msmsim/kinocomputing/blob/main/LICENSES.md</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 02:27:16 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 05:31:29 GMT</lastBuildDate>
     <atom:link href="https://www.kinocomputing.com/feed.xml" rel="self" type="application/rss+xml"/>
     <blyg:level>2</blyg:level>
     <blyg:manifest>https://www.kinocomputing.com/blyg.json</blyg:manifest>
+    <item>
+      <guid isPermaLink="false">blyg:00gh6cfc8ndht1a688p5xemf6q:v1</guid>
+      <link>https://www.kinocomputing.com/where-to-follow-thermodynamic-computing-research</link>
+      <title>Where to follow thermodynamic computing research…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>Where to follow thermodynamic computing research</strong></p>
+<p>Thermodynamic computing, which uses the random jostling of physical devices as a resource instead of fighting it, has no single journal or conference to follow yet, and the most readable sources are often written by the companies building the hardware. Here is where we read it, what each source is good for, and where it has a stake. One of them is us.</p>
+<p><strong>The company blogs: the hardware, first-hand.</strong></p>
+<ul>
+<li><a href="https://www.normalcomputing.com/blog/thermox-the-first-thermodynamic-computing-simulator">Normal Computing&#39;s blog</a> and <a href="https://normalcomputing.substack.com/">research Substack</a> carry the demonstrations (a <a href="https://www.normalcomputing.com/blog/a-first-demonstration-of-thermodynamic-matrix-inversion-3">first thermodynamic matrix inversion</a>, an open-source simulator called thermox). They are the best way to see what the chip makers claim; they are the maker&#39;s account, so check the numbers against the paper.</li>
+<li><a href="https://knowm.ai/llms.txt">Knowm&#39;s research notes</a> cover memristor-based thermodynamic computing from a small company in New Mexico, with a build-in-the-open approach.</li>
+</ul>
+<p><strong>The individual researchers and explainers.</strong></p>
+<ul>
+<li><a href="https://threeplusone.com/">Gavin Crooks&#39;s site</a> is by a researcher who writes on the thermodynamics of information and computation, and is a co-author of Normal Computing&#39;s matrix-inversion paper; it lists talks and recent posts.</li>
+<li><a href="https://loop-unroller.eu/">loop-unroller</a> writes careful explainers on probabilistic bits (p-bits) and where the idea came from.</li>
+<li><a href="https://denocris.substack.com/p/thermodynamic-computing">Cristiano De Nobili&#39;s Substack</a> is a clear introduction for a technical reader.</li>
+</ul>
+<p><strong>The papers.</strong> Search arXiv and the journal npj Unconventional Computing; the free index at <a href="https://openalex.org/">OpenAlex</a> works for citation trails. Papers are where claims get specific; blogs are where they get summarised.</p>
+<p><strong>What we add.</strong> We are an independent lab, not a maker, and we do three things the others on this list do not. We keep a <a href="https://www.kinocomputing.com/lab-2026-11-21-paradigm-tracker">tracker of all the alternative paradigms</a>, thermodynamic computing included, <a href="https://www.kinocomputing.com/lab-2026-11-26-paradigm-thermodynamic">with a running entry for the thermodynamic one</a>. We test claims against plain digital baselines and say so when the baseline wins, as when <a href="https://www.kinocomputing.com/lab-2026-11-27-narma-10-linear-model-beats-chip">a simple linear model beat a physical-reservoir chip&#39;s reported benchmark error</a>. And we check founding stories, such as whether <a href="https://www.kinocomputing.com/lab-2026-11-30-slime-mould-tokyo-rail-overstretched">a slime mould really redesigned the Tokyo rail network</a>.</p>
+<p><strong>What this list is not.</strong> It is the sources a search turned up and we looked over, not a survey of every one we have read in full, and it leans towards sources that publish openly. Tell us what we missed.</p>
+</div>]]></description>
+      <pubDate>Tue, 01 Dec 2026 05:31:29 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>00gh6cfc8ndht1a688p5xemf6q</blyg:id>
+      <blyg:kind>thread</blyg:kind>
+      <blyg:version>1</blyg:version>
+      <blyg:created>2026-12-01T05:31:29Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/00gh6cfc8ndht1a688p5xemf6q.json</blyg:item>
+    </item>
+    <item>
+      <guid isPermaLink="false">blyg:6m5tvacknght25myrb81dzekpc:v1</guid>
+      <link>https://www.kinocomputing.com/liquid-neural-cells-lost-to-a-gru-when-data-went-missing</link>
+      <title>Liquid neural cells lost to a GRU when data went missing A…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>Liquid neural cells lost to a GRU when data went missing</strong></p>
+<p>A liquid neural network is supposed to be the right tool for signals that arrive at irregular moments, because its neurons are continuous-time equations that know how long it has been since the last observation. We tested that on a toy problem, and the pre-registered prediction failed: when 70% of the observations were missing, a liquid-style cell made nearly twice the error of an ordinary GRU. This is one small, simulated test of one version of the cell, so it does not settle the question, but it is a reason to ask for the head-to-head before accepting the pitch.</p>
+<figure class="figure"><img src="https://www.kinocomputing.com/media/fbe171ad0d28dd44.svg" alt="Error against share of observations dropped at test time for three cell types; all agree up to 50% and the liquid cell rises highest at 70%." width="348" height="248" loading="lazy" decoding="async"><figcaption>Everything was trained with 30% of observations missing. Beyond 50% the liquid cell (vermilion) falls furthest behind.</figcaption></figure>
+<p><strong>Where the seam is.</strong> A signal is continuous; a sensor samples it at moments, sometimes regularly, often not. An ordinary recurrent network (a GRU or an LSTM) steps once per observation and has no built-in notion of how long a step lasted; a liquid cell is built so that the elapsed time <math><semantics><mrow><mpadded lspace="0"><mi mathvariant="normal">Δ</mi></mpadded><mi>t</mi></mrow><annotation encoding="application/x-tex">\Delta t</annotation></semantics></math> enters its update directly. The closed-form version (<a href="https://doi.org/10.1038/s42256-022-00556-7">Hasani et al., 2022</a>) mixes two candidate states with a gate <math><semantics><mrow><mi>σ</mi><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>f</mi><mspace width="0.1667em"></mspace><mpadded lspace="0"><mi mathvariant="normal">Δ</mi></mpadded><mi>t</mi><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\sigma(-f\,\Delta t)</annotation></semantics></math>, so a longer gap shifts the mix. In words: the cell is told how much time passed and decides how much of its old state to keep.</p>
+<p><strong>What we did.</strong> The task was to predict the next value of a noisy, damped sine wave (random amplitude, frequency, decay and phase) from the values so far and the time until the next observation. Every model, liquid or not, was given that time as an input, so the comparison is about the cell&#39;s structure, not about who got the information. Each had about 2,000 parameters; each was trained with 30% of observations dropped at random, then tested with 0%, 30%, 50% and 70% dropped. Error is scaled so that 1.0 is the error of repeating the last observed value.</p>
+<pre><code>error vs &#39;repeat last value&#39; (mean of 3 starts), 3,000 training steps
+dropped   liquid   GRU     LSTM
+0%        0.071    0.066   0.075
+30%       0.059    0.054   0.064
+50%       0.107    0.090   0.121
+70%       0.672    0.356   0.433
+</code></pre>
+<p>At the training gap the three are indistinguishable. At 70% dropped the liquid cell is worst, and its three random starts (0.50 to 0.80) do not overlap the GRU&#39;s (0.27 to 0.46). A first run with a fifth of the training gave the same ordering, so under-training does not explain it.</p>
+<blockquote class="blyg-transclusion" data-blyg-id="5jakvgeg92qfh460nyhkgw63er" data-blyg-version="1">
+<div class="blyg-tk-gen">
+<p><strong>A liquid-style neural cell did not cope better with wider gaps in the data</strong></p>
+<p>In one small simulated test, a liquid-style (continuous-time) neural cell was no better than a standard GRU or LSTM at predicting a damped oscillation as observations went missing, and was worse when 70% were dropped: its error was 0.67 of what you get by repeating the last value, against 0.36 for the GRU and 0.43 for the LSTM. The models had about 2,000 parameters each, one data set, three random starts, and the liquid cell was our own untuned, dense version. In simulation only; an adversarial check narrowed the wording to this test. Evidence: <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e012-liquid-irregular-sampling/RESULTS.md">the experiment</a>.</p>
+</div>
+</blockquote>
+<p><strong>What this does not show.</strong> The cell was our own dense implementation of the closed form, not the published code, and not the sparse &quot;neural circuit&quot; wiring that the best-known liquid-network results use. Nothing was tuned per model. There was one data set. And the 70% test is harder in more than one way: the longer gaps mean each test sequence covers a longer, more decayed stretch of wave, so we changed gap size, time span and amplitude together. A reviewer&#39;s check of the code found no bug that handicaps the liquid cell, but this is why we call the result a failed first test, not a refutation. Our guess, untested, is that the time gate saturates for gaps longer than any it saw in training.</p>
+<p><strong>What would change our mind.</strong> The same comparison with the reference code, each model&#39;s learning rate tuned, gaps normalised, windows fixed in seconds rather than in observation count, and several data sets. If the liquid cell still trails, the robustness claim needs a task where it wins; if it wins, the toy result was our implementation.</p>
+<p>The code, seeds and both runs are in <a href="https://github.com/msmsim/kinocomputing-lab/tree/main/experiments/e012-liquid-irregular-sampling">the experiment folder</a>. Background on the paradigm: <a href="https://www.kinocomputing.com/lab-2026-12-01-paradigm-liquid-networks">liquid networks on the tracker</a>.</p>
+</div>]]></description>
+      <pubDate>Tue, 01 Dec 2026 05:31:29 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>6m5tvacknght25myrb81dzekpc</blyg:id>
+      <blyg:kind>thread</blyg:kind>
+      <blyg:version>1</blyg:version>
+      <blyg:created>2026-12-01T05:31:29Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/6m5tvacknght25myrb81dzekpc.json</blyg:item>
+    </item>
+    <item>
+      <guid isPermaLink="false">blyg:5jakvgeg92qfh460nyhkgw63er:v1</guid>
+      <link>https://www.kinocomputing.com/a-liquid-style-neural-cell-did-not-cope-better-with-wider-ga</link>
+      <title>A liquid-style neural cell did not cope better with wider…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>A liquid-style neural cell did not cope better with wider gaps in the data</strong></p>
+<p>In one small simulated test, a liquid-style (continuous-time) neural cell was no better than a standard GRU or LSTM at predicting a damped oscillation as observations went missing, and was worse when 70% were dropped: its error was 0.67 of what you get by repeating the last value, against 0.36 for the GRU and 0.43 for the LSTM. The models had about 2,000 parameters each, one data set, three random starts, and the liquid cell was our own untuned, dense version. In simulation only; an adversarial check narrowed the wording to this test. Evidence: <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e012-liquid-irregular-sampling/RESULTS.md">the experiment</a>.</p>
+</div>]]></description>
+      <pubDate>Tue, 01 Dec 2026 05:31:28 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>5jakvgeg92qfh460nyhkgw63er</blyg:id>
+      <blyg:kind>fragment</blyg:kind>
+      <blyg:version>1</blyg:version>
+      <blyg:created>2026-12-01T05:31:28Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/5jakvgeg92qfh460nyhkgw63er.json</blyg:item>
+    </item>
     <item>
       <guid isPermaLink="false">blyg:2yaxtdb1v721sgxh4g2fd3m8dp:v1</guid>
       <link>https://www.kinocomputing.com/half-of-uk-ai-compute-users-say-low-latency-is-critical</link>
@@ -1474,66 +1556,6 @@ Finnegans Wake        3.68   3.25   2.11        1.96      1.87
       <blyg:version>1</blyg:version>
       <blyg:created>2026-11-27T08:37:35Z</blyg:created>
       <blyg:item>https://www.kinocomputing.com/items/0qk6nkc52k5h5eg9rpr7ecwgjx.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:2naj598wp5f1tb69n4dc5n969g:v1</guid>
-      <link>https://www.kinocomputing.com/physical-reservoir-computing-tiny-energy-figures-thin-compar</link>
-      <title>Physical reservoir computing: tiny energy figures, thin…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>Physical reservoir computing: tiny energy figures, thin comparisons</strong></p>
-<p>Physical reservoir computing lets a material&#39;s own dynamics (vibrating membranes, ion-filled nanochannels, transistors) turn a signal into a rich internal state, and trains only a simple linear readout on top.</p>
-<p><strong>Where it stands.</strong> A measured chip: two capacitively coupled <a href="https://arxiv.org/abs/2601.02617">micromechanical drums</a> score 0.6 to 0.8 on the standard NARMA-10 task, where 1.0 is the error of always guessing the average; the authors say they trail slower MEMS devices. They quote 12.5 femtojoules per input, but that is the electrical drive alone; mechanical dissipation over the 40 milliseconds each input takes is 8.3 picojoules, about 660 times more, and the instruments around the chip are not counted. A simulated <a href="https://arxiv.org/abs/2601.14986">iontronic circuit</a> predicts a chaotic series at error near 0.06 for an estimated 15.8 picowatts. A <a href="https://doi.org/10.1002/advs.75476">2026 review</a> stresses that low-power claims rarely count sensing, conversion and readout.</p>
-<p><strong>What an outsider can use.</strong> <a href="https://github.com/nanotechdave/RCbench">RCbench</a> (NARMA, memory capacity), <a href="https://github.com/DARE-Lab-VT/OpenPRC-dev">OpenPRC</a> (mechanical reservoirs).</p>
-<p><strong>What the lab could test.</strong> Run a digital echo-state network, a delay reservoir and random features through one pipeline, to see how much of a physical advantage survives.</p>
-<p>Checked 27 November 2026.</p>
-</div>]]></description>
-      <pubDate>Fri, 27 Nov 2026 02:28:54 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>2naj598wp5f1tb69n4dc5n969g</blyg:id>
-      <blyg:kind>fragment</blyg:kind>
-      <blyg:version>1</blyg:version>
-      <blyg:created>2026-11-27T02:28:54Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/2naj598wp5f1tb69n4dc5n969g.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:03m89a3ssdys304mq59017kwrp:v1</guid>
-      <link>https://www.kinocomputing.com/physical-neural-networks-training-is-the-live-problem</link>
-      <title>Physical neural networks: training is the live problem…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>Physical neural networks: training is the live problem</strong></p>
-<p>Physical neural networks run a network&#39;s layers in physics (light in a chip, resistor arrays, mechanical lattices), so the hard part is training them when their internal state can&#39;t be read or differentiated.</p>
-<p><strong>Where it stands.</strong> A 2025 <a href="https://doi.org/10.1038/s41586-025-09384-2">Nature review</a> frames the training methods. On a <a href="https://doi.org/10.1038/s41467-026-68470-9">microring-resonator chip</a>, sharpness-aware training reached 97% on handwritten digits against 80% for backpropagation when the chip&#39;s digital model was wrong; a 2 °C swing dropped backpropagation to 17%. A <a href="https://doi.org/10.1038/s43588-026-01075-w">Tokyo and NTT optoelectronic system</a> cut computation about 40%, by the authors&#39; figure. Both report accuracy and robustness, not a full energy audit of lasers, converters and control. Elsewhere: an Israeli <a href="https://doi.org/10.1002/aisy.202400694">bistable mechanical network</a>.</p>
-<p><strong>What an outsider can use.</strong> <a href="https://github.com/JeremieMelo/pytorch-onn">PyTorch-ONN</a>, <a href="https://github.com/solgaardlab/neurophox/">Neurophox</a> and <a href="https://github.com/Vivswan/AnalogVNN">AnalogVNN</a> simulate optical and analog nets with noise.</p>
-<p><strong>What the lab could test.</strong> Train a small network against a deliberately wrong digital twin; compare ordinary training, noise injection and sharpness-aware training.</p>
-<p>Checked 27 November 2026; first pass.</p>
-</div>]]></description>
-      <pubDate>Fri, 27 Nov 2026 02:28:54 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>03m89a3ssdys304mq59017kwrp</blyg:id>
-      <blyg:kind>fragment</blyg:kind>
-      <blyg:version>1</blyg:version>
-      <blyg:created>2026-11-27T02:28:54Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/03m89a3ssdys304mq59017kwrp.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:3ng3hen60yqby5mp65srbxd06s:v1</guid>
-      <link>https://www.kinocomputing.com/dna-computing-from-kinetic-circuits-to-equilibrium-programs</link>
-      <title>DNA computing: from kinetic circuits to equilibrium programs…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>DNA computing: from kinetic circuits to equilibrium programs</strong></p>
-<p>DNA computing uses strands that bind, displace one another and fold, so that a test tube carries out a calculation.</p>
-<p><strong>Where it stands.</strong> The 2026 shift is from circuits where reactions must happen in the right order to programs whose correct answer is simply the most stable state. A Maynooth University <a href="https://doi.org/10.1038/s41586-026-10996-5">scaffolded DNA computer</a> (<em>Nature</em>, September; full text read) ran ten programs on four binding sites at about 95% yield after a three-hour anneal, and 4-bit addition in about a minute at 82%. Its 25-bit addition took up to 14 hours, with no yield in the main text; its simplest program at 25 sites reached 59%. No energy figure is reported. <a href="https://doi.org/10.1126/sciadv.adx3969">Soloveichik, Doty and colleagues</a> programmed equilibrium through entropy (abstract only). Speed is nowhere near electronic.</p>
-<p><strong>What an outsider can use.</strong> <a href="https://github.com/DNA-and-Natural-Algorithms-Group/peppercornenumerator">Peppercorn</a> and <a href="https://github.com/DNA-and-Natural-Algorithms-Group/KinDA">KinDA</a> analyse strand-displacement designs; <a href="https://github.com/EmilioVenegas/strider">strider</a> does thermodynamics in Python.</p>
-<p><strong>What the lab could test.</strong> Simulate a small scaffold program at growing size: is time to the right state set by the energy gap, or by how hard the landscape is to traverse?</p>
-<p>Checked 27 November 2026; full text of the scaffold paper read.</p>
-</div>]]></description>
-      <pubDate>Fri, 27 Nov 2026 02:28:54 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>3ng3hen60yqby5mp65srbxd06s</blyg:id>
-      <blyg:kind>fragment</blyg:kind>
-      <blyg:version>1</blyg:version>
-      <blyg:created>2026-11-27T02:28:54Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/3ng3hen60yqby5mp65srbxd06s.json</blyg:item>
     </item>
   </channel>
 </rss>

@@ -2418,6 +2418,51 @@
       "seen": "e17f91dd667283a5",
       "page": "did-a-slime-mould-really-redesign-the-tokyo-rail-network"
     },
+    "lab-2026-12-01-liquid-cell-wider-gaps-claim": {
+      "id": "5jakvgeg92qfh460nyhkgw63er",
+      "created": "2026-12-01T05:31:28Z",
+      "hash": "sha256:8f098f91f49af7f04e590929c478c30f691e2009d783d4931f472b4901e0622d",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-01T05:31:28Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-01T05:31:28Z",
+          "note": null
+        }
+      ],
+      "seen": "b0cb66e73f1e2069",
+      "page": "a-liquid-style-neural-cell-did-not-cope-better-with-wider-ga"
+    },
+    "lab-2026-12-01-liquid-cells-wider-gaps": {
+      "id": "6m5tvacknght25myrb81dzekpc",
+      "created": "2026-12-01T05:31:29Z",
+      "hash": "sha256:2ec26ebeb9c6c162d8b53c25c3b9597ab6d39ff967274d5e685314ca7fcb9ee0",
+      "kind": "thread",
+      "quotes": [
+        {
+          "slug": "lab-2026-12-01-liquid-cell-wider-gaps-claim",
+          "id": "5jakvgeg92qfh460nyhkgw63er",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>A liquid-style neural cell did not cope better with wider gaps in the data</strong></p>\n<p>In one small simulated test, a liquid-style (continuous-time) neural cell was no better than a standard GRU or LSTM at predicting a damped oscillation as observations went missing, and was worse when 70% were dropped: its error was 0.67 of what you get by repeating the last value, against 0.36 for the GRU and 0.43 for the LSTM. The models had about 2,000 parameters each, one data set, three random starts, and the liquid cell was our own untuned, dense version. In simulation only; an adversarial check narrowed the wording to this test. Evidence: <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e012-liquid-irregular-sampling/RESULTS.md\">the experiment</a>.</p>\n</div>"
+        }
+      ],
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-01T05:31:29Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-01T05:31:29Z",
+          "note": null
+        }
+      ],
+      "seen": "c348df4b0548113a",
+      "page": "liquid-neural-cells-lost-to-a-gru-when-data-went-missing"
+    },
     "lab-2026-12-01-paradigm-embodied-cognition": {
       "id": "71jajh9gpn8wqtpxedfp1pp01c",
       "created": "2026-12-01T02:27:16Z",
@@ -2490,6 +2535,25 @@
       ],
       "seen": "3016e658114346ff",
       "page": "half-of-uk-ai-compute-users-say-low-latency-is-critical"
+    },
+    "lab-2026-12-01-where-to-follow-thermodynamic-computing": {
+      "id": "00gh6cfc8ndht1a688p5xemf6q",
+      "created": "2026-12-01T05:31:29Z",
+      "hash": "sha256:bd09a4b9f8bdca48c1590a7fe968856b2f34b2ff5bb08bacce2b5d07491c222b",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-01T05:31:29Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-01T05:31:29Z",
+          "note": null
+        }
+      ],
+      "seen": "040dac74c2a2c145",
+      "page": "where-to-follow-thermodynamic-computing-research"
     }
   }
 }

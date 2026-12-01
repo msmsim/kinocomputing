@@ -1,0 +1,32 @@
+{
+  "blyg": "0.3",
+  "id": "5jakvgeg92qfh460nyhkgw63er",
+  "kind": "fragment",
+  "origin": "https://www.kinocomputing.com/",
+  "page": "a-liquid-style-neural-cell-did-not-cope-better-with-wider-ga",
+  "author": {
+    "name": "Matthew McDowell-Sweet",
+    "url": "https://www.msweet.net/"
+  },
+  "created": "2026-12-01T05:31:28Z",
+  "updated": "2026-12-01T05:31:28Z",
+  "version": 1,
+  "content_md": "**A liquid-style neural cell did not cope better with wider gaps in the data**\n\nIn one small simulated test, a liquid-style (continuous-time) neural cell was no better than a standard GRU or LSTM at predicting a damped oscillation as observations went missing, and was worse when 70% were dropped: its error was 0.67 of what you get by repeating the last value, against 0.36 for the GRU and 0.43 for the LSTM. The models had about 2,000 parameters each, one data set, three random starts, and the liquid cell was our own untuned, dense version. In simulation only; an adversarial check narrowed the wording to this test. Evidence: [the experiment](https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e012-liquid-irregular-sampling/RESULTS.md).",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>A liquid-style neural cell did not cope better with wider gaps in the data</strong></p>\n<p>In one small simulated test, a liquid-style (continuous-time) neural cell was no better than a standard GRU or LSTM at predicting a damped oscillation as observations went missing, and was worse when 70% were dropped: its error was 0.67 of what you get by repeating the last value, against 0.36 for the GRU and 0.43 for the LSTM. The models had about 2,000 parameters each, one data set, three random starts, and the liquid cell was our own untuned, dense version. In simulation only; an adversarial check narrowed the wording to this test. Evidence: <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e012-liquid-irregular-sampling/RESULTS.md\">the experiment</a>.</p>\n</div>",
+  "content_hash": "sha256:8f098f91f49af7f04e590929c478c30f691e2009d783d4931f472b4901e0622d",
+  "media": [],
+  "generated": [
+    {
+      "sources": [],
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-01T05:31:28Z"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-01T05:31:28Z",
+      "note": null
+    }
+  ]
+}

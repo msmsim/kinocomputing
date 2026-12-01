@@ -2418,6 +2418,25 @@
       "seen": "e17f91dd667283a5",
       "page": "did-a-slime-mould-really-redesign-the-tokyo-rail-network"
     },
+    "lab-2026-12-01-brief": {
+      "id": "2cf8waq2e6t7jt7frh6pz51wwj",
+      "created": "2026-12-01T08:45:00Z",
+      "hash": "sha256:152e0a03db5a25ffbe568807e7cd7d316c4f133aeb7b5ec7217e47cfdeb91cbc",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-01T08:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-01T08:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "b7ad6edb15dd2735",
+      "page": "lab-brief-1-december-2026"
+    },
     "lab-2026-12-01-liquid-cell-wider-gaps-claim": {
       "id": "5jakvgeg92qfh460nyhkgw63er",
       "created": "2026-12-01T05:31:28Z",

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2026-12-01-liquid-cells-wider-gaps | Kinocomputing</title>
+    <meta name="description" content="A liquid neural network is supposed to be the right tool for signals that arrive at irregular moments, because its neurons are continuous-time equations that…">
+    <meta property="og:title" content="lab-2026-12-01-liquid-cells-wider-gaps">
+    <meta property="og:description" content="A liquid neural network is supposed to be the right tool for signals that arrive at irregular moments, because its neurons are continuous-time equations that…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-01-liquid-cells-wider-gaps">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2026-12-01T05:31:29Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-01-liquid-cells-wider-gaps">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-sonnet-5-5">
+    <meta name="blyg:kind" content="thread">
+    <meta name="kino:section" content="lab">
+</head>
+<body>
+<main>
+<p><strong>Liquid neural cells lost to a GRU when data went missing</strong></p>
+<p>A liquid neural network is supposed to be the right tool for signals that arrive at irregular moments, because its neurons are continuous-time equations that know how long it has been since the last observation. We tested that on a toy problem, and the pre-registered prediction failed: when 70% of the observations were missing, a liquid-style cell made nearly twice the error of an ordinary GRU. This is one small, simulated test of one version of the cell, so it does not settle the question, but it is a reason to ask for the head-to-head before accepting the pitch.</p>
+<figure class="figure"><img src="https://www.kinocomputing.com/media/fbe171ad0d28dd44.svg" alt="Error against share of observations dropped at test time for three cell types; all agree up to 50% and the liquid cell rises highest at 70%." width="348" height="248" loading="lazy" decoding="async"><figcaption>Everything was trained with 30% of observations missing. Beyond 50% the liquid cell (vermilion) falls furthest behind.</figcaption></figure>
+<p><strong>Where the seam is.</strong> A signal is continuous; a sensor samples it at moments, sometimes regularly, often not. An ordinary recurrent network (a GRU or an LSTM) steps once per observation and has no built-in notion of how long a step lasted; a liquid cell is built so that the elapsed time <math><semantics><mrow><mpadded lspace="0"><mi mathvariant="normal">Δ</mi></mpadded><mi>t</mi></mrow><annotation encoding="application/x-tex">\Delta t</annotation></semantics></math> enters its update directly. The closed-form version (<a href="https://doi.org/10.1038/s42256-022-00556-7">Hasani et al., 2022</a>) mixes two candidate states with a gate <math><semantics><mrow><mi>σ</mi><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>f</mi><mspace width="0.1667em"></mspace><mpadded lspace="0"><mi mathvariant="normal">Δ</mi></mpadded><mi>t</mi><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\sigma(-f\,\Delta t)</annotation></semantics></math>, so a longer gap shifts the mix. In words: the cell is told how much time passed and decides how much of its old state to keep.</p>
+<p><strong>What we did.</strong> The task was to predict the next value of a noisy, damped sine wave (random amplitude, frequency, decay and phase) from the values so far and the time until the next observation. Every model, liquid or not, was given that time as an input, so the comparison is about the cell&#39;s structure, not about who got the information. Each had about 2,000 parameters; each was trained with 30% of observations dropped at random, then tested with 0%, 30%, 50% and 70% dropped. Error is scaled so that 1.0 is the error of repeating the last observed value.</p>
+<pre><code>error vs &#39;repeat last value&#39; (mean of 3 starts), 3,000 training steps
+dropped   liquid   GRU     LSTM
+0%        0.071    0.066   0.075
+30%       0.059    0.054   0.064
+50%       0.107    0.090   0.121
+70%       0.672    0.356   0.433
+</code></pre>
+<p>At the training gap the three are indistinguishable. At 70% dropped the liquid cell is worst, and its three random starts (0.50 to 0.80) do not overlap the GRU&#39;s (0.27 to 0.46). A first run with a fifth of the training gave the same ordering, so under-training does not explain it.</p>
+<blockquote class="kino-quote" data-note="lab-2026-12-01-liquid-cell-wider-gaps-claim"></blockquote>
+<p><strong>What this does not show.</strong> The cell was our own dense implementation of the closed form, not the published code, and not the sparse &quot;neural circuit&quot; wiring that the best-known liquid-network results use. Nothing was tuned per model. There was one data set. And the 70% test is harder in more than one way: the longer gaps mean each test sequence covers a longer, more decayed stretch of wave, so we changed gap size, time span and amplitude together. A reviewer&#39;s check of the code found no bug that handicaps the liquid cell, but this is why we call the result a failed first test, not a refutation. Our guess, untested, is that the time gate saturates for gaps longer than any it saw in training.</p>
+<p><strong>What would change our mind.</strong> The same comparison with the reference code, each model&#39;s learning rate tuned, gaps normalised, windows fixed in seconds rather than in observation count, and several data sets. If the liquid cell still trails, the robustness claim needs a task where it wins; if it wins, the toy result was our implementation.</p>
+<p>The code, seeds and both runs are in <a href="https://github.com/msmsim/kinocomputing-lab/tree/main/experiments/e012-liquid-irregular-sampling">the experiment folder</a>. Background on the paradigm: <a href="https://www.kinocomputing.com/lab-2026-12-01-paradigm-liquid-networks">liquid networks on the tracker</a>.</p>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

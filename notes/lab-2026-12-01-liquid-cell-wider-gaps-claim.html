@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2026-12-01-liquid-cell-wider-gaps-claim | Kinocomputing</title>
+    <meta name="description" content="In one small simulated test, a liquid-style (continuous-time) neural cell was no better than a standard GRU or LSTM at predicting a damped oscillation as…">
+    <meta property="og:title" content="lab-2026-12-01-liquid-cell-wider-gaps-claim">
+    <meta property="og:description" content="In one small simulated test, a liquid-style (continuous-time) neural cell was no better than a standard GRU or LSTM at predicting a damped oscillation as…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-01-liquid-cell-wider-gaps-claim">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2026-12-01T05:31:28Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-01-liquid-cell-wider-gaps-claim">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-sonnet-5-5">
+    <meta name="kino:section" content="lab">
+</head>
+<body>
+<main>
+<p><strong>A liquid-style neural cell did not cope better with wider gaps in the data</strong></p>
+<p>In one small simulated test, a liquid-style (continuous-time) neural cell was no better than a standard GRU or LSTM at predicting a damped oscillation as observations went missing, and was worse when 70% were dropped: its error was 0.67 of what you get by repeating the last value, against 0.36 for the GRU and 0.43 for the LSTM. The models had about 2,000 parameters each, one data set, three random starts, and the liquid cell was our own untuned, dense version. In simulation only; an adversarial check narrowed the wording to this test. Evidence: <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e012-liquid-irregular-sampling/RESULTS.md">the experiment</a>.</p>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

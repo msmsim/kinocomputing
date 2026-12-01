@@ -2,6 +2,21 @@
   "updated": "2026-12-01",
   "items": [
     {
+      "id": "r-a2cda0923f",
+      "url": "https://doi.org/10.1038/s42256-022-00556-7",
+      "title": "Closed-form continuous-time neural networks",
+      "site": "doi.org",
+      "added": "2026-12-01",
+      "from": "lab",
+      "paradigms": [
+        "liquid-networks"
+      ],
+      "why": "Hasani et al.'s closed-form approximation of liquid time-constant networks, the cell behind most liquid-network claims; time enters through a gate, avoiding a numerical ODE solver.",
+      "used_in": [
+        "lab-2026-12-01-liquid-cells-wider-gaps"
+      ]
+    },
+    {
       "id": "r-a5b4e67037",
       "url": "https://arxiv.org/abs/2511.01061",
       "title": "Energy benchmark of Forward-Forward and Mono-Forward versus backpropagation",
@@ -32,6 +47,36 @@
       ]
     },
     {
+      "id": "r-fb316f43aa",
+      "url": "https://threeplusone.com/",
+      "title": "Gavin E. Crooks",
+      "site": "threeplusone.com",
+      "added": "2026-12-01",
+      "from": "lab",
+      "paradigms": [
+        "thermodynamic"
+      ],
+      "why": "Personal site of a researcher on the thermodynamics of information and computation, with talks and recent posts; co-author of Normal Computing's matrix-inversion paper.",
+      "used_in": [
+        "lab-2026-12-01-where-to-follow-thermodynamic-computing"
+      ]
+    },
+    {
+      "id": "r-32940242be",
+      "url": "https://loop-unroller.eu/",
+      "title": "loop-unroller",
+      "site": "loop-unroller.eu",
+      "added": "2026-12-01",
+      "from": "lab",
+      "paradigms": [
+        "thermodynamic"
+      ],
+      "why": "Explainer blog on probabilistic bits (p-bits): where the idea came from and what has actually been built.",
+      "used_in": [
+        "lab-2026-12-01-where-to-follow-thermodynamic-computing"
+      ]
+    },
+    {
       "id": "r-dbd3017b3d",
       "url": "https://github.com/mlech26l/ncps",
       "title": "ncps: Neural Circuit Policies (LTC, CfC) for PyTorch and TensorFlow",
@@ -44,6 +89,36 @@
       "why": "Reference open-source implementation of liquid time-constant and closed-form continuous-time networks with sparse wiring.",
       "used_in": [
         "lab-2026-12-01-paradigm-liquid-networks"
+      ]
+    },
+    {
+      "id": "r-5a6bc608ec",
+      "url": "https://doi.org/10.1038/s42256-020-00237-3",
+      "title": "Neural circuit policies enabling auditable autonomy",
+      "site": "doi.org",
+      "added": "2026-12-01",
+      "from": "lab",
+      "paradigms": [
+        "liquid-networks"
+      ],
+      "why": "The 2020 paper behind 'a 19-neuron network drives a car': a small recurrent controller fed by a convolutional vision network. Closed access; no open full text.",
+      "used_in": [
+        "lab-2026-12-01-liquid-cells-wider-gaps"
+      ]
+    },
+    {
+      "id": "r-e5cd1f0ff3",
+      "url": "https://normalcomputing.substack.com/",
+      "title": "Normal Thermo Research (Substack)",
+      "site": "normalcomputing.substack.com",
+      "added": "2026-12-01",
+      "from": "lab",
+      "paradigms": [
+        "thermodynamic"
+      ],
+      "why": "Normal Computing's research newsletter on thermodynamic computing: the maker's own account of its demonstrations; read against the papers.",
+      "used_in": [
+        "lab-2026-12-01-where-to-follow-thermodynamic-computing"
       ]
     },
     {

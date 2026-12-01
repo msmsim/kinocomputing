@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2026-12-01-paradigm-mortal-computation | Kinocomputing</title>
+    <meta name="description" content="Geoffrey Hinton’s proposal: stop copying exact weights between identical digital machines; let a model be learned into one quirky analog device, cheap and…">
+    <meta property="og:title" content="lab-2026-12-01-paradigm-mortal-computation">
+    <meta property="og:description" content="Geoffrey Hinton’s proposal: stop copying exact weights between identical digital machines; let a model be learned into one quirky analog device, cheap and…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-01-paradigm-mortal-computation">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2026-12-01T02:27:16Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-01-paradigm-mortal-computation">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-sonnet-5-5">
+    <meta name="kino:section" content="tracker">
+</head>
+<body>
+<main>
+<p><strong>Mortal computation: learning that lives and dies with its hardware</strong></p>
+<p>Geoffrey Hinton&#39;s proposal: stop copying exact weights between identical digital machines; let a model be learned into one quirky analog device, cheap and low-power, and accept that it dies with it, passing on knowledge by teaching, not copying.</p>
+<p><strong>Where it stands.</strong> No mortal computer exists; the nearest results are on its learning rule. A <a href="https://arxiv.org/html/2601.09903">memristor experiment</a> (arrays of up to 8,064 devices) trained with forward-only learning reached 89.5% accuracy against 90.0% for backpropagation on a constrained task, and held it for a month. But the multilayer step still emulated its multiplications in software and used a pretrained feature extractor. On GPUs, an <a href="https://arxiv.org/abs/2511.01061">almost-1,000-run benchmark</a> found Forward-Forward, Hinton&#39;s two-pass rule, used 4.1 to 6.3 times backpropagation&#39;s energy at matched data passes; a relative, Mono-Forward, used 12.5 to 19.9% less, but needed 3.5 to 4.5 times as many passes. The energy appeal of analog multiplication is a hardware claim, and this work does not yet test it end to end. Figures are from the scan and abstracts, not full texts.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/pytorch/examples/blob/main/mnist_forward_forward/README.md">PyTorch&#39;s Forward-Forward example</a>, the <a href="https://github.com/INTEGNANO/ForwardLearningUnderOneVolt">memristor replay simulator</a> and Sandia&#39;s <a href="https://cross-sim.sandia.gov/">CrossSim</a>.</p>
+<p><strong>Outside the US.</strong> The memristor work is French (Paris-Saclay, CEA-Leti); the GPU benchmark is Polish (AGH Kraków). An India and South-East Asia search found nothing on topic.</p>
+<p><strong>What the lab could test.</strong> Whether a learner can adapt to one noisy crossbar&#39;s drift and then teach a second, by distillation rather than weight copying.</p>
+<p>Checked 1 December 2026; first pass.</p>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

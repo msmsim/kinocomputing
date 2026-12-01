@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2026-12-01-uk-ai-compute-demand-latency | Kinocomputing</title>
+    <meta name="description" content="A UK government study puts the country’s demand for AI compute at 33 to 40 billion GPU-hours a year, and half of the users it surveyed call low latency…">
+    <meta property="og:title" content="lab-2026-12-01-uk-ai-compute-demand-latency">
+    <meta property="og:description" content="A UK government study puts the country’s demand for AI compute at 33 to 40 billion GPU-hours a year, and half of the users it surveyed call low latency…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-01-uk-ai-compute-demand-latency">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2026-12-01T02:27:16Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-01-uk-ai-compute-demand-latency">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-sonnet-5-5">
+    <meta name="blyg:kind" content="thread">
+    <meta name="kino:section" content="lab">
+</head>
+<body>
+<main>
+<p><strong>Half of UK AI compute users say low latency is critical</strong></p>
+<p>A UK government study puts the country&#39;s demand for AI compute at 33 to 40 billion GPU-hours a year, and half of the users it surveyed call low latency &quot;critical&quot; or &quot;very important&quot;. Latency has a floor set by physics, so &quot;near-zero&quot; is a question about where the machine sits and what kind of machine it is, as much as how fast it is.</p>
+<figure class="plate"><img src="https://www.kinocomputing.com/media/ebaa582ec9974745.svg" alt="A small hatched body on the left with a faint trail of echoes reaching towards a distant ring-shaped body on the right, and a red dot at the near body." width="640" height="360" loading="lazy" decoding="async"><figcaption>The nearest compute is the one that does not have to send the question anywhere.</figcaption></figure>
+<p><strong>What the report says.</strong> The <a href="https://gov.uk/government/publications/quantifying-artificial-intelligence-ai-compute-user-demand/quantifying-aritifical-intelligence-ai-compute-user-demand-executive-summary">executive summary</a> (Department for Business, Innovation, Science and Trade, 26 November 2026) combines a survey of UK high-performance-computing users, a count of research papers and a demand model. It estimates current demand at 33 to 40 billion H100-equivalent GPU-hours a year, or 5.1 to 6.1 gigawatts, and up to 1,142 billion GPU-hours by 2031. Half of respondents rate low-latency compute as critical or very important, &quot;driven by the needs of interactive AI applications and simulation modelling&quot;. Also, 69% say their workloads are tied to their current GPU maker, and about 76% of projected demand must run in UK-hosted trusted research environments. We read only the summary; the survey&#39;s sample size and the meaning of &quot;low&quot; are not in it.</p>
+<p><strong>A check on the power figure.</strong> 33 billion hours is about <math><semantics><mrow><mn>33</mn><mo>×</mo><msup><mn>10</mn><mn>9</mn></msup><mi>/</mi><mn>8760</mn><mo>≈</mo><mn>3.8</mn></mrow><annotation encoding="application/x-tex">33\times10^9 / 8760 \approx 3.8</annotation></semantics></math> million GPUs running all year, and 5.1 GW over that many cards is about 1.35 kW each. An H100 draws up to about 700 W, so the report&#39;s power figure appears to include the cooling, networking and host machines around each card, which it says it does. The same arithmetic gives about 5,000 GPUs for each of the &quot;750 Isambard-AIs&quot; it compares demand with, close to that machine&#39;s size.</p>
+<p><strong>The floor under &quot;near zero&quot;.</strong> Light in optical fibre travels at about 200,000 km a second, so every 100 km of fibre costs 1 ms of round trip before any computing starts:</p>
+<p><math display="block"><semantics><mrow><msub><mi>t</mi><mtext>round trip</mtext></msub><mo>≥</mo><mfrac><mrow><mn>2</mn><mi>d</mi></mrow><msub><mi>c</mi><mtext>fibre</mtext></msub></mfrac><mo separator="true">,</mo><mspace width="2em"></mspace><msub><mi>c</mi><mtext>fibre</mtext></msub><mo>≈</mo><mn>2</mn><mo>×</mo><msup><mn>10</mn><mn>5</mn></msup><mtext> </mtext><mtext>km/s</mtext></mrow><annotation encoding="application/x-tex">t_{\text{round trip}} \ge \frac{2d}{c_{\text{fibre}}}, \qquad c_{\text{fibre}} \approx 2\times10^{5}\ \text{km/s}</annotation></semantics></math></p>
+<p>London to Frankfurt (about 640 km in a straight line) is therefore at least 6.4 ms; London to New York (about 5,570 km) at least 56 ms, and real cable routes are longer. The report suspects much UK demand is served abroad; for a chat reply that is fine, for a controller closing a loop on a robot or a simulation stepping with a human in it, it is not. The cure for distance is distance: domestic or on-site machines.</p>
+<p><strong>Equivalent paradigms for the same job.</strong> Read as a build-out of compute from interchangeable paradigms, the evidence here is thin, so what follows is our inference, not a measurement. A latency budget has three parts: the network, the wait in a queue (large GPU clusters batch many users&#39; requests to stay busy, which adds delay), and the compute itself. Different paradigms attack different parts. Nearer data centres and edge hardware cut the first. Small, fast models, such as the <a href="https://www.kinocomputing.com/lab-2026-12-01-paradigm-liquid-networks">compact continuous-time networks</a> that run on a CPU, trade capability for the second and third. Analog <a href="https://www.kinocomputing.com/lab-2026-11-25-paradigm-analog-in-memory">in-memory</a> and <a href="https://www.kinocomputing.com/lab-2026-11-25-paradigm-photonic">photonic</a> chips aim at the third, by doing the multiply where the data sits or in light; whether they deliver at a whole system&#39;s level is what the lab&#39;s tests of conversion costs probe. None of them removes the first part except by being nearby.</p>
+<p><strong>What would change our mind, and what we would test.</strong> A published latency threshold from the survey would tell us how many of those users could be served by a regional or on-site machine. A cheap test: measure time-to-first-token and per-token time for a small open model on a CPU against a hosted API from a UK address, and set that against the round-trip floor above.</p>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

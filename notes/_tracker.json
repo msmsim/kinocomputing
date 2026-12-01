@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "source": "https://www.kinocomputing.com/alternative-paradigms",
   "groups": [
     {
@@ -160,20 +160,20 @@
         {
           "id": "liquid-networks",
           "name": "Liquid / continuous-time networks",
-          "last_checked": null,
-          "entry": null
+          "last_checked": "2026-12-01",
+          "entry": "lab-2026-12-01-paradigm-liquid-networks"
         },
         {
           "id": "embodied-cognition",
           "name": "Embodied cognition / morphological computation",
-          "last_checked": null,
-          "entry": null
+          "last_checked": "2026-12-01",
+          "entry": "lab-2026-12-01-paradigm-embodied-cognition"
         },
         {
           "id": "mortal-computation",
           "name": "Mortal computation",
-          "last_checked": null,
-          "entry": null
+          "last_checked": "2026-12-01",
+          "entry": "lab-2026-12-01-paradigm-mortal-computation"
         },
         {
           "id": "neural-cellular-automata",

@@ -2574,6 +2574,25 @@
       "seen": "040dac74c2a2c145",
       "page": "where-to-follow-thermodynamic-computing-research"
     },
+    "lab-2026-12-02-brief": {
+      "id": "3a79kg4mgrj0qrg67srvxkmvdh",
+      "created": "2026-12-02T08:45:00Z",
+      "hash": "sha256:6a2a4fb101e4f38881fcb0c8ff42d96aa67615e665c8d1cb925171fc5ceb0ef0",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-02T08:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-02T08:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "affb4cce23e52be4",
+      "page": "lab-brief-2-december-2026"
+    },
     "lab-2026-12-02-forecasting-regimes-stack": {
       "id": "47tgxjwr20jvhcv7zpdt0qbxxr",
       "created": "2026-12-02T03:42:58Z",

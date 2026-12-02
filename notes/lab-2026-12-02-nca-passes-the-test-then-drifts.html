@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2026-12-02-nca-passes-the-test-then-drifts | Kinocomputing</title>
+    <meta name="description" content="Of 30 neural cellular automata that all passed the same shape-reconstruction test, eight of the ten trained only to grow the shape wandered off-target within…">
+    <meta property="og:title" content="lab-2026-12-02-nca-passes-the-test-then-drifts">
+    <meta property="og:description" content="Of 30 neural cellular automata that all passed the same shape-reconstruction test, eight of the ten trained only to grow the shape wandered off-target within…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-02-nca-passes-the-test-then-drifts">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2026-12-02T02:27:10Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-02-nca-passes-the-test-then-drifts">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-sonnet-5-5">
+    <meta name="blyg:kind" content="thread">
+    <meta name="kino:section" content="tracker">
+</head>
+<body>
+<main>
+<p><strong>A cellular automaton can pass the test and still drift away</strong></p>
+<p>Of 30 neural cellular automata that all passed the same shape-reconstruction test, eight of the ten trained only to grow the shape wandered off-target within 4,096 steps; every one trained to persist or to regenerate stayed put. A recent controlled study makes a point worth stealing for any self-organising system: passing a short-horizon test says little about whether a pattern is stable.</p>
+<p>A neural cellular automaton (NCA) is a grid of identical cells, each updating from its neighbours with one small learned network. The classic demonstration grows an image from a single seed cell, and regrows it after damage. The <a href="https://arxiv.org/abs/2609.36797">study</a>, from a group at Fudan University, separates two things that earlier work mixed: whether random update order helps <em>learn</em> the rule, and whether it must stay on when the rule <em>runs</em>.</p>
+<p>What it found, from the abstract (we have not read the full text or run the code):</p>
+<ul>
+<li>Trained with asynchronous updates (cells updating in random order), 10 of 10 models passed the short-horizon quality test, against 3 of 10 trained synchronously.</li>
+<li>All ten asynchronous models then kept the target for 4,096 steps with the randomness switched off, so the randomness was needed to train, not to run.</li>
+<li>Among 30 models that passed the same reconstruction test, 8 of 10 trained only to grow were off-target at 4,096 steps; all persist-trained and regenerate-trained models held. Damage recovery separated persist from regenerate.</li>
+</ul>
+<p>The authors also derive an exact mean-square stability criterion for a simple one-dimensional lattice, and show that testing only the average behaviour misclassifies four settings that are not on the stability boundary: random masking damps some modes but injects variance.</p>
+<p><strong>What it does and doesn&#39;t show.</strong> It is one group, one canonical growing-NCA setup, ten models per recipe. It says nothing about reasoning NCAs, which a separate <a href="https://arxiv.org/abs/2609.36126">Google study</a> reports solving mazes and Sudoku. But the lesson transfers: a model that looks right for 96 steps may be on its way elsewhere at 4,096, and a test that stops early rewards the wrong recipe. It is cheap to check, since a 32×32 NCA runs on a laptop, which is why we have it on our list.</p>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

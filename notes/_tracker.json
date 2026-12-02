@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "source": "https://www.kinocomputing.com/alternative-paradigms",
   "groups": [
     {
@@ -178,8 +178,8 @@
         {
           "id": "neural-cellular-automata",
           "name": "Neural cellular automata / self-organising systems",
-          "last_checked": null,
-          "entry": null
+          "last_checked": "2026-12-02",
+          "entry": "lab-2026-12-02-paradigm-neural-cellular-automata"
         }
       ]
     },
@@ -189,14 +189,14 @@
         {
           "id": "superconducting-logic",
           "name": "Superconducting / cryogenic logic",
-          "last_checked": null,
-          "entry": null
+          "last_checked": "2026-12-02",
+          "entry": "lab-2026-12-02-paradigm-superconducting-logic"
         },
         {
           "id": "spintronic-magnonic",
           "name": "Spintronic and magnonic computing",
-          "last_checked": null,
-          "entry": null
+          "last_checked": "2026-12-02",
+          "entry": "lab-2026-12-02-paradigm-spintronic-magnonic"
         },
         {
           "id": "memcomputing",

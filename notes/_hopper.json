@@ -1,6 +1,144 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "items": [
+    {
+      "id": "r-dcc267ffc9",
+      "url": "https://doi.org/10.1088/1361-6668/aeaeb2",
+      "title": "A double-active-layer Nb-based fabrication process for superconducting digital integrated circuits",
+      "site": "doi.org",
+      "added": "2026-12-02",
+      "from": "lab",
+      "paradigms": [
+        "superconducting-logic"
+      ],
+      "why": "SIMIT (China) multilayer niobium SFQ process for superconducting digital circuits.",
+      "used_in": [
+        "lab-2026-12-02-paradigm-superconducting-logic"
+      ]
+    },
+    {
+      "id": "r-9203d1f529",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13787459/",
+      "title": "An all-magnonic neuron with tunable fading memory",
+      "site": "pmc.ncbi.nlm.nih.gov",
+      "added": "2026-12-02",
+      "from": "lab",
+      "paradigms": [
+        "spintronic-magnonic"
+      ],
+      "why": "A neuron whose interconnections stay within the magnonic system; tunable memory time and a small cascade.",
+      "used_in": [
+        "lab-2026-12-02-paradigm-spintronic-magnonic"
+      ]
+    },
+    {
+      "id": "r-2ca1fe9e17",
+      "url": "https://doi.org/10.1038/s41563-026-02778-1",
+      "title": "Built-in non-volatile memory for zero-field magnonic networks",
+      "site": "doi.org",
+      "added": "2026-12-02",
+      "from": "lab",
+      "paradigms": [
+        "spintronic-magnonic"
+      ],
+      "why": "Proposes steering spin waves with fixed magnetization states in a magnonic network, with no bias field; low-energy switching is suggested, not demonstrated.",
+      "used_in": [
+        "lab-2026-12-02-paradigm-spintronic-magnonic"
+      ]
+    },
+    {
+      "id": "r-a488236161",
+      "url": "https://github.com/maxencefaldor/cax",
+      "title": "CAX: Cellular Automata Accelerated in JAX",
+      "site": "github.com",
+      "added": "2026-12-02",
+      "from": "lab",
+      "paradigms": [
+        "neural-cellular-automata"
+      ],
+      "why": "Open-source (MIT) JAX library with 25+ cellular and self-organising systems, including growing NCAs.",
+      "used_in": [
+        "lab-2026-12-02-paradigm-neural-cellular-automata"
+      ]
+    },
+    {
+      "id": "r-7bd77a268e",
+      "url": "https://arxiv.org/abs/2609.36797",
+      "title": "Controlled Growing-NCA study of stochastic training versus stochastic execution",
+      "site": "arxiv.org",
+      "added": "2026-12-02",
+      "from": "lab",
+      "paradigms": [
+        "neural-cellular-automata"
+      ],
+      "why": "Separates update randomness in training from at execution; 8 of 10 grow-trained models drift off target by 4,096 steps while persist-trained ones hold.",
+      "used_in": [
+        "lab-2026-12-02-paradigm-neural-cellular-automata",
+        "lab-2026-12-02-nca-passes-the-test-then-drifts"
+      ]
+    },
+    {
+      "id": "r-5335c93cad",
+      "url": "https://www.imec-int.com/en/press/imec-advances-scalable-superconducting-technology-world-first-nbtin-circuits-and-30nm",
+      "title": "imec advances scalable superconducting technology",
+      "site": "imec-int.com",
+      "added": "2026-12-02",
+      "from": "lab",
+      "paradigms": [
+        "superconducting-logic"
+      ],
+      "why": "Press release: three-metal-level NbTiN Josephson circuits, 3.8 million junctions/cm² design density, 30 nm wires; 100x energy claim is a stated potential.",
+      "used_in": [
+        "lab-2026-12-02-paradigm-superconducting-logic",
+        "lab-2026-12-02-superconducting-density-is-a-design-number"
+      ]
+    },
+    {
+      "id": "r-f819744ab3",
+      "url": "https://github.com/JoeyDelp/JoSIM",
+      "title": "JoSIM: Josephson circuit simulator",
+      "site": "github.com",
+      "added": "2026-12-02",
+      "from": "lab",
+      "paradigms": [
+        "superconducting-logic"
+      ],
+      "why": "MIT-licensed open-source transient simulator for Josephson-junction circuits; the free way to test superconducting logic claims.",
+      "used_in": [
+        "lab-2026-12-02-paradigm-superconducting-logic"
+      ]
+    },
+    {
+      "id": "r-9e30969a25",
+      "url": "https://mumax.github.io/",
+      "title": "MuMax3 micromagnetic simulator",
+      "site": "mumax.github.io",
+      "added": "2026-12-02",
+      "from": "lab",
+      "paradigms": [
+        "spintronic-magnonic"
+      ],
+      "why": "Open-source GPU micromagnetic simulator, the usual free tool for modelling spin-wave devices.",
+      "used_in": [
+        "lab-2026-12-02-paradigm-spintronic-magnonic"
+      ]
+    },
+    {
+      "id": "r-fc0bacc0b9",
+      "url": "https://arxiv.org/abs/2609.36126",
+      "title": "Reasoning with Neural Cellular Automata",
+      "site": "arxiv.org",
+      "added": "2026-12-02",
+      "from": "lab",
+      "paradigms": [
+        "neural-cellular-automata"
+      ],
+      "why": "Google-led study: strictly local, asynchronous NCAs solve large mazes, Sudoku and ARC-AGI-1, scaling with grid size, rollout length and parallel trials.",
+      "used_in": [
+        "lab-2026-12-02-paradigm-neural-cellular-automata",
+        "lab-2026-12-02-nca-passes-the-test-then-drifts"
+      ]
+    },
     {
       "id": "r-a2cda0923f",
       "url": "https://doi.org/10.1038/s42256-022-00556-7",

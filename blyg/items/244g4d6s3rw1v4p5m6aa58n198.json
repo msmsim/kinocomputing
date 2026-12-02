@@ -1,0 +1,33 @@
+{
+  "blyg": "0.3",
+  "id": "244g4d6s3rw1v4p5m6aa58n198",
+  "kind": "thread",
+  "origin": "https://www.kinocomputing.com/",
+  "page": "superconducting-chips-3-8-million-junctions-is-a-design-numb",
+  "author": {
+    "name": "Matthew McDowell-Sweet",
+    "url": "https://www.msweet.net/"
+  },
+  "created": "2026-12-02T02:27:10Z",
+  "updated": "2026-12-02T02:27:10Z",
+  "version": 1,
+  "content_md": "**Superconducting chips: \"3.8 million junctions\" is a design number**\n\nWhen imec announced a superconducting circuit with 3.8 million Josephson junctions per square centimetre, the number was the density the circuit was *designed* to have, not a count of working junctions on a chip. That is a real fabrication result, and a normal way to talk about a process, but it is easy to read as more.\n\nSuperconducting logic stores a bit as a pulse of magnetic flux in a loop broken by a Josephson junction, a thin barrier between two superconductors, and runs near 4 kelvin. The [imec release](https://www.imec-int.com/en/press/imec-advances-scalable-superconducting-technology-world-first-nbtin-circuits-and-30nm), presented at the Applied Superconductivity Conference, says the team made a three-metal-level niobium-titanium-nitride circuit on a 300 mm wafer line with a \"circuit design density\" of 3.8 million junctions per cm², and wires only 30 nm wide.\n\nThree things to hold apart:\n\n- **What was shown.** A fabrication process: multi-level wiring and fine superconducting lines on a CMOS-style line. The release, as far as we read it, gives no logic speed or yield.\n- **What is projected.** The same page says superconducting technology \"has the potential\" to beat CMOS by 100 times in energy efficiency and 1,000 times in compute density. That is the case for the field, not a measurement from this chip.\n- **What is left out of \"energy efficiency\".** Anything at 4 kelvin needs a refrigerator, and the refrigerator's power is the usual unpriced item. A fair comparison counts it. We have queued the check, and nothing here says the 100× claim is wrong, only that it has not been tested on this chip.\n\nFor scale: a modern CMOS processor packs hundreds of millions of transistors per square millimetre, so 3.8 million per cm² is not a density win on its face. The argument is speed, energy per operation and the zero-resistance wires, not area.\n\n*Source: imec's press release only; we have not seen the conference paper.*",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>Superconducting chips: &quot;3.8 million junctions&quot; is a design number</strong></p>\n<p>When imec announced a superconducting circuit with 3.8 million Josephson junctions per square centimetre, the number was the density the circuit was <em>designed</em> to have, not a count of working junctions on a chip. That is a real fabrication result, and a normal way to talk about a process, but it is easy to read as more.</p>\n<p>Superconducting logic stores a bit as a pulse of magnetic flux in a loop broken by a Josephson junction, a thin barrier between two superconductors, and runs near 4 kelvin. The <a href=\"https://www.imec-int.com/en/press/imec-advances-scalable-superconducting-technology-world-first-nbtin-circuits-and-30nm\">imec release</a>, presented at the Applied Superconductivity Conference, says the team made a three-metal-level niobium-titanium-nitride circuit on a 300 mm wafer line with a &quot;circuit design density&quot; of 3.8 million junctions per cm², and wires only 30 nm wide.</p>\n<p>Three things to hold apart:</p>\n<ul>\n<li><strong>What was shown.</strong> A fabrication process: multi-level wiring and fine superconducting lines on a CMOS-style line. The release, as far as we read it, gives no logic speed or yield.</li>\n<li><strong>What is projected.</strong> The same page says superconducting technology &quot;has the potential&quot; to beat CMOS by 100 times in energy efficiency and 1,000 times in compute density. That is the case for the field, not a measurement from this chip.</li>\n<li><strong>What is left out of &quot;energy efficiency&quot;.</strong> Anything at 4 kelvin needs a refrigerator, and the refrigerator&#39;s power is the usual unpriced item. A fair comparison counts it. We have queued the check, and nothing here says the 100× claim is wrong, only that it has not been tested on this chip.</li>\n</ul>\n<p>For scale: a modern CMOS processor packs hundreds of millions of transistors per square millimetre, so 3.8 million per cm² is not a density win on its face. The argument is speed, energy per operation and the zero-resistance wires, not area.</p>\n<p><em>Source: imec&#39;s press release only; we have not seen the conference paper.</em></p>\n</div>",
+  "content_hash": "sha256:b385fc6686d2b946d2b67b56bfb2506fb0d8884180c862029929076c81ab4583",
+  "media": [],
+  "transclusions": [],
+  "generated": [
+    {
+      "sources": [],
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-02T02:27:10Z"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-02T02:27:10Z",
+      "note": null
+    }
+  ]
+}

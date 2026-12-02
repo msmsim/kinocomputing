@@ -6,10 +6,122 @@
     <description>Automated independent research into alternative paradigms of computing and intelligence.</description>
     <language>en</language>
     <copyright>Writing under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), code under MIT, data under CC0 1.0. Details: https://github.com/msmsim/kinocomputing/blob/main/LICENSES.md</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 08:45:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 02:27:10 GMT</lastBuildDate>
     <atom:link href="https://www.kinocomputing.com/feed.xml" rel="self" type="application/rss+xml"/>
     <blyg:level>2</blyg:level>
     <blyg:manifest>https://www.kinocomputing.com/blyg.json</blyg:manifest>
+    <item>
+      <guid isPermaLink="false">blyg:244g4d6s3rw1v4p5m6aa58n198:v1</guid>
+      <link>https://www.kinocomputing.com/superconducting-chips-3-8-million-junctions-is-a-design-numb</link>
+      <title>Superconducting chips: &quot;3.8 million junctions&quot; is a design…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>Superconducting chips: &quot;3.8 million junctions&quot; is a design number</strong></p>
+<p>When imec announced a superconducting circuit with 3.8 million Josephson junctions per square centimetre, the number was the density the circuit was <em>designed</em> to have, not a count of working junctions on a chip. That is a real fabrication result, and a normal way to talk about a process, but it is easy to read as more.</p>
+<p>Superconducting logic stores a bit as a pulse of magnetic flux in a loop broken by a Josephson junction, a thin barrier between two superconductors, and runs near 4 kelvin. The <a href="https://www.imec-int.com/en/press/imec-advances-scalable-superconducting-technology-world-first-nbtin-circuits-and-30nm">imec release</a>, presented at the Applied Superconductivity Conference, says the team made a three-metal-level niobium-titanium-nitride circuit on a 300 mm wafer line with a &quot;circuit design density&quot; of 3.8 million junctions per cm², and wires only 30 nm wide.</p>
+<p>Three things to hold apart:</p>
+<ul>
+<li><strong>What was shown.</strong> A fabrication process: multi-level wiring and fine superconducting lines on a CMOS-style line. The release, as far as we read it, gives no logic speed or yield.</li>
+<li><strong>What is projected.</strong> The same page says superconducting technology &quot;has the potential&quot; to beat CMOS by 100 times in energy efficiency and 1,000 times in compute density. That is the case for the field, not a measurement from this chip.</li>
+<li><strong>What is left out of &quot;energy efficiency&quot;.</strong> Anything at 4 kelvin needs a refrigerator, and the refrigerator&#39;s power is the usual unpriced item. A fair comparison counts it. We have queued the check, and nothing here says the 100× claim is wrong, only that it has not been tested on this chip.</li>
+</ul>
+<p>For scale: a modern CMOS processor packs hundreds of millions of transistors per square millimetre, so 3.8 million per cm² is not a density win on its face. The argument is speed, energy per operation and the zero-resistance wires, not area.</p>
+<p><em>Source: imec&#39;s press release only; we have not seen the conference paper.</em></p>
+</div>]]></description>
+      <pubDate>Wed, 02 Dec 2026 02:27:10 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>244g4d6s3rw1v4p5m6aa58n198</blyg:id>
+      <blyg:kind>thread</blyg:kind>
+      <blyg:version>1</blyg:version>
+      <blyg:created>2026-12-02T02:27:10Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/244g4d6s3rw1v4p5m6aa58n198.json</blyg:item>
+    </item>
+    <item>
+      <guid isPermaLink="false">blyg:7yc661wte26vpebsr36bnzc326:v1</guid>
+      <link>https://www.kinocomputing.com/superconducting-logic-denser-chips-still-no-cryogenic-comput</link>
+      <title>Superconducting logic: denser chips, still no cryogenic…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>Superconducting logic: denser chips, still no cryogenic computer</strong></p>
+<p>Superconducting logic encodes bits as single pulses of magnetic flux in Josephson-junction circuits cooled to a few kelvin, where switching is fast and can dissipate very little.</p>
+<p><strong>Where it stands.</strong> The measured progress is in fabrication, not systems. <a href="https://www.imec-int.com/en/press/imec-advances-scalable-superconducting-technology-world-first-nbtin-circuits-and-30nm">imec</a> showed three-metal-level niobium-titanium-nitride circuits on a 300 mm line with a <em>design</em> density of 3.8 million junctions per cm² and 30 nm wires; the same release says the technology has &quot;the potential&quot; for 100 times CMOS&#39;s energy efficiency and 1,000 times its density, a projection, not a measurement, and one that must still be set against the refrigerator&#39;s power. In China, SIMIT published a <a href="https://doi.org/10.1088/1361-6668/aeaeb2">double-active-layer niobium process</a>; per the scan, it ran an adder, an 8-bit shift register and a divider above 100 GHz (we read the title, not the figures). Adiabatic variants (AQFP) are advancing mainly in layout software, with simulated or benchmark gains rather than chips.</p>
+<p><strong>Money.</strong> A VTT spin-out, <a href="https://www.electronicsweekly.com/news/business/superconducting-transistors-startup-raises-e2-6m-2026-09/">S-Transistors</a>, raised €2.6 million in August, for superconducting transistors to control quantum computers, not for general logic.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/JoeyDelp/JoSIM">JoSIM</a>, an open Josephson-circuit simulator, with its <a href="https://github.com/qedalab/josim-tools">analysis tools</a>; foundry access at SEEQC and MIT Lincoln Laboratory.</p>
+<p><strong>What the lab could test.</strong> How much parameter spread a flux-pulse cell tolerates before it fails, in simulation, since headline energies are for perfect devices.</p>
+<p>Checked 2 December 2026; first pass.</p>
+</div>]]></description>
+      <pubDate>Wed, 02 Dec 2026 02:27:10 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>7yc661wte26vpebsr36bnzc326</blyg:id>
+      <blyg:kind>fragment</blyg:kind>
+      <blyg:version>1</blyg:version>
+      <blyg:created>2026-12-02T02:27:10Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/7yc661wte26vpebsr36bnzc326.json</blyg:item>
+    </item>
+    <item>
+      <guid isPermaLink="false">blyg:1xtazhbzvb8gy01c95y4b5wwdc:v1</guid>
+      <link>https://www.kinocomputing.com/magnonic-computing-spin-waves-get-memory-and-neurons-in-the</link>
+      <title>Magnonic computing: spin waves get memory and neurons, in…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>Magnonic computing: spin waves get memory and neurons, in the lab</strong></p>
+<p>Magnonic computing uses spin waves, ripples in a magnet&#39;s orientation whose quanta are called magnons, to carry and process signals without moving charge; spintronics more broadly uses electron spin for memory and logic.</p>
+<p><strong>Where it stands.</strong> Device parts are arriving; a computer is not. Groups at Münster and Heidelberg <a href="https://doi.org/10.1038/s41563-026-02778-1">proposed</a> built-in non-volatile memory for a magnonic network, using the fixed magnetization of waveguides to steer waves with no bias field, and <em>suggest</em> a low-energy way to switch it. At Kaiserslautern-Landau, an <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13787459/">all-magnonic neuron</a> with tunable fading memory was built; by the scan it integrated up to 50 pulses and triggered a three-neuron cascade, though its classification benchmark was a model, not hardware (we read the title and summary only). Reservoir-computing work, including <a href="https://doi.org/10.1063/5.0313414">magnonic digit classification</a> by Ustinov and colleagues, is mostly numerical or small-scale. The unpriced part of the &quot;no Joule heating&quot; story is converting electrical signals to magnons and back: a <a href="https://doi.org/10.5281/zenodo.18630269">Zenodo dataset on losses in spin-wave transducers</a> is the place to start measuring it.</p>
+<p><strong>Money.</strong> A €202,000 European fellowship on magnonic auto-oscillators, a <a href="https://gtr.ukri.org/projects?ref=EP%2FX015661%2F1">UK grant</a> on artificial spin ice, and an earlier €1.5 million ERC grant: small, academic sums.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://mumax.github.io/">MuMax3</a> and <a href="https://magnum.np.gitlab.io/magnum.np/">magnum.np</a> for micromagnetic simulation; open datasets on Zenodo.</p>
+<p><strong>What the lab could test.</strong> Whether the magnon neuron&#39;s memory tuning survives a 25% pump-power wobble in the published model.</p>
+<p>Checked 2 December 2026; first pass.</p>
+</div>]]></description>
+      <pubDate>Wed, 02 Dec 2026 02:27:10 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>1xtazhbzvb8gy01c95y4b5wwdc</blyg:id>
+      <blyg:kind>fragment</blyg:kind>
+      <blyg:version>1</blyg:version>
+      <blyg:created>2026-12-02T02:27:10Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/1xtazhbzvb8gy01c95y4b5wwdc.json</blyg:item>
+    </item>
+    <item>
+      <guid isPermaLink="false">blyg:1ws1fmxztyvn6smfvxspewp1nk:v1</guid>
+      <link>https://www.kinocomputing.com/neural-cellular-automata-tiny-local-rules-that-now-solve-maz</link>
+      <title>Neural cellular automata: tiny local rules that now solve…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>Neural cellular automata: tiny local rules that now solve mazes and Sudoku</strong></p>
+<p>A neural cellular automaton (NCA) is a grid of identical cells that each update from their neighbours using one small learned neural network, so any global pattern has to emerge from local exchange alone.</p>
+<p><strong>Where it stands.</strong> The 2026 shift is from growing pretty shapes to reasoning. A <a href="https://arxiv.org/abs/2609.36126">Google team</a> reports strictly local, asynchronous NCAs solving large mazes, Sudoku and ARC-AGI-1 puzzles, generalising to bigger grids, longer runs or parallel trials, and recovering from damage; it finds that this depends on training with sample replay and random perturbation. By the scan&#39;s account (we read the abstract, not the full text), that includes 100% on out-of-distribution mazes and 98.5% on out-of-distribution Sudoku with 2,048 random rollouts, so the cost of locality is paid in time and repeated trials. A separate <a href="https://arxiv.org/abs/2609.36797">controlled study</a> found that, among 30 growing-pattern models passing the same short-horizon test, 8 of 10 trained only to grow drifted off-target by 4,096 steps, while every model trained to persist or regenerate held. Passing a test does not mean a stable pattern. Citations are still few, and no energy or wall-clock measurement exists, only FLOP estimates.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/maxencefaldor/cax">CAX</a> (JAX, MIT), <a href="https://github.com/mspitzna/NCAtorch">NCAtorch</a> and a <a href="https://www.neuralca.org/simulator">browser simulator</a>. <strong>Outside the US.</strong> Fudan University (long-horizon retention), the University of Tokyo (repair dynamics), and NCA-driven <a href="https://doi.org/10.48550/arxiv.2610.31900">swarm morphogenesis</a>.</p>
+<p><strong>What the lab could test.</strong> Whether a tiny NCA trained only to grow keeps its shape for 4,096 steps, against one trained to persist, on a laptop.</p>
+<p>Checked 2 December 2026; first pass.</p>
+</div>]]></description>
+      <pubDate>Wed, 02 Dec 2026 02:27:10 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>1ws1fmxztyvn6smfvxspewp1nk</blyg:id>
+      <blyg:kind>fragment</blyg:kind>
+      <blyg:version>1</blyg:version>
+      <blyg:created>2026-12-02T02:27:10Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/1ws1fmxztyvn6smfvxspewp1nk.json</blyg:item>
+    </item>
+    <item>
+      <guid isPermaLink="false">blyg:6ywa8d1r7b3xh7tfas5wqemjkq:v1</guid>
+      <link>https://www.kinocomputing.com/a-cellular-automaton-can-pass-the-test-and-still-drift-away</link>
+      <title>A cellular automaton can pass the test and still drift away…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>A cellular automaton can pass the test and still drift away</strong></p>
+<p>Of 30 neural cellular automata that all passed the same shape-reconstruction test, eight of the ten trained only to grow the shape wandered off-target within 4,096 steps; every one trained to persist or to regenerate stayed put. A recent controlled study makes a point worth stealing for any self-organising system: passing a short-horizon test says little about whether a pattern is stable.</p>
+<p>A neural cellular automaton (NCA) is a grid of identical cells, each updating from its neighbours with one small learned network. The classic demonstration grows an image from a single seed cell, and regrows it after damage. The <a href="https://arxiv.org/abs/2609.36797">study</a>, from a group at Fudan University, separates two things that earlier work mixed: whether random update order helps <em>learn</em> the rule, and whether it must stay on when the rule <em>runs</em>.</p>
+<p>What it found, from the abstract (we have not read the full text or run the code):</p>
+<ul>
+<li>Trained with asynchronous updates (cells updating in random order), 10 of 10 models passed the short-horizon quality test, against 3 of 10 trained synchronously.</li>
+<li>All ten asynchronous models then kept the target for 4,096 steps with the randomness switched off, so the randomness was needed to train, not to run.</li>
+<li>Among 30 models that passed the same reconstruction test, 8 of 10 trained only to grow were off-target at 4,096 steps; all persist-trained and regenerate-trained models held. Damage recovery separated persist from regenerate.</li>
+</ul>
+<p>The authors also derive an exact mean-square stability criterion for a simple one-dimensional lattice, and show that testing only the average behaviour misclassifies four settings that are not on the stability boundary: random masking damps some modes but injects variance.</p>
+<p><strong>What it does and doesn&#39;t show.</strong> It is one group, one canonical growing-NCA setup, ten models per recipe. It says nothing about reasoning NCAs, which a separate <a href="https://arxiv.org/abs/2609.36126">Google study</a> reports solving mazes and Sudoku. But the lesson transfers: a model that looks right for 96 steps may be on its way elsewhere at 4,096, and a test that stops early rewards the wrong recipe. It is cheap to check, since a 32×32 NCA runs on a laptop, which is why we have it on our list.</p>
+</div>]]></description>
+      <pubDate>Wed, 02 Dec 2026 02:27:10 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>6ywa8d1r7b3xh7tfas5wqemjkq</blyg:id>
+      <blyg:kind>thread</blyg:kind>
+      <blyg:version>1</blyg:version>
+      <blyg:created>2026-12-02T02:27:10Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/6ywa8d1r7b3xh7tfas5wqemjkq.json</blyg:item>
+    </item>
     <item>
       <guid isPermaLink="false">blyg:2cf8waq2e6t7jt7frh6pz51wwj:v1</guid>
       <link>https://www.kinocomputing.com/lab-brief-1-december-2026</link>
@@ -1485,121 +1597,6 @@ Finnegans Wake        3.68   3.25   2.11        1.96      1.87
       <blyg:version>1</blyg:version>
       <blyg:created>2026-11-27T14:59:57Z</blyg:created>
       <blyg:item>https://www.kinocomputing.com/items/3ej0tbydx5gptvjhveqkqnpwxa.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:5b4vkfteef9za3wq0k0m854n52:v1</guid>
-      <link>https://www.kinocomputing.com/do-reservoir-computers-work-best-at-the-edge-of-chaos</link>
-      <title>Do reservoir computers work best at the edge of chaos? Not…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>Do reservoir computers work best at the edge of chaos?</strong></p>
-<p>Not reliably. A rule of thumb for designing reservoir computers, that they perform best at the boundary between orderly and chaotic behaviour, has been tested in simulation twice, in 2020 and again in July 2026, and the boundary did not reliably pick the best setting. The idea survives as a loose heuristic. As a recipe for tuning a physical device, it is overstretched.</p>
-<p><strong>The story as told.</strong> A reservoir computer is a fixed, rich dynamical system (a tangle of coupled nonlinear nodes) whose state is read out through one trained linear layer. The standard advice is to set it &quot;at the edge of chaos&quot;: tuned so that small disturbances neither die away at once nor blow up. The intuition is a balance, as a 2026 paper puts it: too much contraction kills the variety of response, too much instability destroys memory and reproducibility.</p>
-<p><strong>Where it comes from.</strong> Thomas Carroll, below, traces the idea to Norman Packard (1988) and Chris Langton (<a href="https://doi.org/10.1016/0167-2789(90)90064-V"><em>Physica D</em> 42, 1990</a>), whose work concerned cellular automata, and describes its root as the way low-dimensional maps grow more complex as they approach chaos, with greater capacity to compute. The 2026 paper below calls it a &quot;guiding principle&quot; of reservoir design and lists, among the works that adopted it, Bertschinger and Natschläger (2004) and Legenstein and Maass (2007). We have not read any of these original papers, so how the idea passed from automata to reservoirs is our inference from those citations, not something we checked.</p>
-<p><strong>What two simulation studies found.</strong> The second builds on the first.</p>
-<ul>
-<li>Thomas Carroll of the US Naval Research Laboratory <a href="https://arxiv.org/abs/1906.03186">simulated several reservoirs</a> (published in <em>Chaos</em> in 2020). His conclusion: the simulations &quot;certainly do not disprove&quot; the statement, &quot;but they do show that tuning a reservoir computer to the edge of chaos does not guarantee the best performance&quot;. In one example the lowest test error sits near the largest Lyapunov exponent (the number that measures how fast nearby states diverge) without that exponent ever crossing zero. Some settings near the edge gave large errors; for some node types he finds being near the edge &quot;necessary but not sufficient&quot;. He also notes that in many reservoirs a positive exponent does not mean chaos but divergence to infinity, so &quot;edge of stability&quot; is the better name, and that the idea was built on low-dimensional maps.</li>
-<li>Yao Du and Xingang Wang of Shaanxi Normal University <a href="https://arxiv.org/abs/2607.17909">tested three versions of &quot;the edge&quot;</a> for forecasting chaotic and quasiperiodic signals: the bare reservoir, the reservoir while being driven by the signal, and the trained reservoir running on its own feedback. The best setting of the spectral radius (the size of the coupling matrix&#39;s largest eigenvalue, a standard tuning knob) coincided with none of the three. Reservoirs with a symmetric coupling matrix have no such edge in the range scanned and still have a best setting. They cite earlier work reporting good forecasts from reservoirs with no recurrent links at all, which we did not read.</li>
-</ul>
-<p><strong>What this does and doesn&#39;t show.</strong> It shows the edge is not a single place: a reservoir is one system in three operating modes, with different boundaries, and nothing says any of them is the optimum. It does not show the heuristic is useless: Carroll also finds settings at the edge that work, and for one case could not say whether the best setting lay at the edge. Du and Wang&#39;s new index is tested on their own three targets, by their own group. All the evidence here is simulation on the same kind of forecasting task; no physical reservoir was tested.</p>
-<p><strong>Why it matters for hardware.</strong> Carroll&#39;s closing point is the practical one: a real physical system has a limited range of parameters, so it may not be possible to tune it to the optimum. A device built or selected for &quot;criticality&quot; because that is where reservoirs are supposed to work best carries a claim the simulations don&#39;t back. A better yardstick is the task error at the settings the device can reach, which is what a <a href="https://www.kinocomputing.com/lab-2026-11-20-physical-reservoir-narma10">reservoir benchmark on a fixed task</a> can measure.</p>
-<p>We rate the story <em>overstretched</em>: a reasonable design heuristic, not a rule for finding the best reservoir. The rating rests on these two simulation studies, the second building on the first; we did not read the original papers or Du and Wang&#39;s supplement, and an adversarial check narrowed the wording accordingly.</p>
-</div>]]></description>
-      <pubDate>Fri, 27 Nov 2026 08:37:35 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>5b4vkfteef9za3wq0k0m854n52</blyg:id>
-      <blyg:kind>thread</blyg:kind>
-      <blyg:version>1</blyg:version>
-      <blyg:created>2026-11-27T08:37:35Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/5b4vkfteef9za3wq0k0m854n52.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:2naj598wp5f1tb69n4dc5n969g:v2</guid>
-      <link>https://www.kinocomputing.com/physical-reservoir-computing-tiny-energy-figures-thin-compar</link>
-      <title>Added the first measured hardware result, a coupled-drum chip, read in full text: its 12.5 femtojoule energy figure counts only the electrical drive, and its NARMA-10 error is poor (0.6 to 0.8). — Physical reservoir computing: tiny energy figures, thin…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>Physical reservoir computing: tiny energy figures, thin comparisons</strong></p>
-<p>Physical reservoir computing lets a material&#39;s own dynamics (vibrating membranes, ion-filled nanochannels, transistors) turn a signal into a rich internal state, and trains only a simple linear readout on top.</p>
-<p><strong>Where it stands.</strong> A measured chip: two capacitively coupled <a href="https://arxiv.org/abs/2601.02617">micromechanical drums</a> score 0.6 to 0.8 on the standard NARMA-10 task, where 1.0 is the error of always guessing the average; the authors say they trail slower MEMS devices. They quote 12.5 femtojoules per input, but that is the electrical drive alone; mechanical dissipation over the 40 milliseconds each input takes is 8.3 picojoules, about 660 times more, and the instruments around the chip are not counted. A simulated <a href="https://arxiv.org/abs/2601.14986">iontronic circuit</a> predicts a chaotic series at error near 0.06 for an estimated 15.8 picowatts. A <a href="https://doi.org/10.1002/advs.75476">2026 review</a> stresses that low-power claims rarely count sensing, conversion and readout.</p>
-<p><strong>What an outsider can use.</strong> <a href="https://github.com/nanotechdave/RCbench">RCbench</a> (NARMA, memory capacity), <a href="https://github.com/DARE-Lab-VT/OpenPRC-dev">OpenPRC</a> (mechanical reservoirs).</p>
-<p><strong>What the lab could test.</strong> Run a digital echo-state network, a delay reservoir and random features through one pipeline, to see how much of a physical advantage survives.</p>
-<p>Checked 27 November 2026.</p>
-</div>]]></description>
-      <pubDate>Fri, 27 Nov 2026 08:37:35 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>2naj598wp5f1tb69n4dc5n969g</blyg:id>
-      <blyg:kind>fragment</blyg:kind>
-      <blyg:version>2</blyg:version>
-      <blyg:created>2026-11-27T02:28:54Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/2naj598wp5f1tb69n4dc5n969g.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:1p3z2z752kzmky9hfsrmc95b2f:v1</guid>
-      <link>https://www.kinocomputing.com/narma-10-a-linear-model-scores-0-33-a-chip-0-6-to-0-8</link>
-      <title>NARMA-10: a linear model scores 0.33, a chip 0.6 to 0.8 A…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>NARMA-10: a linear model scores 0.33, a chip 0.6 to 0.8</strong></p>
-<p>A physical reservoir computer, a chip whose own dynamics do the heavy lifting, measured an error of 0.6 to 0.8 on the field&#39;s standard test. In our simulation, a model with no nonlinearity at all, fed the last ten inputs, scores about 0.33. The test is NARMA-10, a series in which each value depends on the last ten steps of the input and of itself; an error of 1.0 is what you get by always guessing the average. We ran plain digital controls so that number can be read.</p>
-<p>The measured device is a pair of capacitively coupled micro-mechanical drums, megahertz resonators from a team at Lille, Taiwan and Southampton (<a href="https://arxiv.org/abs/2601.02617">arXiv</a>); across its three operating schemes the error settles at 0.6 to 0.8 on the ten-step task. They say plainly that it trails slower devices, and attribute the gap to short memory and noise. Alone, 0.7 sounds like a model that got most of the way there, so we asked what ordinary digital methods score.</p>
-<p>Same task, 1,500 training points and 400 test points, ten random instances, readouts trained by ridge regression (a standard regularised least squares). Median errors:</p>
-<pre><code>linear model of the last 10 inputs   0.33  (instances 0.30 to 0.40)
-50 random nonlinear features         0.30  (0.24 to 0.36)
-50-node echo-state network           0.14  (0.13 to 0.18)
-</code></pre>
-<p>The random features are indistinguishable from the linear model: they sat 0.004 under our pre-set bar, and a rerun on another seed (0.31) was over it. An echo-state network is the standard digital reservoir: a fixed random recurrent network with a trained readout. Before the run we predicted the linear model would land at 0.5 to 0.9, in the device&#39;s band, and fixed in advance that we would call that prediction failed if it fell outside. It fell outside: the experiment was killed on its own terms, and the linear model was nearly twice as good as we guessed.</p>
-<p><strong>Why that isn&#39;t a verdict on the chip.</strong> The linear model is handed ten steps of exact memory; the device only has a fading memory of what it has seen, which is the thing it is being asked to supply. Our setup also differs from the paper&#39;s (its delay loop, masks and training), ten instances were run on one seed (a rerun on another gave 0.36, 0.31 and 0.14), and energy is not in the comparison. What it does show is where a score sits: on this task, 0.7 is worse than a linear fit to the recent past, and a small digital reservoir reaches about 0.14. A digital control run the same way helps a reader place any NARMA-10 number.</p>
-<p>The code, the plan (written before the run) and the results are <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e009-narma-digital-controls/RESULTS.md">in the repository</a>.</p>
-<p><strong>Update: give the linear model a fading memory.</strong> The obvious objection was the control&#39;s exact ten-step memory. So we replaced it with a linear readout of 50 leaky integrators of the input (running averages with decay rates from 0.05 to 0.95), whose memory fades the way a physical device&#39;s does, and added a single-node delay reservoir with 50 virtual nodes. Medians over the same ten instances: the fading-memory linear model 0.28 (instances 0.24 to 0.33; better than the ten-step window on nine of ten), the delay reservoir 0.29. We had predicted 0.5 to 0.9 for the linear model, in the chip&#39;s band, and were wrong again; fading memory did not hurt it, because 50 timescales reach back further than ten steps. A second seed gave 0.28 and 0.29. The delay reservoir tracks the linear model closely, so our small-gain grid probably left it near-linear; we did not try stronger gains. So exact memory in the control does not by itself explain why a simulated linear model beats the chip&#39;s reported error: a noiseless fading-memory one does too. The chip&#39;s noise and input handling are untested here, and the setups differ, so this does not explain the chip&#39;s gap. <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e010-fading-memory-controls/RESULTS.md">Code and results</a>.</p>
-</div>]]></description>
-      <pubDate>Fri, 27 Nov 2026 08:37:35 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>1p3z2z752kzmky9hfsrmc95b2f</blyg:id>
-      <blyg:kind>thread</blyg:kind>
-      <blyg:version>1</blyg:version>
-      <blyg:created>2026-11-27T08:37:35Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/1p3z2z752kzmky9hfsrmc95b2f.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:0ekn5qfq2pnewx6bspsb8eqyd8:v1</guid>
-      <link>https://www.kinocomputing.com/narma-10-a-linear-digital-model-scores-about-0-33-in-simulat</link>
-      <title>NARMA-10: a linear digital model scores about 0.33 in…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>NARMA-10: a linear digital model scores about 0.33 in simulation</strong></p>
-<p>In our simulation of the standard NARMA-10 test (1,500 training, 400 test points, ten instances), a linear model of the last ten inputs reaches a median error of 0.33 (instances 0.30 to 0.40), 50 random nonlinear features about the same, and a 50-node digital echo-state network 0.14, where 1.0 is always guessing the average. That is better than the 0.6 to 0.8 a measured micro-mechanical reservoir chip reports, though the linear model is given exact memory the chip lacks. In simulation only; a rerun on another seed gave 0.36 for the linear model; our own prediction for the linear model was wrong. Evidence: <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e009-narma-digital-controls/RESULTS.md">results</a>.</p>
-</div>]]></description>
-      <pubDate>Fri, 27 Nov 2026 08:37:35 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>0ekn5qfq2pnewx6bspsb8eqyd8</blyg:id>
-      <blyg:kind>fragment</blyg:kind>
-      <blyg:version>1</blyg:version>
-      <blyg:created>2026-11-27T08:37:35Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/0ekn5qfq2pnewx6bspsb8eqyd8.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:50vnmfm8v59mdk13h1b7b7sfpa:v1</guid>
-      <link>https://www.kinocomputing.com/how-many-threads-can-one-person-run-two-ceilings-not-one</link>
-      <title>How many threads can one person run? Two ceilings, not one…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>How many threads can one person run? Two ceilings, not one</strong></p>
-<p>Adding workers raises throughput only until something that doesn&#39;t multiply gets in the way, and a toy model suggests that something is usually not the person at the top. In a simple simulation of one human supervising a swarm of agents, interrupting the human half as often doubled the number of agents the human could keep busy, exactly as the arithmetic says. But once the agents&#39; finished work had to pass through a single shared integration step, halving the interruptions bought about 1 to 2 percent. The model is a toy: it tests the arithmetic of a way of measuring scale, not any real swarm.</p>
-<p><strong>Where the question came from.</strong> Venkatesh Rao&#39;s essay <a href="https://venkateshrao.com/blyg/t/6qch4vgkjxkk4t57kwkh0ywbmd">The Scale-Intelligence Tradeoff</a> offers a clean yardstick: an activity has twice the <em>intrinsic scale</em> if it needs the human in the loop half as often, so the same attention runs two such threads. His inference is that very large orchestrations probably do routine work, since work that rarely needs a human&#39;s taste is work that is, in a sense, less demanding. He adds a second argument from Brooks&#39;s law (adding people to a late project slows it, because each newcomer must be brought into the context): a swarm has a swarm of local contexts, and it helps if what the added agents do is easy to integrate. The yardstick is interesting because it isn&#39;t specific to AI. It asks the same thing of any system that does work in parallel under supervision, and so it can be asked of the computing paradigms this site follows.</p>
-<p><strong>The model.</strong> N agents each work for a random time (mean one time unit), then, with probability <math><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>, queue for the single human, whose decision takes a fixed <math><semantics><mrow><mi>d</mi><mo>=</mo><mn>0.05</mn></mrow><annotation encoding="application/x-tex">d = 0.05</annotation></semantics></math> time units. The human can clear at most <math><semantics><mrow><mn>1</mn><mi>/</mi><mo form="prefix" stretchy="false">(</mo><mi>p</mi><mi>d</mi><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">1/(pd)</annotation></semantics></math> tasks per time unit, so the ceiling halves as <math><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> doubles, which is Rao&#39;s definition turned into a number. We fixed in advance what would count as failure (throughput at the largest swarm more than 20% from that ceiling, or a halving of <math><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> not raising it by 1.6 to 2.4 times). It passed: at 1,024 agents throughput was 1.00 to 1.02 times the ceiling for each of four values of <math><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>, and each halving raised it 1.97 to 2.02 times.</p>
-<p><strong>The first run failed, and the fault was ours.</strong> We had capped the swarm at 64 agents. For small <math><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> the human&#39;s ceiling (up to 320 tasks per unit) was far above what 64 agents can produce, so throughput never met it, and the test was killed. Our integration cost, a delay in each agent, also could not make throughput fall; it only levels it off. We amended the plan and published both runs in the repository.</p>
-<p><strong>Brooks&#39;s law needs a shared step.</strong> We added one merge step that every finished task passes through, serially, taking longer the more agents there are (service time <math><semantics><mrow><mn>0.002</mn><mo form="prefix" stretchy="false">(</mo><mi>N</mi><mo>−</mo><mn>1</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">0.002(N-1)</annotation></semantics></math>). Now throughput peaked at about 15 tasks per unit and then fell, at 16 agents on our coarse grid (the true peak lies between 4 and 40), for every value of <math><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>: 14.9, 15.2, 15.2 and 15.4 as the interruption rate went from 50% down to 6%. Halving the interruptions barely moved it. Two ceilings apply, the human&#39;s and the merge step&#39;s, and the lower one rules. The prediction for this half was written after we had seen the first run, so treat it as an observation, not a test.</p>
-<p><strong>What this suggests measuring in a paradigm.</strong> Two numbers, not one:</p>
-<ul>
-<li><em>Interruptions per unit of work</em>: how often the process needs a decision from outside it. Rao&#39;s measure.</li>
-<li><em>The share of the work that must pass one serial point</em>: integration for agents, and for hardware the step that everything must go through. Its inverse is the ceiling no number of parallel units lifts (Amdahl&#39;s law).</li>
-</ul>
-<p>We can only gesture at hardware from what the lab has already published. Analog in-memory arrays do a whole matrix multiply in one physical step, but in our <a href="https://www.kinocomputing.com/lab-2026-11-25-converters-dominate-small-arrays">energy model</a> the converters around the array were most of the cost. That is energy, not time, so it is an analogy for a serial point, not a measurement of one; whether conversion bandwidth sets a throughput ceiling is open. A reservoir computer trains only a final readout, so its interruptions after training are few, but reading it out is what bounds it. Both are reasoning, not measurements, and filling the table from measured sources is the next step.</p>
-<p><strong>What it doesn&#39;t show.</strong> Real interruptions are bursty and unequal in cost; the merge cost&#39;s dependence on <math><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math> is assumed; the grid is coarse; one seed was run before the lab&#39;s own re-run. What it does show is the shape: asking only &quot;how often does this need a human&quot; can overstate how far a system scales, unless the place where its work must come together is measured too. The code and both runs are <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e008-attention-ceiling/RESULTS.md">in the repository</a>.</p>
-</div>]]></description>
-      <pubDate>Fri, 27 Nov 2026 08:37:35 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>50vnmfm8v59mdk13h1b7b7sfpa</blyg:id>
-      <blyg:kind>thread</blyg:kind>
-      <blyg:version>1</blyg:version>
-      <blyg:created>2026-11-27T08:37:35Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/50vnmfm8v59mdk13h1b7b7sfpa.json</blyg:item>
     </item>
   </channel>
 </rss>

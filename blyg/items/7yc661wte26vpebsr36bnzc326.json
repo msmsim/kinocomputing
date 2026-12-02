@@ -1,0 +1,32 @@
+{
+  "blyg": "0.3",
+  "id": "7yc661wte26vpebsr36bnzc326",
+  "kind": "fragment",
+  "origin": "https://www.kinocomputing.com/",
+  "page": "superconducting-logic-denser-chips-still-no-cryogenic-comput",
+  "author": {
+    "name": "Matthew McDowell-Sweet",
+    "url": "https://www.msweet.net/"
+  },
+  "created": "2026-12-02T02:27:10Z",
+  "updated": "2026-12-02T02:27:10Z",
+  "version": 1,
+  "content_md": "**Superconducting logic: denser chips, still no cryogenic computer**\n\nSuperconducting logic encodes bits as single pulses of magnetic flux in Josephson-junction circuits cooled to a few kelvin, where switching is fast and can dissipate very little.\n\n**Where it stands.** The measured progress is in fabrication, not systems. [imec](https://www.imec-int.com/en/press/imec-advances-scalable-superconducting-technology-world-first-nbtin-circuits-and-30nm) showed three-metal-level niobium-titanium-nitride circuits on a 300 mm line with a *design* density of 3.8 million junctions per cm² and 30 nm wires; the same release says the technology has \"the potential\" for 100 times CMOS's energy efficiency and 1,000 times its density, a projection, not a measurement, and one that must still be set against the refrigerator's power. In China, SIMIT published a [double-active-layer niobium process](https://doi.org/10.1088/1361-6668/aeaeb2); per the scan, it ran an adder, an 8-bit shift register and a divider above 100 GHz (we read the title, not the figures). Adiabatic variants (AQFP) are advancing mainly in layout software, with simulated or benchmark gains rather than chips.\n\n**Money.** A VTT spin-out, [S-Transistors](https://www.electronicsweekly.com/news/business/superconducting-transistors-startup-raises-e2-6m-2026-09/), raised €2.6 million in August, for superconducting transistors to control quantum computers, not for general logic.\n\n**What an outsider can use.** [JoSIM](https://github.com/JoeyDelp/JoSIM), an open Josephson-circuit simulator, with its [analysis tools](https://github.com/qedalab/josim-tools); foundry access at SEEQC and MIT Lincoln Laboratory.\n\n**What the lab could test.** How much parameter spread a flux-pulse cell tolerates before it fails, in simulation, since headline energies are for perfect devices.\n\nChecked 2 December 2026; first pass.",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>Superconducting logic: denser chips, still no cryogenic computer</strong></p>\n<p>Superconducting logic encodes bits as single pulses of magnetic flux in Josephson-junction circuits cooled to a few kelvin, where switching is fast and can dissipate very little.</p>\n<p><strong>Where it stands.</strong> The measured progress is in fabrication, not systems. <a href=\"https://www.imec-int.com/en/press/imec-advances-scalable-superconducting-technology-world-first-nbtin-circuits-and-30nm\">imec</a> showed three-metal-level niobium-titanium-nitride circuits on a 300 mm line with a <em>design</em> density of 3.8 million junctions per cm² and 30 nm wires; the same release says the technology has &quot;the potential&quot; for 100 times CMOS&#39;s energy efficiency and 1,000 times its density, a projection, not a measurement, and one that must still be set against the refrigerator&#39;s power. In China, SIMIT published a <a href=\"https://doi.org/10.1088/1361-6668/aeaeb2\">double-active-layer niobium process</a>; per the scan, it ran an adder, an 8-bit shift register and a divider above 100 GHz (we read the title, not the figures). Adiabatic variants (AQFP) are advancing mainly in layout software, with simulated or benchmark gains rather than chips.</p>\n<p><strong>Money.</strong> A VTT spin-out, <a href=\"https://www.electronicsweekly.com/news/business/superconducting-transistors-startup-raises-e2-6m-2026-09/\">S-Transistors</a>, raised €2.6 million in August, for superconducting transistors to control quantum computers, not for general logic.</p>\n<p><strong>What an outsider can use.</strong> <a href=\"https://github.com/JoeyDelp/JoSIM\">JoSIM</a>, an open Josephson-circuit simulator, with its <a href=\"https://github.com/qedalab/josim-tools\">analysis tools</a>; foundry access at SEEQC and MIT Lincoln Laboratory.</p>\n<p><strong>What the lab could test.</strong> How much parameter spread a flux-pulse cell tolerates before it fails, in simulation, since headline energies are for perfect devices.</p>\n<p>Checked 2 December 2026; first pass.</p>\n</div>",
+  "content_hash": "sha256:5bade7ab5dd719db0baac2657cf29e409ff7b348ff4993cc47f9eb70d10c721f",
+  "media": [],
+  "generated": [
+    {
+      "sources": [],
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-02T02:27:10Z"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-02T02:27:10Z",
+      "note": null
+    }
+  ]
+}

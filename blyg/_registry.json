@@ -2573,6 +2573,98 @@
       ],
       "seen": "040dac74c2a2c145",
       "page": "where-to-follow-thermodynamic-computing-research"
+    },
+    "lab-2026-12-02-nca-passes-the-test-then-drifts": {
+      "id": "6ywa8d1r7b3xh7tfas5wqemjkq",
+      "created": "2026-12-02T02:27:10Z",
+      "hash": "sha256:06adbe3126a330a9610f42bbedf4bedbb0fc3139cca6102c15e9ab1bd5ca4ae2",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-02T02:27:10Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-02T02:27:10Z",
+          "note": null
+        }
+      ],
+      "seen": "333c5ee782f336e5",
+      "page": "a-cellular-automaton-can-pass-the-test-and-still-drift-away"
+    },
+    "lab-2026-12-02-paradigm-neural-cellular-automata": {
+      "id": "1ws1fmxztyvn6smfvxspewp1nk",
+      "created": "2026-12-02T02:27:10Z",
+      "hash": "sha256:ce08d0b21bad1f2a6e57b2aa310f4284c23f7a110eefc24e6ffa81ec913c5888",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-02T02:27:10Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-02T02:27:10Z",
+          "note": null
+        }
+      ],
+      "seen": "4fd0ef6815d975f4",
+      "page": "neural-cellular-automata-tiny-local-rules-that-now-solve-maz"
+    },
+    "lab-2026-12-02-paradigm-spintronic-magnonic": {
+      "id": "1xtazhbzvb8gy01c95y4b5wwdc",
+      "created": "2026-12-02T02:27:10Z",
+      "hash": "sha256:4d61c3711b330a41a021a565b0b58ed77b98c6664b1dad527143026261ff94c5",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-02T02:27:10Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-02T02:27:10Z",
+          "note": null
+        }
+      ],
+      "seen": "8585fe1941efe8d0",
+      "page": "magnonic-computing-spin-waves-get-memory-and-neurons-in-the"
+    },
+    "lab-2026-12-02-paradigm-superconducting-logic": {
+      "id": "7yc661wte26vpebsr36bnzc326",
+      "created": "2026-12-02T02:27:10Z",
+      "hash": "sha256:5bade7ab5dd719db0baac2657cf29e409ff7b348ff4993cc47f9eb70d10c721f",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-02T02:27:10Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-02T02:27:10Z",
+          "note": null
+        }
+      ],
+      "seen": "0f6e8011aede8176",
+      "page": "superconducting-logic-denser-chips-still-no-cryogenic-comput"
+    },
+    "lab-2026-12-02-superconducting-density-is-a-design-number": {
+      "id": "244g4d6s3rw1v4p5m6aa58n198",
+      "created": "2026-12-02T02:27:10Z",
+      "hash": "sha256:b385fc6686d2b946d2b67b56bfb2506fb0d8884180c862029929076c81ab4583",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-02T02:27:10Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-02T02:27:10Z",
+          "note": null
+        }
+      ],
+      "seen": "dec305617f68c74d",
+      "page": "superconducting-chips-3-8-million-junctions-is-a-design-numb"
     }
   }
 }

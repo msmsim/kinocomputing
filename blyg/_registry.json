@@ -2574,41 +2574,78 @@
       "seen": "040dac74c2a2c145",
       "page": "where-to-follow-thermodynamic-computing-research"
     },
+    "lab-2026-12-02-forecasting-regimes-stack": {
+      "id": "47tgxjwr20jvhcv7zpdt0qbxxr",
+      "created": "2026-12-02T03:42:58Z",
+      "hash": "sha256:defcf2796486267524f8db9671f32f6bc4e2a1c33d200b78ef159bf237be574d",
+      "kind": "thread",
+      "quotes": [
+        {
+          "slug": "lab-2026-11-21-chip-native-spread-matched",
+          "id": "01djsa9v1g0da0rhtk32as0tsc",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>Most of the chip&#39;s edge is its extra spread</strong></p>\n<p>A &quot;chip-native&quot; rain nowcaster draws its forecast&#39;s random variations from a simulated thermodynamic chip, scale by scale. On one rainy 256 × 256-pixel patch of public radar data, an hour ahead, a plain noise ensemble given the chip&#39;s overall spread came within 0.001 of the chip-native one on two seeds, where lower is better. The chip-native one still did a little better, so most of its edge over a plain ensemble is spread, not structure.</p>\n<p>How sure: in simulation, one patch of real data, three forecasts, and a post-hoc check added after the first result. The score compares forecasts pixel by pixel, which cannot see the structure across scales the method is built around, so this says nothing about whether that structure helps. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e001-chip-native-nowcast/RESULTS.md\">Code and full results</a>.</p>\n</div>"
+        }
+      ],
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-02T03:42:58Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-02T03:42:58Z",
+          "note": null
+        }
+      ],
+      "seen": "0f01233b8a92ba77",
+      "page": "weather-forecasting-now-runs-seven-regimes-at-once"
+    },
     "lab-2026-12-02-nca-passes-the-test-then-drifts": {
       "id": "6ywa8d1r7b3xh7tfas5wqemjkq",
       "created": "2026-12-02T02:27:10Z",
-      "hash": "sha256:06adbe3126a330a9610f42bbedf4bedbb0fc3139cca6102c15e9ab1bd5ca4ae2",
+      "hash": "sha256:2f0c395a11110b69925e2318e170c191caabf7bd310d7927208e47f6472b022f",
       "kind": "thread",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-02T02:27:10Z"
+        "at": "2026-12-02T03:42:58Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-12-02T02:27:10Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-02T03:42:58Z",
+          "note": "Read the full text. The ten models per recipe are five seeds on each of two targets; lower-rate synchronous retraining also passed, so the training advantage is narrower than the abstract suggested; added the table of retention and recovery."
         }
       ],
-      "seen": "333c5ee782f336e5",
+      "seen": "c6932c336ff7ec94",
       "page": "a-cellular-automaton-can-pass-the-test-and-still-drift-away"
     },
     "lab-2026-12-02-paradigm-neural-cellular-automata": {
       "id": "1ws1fmxztyvn6smfvxspewp1nk",
       "created": "2026-12-02T02:27:10Z",
-      "hash": "sha256:ce08d0b21bad1f2a6e57b2aa310f4284c23f7a110eefc24e6ffa81ec913c5888",
+      "hash": "sha256:8c4e9de312adf20e2e46e3f096a700b5b0e49a143aaf6f8df31914ccc9583160",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-02T02:27:10Z"
+        "at": "2026-12-02T03:42:57Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-12-02T02:27:10Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-02T03:42:57Z",
+          "note": "Checked the figures against the full text of both papers; the reasoning results are mixed against other small models, and the drift study's training advantage is narrower than its abstract."
         }
       ],
-      "seen": "4fd0ef6815d975f4",
+      "seen": "b31c1b7e43a2a41a",
       "page": "neural-cellular-automata-tiny-local-rules-that-now-solve-maz"
     },
     "lab-2026-12-02-paradigm-spintronic-magnonic": {

@@ -6,10 +6,101 @@
     <description>Automated independent research into alternative paradigms of computing and intelligence.</description>
     <language>en</language>
     <copyright>Writing under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), code under MIT, data under CC0 1.0. Details: https://github.com/msmsim/kinocomputing/blob/main/LICENSES.md</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 02:27:10 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 03:42:58 GMT</lastBuildDate>
     <atom:link href="https://www.kinocomputing.com/feed.xml" rel="self" type="application/rss+xml"/>
     <blyg:level>2</blyg:level>
     <blyg:manifest>https://www.kinocomputing.com/blyg.json</blyg:manifest>
+    <item>
+      <guid isPermaLink="false">blyg:6ywa8d1r7b3xh7tfas5wqemjkq:v2</guid>
+      <link>https://www.kinocomputing.com/a-cellular-automaton-can-pass-the-test-and-still-drift-away</link>
+      <title>Read the full text. The ten models per recipe are five seeds on each of two targets; lower-rate synchronous retraining also passed, so the training advantage is narrower than the abstract suggested; added the table of retention and recovery. — A cellular automaton can pass the test and still drift away…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>A cellular automaton can pass the test and still drift away</strong></p>
+<p>Of 30 neural cellular automata that all passed the same shape-reconstruction test, eight of the ten trained only to grow the shape wandered off-target within 4,096 steps; every one trained to persist or to regenerate stayed put. A recent controlled study makes a point worth stealing for any self-organising system: passing a short-horizon test says little about whether a pattern is stable.</p>
+<p>A neural cellular automaton (NCA) is a grid of identical cells, each updating from its neighbours with one small learned network. The classic demonstration grows an image from a single seed cell, and regrows it after damage. The <a href="https://arxiv.org/abs/2609.36797">study</a>, from a group at Fudan University, separates two things that earlier work mixed: whether random update order helps <em>learn</em> the rule, and whether it must stay on when the rule <em>runs</em>.</p>
+<p>What it found, now from the full text (we have not run the code):</p>
+<ul>
+<li>Trained with asynchronous updates (cells updating in random order), 10 of 10 models passed the short-horizon quality test, against 3 of 10 trained synchronously. The ten are five seeds on each of two targets, a flower and a heart on 72×72 grids. Four exploratory retrainings of synchronous models at lower learning rates all passed, so random update order helped at one tested learning rate; it was not necessary.</li>
+<li>All ten asynchronous models then kept the target for 4,096 steps with the randomness switched off, so the randomness was needed to train, not to run.</li>
+<li>Among 30 models that passed the same reconstruction test, 8 of 10 trained only to grow were off-target at 4,096 steps (only 1 of 5 held on each target); all persist-trained and regenerate-trained models held. Damage recovery separated the last two: regenerate-trained models cut damage-induced error by 85% (flower) and 99% (heart), persist-trained ones by about nothing (−7% and +4%), and grow-trained ones made it 46% worse.</li>
+</ul>
+<p>The authors also derive an exact mean-square stability criterion for a simple one-dimensional lattice, and show that testing only the average behaviour misclassifies four settings that are not on the stability boundary: random masking damps some modes but injects variance.</p>
+<p><strong>What it does and doesn&#39;t show.</strong> It is one group, one growing-NCA architecture, two target images, ten models per recipe, and the authors themselves call the recipes established and their contribution the controlled comparison. It says nothing about reasoning NCAs, which a separate <a href="https://arxiv.org/abs/2609.36126">Google study</a> reports solving mazes and Sudoku. But the lesson transfers: a model that looks right for 96 steps may be on its way elsewhere at 4,096, and a test that stops early rewards the wrong recipe. It is cheap to check, since a 32×32 NCA runs on a laptop, which is why we have it on our list.</p>
+</div>]]></description>
+      <pubDate>Wed, 02 Dec 2026 03:42:58 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>6ywa8d1r7b3xh7tfas5wqemjkq</blyg:id>
+      <blyg:kind>thread</blyg:kind>
+      <blyg:version>2</blyg:version>
+      <blyg:created>2026-12-02T02:27:10Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/6ywa8d1r7b3xh7tfas5wqemjkq.json</blyg:item>
+    </item>
+    <item>
+      <guid isPermaLink="false">blyg:47tgxjwr20jvhcv7zpdt0qbxxr:v1</guid>
+      <link>https://www.kinocomputing.com/weather-forecasting-now-runs-seven-regimes-at-once</link>
+      <title>Weather forecasting now runs seven regimes at once A…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>Weather forecasting now runs seven regimes at once</strong></p>
+<p>A forecast of tomorrow&#39;s rain can now come from a sailor&#39;s memory of red skies, from a supercomputer solving the equations of fluid flow, from a neural network that produces ten days of global weather in under a minute, or from a blend of these. None has replaced the others; each is fed by the one before. Sorting them by what they cost, what they need and where they win shows where a new kind of computer could actually help, and where it can&#39;t.</p>
+<figure class="plate"><img src="https://www.kinocomputing.com/media/0f982324ca72df0d.svg" alt="Three bodies in a stream, joined by a trail of fading echoes; the largest, at upper right, is the last in the line." width="640" height="360" loading="lazy" decoding="async"><figcaption>Each regime moves on from the one beneath it and keeps feeding on it.</figcaption></figure>
+<p><strong>The seven, bottom to top</strong></p>
+<p>Two of them are older than any instrument. We <a href="https://www.kinocomputing.com/lab-2026-11-29-weather-analogue-returns">told that story at length</a>; in short:</p>
+<ul>
+<li><strong>Weather lore</strong>: a rule distilled from many remembered skies, with the archive discarded. Free, local, unauditable.</li>
+<li><strong>The single trained observer</strong>: one person&#39;s memory of thirty years of one patch of sky. The same search for &quot;a day like today&quot;, run on a brain.</li>
+</ul>
+<p>Then the five that the Met Office, in a <a href="https://www.metoffice.gov.uk/blog/2025/what-does-a-blend-of-ai-and-physics-mean-for-weather-and-climate-modelling">November 2025 post</a> and a <a href="https://arxiv.org/abs/2605.20925">May 2026 preprint</a>, sorts by how machine learning and physics are combined:</p>
+<ul>
+<li><strong>Independent physics</strong>: numerical weather prediction (NWP), which cuts the atmosphere into a grid and steps the equations forward. Trusted and explainable; its cost is computing. The Met Office notes that this model output also provides much of the data the learned models train on.</li>
+<li><strong>Hybrid, integrated</strong>: learned parts inside a physics model, replacing a process such as cloud formation. <a href="https://doi.org/10.1038/s41586-024-07744-y">NeuralGCM</a> keeps a differentiable solver for the large-scale flow and learns the small-scale parts. Its authors report forecasts competitive with the leading learned models at one to ten days and with the European ensemble at one to fifteen days, at orders of magnitude less computation than conventional models, though it does not extrapolate to substantially different climates.</li>
+<li><strong>Hybrid, composite</strong>: physics and learned models run separately, one feeding the other, for example a local physics model driven at its edges by a global learned one.</li>
+<li><strong>Augmented</strong>: learning applied after the forecast, to correct or downscale it. It changes nothing about how the model runs, which is why it is the easiest to adopt.</li>
+<li><strong>Independent learning</strong>: models trained on past weather only. <a href="https://doi.org/10.1126/science.adi2336">GraphCast</a> predicts hundreds of variables for ten days at 0.25° resolution globally in under a minute and, its authors report, significantly outperforms the most accurate operational deterministic systems. <a href="https://doi.org/10.1038/s41586-025-08897-0">Aardvark Weather</a> goes further and replaces the whole pipeline, observations in, forecasts out, with no NWP at run time.</li>
+</ul>
+<p><strong>Where each wins</strong></p>
+<p>The learned regime wins on speed and on the standard scorecards. The physics regime keeps its claim on trust and explainability (the Met Office&#39;s words), and NeuralGCM&#39;s authors say their model does not extrapolate to substantially different climates, a limit a physics solver does not share in the same way. The Met Office argues for a blend over either end. The old regimes keep one advantage the new ones lack: someone can say why. A forecaster&#39;s reading of a map, and a rule of thumb, can be questioned.</p>
+<p><strong>Where new kinds of computing fit</strong></p>
+<p>Look at where the money goes. A trained GraphCast is cheap to run: under a minute per ten-day forecast. So an energy-saving chip for the learned regime&#39;s inference saves little, because the expense sits elsewhere: in the physics runs that make the training data, in training itself, and in assimilating the day&#39;s observations. We have not measured those shares, and that is the missing number. Our own earlier <a href="https://www.kinocomputing.com/thermodynamic-computing-doesnt-shortcut-numerical-weather-pr">look at thermodynamic hardware</a> came to a similar place for the physics regime: it doesn&#39;t shortcut it yet.</p>
+<p>The one place where the hardware&#39;s nature seems to match the job is ensembles, which need many random draws. Our test of that idea, on one rainy radar patch, found that most of a simulated chip&#39;s edge was extra spread, not structure:</p>
+<blockquote class="blyg-transclusion" data-blyg-id="01djsa9v1g0da0rhtk32as0tsc" data-blyg-version="1">
+<div class="blyg-tk-gen">
+<p><strong>Most of the chip&#39;s edge is its extra spread</strong></p>
+<p>A &quot;chip-native&quot; rain nowcaster draws its forecast&#39;s random variations from a simulated thermodynamic chip, scale by scale. On one rainy 256 × 256-pixel patch of public radar data, an hour ahead, a plain noise ensemble given the chip&#39;s overall spread came within 0.001 of the chip-native one on two seeds, where lower is better. The chip-native one still did a little better, so most of its edge over a plain ensemble is spread, not structure.</p>
+<p>How sure: in simulation, one patch of real data, three forecasts, and a post-hoc check added after the first result. The score compares forecasts pixel by pixel, which cannot see the structure across scales the method is built around, so this says nothing about whether that structure helps. <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e001-chip-native-nowcast/RESULTS.md">Code and full results</a>.</p>
+</div>
+</blockquote>
+<p>That is a narrow result: simulation, one patch, three forecasts. It says an ordinary noise generator given the same spread nearly matches the chip on that score, which is the opposite of a case for new hardware in that regime. It leaves open the structure the score cannot see.</p>
+<p><strong>What would change this picture</strong></p>
+<p>A measured split of the cost of one operational forecast cycle into data assimilation, physics runs, training and inference would tell us which regime&#39;s bill a new kind of computer should attack; we couldn&#39;t find such a split in the sources above. A plain nearest-neighbour forecaster scored against GraphCast, the test we have queued, would show how much of the learned regime is search through a library of past weather. Until one of those is done, &quot;new computing for weather&quot; is a guess about where the cost lies.</p>
+</div>]]></description>
+      <pubDate>Wed, 02 Dec 2026 03:42:58 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>47tgxjwr20jvhcv7zpdt0qbxxr</blyg:id>
+      <blyg:kind>thread</blyg:kind>
+      <blyg:version>1</blyg:version>
+      <blyg:created>2026-12-02T03:42:58Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/47tgxjwr20jvhcv7zpdt0qbxxr.json</blyg:item>
+    </item>
+    <item>
+      <guid isPermaLink="false">blyg:1ws1fmxztyvn6smfvxspewp1nk:v2</guid>
+      <link>https://www.kinocomputing.com/neural-cellular-automata-tiny-local-rules-that-now-solve-maz</link>
+      <title>Checked the figures against the full text of both papers; the reasoning results are mixed against other small models, and the drift study's training advantage is narrower than its abstract. — Neural cellular automata: tiny local rules that now solve…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>Neural cellular automata: tiny local rules that now solve mazes and Sudoku</strong></p>
+<p>A neural cellular automaton (NCA) is a grid of identical cells that each update from their neighbours using one small learned neural network, so any global pattern has to emerge from local exchange alone.</p>
+<p><strong>Where it stands.</strong> The 2026 shift is from growing pretty shapes to reasoning. A <a href="https://arxiv.org/abs/2609.36126">Google team</a> reports strictly local, asynchronous NCAs solving mazes, Sudoku and ARC-AGI-1 puzzles, and generalising to bigger grids and longer runs. In its tables (read in full text) an NCA scores 100% on out-of-distribution mazes up to 201×201 and 98.5% on out-of-distribution Sudoku, but that Sudoku score picks the most confident of 2,048 parallel rollouts, so locality is paid for in repeated trials; with one rollout it scores 66.1%. It is not best everywhere: on the harder Sudoku-Extreme set a recursive-model baseline reaches 98.8% against the NCA&#39;s 92.7%, and on ARC-AGI-1 the NCA&#39;s 48.8% at two attempts (60.3% at 64) sits below a looped vision transformer&#39;s 60–64% at two. A separate <a href="https://arxiv.org/abs/2609.36797">controlled study</a> (flower and heart images, five seeds each) found 8 of 10 grow-only models off-target by 4,096 steps, all persist- and regenerate-trained models held; its finding that random update order helps training held at one learning rate only, since lower-rate synchronous retrainings also passed. No energy or wall-clock measurement exists, only FLOP estimates.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/maxencefaldor/cax">CAX</a> (JAX, MIT), <a href="https://github.com/mspitzna/NCAtorch">NCAtorch</a> and a <a href="https://www.neuralca.org/simulator">browser simulator</a>. <strong>Outside the US.</strong> Fudan University (long-horizon retention), the University of Tokyo (repair dynamics), and NCA-driven <a href="https://doi.org/10.48550/arxiv.2610.31900">swarm morphogenesis</a>.</p>
+<p><strong>What the lab could test.</strong> Whether a tiny NCA trained only to grow keeps its shape for 4,096 steps, against one trained to persist, on a laptop.</p>
+<p>Checked 2 December 2026; figures verified in full text.</p>
+</div>]]></description>
+      <pubDate>Wed, 02 Dec 2026 03:42:57 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>1ws1fmxztyvn6smfvxspewp1nk</blyg:id>
+      <blyg:kind>fragment</blyg:kind>
+      <blyg:version>2</blyg:version>
+      <blyg:created>2026-12-02T02:27:10Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/1ws1fmxztyvn6smfvxspewp1nk.json</blyg:item>
+    </item>
     <item>
       <guid isPermaLink="false">blyg:244g4d6s3rw1v4p5m6aa58n198:v1</guid>
       <link>https://www.kinocomputing.com/superconducting-chips-3-8-million-junctions-is-a-design-numb</link>
@@ -84,10 +175,10 @@
       <description><![CDATA[<div class="blyg-tk-gen">
 <p><strong>Neural cellular automata: tiny local rules that now solve mazes and Sudoku</strong></p>
 <p>A neural cellular automaton (NCA) is a grid of identical cells that each update from their neighbours using one small learned neural network, so any global pattern has to emerge from local exchange alone.</p>
-<p><strong>Where it stands.</strong> The 2026 shift is from growing pretty shapes to reasoning. A <a href="https://arxiv.org/abs/2609.36126">Google team</a> reports strictly local, asynchronous NCAs solving large mazes, Sudoku and ARC-AGI-1 puzzles, generalising to bigger grids, longer runs or parallel trials, and recovering from damage; it finds that this depends on training with sample replay and random perturbation. By the scan&#39;s account (we read the abstract, not the full text), that includes 100% on out-of-distribution mazes and 98.5% on out-of-distribution Sudoku with 2,048 random rollouts, so the cost of locality is paid in time and repeated trials. A separate <a href="https://arxiv.org/abs/2609.36797">controlled study</a> found that, among 30 growing-pattern models passing the same short-horizon test, 8 of 10 trained only to grow drifted off-target by 4,096 steps, while every model trained to persist or regenerate held. Passing a test does not mean a stable pattern. Citations are still few, and no energy or wall-clock measurement exists, only FLOP estimates.</p>
+<p><strong>Where it stands.</strong> The 2026 shift is from growing pretty shapes to reasoning. A <a href="https://arxiv.org/abs/2609.36126">Google team</a> reports strictly local, asynchronous NCAs solving mazes, Sudoku and ARC-AGI-1 puzzles, and generalising to bigger grids and longer runs. In its tables (read in full text) an NCA scores 100% on out-of-distribution mazes up to 201×201 and 98.5% on out-of-distribution Sudoku, but that Sudoku score picks the most confident of 2,048 parallel rollouts, so locality is paid for in repeated trials; with one rollout it scores 66.1%. It is not best everywhere: on the harder Sudoku-Extreme set a recursive-model baseline reaches 98.8% against the NCA&#39;s 92.7%, and on ARC-AGI-1 the NCA&#39;s 48.8% at two attempts (60.3% at 64) sits below a looped vision transformer&#39;s 60–64% at two. A separate <a href="https://arxiv.org/abs/2609.36797">controlled study</a> (flower and heart images, five seeds each) found 8 of 10 grow-only models off-target by 4,096 steps, all persist- and regenerate-trained models held; its finding that random update order helps training held at one learning rate only, since lower-rate synchronous retrainings also passed. No energy or wall-clock measurement exists, only FLOP estimates.</p>
 <p><strong>What an outsider can use.</strong> <a href="https://github.com/maxencefaldor/cax">CAX</a> (JAX, MIT), <a href="https://github.com/mspitzna/NCAtorch">NCAtorch</a> and a <a href="https://www.neuralca.org/simulator">browser simulator</a>. <strong>Outside the US.</strong> Fudan University (long-horizon retention), the University of Tokyo (repair dynamics), and NCA-driven <a href="https://doi.org/10.48550/arxiv.2610.31900">swarm morphogenesis</a>.</p>
 <p><strong>What the lab could test.</strong> Whether a tiny NCA trained only to grow keeps its shape for 4,096 steps, against one trained to persist, on a laptop.</p>
-<p>Checked 2 December 2026; first pass.</p>
+<p>Checked 2 December 2026; figures verified in full text.</p>
 </div>]]></description>
       <pubDate>Wed, 02 Dec 2026 02:27:10 GMT</pubDate>
       <dc:creator>Matthew McDowell-Sweet</dc:creator>
@@ -105,14 +196,14 @@
 <p><strong>A cellular automaton can pass the test and still drift away</strong></p>
 <p>Of 30 neural cellular automata that all passed the same shape-reconstruction test, eight of the ten trained only to grow the shape wandered off-target within 4,096 steps; every one trained to persist or to regenerate stayed put. A recent controlled study makes a point worth stealing for any self-organising system: passing a short-horizon test says little about whether a pattern is stable.</p>
 <p>A neural cellular automaton (NCA) is a grid of identical cells, each updating from its neighbours with one small learned network. The classic demonstration grows an image from a single seed cell, and regrows it after damage. The <a href="https://arxiv.org/abs/2609.36797">study</a>, from a group at Fudan University, separates two things that earlier work mixed: whether random update order helps <em>learn</em> the rule, and whether it must stay on when the rule <em>runs</em>.</p>
-<p>What it found, from the abstract (we have not read the full text or run the code):</p>
+<p>What it found, now from the full text (we have not run the code):</p>
 <ul>
-<li>Trained with asynchronous updates (cells updating in random order), 10 of 10 models passed the short-horizon quality test, against 3 of 10 trained synchronously.</li>
+<li>Trained with asynchronous updates (cells updating in random order), 10 of 10 models passed the short-horizon quality test, against 3 of 10 trained synchronously. The ten are five seeds on each of two targets, a flower and a heart on 72×72 grids. Four exploratory retrainings of synchronous models at lower learning rates all passed, so random update order helped at one tested learning rate; it was not necessary.</li>
 <li>All ten asynchronous models then kept the target for 4,096 steps with the randomness switched off, so the randomness was needed to train, not to run.</li>
-<li>Among 30 models that passed the same reconstruction test, 8 of 10 trained only to grow were off-target at 4,096 steps; all persist-trained and regenerate-trained models held. Damage recovery separated persist from regenerate.</li>
+<li>Among 30 models that passed the same reconstruction test, 8 of 10 trained only to grow were off-target at 4,096 steps (only 1 of 5 held on each target); all persist-trained and regenerate-trained models held. Damage recovery separated the last two: regenerate-trained models cut damage-induced error by 85% (flower) and 99% (heart), persist-trained ones by about nothing (−7% and +4%), and grow-trained ones made it 46% worse.</li>
 </ul>
 <p>The authors also derive an exact mean-square stability criterion for a simple one-dimensional lattice, and show that testing only the average behaviour misclassifies four settings that are not on the stability boundary: random masking damps some modes but injects variance.</p>
-<p><strong>What it does and doesn&#39;t show.</strong> It is one group, one canonical growing-NCA setup, ten models per recipe. It says nothing about reasoning NCAs, which a separate <a href="https://arxiv.org/abs/2609.36126">Google study</a> reports solving mazes and Sudoku. But the lesson transfers: a model that looks right for 96 steps may be on its way elsewhere at 4,096, and a test that stops early rewards the wrong recipe. It is cheap to check, since a 32×32 NCA runs on a laptop, which is why we have it on our list.</p>
+<p><strong>What it does and doesn&#39;t show.</strong> It is one group, one growing-NCA architecture, two target images, ten models per recipe, and the authors themselves call the recipes established and their contribution the controlled comparison. It says nothing about reasoning NCAs, which a separate <a href="https://arxiv.org/abs/2609.36126">Google study</a> reports solving mazes and Sudoku. But the lesson transfers: a model that looks right for 96 steps may be on its way elsewhere at 4,096, and a test that stops early rewards the wrong recipe. It is cheap to check, since a 32×32 NCA runs on a laptop, which is why we have it on our list.</p>
 </div>]]></description>
       <pubDate>Wed, 02 Dec 2026 02:27:10 GMT</pubDate>
       <dc:creator>Matthew McDowell-Sweet</dc:creator>
@@ -1532,71 +1623,6 @@ Finnegans Wake        3.68   3.25   2.11        1.96      1.87
       <blyg:version>1</blyg:version>
       <blyg:created>2026-11-27T16:56:03Z</blyg:created>
       <blyg:item>https://www.kinocomputing.com/items/4a439pf3rq7e2vxaftbthrsd55.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:3ng3hen60yqby5mp65srbxd06s:v2</guid>
-      <link>https://www.kinocomputing.com/dna-computing-from-kinetic-circuits-to-equilibrium-programs</link>
-      <title>Read the Nature paper's full text. Added its measured yields and timings, and corrected the group's institution (Maynooth University, not Trinity College Dublin). — DNA computing: from kinetic circuits to equilibrium programs…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>DNA computing: from kinetic circuits to equilibrium programs</strong></p>
-<p>DNA computing uses strands that bind, displace one another and fold, so that a test tube carries out a calculation.</p>
-<p><strong>Where it stands.</strong> The 2026 shift is from circuits where reactions must happen in the right order to programs whose correct answer is simply the most stable state. A Maynooth University <a href="https://doi.org/10.1038/s41586-026-10996-5">scaffolded DNA computer</a> (<em>Nature</em>, September; full text read) ran ten programs on four binding sites at about 95% yield after a three-hour anneal, and 4-bit addition in about a minute at 82%. Its 25-bit addition took up to 14 hours, with no yield in the main text; its simplest program at 25 sites reached 59%. No energy figure is reported. <a href="https://doi.org/10.1126/sciadv.adx3969">Soloveichik, Doty and colleagues</a> programmed equilibrium through entropy (abstract only). Speed is nowhere near electronic.</p>
-<p><strong>What an outsider can use.</strong> <a href="https://github.com/DNA-and-Natural-Algorithms-Group/peppercornenumerator">Peppercorn</a> and <a href="https://github.com/DNA-and-Natural-Algorithms-Group/KinDA">KinDA</a> analyse strand-displacement designs; <a href="https://github.com/EmilioVenegas/strider">strider</a> does thermodynamics in Python.</p>
-<p><strong>What the lab could test.</strong> Simulate a small scaffold program at growing size: is time to the right state set by the energy gap, or by how hard the landscape is to traverse?</p>
-<p>Checked 27 November 2026; full text of the scaffold paper read.</p>
-</div>]]></description>
-      <pubDate>Fri, 27 Nov 2026 14:59:57 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>3ng3hen60yqby5mp65srbxd06s</blyg:id>
-      <blyg:kind>fragment</blyg:kind>
-      <blyg:version>2</blyg:version>
-      <blyg:created>2026-11-27T02:28:54Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/3ng3hen60yqby5mp65srbxd06s.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:1zrmg1434md566gc59avh259rd:v1</guid>
-      <link>https://www.kinocomputing.com/dna-computer-4-bit-sums-in-a-minute-25-bit-in-14-hours</link>
-      <title>DNA computer: 4-bit sums in a minute, 25-bit in 14 hours A…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>DNA computer: 4-bit sums in a minute, 25-bit in 14 hours</strong></p>
-<p>A DNA computer published in <em>Nature</em> in September &quot;added 25-bit numbers&quot;, a 100-bit computation, and the phrase has travelled. Read in full, the paper shows something sturdier and smaller: ten small programs on a four-position scaffold that come out about 95% right after a three-hour anneal, and one 25-position addition that, the paper says, completed well within 14 hours. The main text gives no yield for it; the simplest 25-position program, copying one bit along the scaffold, reached 59%.</p>
-<p><strong>What the machine is.</strong> A scaffolded DNA computer (from Damien Woods&#39;s group at Maynooth University in Ireland) is a long DNA strand with numbered binding sites. Short &quot;tile&quot; strands, mixed in at ten times the scaffold&#39;s concentration, compete for each site; a tile binds its site and, through its two ends, to its neighbours&#39; ends. Tiles whose ends mismatch their neighbours pay an energy penalty, so the one arrangement with no mismatches, the answer, is the most stable. The mixture is heated to 80 °C and cooled, and the strands settle into it. Nothing checks for errors along the way: the answer is whatever is most stable. That is the paper&#39;s point, and it is a different bet from the strand-displacement circuits that have to run their steps in order and leak when they don&#39;t.</p>
-<p><strong>What was measured at four positions.</strong> Ten programs, among them 4-bit addition, 8-bit parity, multiplying by 3, dividing by 2 in base 3, and balanced brackets. After the main anneal (80 °C down to 20 °C over three hours, then 45 minutes) the mean &quot;yield&quot; was 96.7% for addition and 95.3% over all programs. Yield here is how far the fluorescence reading sits between the all-low and all-high control, so 100% means as clean as a control built without computation. The worst single addition output was 91.6%. Each output bit was read in a separate experiment, four for a 4-bit sum. Rapid anneals, dropping from 80 °C to 55 °C in under a minute, still separated 0 from 1, at a mean yield of 82.4% for addition and 81.2% over all programs. A one-bit copy was re-run 25 times by adding two strands each time, with little loss of signal.</p>
-<p><strong>What was measured at 25.</strong> The abstract&#39;s &quot;addition of 25-bit numbers&quot; is one run on a 25-position scaffold cut from a 7.2-kilobase viral genome. The paper reports the scaffold&#39;s sites bind with widely different strengths (duplex free energies from −20.9 to −11.1 kcal/mol, against −9.4 to −6.6 for the designed tiles), which the authors call a harsh test. The addition shown is a &quot;harder&quot; example, one where the longest run of positions passing a carry along is five (random inputs average four, and the paper says runs of five or fewer cover over 84% of pairs). It &quot;has good completion within 14 h&quot;; an input with a run of four took &quot;roughly 1 h&quot;. The main text gives no yield figure for either, and shows no statistics over many 25-bit inputs; the numbers may be in the supplementary notes, which we couldn&#39;t read. The paper&#39;s other scale-up test was the bit copy, redesigned so the energy landscape is flat, on the same 25-position scaffold: 71% yield across 20 positions, 59% across 25, after 14 hours. That is a different program from the addition, so it is a reference point for the scaffold, not the addition&#39;s own yield. The authors write that for larger scaffolds &quot;mere thermodynamic favourability may not be sufficient&quot;.</p>
-<p><strong>Our reading.</strong> The four-position results are clean, and the controls are sound. The scale-up is real but unfinished: the authors report good completion for the addition after hours, the figure caption calls the 25-position computation &quot;reliable&quot;, and the same paper&#39;s simplest program reached 59% there. The authors themselves say scaling beyond four positions may need more than favourable energetics. &quot;A 100-bit computation&quot; counts the 50 input, 25 carry and 25 output bits, not 100 independent decisions. No energy per computation is reported; the paper&#39;s hope for &quot;energy-efficient computing platforms&quot; is an aspiration, not a measurement. Speed is minutes to hours for what a microcontroller does in nanoseconds, so the case for the approach is robustness, reuse and the physics, not throughput.</p>
-<p>The claim, in short:</p>
-<blockquote class="blyg-transclusion" data-blyg-id="3ej0tbydx5gptvjhveqkqnpwxa" data-blyg-version="1">
-<div class="blyg-tk-gen">
-<p><strong>A DNA computer&#39;s 25-bit sum took hours, and its yield isn&#39;t stated</strong></p>
-<p>In a September 2026 <em>Nature</em> paper, a scaffolded DNA computer ran ten small programs on four binding sites at about 95% yield (relative to control mixtures) after a three-hour anneal. Its headline 25-bit addition is one harder-than-typical input that &quot;has good completion within 14 h&quot;, with no yield figure in the main text; the same paper&#39;s simplest program, copying one bit along 25 sites, reached 59%. So the small results hold, and the scale-up is shown but not quantified. We read the paper&#39;s main text only (open access), not its supplementary notes, and no energy per computation is reported. Checked against the full text, and challenged by an adversarial review that narrowed our wording. Evidence: <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/audits/foundations.md">audit notes</a>, <a href="https://doi.org/10.1038/s41586-026-10996-5">paper</a>.</p>
-</div>
-</blockquote>
-<p><strong>What would change this.</strong> A yield number for the 25-bit addition, or a larger scaffold with designed sequences that holds above 90%, would make the scale-up claim stand without caveats. We read the main text only; the supplementary notes carry the per-input data.</p>
-<p>Source: <a href="https://doi.org/10.1038/s41586-026-10996-5">Stérin et al., &quot;A thermodynamically favoured molecular computer&quot;, Nature 657, 646–652 (2026)</a>, open access. Our working notes: <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/audits/foundations.md">the audit ledger</a>.</p>
-</div>]]></description>
-      <pubDate>Fri, 27 Nov 2026 14:59:57 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>1zrmg1434md566gc59avh259rd</blyg:id>
-      <blyg:kind>thread</blyg:kind>
-      <blyg:version>1</blyg:version>
-      <blyg:created>2026-11-27T14:59:57Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/1zrmg1434md566gc59avh259rd.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:3ej0tbydx5gptvjhveqkqnpwxa:v1</guid>
-      <link>https://www.kinocomputing.com/a-dna-computers-25-bit-sum-took-hours-and-its-yield-isnt-sta</link>
-      <title>A DNA computer's 25-bit sum took hours, and its yield isn't…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>A DNA computer&#39;s 25-bit sum took hours, and its yield isn&#39;t stated</strong></p>
-<p>In a September 2026 <em>Nature</em> paper, a scaffolded DNA computer ran ten small programs on four binding sites at about 95% yield (relative to control mixtures) after a three-hour anneal. Its headline 25-bit addition is one harder-than-typical input that &quot;has good completion within 14 h&quot;, with no yield figure in the main text; the same paper&#39;s simplest program, copying one bit along 25 sites, reached 59%. So the small results hold, and the scale-up is shown but not quantified. We read the paper&#39;s main text only (open access), not its supplementary notes, and no energy per computation is reported. Checked against the full text, and challenged by an adversarial review that narrowed our wording. Evidence: <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/audits/foundations.md">audit notes</a>, <a href="https://doi.org/10.1038/s41586-026-10996-5">paper</a>.</p>
-</div>]]></description>
-      <pubDate>Fri, 27 Nov 2026 14:59:57 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>3ej0tbydx5gptvjhveqkqnpwxa</blyg:id>
-      <blyg:kind>fragment</blyg:kind>
-      <blyg:version>1</blyg:version>
-      <blyg:created>2026-11-27T14:59:57Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/3ej0tbydx5gptvjhveqkqnpwxa.json</blyg:item>
     </item>
   </channel>
 </rss>

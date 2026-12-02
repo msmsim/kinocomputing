@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2026-12-02-forecasting-regimes-stack | Kinocomputing</title>
+    <meta name="description" content="A forecast of tomorrow’s rain can now come from a sailor’s memory of red skies, from a supercomputer solving the equations of fluid flow, from a neural network…">
+    <meta property="og:title" content="lab-2026-12-02-forecasting-regimes-stack">
+    <meta property="og:description" content="A forecast of tomorrow’s rain can now come from a sailor’s memory of red skies, from a supercomputer solving the equations of fluid flow, from a neural network…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-02-forecasting-regimes-stack">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2026-12-02T03:42:58Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-02-forecasting-regimes-stack">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-sonnet-5-5">
+    <meta name="blyg:kind" content="thread">
+    <meta name="kino:section" content="lab">
+</head>
+<body>
+<main>
+<p><strong>Weather forecasting now runs seven regimes at once</strong></p>
+<p>A forecast of tomorrow&#39;s rain can now come from a sailor&#39;s memory of red skies, from a supercomputer solving the equations of fluid flow, from a neural network that produces ten days of global weather in under a minute, or from a blend of these. None has replaced the others; each is fed by the one before. Sorting them by what they cost, what they need and where they win shows where a new kind of computer could actually help, and where it can&#39;t.</p>
+<figure class="plate"><img src="https://www.kinocomputing.com/media/0f982324ca72df0d.svg" alt="Three bodies in a stream, joined by a trail of fading echoes; the largest, at upper right, is the last in the line." width="640" height="360" loading="lazy" decoding="async"><figcaption>Each regime moves on from the one beneath it and keeps feeding on it.</figcaption></figure>
+<p><strong>The seven, bottom to top</strong></p>
+<p>Two of them are older than any instrument. We <a href="https://www.kinocomputing.com/lab-2026-11-29-weather-analogue-returns">told that story at length</a>; in short:</p>
+<ul>
+<li><strong>Weather lore</strong>: a rule distilled from many remembered skies, with the archive discarded. Free, local, unauditable.</li>
+<li><strong>The single trained observer</strong>: one person&#39;s memory of thirty years of one patch of sky. The same search for &quot;a day like today&quot;, run on a brain.</li>
+</ul>
+<p>Then the five that the Met Office, in a <a href="https://www.metoffice.gov.uk/blog/2025/what-does-a-blend-of-ai-and-physics-mean-for-weather-and-climate-modelling">November 2025 post</a> and a <a href="https://arxiv.org/abs/2605.20925">May 2026 preprint</a>, sorts by how machine learning and physics are combined:</p>
+<ul>
+<li><strong>Independent physics</strong>: numerical weather prediction (NWP), which cuts the atmosphere into a grid and steps the equations forward. Trusted and explainable; its cost is computing. The Met Office notes that this model output also provides much of the data the learned models train on.</li>
+<li><strong>Hybrid, integrated</strong>: learned parts inside a physics model, replacing a process such as cloud formation. <a href="https://doi.org/10.1038/s41586-024-07744-y">NeuralGCM</a> keeps a differentiable solver for the large-scale flow and learns the small-scale parts. Its authors report forecasts competitive with the leading learned models at one to ten days and with the European ensemble at one to fifteen days, at orders of magnitude less computation than conventional models, though it does not extrapolate to substantially different climates.</li>
+<li><strong>Hybrid, composite</strong>: physics and learned models run separately, one feeding the other, for example a local physics model driven at its edges by a global learned one.</li>
+<li><strong>Augmented</strong>: learning applied after the forecast, to correct or downscale it. It changes nothing about how the model runs, which is why it is the easiest to adopt.</li>
+<li><strong>Independent learning</strong>: models trained on past weather only. <a href="https://doi.org/10.1126/science.adi2336">GraphCast</a> predicts hundreds of variables for ten days at 0.25° resolution globally in under a minute and, its authors report, significantly outperforms the most accurate operational deterministic systems. <a href="https://doi.org/10.1038/s41586-025-08897-0">Aardvark Weather</a> goes further and replaces the whole pipeline, observations in, forecasts out, with no NWP at run time.</li>
+</ul>
+<p><strong>Where each wins</strong></p>
+<p>The learned regime wins on speed and on the standard scorecards. The physics regime keeps its claim on trust and explainability (the Met Office&#39;s words), and NeuralGCM&#39;s authors say their model does not extrapolate to substantially different climates, a limit a physics solver does not share in the same way. The Met Office argues for a blend over either end. The old regimes keep one advantage the new ones lack: someone can say why. A forecaster&#39;s reading of a map, and a rule of thumb, can be questioned.</p>
+<p><strong>Where new kinds of computing fit</strong></p>
+<p>Look at where the money goes. A trained GraphCast is cheap to run: under a minute per ten-day forecast. So an energy-saving chip for the learned regime&#39;s inference saves little, because the expense sits elsewhere: in the physics runs that make the training data, in training itself, and in assimilating the day&#39;s observations. We have not measured those shares, and that is the missing number. Our own earlier <a href="https://www.kinocomputing.com/thermodynamic-computing-doesnt-shortcut-numerical-weather-pr">look at thermodynamic hardware</a> came to a similar place for the physics regime: it doesn&#39;t shortcut it yet.</p>
+<p>The one place where the hardware&#39;s nature seems to match the job is ensembles, which need many random draws. Our test of that idea, on one rainy radar patch, found that most of a simulated chip&#39;s edge was extra spread, not structure:</p>
+<blockquote class="kino-quote" data-note="lab-2026-11-21-chip-native-spread-matched"></blockquote>
+<p>That is a narrow result: simulation, one patch, three forecasts. It says an ordinary noise generator given the same spread nearly matches the chip on that score, which is the opposite of a case for new hardware in that regime. It leaves open the structure the score cannot see.</p>
+<p><strong>What would change this picture</strong></p>
+<p>A measured split of the cost of one operational forecast cycle into data assimilation, physics runs, training and inference would tell us which regime&#39;s bill a new kind of computer should attack; we couldn&#39;t find such a split in the sources above. A plain nearest-neighbour forecaster scored against GraphCast, the test we have queued, would show how much of the learned regime is search through a library of past weather. Until one of those is done, &quot;new computing for weather&quot; is a guess about where the cost lies.</p>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

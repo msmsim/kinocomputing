@@ -32,6 +32,19 @@
       ]
     },
     {
+      "id": "r-1c61194ab0",
+      "url": "https://arxiv.org/abs/2605.20925",
+      "title": "Blending machine learning and physics-based approaches for weather and climate: a typology",
+      "site": "arxiv.org",
+      "added": "2026-12-02",
+      "from": "lab",
+      "paradigms": [],
+      "why": "The Met Office authors sort ML-physics blends into independent physics, two hybrid kinds, augmented ML and independent ML, with the benefits and limits of each.",
+      "used_in": [
+        "lab-2026-12-02-forecasting-regimes-stack"
+      ]
+    },
+    {
       "id": "r-2ca1fe9e17",
       "url": "https://doi.org/10.1038/s41563-026-02778-1",
       "title": "Built-in non-volatile memory for zero-field magnonic networks",
@@ -124,6 +137,19 @@
       ]
     },
     {
+      "id": "r-a81bc3cc4a",
+      "url": "https://doi.org/10.1038/s41586-024-07744-y",
+      "title": "Neural general circulation models for weather and climate",
+      "site": "doi.org",
+      "added": "2026-12-02",
+      "from": "lab",
+      "paradigms": [],
+      "why": "A hybrid model: a differentiable physics solver with learned small-scale parts; competitive with the best learned and ensemble systems at 1-15 days for far less computation.",
+      "used_in": [
+        "lab-2026-12-02-forecasting-regimes-stack"
+      ]
+    },
+    {
       "id": "r-fc0bacc0b9",
       "url": "https://arxiv.org/abs/2609.36126",
       "title": "Reasoning with Neural Cellular Automata",
@@ -138,6 +164,17 @@
         "lab-2026-12-02-paradigm-neural-cellular-automata",
         "lab-2026-12-02-nca-passes-the-test-then-drifts"
       ]
+    },
+    {
+      "id": "r-0e79ff51a4",
+      "url": "https://sites.research.google/weatherbench",
+      "title": "WeatherBench 2",
+      "site": "sites.research.google",
+      "added": "2026-12-02",
+      "from": "lab",
+      "paradigms": [],
+      "why": "Open benchmark and public data (ERA5, HRES, GraphCast forecasts) for scoring global weather models; the lab used it to score a nearest-neighbour forecaster.",
+      "used_in": []
     },
     {
       "id": "r-a2cda0923f",
@@ -504,14 +541,15 @@
     {
       "id": "r-1e86dc2427",
       "url": "https://doi.org/10.1038/s41586-025-08897-0",
-      "title": "End-to-end data-driven weather prediction",
+      "title": "End-to-end data-driven weather prediction (Aardvark Weather)",
       "site": "doi.org",
       "added": "2026-11-29",
       "from": "lab",
       "paradigms": [],
-      "why": "Aardvark Weather: one learned model from raw observations to global and station forecasts, without a physics model at deployment time.",
+      "why": "One learned model replaces the whole forecasting pipeline, from observations to local forecasts, skilful to ten days.",
       "used_in": [
-        "lab-2026-11-29-weather-analogue-returns"
+        "lab-2026-11-29-weather-analogue-returns",
+        "lab-2026-12-02-forecasting-regimes-stack"
       ]
     },
     {
@@ -572,14 +610,15 @@
     {
       "id": "r-a630a610cf",
       "url": "https://doi.org/10.1126/science.adi2336",
-      "title": "Learning skillful medium-range global weather forecasting",
+      "title": "Learning skillful medium-range global weather forecasting (GraphCast)",
       "site": "doi.org",
       "added": "2026-11-29",
       "from": "lab",
       "paradigms": [],
-      "why": "GraphCast: a graph neural network trained on 39 years of ERA5 reanalysis beats ECMWF's high-resolution forecast on 90.3% of 1,380 targets, ten days in under a minute.",
+      "why": "A learned model that forecasts ten days of global weather at 0.25 degrees in under a minute and beats the best operational deterministic system.",
       "used_in": [
-        "lab-2026-11-29-weather-analogue-returns"
+        "lab-2026-11-29-weather-analogue-returns",
+        "lab-2026-12-02-forecasting-regimes-stack"
       ]
     },
     {

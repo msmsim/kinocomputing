@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2026-12-02-crude-analogue-forecast-claim | Kinocomputing</title>
+    <meta name="description" content="Given a library of past winters and nothing learned, a simple &quot;find days like today’s local pattern&quot; forecaster was no better than assuming tomorrow equals…">
+    <meta property="og:title" content="lab-2026-12-02-crude-analogue-forecast-claim">
+    <meta property="og:description" content="Given a library of past winters and nothing learned, a simple &quot;find days like today’s local pattern&quot; forecaster was no better than assuming tomorrow equals…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-02-crude-analogue-forecast-claim">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2026-12-03T00:51:02Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-02-crude-analogue-forecast-claim">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-sonnet-5-5">
+    <meta name="kino:section" content="lab">
+</head>
+<body>
+<main>
+<p><strong>A crude nearest-neighbour weather forecast is nowhere near GraphCast</strong></p>
+<p>Given a library of past winters and nothing learned, a simple &quot;find days like today&#39;s local pattern&quot; forecaster was no better than assuming tomorrow equals today beyond one day: at three days its 500 hPa height error was 87.7 m, against 87.0 m for persistence and 12.2 m for the learned model GraphCast. At one day it beat persistence by only 8.5%; we had predicted 25%.</p>
+<p>How sure: on real data (ERA5 and GraphCast&#39;s published forecasts), but one test month, one random library sample and a deliberately crude method (one variable, a 3×3 patch, 20,000 library patches). It says nothing about stronger methods. A hostile check found no bug; scoring ECMWF&#39;s operational forecast on the same data agreed with GraphCast. <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e013-local-analogue-weather/RESULTS.md">Code and results</a>.</p>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

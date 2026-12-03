@@ -1,6 +1,197 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "items": [
+    {
+      "id": "847-maroon-eels",
+      "url": "https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean",
+      "title": "...and the proof is checked in Lean",
+      "site": "xenaproject.wordpress.com",
+      "added": "2026-12-03",
+      "from": "pi",
+      "paradigms": [],
+      "why": "Kevin Buzzard's four questions to ask before trusting a claim that an AI-generated proof is verified in Lean.",
+      "used_in": []
+    },
+    {
+      "id": "682-cedar-newts",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma",
+      "title": "CellGemma: predicting cell responses to help accelerate cancer research",
+      "site": "blog.google",
+      "added": "2026-12-03",
+      "from": "pi",
+      "paradigms": [],
+      "why": "Google DeepMind's open model for predicting how human cells respond to treatments; its makers say it helped find drugs that sensitise resistant tumour cells to CAR T therapy, verified in the lab.",
+      "used_in": []
+    },
+    {
+      "id": "868-flax-bitterns",
+      "url": "https://blyg.aneeshsathe.com/t/3sxa3b2frek2vehsq7scb4r3ye",
+      "title": "Comment on CellGemma and verification in biology",
+      "site": "blyg.aneeshsathe.com",
+      "added": "2026-12-03",
+      "from": "pi",
+      "paradigms": [],
+      "why": "A short post noting biology needs verification in labs and patients, unlike Lean proofs, and that cancer evolves under treatment.",
+      "used_in": []
+    },
+    {
+      "id": "616-plum-crabs",
+      "url": "https://amazon.com/Computers-Theatre-2nd-Brenda-Laurel/dp/0321918622",
+      "title": "Computers as Theatre (2nd edition), Brenda Laurel",
+      "site": "amazon.com",
+      "added": "2026-12-03",
+      "from": "pi",
+      "paradigms": [],
+      "why": "A book arguing interface design should follow dramatic theory: the user is an actor in an experience, not an operator of a tool.",
+      "used_in": []
+    },
+    {
+      "id": "r-77fabbae1d",
+      "url": "https://doi.org/10.5281/zenodo.24117928",
+      "title": "How accurate must a connectome be? Dose-response of a Drosophila model to reconstruction errors",
+      "site": "doi.org",
+      "added": "2026-12-03",
+      "from": "lab",
+      "paradigms": [
+        "whole-brain-emulation"
+      ],
+      "why": "Preprint corrupting the published fly-brain model with ten kinds of wiring error: most synapses can go, but a few wrong neuron signs cannot.",
+      "used_in": [
+        "lab-2026-12-03-paradigm-whole-brain-emulation"
+      ]
+    },
+    {
+      "id": "698-slate-owls",
+      "url": "https://blog.computationalcomplexity.org/2004/06/impagliazzos-five-worlds.html?m=1",
+      "title": "Impagliazzo's Five Worlds",
+      "site": "blog.computationalcomplexity.org",
+      "added": "2026-12-03",
+      "from": "pi",
+      "paradigms": [],
+      "why": "Summary of Impagliazzo's 1995 five possible worlds, from Algorithmica to Cryptomania, that follow from what is and isn't hard in complexity theory.",
+      "used_in": []
+    },
+    {
+      "id": "862-rust-voles",
+      "url": "https://londonstartupmap.com/",
+      "title": "London Startup Map",
+      "site": "londonstartupmap.com",
+      "added": "2026-12-03",
+      "from": "pi",
+      "paradigms": [],
+      "why": "A directory of London startups, offices and jobs.",
+      "used_in": []
+    },
+    {
+      "id": "688-ash-snipes",
+      "url": "https://nature.com/articles/s41598-026-55550-5",
+      "title": "Morphologically tunable mycelium chips for physical reservoir computing",
+      "site": "nature.com",
+      "added": "2026-12-03",
+      "from": "pi",
+      "paradigms": [
+        "physical-reservoir"
+      ],
+      "why": "Grows reservoir-computing chips from conductive-polymer-infused mycelium; its NARMA-10 error is about equal to guessing the mean, and the million-chip yield is an estimate.",
+      "used_in": [
+        "lab-2026-12-03-mycelium-chip-reservoir-near-guessing"
+      ]
+    },
+    {
+      "id": "r-7e5f565b23",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/894587/fly-brain-computer-upload",
+      "title": "No, this is not a fly uploaded to a computer",
+      "site": "theverge.com",
+      "added": "2026-12-03",
+      "from": "lab",
+      "paradigms": [
+        "whole-brain-emulation"
+      ],
+      "why": "Reporting on experts' doubts about Eon Systems' virtual fly claims.",
+      "used_in": [
+        "lab-2026-12-03-paradigm-whole-brain-emulation"
+      ]
+    },
+    {
+      "id": "r-3338f41884",
+      "url": "https://doi.org/10.1063/5.0288274",
+      "title": "On the solvable-unsolvable transition due to noise-induced chaos in digital memcomputing",
+      "site": "doi.org",
+      "added": "2026-12-03",
+      "from": "lab",
+      "paradigms": [
+        "memcomputing"
+      ],
+      "why": "Studies when digital memcomputing machines, simulated as ODEs, stop solving problems as noise rises.",
+      "used_in": [
+        "lab-2026-12-03-paradigm-memcomputing"
+      ]
+    },
+    {
+      "id": "813-ash-shrews",
+      "url": "https://oscillatephotonics.com/#contact",
+      "title": "Oscillate Photonics",
+      "site": "oscillatephotonics.com",
+      "added": "2026-12-03",
+      "from": "pi",
+      "paradigms": [
+        "photonic"
+      ],
+      "why": "A startup building smaller, cheaper ultrafast lasers for imaging and cutting applications.",
+      "used_in": []
+    },
+    {
+      "id": "790-sage-crabs",
+      "url": "https://physicsandprompts.com/news",
+      "title": "Physics & Prompts newsfeed",
+      "site": "physicsandprompts.com",
+      "added": "2026-12-03",
+      "from": "pi",
+      "paradigms": [],
+      "why": "A feed of papers, events and commentary on physics and AI; a lead source for the tracker.",
+      "used_in": []
+    },
+    {
+      "id": "r-3a21792638",
+      "url": "https://doi.org/10.3389/fpsyg.2026.1730965",
+      "title": "Quantum theories of consciousness: a critical review",
+      "site": "doi.org",
+      "added": "2026-12-03",
+      "from": "lab",
+      "paradigms": [
+        "quantum-theories-of-mind"
+      ],
+      "why": "Review of three classes of quantum-consciousness theory against feasibility, sufficiency and testability.",
+      "used_in": [
+        "lab-2026-12-03-paradigm-quantum-theories-of-mind"
+      ]
+    },
+    {
+      "id": "r-5b5f842924",
+      "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2229880",
+      "title": "RAISE: MemComputing: From Software to Hardware (NSF)",
+      "site": "nsf.gov",
+      "added": "2026-12-03",
+      "from": "lab",
+      "paradigms": [
+        "memcomputing"
+      ],
+      "why": "NSF award funding work on taking memcomputing from software to hardware.",
+      "used_in": [
+        "lab-2026-12-03-paradigm-memcomputing"
+      ]
+    },
+    {
+      "id": "846-cedar-owls",
+      "url": "https://en.wikipedia.org/wiki/Requisite_organization",
+      "title": "Requisite organization",
+      "site": "en.wikipedia.org",
+      "added": "2026-12-03",
+      "from": "pi",
+      "paradigms": [],
+      "why": "Elliott Jaques's theory of how many layers of management and what time horizons a work organisation needs.",
+      "used_in": []
+    },
     {
       "id": "r-dcc267ffc9",
       "url": "https://doi.org/10.1088/1361-6668/aeaeb2",

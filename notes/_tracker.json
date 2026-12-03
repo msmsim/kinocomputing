@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "source": "https://www.kinocomputing.com/alternative-paradigms",
   "groups": [
     {
@@ -178,7 +178,7 @@
         {
           "id": "neural-cellular-automata",
           "name": "Neural cellular automata / self-organising systems",
-          "last_checked": "2026-12-02",
+          "last_checked": "2026-12-03",
           "entry": "lab-2026-12-02-paradigm-neural-cellular-automata"
         }
       ]
@@ -201,20 +201,20 @@
         {
           "id": "memcomputing",
           "name": "Memcomputing",
-          "last_checked": null,
-          "entry": null
+          "last_checked": "2026-12-03",
+          "entry": "lab-2026-12-03-paradigm-memcomputing"
         },
         {
           "id": "whole-brain-emulation",
           "name": "Whole-brain emulation",
-          "last_checked": null,
-          "entry": null
+          "last_checked": "2026-12-03",
+          "entry": "lab-2026-12-03-paradigm-whole-brain-emulation"
         },
         {
           "id": "quantum-theories-of-mind",
           "name": "Quantum theories of mind",
-          "last_checked": null,
-          "entry": null
+          "last_checked": "2026-12-03",
+          "entry": "lab-2026-12-03-paradigm-quantum-theories-of-mind"
         },
         {
           "id": "physical-limits",

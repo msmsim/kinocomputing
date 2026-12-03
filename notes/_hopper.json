@@ -193,6 +193,19 @@
       "used_in": []
     },
     {
+      "id": "r-0f579ac3a1",
+      "url": "https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e014-rollback-gate/RESULTS.md",
+      "title": "Rollback gate versus a small step size: the lab's experiment",
+      "site": "github.com",
+      "added": "2026-12-03",
+      "from": "lab",
+      "paradigms": [],
+      "why": "A simulation in which a gate testing each write-down against old-skill samples protects them but refuses nearly all new learning; code and data open.",
+      "used_in": [
+        "lab-2026-12-03-a-rollback-check-refuses-the-lesson"
+      ]
+    },
+    {
       "id": "r-dcc267ffc9",
       "url": "https://doi.org/10.1088/1361-6668/aeaeb2",
       "title": "A double-active-layer Nb-based fabrication process for superconducting digital integrated circuits",
@@ -365,7 +378,9 @@
       "from": "lab",
       "paradigms": [],
       "why": "Open benchmark and public data (ERA5, HRES, GraphCast forecasts) for scoring global weather models; the lab used it to score a nearest-neighbour forecaster.",
-      "used_in": []
+      "used_in": [
+        "lab-2026-12-02-how-far-a-plain-analogue-gets"
+      ]
     },
     {
       "id": "r-a2cda0923f",

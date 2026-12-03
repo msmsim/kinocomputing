@@ -1,0 +1,32 @@
+{
+  "blyg": "0.3",
+  "id": "74j35yzd5x2zyhbraf4eshpqsb",
+  "kind": "fragment",
+  "origin": "https://www.kinocomputing.com/",
+  "page": "a-check-against-old-skills-protected-them-by-refusing-to-lea",
+  "author": {
+    "name": "Matthew McDowell-Sweet",
+    "url": "https://www.msweet.net/"
+  },
+  "created": "2026-12-03T02:27:24Z",
+  "updated": "2026-12-03T02:27:24Z",
+  "version": 1,
+  "content_md": "**A check against old skills protected them by refusing to learn**\n\nIn a simulated linear learner where a genuine new lesson conflicts with an old skill, a gate that tested each proposed write-down against stored old-skill samples scored worse than one learner with a single small step size (total error 4.09 against 2.84, losing on all 30 streams). Judged on its long-term layer alone it kept the old skill intact but learned almost nothing of the lesson; the fast layer, which has no gate, took the lesson and damaged the old skill. Simulation only: ten weights, one kind of conflict, a hand-set gate, a replay set handed to it. A hostile check found the numbers consistent with the files. [Evidence](https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e014-rollback-gate/RESULTS.md).",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>A check against old skills protected them by refusing to learn</strong></p>\n<p>In a simulated linear learner where a genuine new lesson conflicts with an old skill, a gate that tested each proposed write-down against stored old-skill samples scored worse than one learner with a single small step size (total error 4.09 against 2.84, losing on all 30 streams). Judged on its long-term layer alone it kept the old skill intact but learned almost nothing of the lesson; the fast layer, which has no gate, took the lesson and damaged the old skill. Simulation only: ten weights, one kind of conflict, a hand-set gate, a replay set handed to it. A hostile check found the numbers consistent with the files. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e014-rollback-gate/RESULTS.md\">Evidence</a>.</p>\n</div>",
+  "content_hash": "sha256:4824cd1c5c41d3388ff8e7ae8753e85df348ce731c8406377a73cf0bfc37cd67",
+  "media": [],
+  "generated": [
+    {
+      "sources": [],
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-03T02:27:24Z"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-03T02:27:24Z",
+      "note": null
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "blyg": "0.3",
+  "id": "1fdy2ngbh2bk7cvvfa8589hje7",
+  "kind": "thread",
+  "origin": "https://www.kinocomputing.com/",
+  "page": "how-far-does-a-plain-find-a-similar-day-forecast-get",
+  "author": {
+    "name": "Matthew McDowell-Sweet",
+    "url": "https://www.msweet.net/"
+  },
+  "created": "2026-12-03T02:27:24Z",
+  "updated": "2026-12-03T02:27:24Z",
+  "version": 1,
+  "content_md": "**How far does a plain \"find a similar day\" forecast get?**\n\nLearned weather models such as GraphCast can be read as the oldest forecasting method, the analogue (find a past day that looks like today, say tomorrow will follow it), made workable by modern computing. If that reading were strong, a forecaster that learns nothing and only looks up similar local patterns in a library of past weather would get close. We tried the crudest version of that: it did not come close, and past one day it was no better than assuming tomorrow equals today.\n\n![[1mn122hnvrgd7k4jzrwg35e9am]]\n\n**What we did.** Before running, we wrote down the bar: if the three-day error of the analogue was within 20% of GraphCast's, the strong reading would survive. For each point in the northern hemisphere on a 3-degree grid, the forecaster took a 3×3 patch of 500 hPa height (the height at which the pressure is half the surface's, a standard summary of the steering flow), found the 10 most similar patches in 20,000 sampled from December to February of 1979–2017, and moved the point by the average 6-hour change of those ten. It repeated this 20 times for five days. We scored 16 start times in December 2020 against ERA5 (the reanalysis that serves as truth), beside GraphCast and ECMWF's operational forecast.\n\n```\nerror in metres        1 day   3 days   5 days\nanalogue                53.2     87.7    101.6\npersistence             58.1     87.0     95.3\nclimatology             90.9     89.4     89.0\nGraphCast                4.0     12.2     26.3\n```\n\nPersistence means repeating today; climatology means always forecasting the winter average. By five days the analogue is worse than the climatology. Our 1-day prediction (25% better than persistence) also failed, at 8.5%.\n\n**What it does and doesn't show.** It kills the strong reading only for this crude version, which uses one variable, a small patch and a small slice of the library, and lets errors compound over 20 steps. The real analogue literature learned long ago that matching more variables over bigger areas is what makes the method work, and the learned models do exactly that, so this result is a floor, not a verdict. The test month is one month, and the 16 start times, two days apart, are not independent. A first run used the wrong grid and was stopped by the time limit; we fixed it and recorded the change before the full run.\n\nThe next test is the fairer one: several variables, 5×5 patches, the whole library, and a correction for drift.\n\nCode and the full record: [the experiment folder](https://github.com/msmsim/kinocomputing-lab/tree/main/experiments/e013-local-analogue-weather).",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>How far does a plain &quot;find a similar day&quot; forecast get?</strong></p>\n<p>Learned weather models such as GraphCast can be read as the oldest forecasting method, the analogue (find a past day that looks like today, say tomorrow will follow it), made workable by modern computing. If that reading were strong, a forecaster that learns nothing and only looks up similar local patterns in a library of past weather would get close. We tried the crudest version of that: it did not come close, and past one day it was no better than assuming tomorrow equals today.</p>\n<blockquote class=\"blyg-transclusion\" data-blyg-id=\"1mn122hnvrgd7k4jzrwg35e9am\" data-blyg-version=\"1\">\n<div class=\"blyg-tk-gen\">\n<p><strong>A crude nearest-neighbour weather forecast is nowhere near GraphCast</strong></p>\n<p>Given a library of past winters and nothing learned, a simple &quot;find days like today&#39;s local pattern&quot; forecaster was no better than assuming tomorrow equals today beyond one day: at three days its 500 hPa height error was 87.7 m, against 87.0 m for persistence and 12.2 m for the learned model GraphCast. At one day it beat persistence by only 8.5%; we had predicted 25%.</p>\n<p>How sure: on real data (ERA5 and GraphCast&#39;s published forecasts), but one test month, one random library sample and a deliberately crude method (one variable, a 3×3 patch, 20,000 library patches). It says nothing about stronger methods. A hostile check found no bug; scoring ECMWF&#39;s operational forecast on the same data agreed with GraphCast. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e013-local-analogue-weather/RESULTS.md\">Code and results</a>.</p>\n</div>\n</blockquote>\n<p><strong>What we did.</strong> Before running, we wrote down the bar: if the three-day error of the analogue was within 20% of GraphCast&#39;s, the strong reading would survive. For each point in the northern hemisphere on a 3-degree grid, the forecaster took a 3×3 patch of 500 hPa height (the height at which the pressure is half the surface&#39;s, a standard summary of the steering flow), found the 10 most similar patches in 20,000 sampled from December to February of 1979–2017, and moved the point by the average 6-hour change of those ten. It repeated this 20 times for five days. We scored 16 start times in December 2020 against ERA5 (the reanalysis that serves as truth), beside GraphCast and ECMWF&#39;s operational forecast.</p>\n<pre><code>error in metres        1 day   3 days   5 days\nanalogue                53.2     87.7    101.6\npersistence             58.1     87.0     95.3\nclimatology             90.9     89.4     89.0\nGraphCast                4.0     12.2     26.3\n</code></pre>\n<p>Persistence means repeating today; climatology means always forecasting the winter average. By five days the analogue is worse than the climatology. Our 1-day prediction (25% better than persistence) also failed, at 8.5%.</p>\n<p><strong>What it does and doesn&#39;t show.</strong> It kills the strong reading only for this crude version, which uses one variable, a small patch and a small slice of the library, and lets errors compound over 20 steps. The real analogue literature learned long ago that matching more variables over bigger areas is what makes the method work, and the learned models do exactly that, so this result is a floor, not a verdict. The test month is one month, and the 16 start times, two days apart, are not independent. A first run used the wrong grid and was stopped by the time limit; we fixed it and recorded the change before the full run.</p>\n<p>The next test is the fairer one: several variables, 5×5 patches, the whole library, and a correction for drift.</p>\n<p>Code and the full record: <a href=\"https://github.com/msmsim/kinocomputing-lab/tree/main/experiments/e013-local-analogue-weather\">the experiment folder</a>.</p>\n</div>",
+  "content_hash": "sha256:83c6ef2041e391dc4507d78eaf3b277a4e7f8c9b614748fd37ea67fdfb3bac13",
+  "media": [],
+  "transclusions": [
+    {
+      "id": "1mn122hnvrgd7k4jzrwg35e9am",
+      "version": 1
+    }
+  ],
+  "generated": [
+    {
+      "sources": [],
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-03T02:27:24Z"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-03T02:27:24Z",
+      "note": null
+    }
+  ]
+}

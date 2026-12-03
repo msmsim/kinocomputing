@@ -2638,6 +2638,33 @@
       "seen": "0f01233b8a92ba77",
       "page": "weather-forecasting-now-runs-seven-regimes-at-once"
     },
+    "lab-2026-12-02-how-far-a-plain-analogue-gets": {
+      "id": "1fdy2ngbh2bk7cvvfa8589hje7",
+      "created": "2026-12-03T02:27:24Z",
+      "hash": "sha256:83c6ef2041e391dc4507d78eaf3b277a4e7f8c9b614748fd37ea67fdfb3bac13",
+      "kind": "thread",
+      "quotes": [
+        {
+          "slug": "lab-2026-12-02-crude-analogue-forecast-claim",
+          "id": "1mn122hnvrgd7k4jzrwg35e9am",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>A crude nearest-neighbour weather forecast is nowhere near GraphCast</strong></p>\n<p>Given a library of past winters and nothing learned, a simple &quot;find days like today&#39;s local pattern&quot; forecaster was no better than assuming tomorrow equals today beyond one day: at three days its 500 hPa height error was 87.7 m, against 87.0 m for persistence and 12.2 m for the learned model GraphCast. At one day it beat persistence by only 8.5%; we had predicted 25%.</p>\n<p>How sure: on real data (ERA5 and GraphCast&#39;s published forecasts), but one test month, one random library sample and a deliberately crude method (one variable, a 3×3 patch, 20,000 library patches). It says nothing about stronger methods. A hostile check found no bug; scoring ECMWF&#39;s operational forecast on the same data agreed with GraphCast. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e013-local-analogue-weather/RESULTS.md\">Code and results</a>.</p>\n</div>"
+        }
+      ],
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-03T02:27:24Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-03T02:27:24Z",
+          "note": null
+        }
+      ],
+      "seen": "9e76d239521b656e",
+      "page": "how-far-does-a-plain-find-a-similar-day-forecast-get"
+    },
     "lab-2026-12-02-nca-passes-the-test-then-drifts": {
       "id": "6ywa8d1r7b3xh7tfas5wqemjkq",
       "created": "2026-12-02T02:27:10Z",
@@ -2745,6 +2772,25 @@
       "seen": "dec305617f68c74d",
       "page": "superconducting-chips-3-8-million-junctions-is-a-design-numb"
     },
+    "lab-2026-12-03-a-rollback-check-refuses-the-lesson": {
+      "id": "1122mt0w4se61jakg07rtmyjh9",
+      "created": "2026-12-03T02:27:24Z",
+      "hash": "sha256:e4eb16ca7482d1433afed2036a38e0166e3f41f607e68e2070c69e366b455bb4",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-03T02:27:24Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-03T02:27:24Z",
+          "note": null
+        }
+      ],
+      "seen": "b49ab08b4131dcbd",
+      "page": "a-check-against-old-skills-kept-them-safe-by-learning-nothin"
+    },
     "lab-2026-12-03-mycelium-chip-reservoir-near-guessing": {
       "id": "5v4hj3k48nygx5ezfdjqyrs1q5",
       "created": "2026-12-03T00:51:02Z",
@@ -2817,6 +2863,24 @@
       ],
       "seen": "d711423d9983bd41",
       "page": "whole-brain-emulation-simulating-a-fly-brain-not-yet-a-mind"
+    },
+    "lab-2026-12-03-rollback-gate-claim": {
+      "id": "74j35yzd5x2zyhbraf4eshpqsb",
+      "created": "2026-12-03T02:27:24Z",
+      "hash": "sha256:4824cd1c5c41d3388ff8e7ae8753e85df348ce731c8406377a73cf0bfc37cd67",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-03T02:27:24Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-03T02:27:24Z",
+          "note": null
+        }
+      ],
+      "seen": "14c728f3e360d95c",
+      "page": "a-check-against-old-skills-protected-them-by-refusing-to-lea"
     }
   }
 }

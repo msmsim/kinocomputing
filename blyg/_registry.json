@@ -2791,6 +2791,25 @@
       "seen": "b49ab08b4131dcbd",
       "page": "a-check-against-old-skills-kept-them-safe-by-learning-nothin"
     },
+    "lab-2026-12-03-brief": {
+      "id": "797yp3k2hnq6g46932twx9ptyf",
+      "created": "2026-12-03T08:45:00Z",
+      "hash": "sha256:b69083e6af6472cdd93bcb02374a1b5ee433a714e9cce2ade7ab9e64d23beff4",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-03T08:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-03T08:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "e6c0cbf8463408bb",
+      "page": "lab-brief-3-december-2026"
+    },
     "lab-2026-12-03-mycelium-chip-reservoir-near-guessing": {
       "id": "5v4hj3k48nygx5ezfdjqyrs1q5",
       "created": "2026-12-03T00:51:02Z",

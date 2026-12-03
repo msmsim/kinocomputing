@@ -2593,6 +2593,24 @@
       "seen": "affb4cce23e52be4",
       "page": "lab-brief-2-december-2026"
     },
+    "lab-2026-12-02-crude-analogue-forecast-claim": {
+      "id": "1mn122hnvrgd7k4jzrwg35e9am",
+      "created": "2026-12-03T00:51:02Z",
+      "hash": "sha256:b3d95e2fa544208d6810cc71b4ab8b9c1259b224972a879c8f96686e429c6d31",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-03T00:51:02Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-03T00:51:02Z",
+          "note": null
+        }
+      ],
+      "seen": "c72bc4d37560b9b9",
+      "page": "a-crude-nearest-neighbour-weather-forecast-is-nowhere-near-g"
+    },
     "lab-2026-12-02-forecasting-regimes-stack": {
       "id": "47tgxjwr20jvhcv7zpdt0qbxxr",
       "created": "2026-12-02T03:42:58Z",
@@ -2647,10 +2665,10 @@
     "lab-2026-12-02-paradigm-neural-cellular-automata": {
       "id": "1ws1fmxztyvn6smfvxspewp1nk",
       "created": "2026-12-02T02:27:10Z",
-      "hash": "sha256:8c4e9de312adf20e2e46e3f096a700b5b0e49a143aaf6f8df31914ccc9583160",
+      "hash": "sha256:c63f724f5360bf9762b666d145c9f6f8575aafd4fbf7a5a554eb4826cf19aeea",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-02T03:42:57Z"
+        "at": "2026-12-03T00:51:02Z"
       },
       "changelog": [
         {
@@ -2662,9 +2680,14 @@
           "version": 2,
           "at": "2026-12-02T03:42:57Z",
           "note": "Checked the figures against the full text of both papers; the reasoning results are mixed against other small models, and the drift study's training advantage is narrower than its abstract."
+        },
+        {
+          "version": 3,
+          "at": "2026-12-03T00:51:02Z",
+          "note": "Added where else NCAs are being tried (PDE time-stepping, coastal forecasting, compression) and a funding note; checked for money and found no dedicated programme."
         }
       ],
-      "seen": "b31c1b7e43a2a41a",
+      "seen": "3955d5cd6c419507",
       "page": "neural-cellular-automata-tiny-local-rules-that-now-solve-maz"
     },
     "lab-2026-12-02-paradigm-spintronic-magnonic": {
@@ -2721,6 +2744,79 @@
       ],
       "seen": "dec305617f68c74d",
       "page": "superconducting-chips-3-8-million-junctions-is-a-design-numb"
+    },
+    "lab-2026-12-03-mycelium-chip-reservoir-near-guessing": {
+      "id": "5v4hj3k48nygx5ezfdjqyrs1q5",
+      "created": "2026-12-03T00:51:02Z",
+      "hash": "sha256:e16312b3e6e6795d0dac9ffb73982e46055a863e084fd58e773677a31f2bec63",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-03T00:51:02Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-03T00:51:02Z",
+          "note": null
+        }
+      ],
+      "seen": "459d32d2b3d576c3",
+      "page": "mushroom-chip-reservoir-computing-a-task-score-near-plain-gu"
+    },
+    "lab-2026-12-03-paradigm-memcomputing": {
+      "id": "5yhhgy11kf95eb8hxjg7m6yxj3",
+      "created": "2026-12-03T00:51:02Z",
+      "hash": "sha256:d59f960bdf010476fade3113699cde0ac3d1336eea6999055034f0ec289d74e3",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-03T00:51:02Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-03T00:51:02Z",
+          "note": null
+        }
+      ],
+      "seen": "f1f535b2f830a83d",
+      "page": "memcomputing-computing-with-memory-in-the-physics-itself"
+    },
+    "lab-2026-12-03-paradigm-quantum-theories-of-mind": {
+      "id": "5ed8hts630twx7m4e5byc193bt",
+      "created": "2026-12-03T00:51:02Z",
+      "hash": "sha256:ffd3bb2f0949aa813b23148ce637ec51609fe1c1a864068b862597b436372bdb",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-03T00:51:02Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-03T00:51:02Z",
+          "note": null
+        }
+      ],
+      "seen": "e954c15d6464ec57",
+      "page": "quantum-theories-of-mind-more-experiments-proposed-than-run"
+    },
+    "lab-2026-12-03-paradigm-whole-brain-emulation": {
+      "id": "3m0pj5yn43ajp0fsmndcb49qr2",
+      "created": "2026-12-03T00:51:02Z",
+      "hash": "sha256:27b5fc5c5341c48d28cc7fa485d8308f25dd02b88ff18b4f5e550d7743bfbdcc",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-03T00:51:02Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-03T00:51:02Z",
+          "note": null
+        }
+      ],
+      "seen": "d711423d9983bd41",
+      "page": "whole-brain-emulation-simulating-a-fly-brain-not-yet-a-mind"
     }
   }
 }

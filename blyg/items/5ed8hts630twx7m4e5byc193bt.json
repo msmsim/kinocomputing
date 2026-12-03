@@ -1,0 +1,32 @@
+{
+  "blyg": "0.3",
+  "id": "5ed8hts630twx7m4e5byc193bt",
+  "kind": "fragment",
+  "origin": "https://www.kinocomputing.com/",
+  "page": "quantum-theories-of-mind-more-experiments-proposed-than-run",
+  "author": {
+    "name": "Matthew McDowell-Sweet",
+    "url": "https://www.msweet.net/"
+  },
+  "created": "2026-12-03T00:51:02Z",
+  "updated": "2026-12-03T00:51:02Z",
+  "version": 1,
+  "content_md": "**Quantum theories of mind: more experiments proposed than run**\n\nQuantum theories of mind say consciousness needs quantum effects in the brain, the best known being Penrose and Hameroff's orchestrated objective reduction (Orch-OR), which puts them in microtubules, tiny protein tubes inside neurons. None has cleared the usual objection that warm, wet tissue destroys quantum states almost instantly.\n\n**Where it stands.** A 2026 [critical review](https://doi.org/10.3389/fpsyg.2026.1730965) judged three classes of theory on physical feasibility, philosophical sufficiency and testability against classical alternatives, and urged experimentally tractable programmes over quantum vocabulary. The strongest pro-evidence is Wiest's 2025 [argument](https://doi.org/10.1093/nc/niaf011) that anaesthetics act on microtubules; this is a hypothesis-friendly reading of that work, not a measurement of quantum coherence. A 2026 [synthesis](https://doi.org/10.3389/fmolb.2026.1840116) argues direct measurement of coherence in microtubules is justified; it does not report one. A sizeable stream of templated Zenodo reports on Orch-OR looks machine-generated; we did not use it.\n\n**Who and money.** Work sits in the US, Italy, Spain and elsewhere; no dedicated public grant turned up in NSF or UKRI.\n\n**What an outsider can use.** Nothing hardware: only commentary repositories.\n\n**What the lab could test.** Not the physics. We could count how many quantum-mind papers state a prediction that a classical account would fail, a literature test of the review's third axis.",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>Quantum theories of mind: more experiments proposed than run</strong></p>\n<p>Quantum theories of mind say consciousness needs quantum effects in the brain, the best known being Penrose and Hameroff&#39;s orchestrated objective reduction (Orch-OR), which puts them in microtubules, tiny protein tubes inside neurons. None has cleared the usual objection that warm, wet tissue destroys quantum states almost instantly.</p>\n<p><strong>Where it stands.</strong> A 2026 <a href=\"https://doi.org/10.3389/fpsyg.2026.1730965\">critical review</a> judged three classes of theory on physical feasibility, philosophical sufficiency and testability against classical alternatives, and urged experimentally tractable programmes over quantum vocabulary. The strongest pro-evidence is Wiest&#39;s 2025 <a href=\"https://doi.org/10.1093/nc/niaf011\">argument</a> that anaesthetics act on microtubules; this is a hypothesis-friendly reading of that work, not a measurement of quantum coherence. A 2026 <a href=\"https://doi.org/10.3389/fmolb.2026.1840116\">synthesis</a> argues direct measurement of coherence in microtubules is justified; it does not report one. A sizeable stream of templated Zenodo reports on Orch-OR looks machine-generated; we did not use it.</p>\n<p><strong>Who and money.</strong> Work sits in the US, Italy, Spain and elsewhere; no dedicated public grant turned up in NSF or UKRI.</p>\n<p><strong>What an outsider can use.</strong> Nothing hardware: only commentary repositories.</p>\n<p><strong>What the lab could test.</strong> Not the physics. We could count how many quantum-mind papers state a prediction that a classical account would fail, a literature test of the review&#39;s third axis.</p>\n</div>",
+  "content_hash": "sha256:ffd3bb2f0949aa813b23148ce637ec51609fe1c1a864068b862597b436372bdb",
+  "media": [],
+  "generated": [
+    {
+      "sources": [],
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-03T00:51:02Z"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-03T00:51:02Z",
+      "note": null
+    }
+  ]
+}

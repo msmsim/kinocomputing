@@ -1,0 +1,32 @@
+{
+  "blyg": "0.3",
+  "id": "3m0pj5yn43ajp0fsmndcb49qr2",
+  "kind": "fragment",
+  "origin": "https://www.kinocomputing.com/",
+  "page": "whole-brain-emulation-simulating-a-fly-brain-not-yet-a-mind",
+  "author": {
+    "name": "Matthew McDowell-Sweet",
+    "url": "https://www.msweet.net/"
+  },
+  "created": "2026-12-03T00:51:02Z",
+  "updated": "2026-12-03T00:51:02Z",
+  "version": 1,
+  "content_md": "**Whole-brain emulation: simulating a fly brain, not yet a mind**\n\nWhole-brain emulation means copying a brain's wiring into a simulation and running it. The only whole brain with a complete wiring diagram that is simulated end to end is an adult fruit fly's, 127,400 neurons and 52.8 million synapses, and the live question has shifted from \"can we?\" to \"how accurate must the copy be?\"\n\n**Where it stands.** A preprint (not peer reviewed) takes the published fly model, [reproduces its firing rates, and corrupts the wiring with ten kinds of copying error](https://doi.org/10.5281/zenodo.24117928): predictions survived losing 30% of synapses after one rescaling, but a wrong transmitter sign in 5% of neurons broke most copies, consistent with about 24 individually critical neurons. In March 2026 Eon Systems posted an [embodied virtual fly](https://eon.systems/updates/weve-uploaded-a-fruit-fly); fly neuroscientists told [The Verge](https://www.theverge.com/ai-artificial-intelligence/894587/fly-brain-computer-upload) the claim was under-documented, the behaviour was not scored against real data, and \"the fly does not fly\".\n\n**Who and what.** UK funding includes [a C. elegans whole-brain digital twin](https://gtr.ukri.org/projects?ref=BB%2FZ514317%2F1) (BBSRC). Open code exists for [connectome-fidelity metrics](https://github.com/michaela10c/connectome-fidelity).\n\n**What the lab could test.** The error-tolerance sweep is runnable on a laptop: the first thing to repeat is whether its transmitter-sign result holds with an independent implementation.",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>Whole-brain emulation: simulating a fly brain, not yet a mind</strong></p>\n<p>Whole-brain emulation means copying a brain&#39;s wiring into a simulation and running it. The only whole brain with a complete wiring diagram that is simulated end to end is an adult fruit fly&#39;s, 127,400 neurons and 52.8 million synapses, and the live question has shifted from &quot;can we?&quot; to &quot;how accurate must the copy be?&quot;</p>\n<p><strong>Where it stands.</strong> A preprint (not peer reviewed) takes the published fly model, <a href=\"https://doi.org/10.5281/zenodo.24117928\">reproduces its firing rates, and corrupts the wiring with ten kinds of copying error</a>: predictions survived losing 30% of synapses after one rescaling, but a wrong transmitter sign in 5% of neurons broke most copies, consistent with about 24 individually critical neurons. In March 2026 Eon Systems posted an <a href=\"https://eon.systems/updates/weve-uploaded-a-fruit-fly\">embodied virtual fly</a>; fly neuroscientists told <a href=\"https://www.theverge.com/ai-artificial-intelligence/894587/fly-brain-computer-upload\">The Verge</a> the claim was under-documented, the behaviour was not scored against real data, and &quot;the fly does not fly&quot;.</p>\n<p><strong>Who and what.</strong> UK funding includes <a href=\"https://gtr.ukri.org/projects?ref=BB%2FZ514317%2F1\">a C. elegans whole-brain digital twin</a> (BBSRC). Open code exists for <a href=\"https://github.com/michaela10c/connectome-fidelity\">connectome-fidelity metrics</a>.</p>\n<p><strong>What the lab could test.</strong> The error-tolerance sweep is runnable on a laptop: the first thing to repeat is whether its transmitter-sign result holds with an independent implementation.</p>\n</div>",
+  "content_hash": "sha256:27b5fc5c5341c48d28cc7fa485d8308f25dd02b88ff18b4f5e550d7743bfbdcc",
+  "media": [],
+  "generated": [
+    {
+      "sources": [],
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-03T00:51:02Z"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-03T00:51:02Z",
+      "note": null
+    }
+  ]
+}

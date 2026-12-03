@@ -1,0 +1,32 @@
+{
+  "blyg": "0.3",
+  "id": "5yhhgy11kf95eb8hxjg7m6yxj3",
+  "kind": "fragment",
+  "origin": "https://www.kinocomputing.com/",
+  "page": "memcomputing-computing-with-memory-in-the-physics-itself",
+  "author": {
+    "name": "Matthew McDowell-Sweet",
+    "url": "https://www.msweet.net/"
+  },
+  "created": "2026-12-03T00:51:02Z",
+  "updated": "2026-12-03T00:51:02Z",
+  "version": 1,
+  "content_md": "**Memcomputing: computing with memory in the physics itself**\n\nMemcomputing (Massimiliano Di Ventra's term) proposes circuits whose elements remember their past dynamics, so the same device stores and processes. Its digital version aims at hard combinatorial puzzles, and the pitch is that such circuits settle into a solution where a clocked processor would search. The lab has not yet found an independent, measured speed-up.\n\n**Where it stands.** The theory remains mostly one group's. A 2026 paper from Di Ventra's group at UC San Diego studies [phase-space engineering and collective dynamics](https://doi.org/10.1103/f8tv-jv1b); another, from a team including Yuriy Pershin, finds a [solvable-to-unsolvable transition driven by noise-induced chaos](https://doi.org/10.1063/5.0288274) in digital machines, which are classical differential equations that are simulated on ordinary computers, so any speed-up is a statement about simulating them. (Read at the level of titles and abstract openings; full texts not yet read.) Outside it: nanomagnetic self-organising logic gates from [Ghent](https://doi.org/10.1103/physrevapplied.16.024055) (cited 25 times), and a UK-funded [memcomputing arrays](https://explore.openaire.eu/search/project?projectId=ukri________%3A%3Aa4abef050fd52c66ec8a2ebf7609cc6c) project (£368,170), which uses the word for memristor arrays, a different thing.\n\n**What an outsider can use.** Small open demos: a [3-SAT solver demo](https://github.com/yuanhangzhang98/MemComputing_3SAT_demo) and a [circuit implementation](https://github.com/yuanhangzhang98/DMM_circuit) (no licence stated).\n\n**Money.** An NSF RAISE award, [MemComputing: From Software to Hardware](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2229880), about $0.88M from 2022.\n\n**What the lab could test.** Whether a simulated digital machine beats a modern SAT solver on equal hardware, on instances neither was tuned for: a cheap, falsifiable check of the speed-up claim.",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>Memcomputing: computing with memory in the physics itself</strong></p>\n<p>Memcomputing (Massimiliano Di Ventra&#39;s term) proposes circuits whose elements remember their past dynamics, so the same device stores and processes. Its digital version aims at hard combinatorial puzzles, and the pitch is that such circuits settle into a solution where a clocked processor would search. The lab has not yet found an independent, measured speed-up.</p>\n<p><strong>Where it stands.</strong> The theory remains mostly one group&#39;s. A 2026 paper from Di Ventra&#39;s group at UC San Diego studies <a href=\"https://doi.org/10.1103/f8tv-jv1b\">phase-space engineering and collective dynamics</a>; another, from a team including Yuriy Pershin, finds a <a href=\"https://doi.org/10.1063/5.0288274\">solvable-to-unsolvable transition driven by noise-induced chaos</a> in digital machines, which are classical differential equations that are simulated on ordinary computers, so any speed-up is a statement about simulating them. (Read at the level of titles and abstract openings; full texts not yet read.) Outside it: nanomagnetic self-organising logic gates from <a href=\"https://doi.org/10.1103/physrevapplied.16.024055\">Ghent</a> (cited 25 times), and a UK-funded <a href=\"https://explore.openaire.eu/search/project?projectId=ukri________%3A%3Aa4abef050fd52c66ec8a2ebf7609cc6c\">memcomputing arrays</a> project (£368,170), which uses the word for memristor arrays, a different thing.</p>\n<p><strong>What an outsider can use.</strong> Small open demos: a <a href=\"https://github.com/yuanhangzhang98/MemComputing_3SAT_demo\">3-SAT solver demo</a> and a <a href=\"https://github.com/yuanhangzhang98/DMM_circuit\">circuit implementation</a> (no licence stated).</p>\n<p><strong>Money.</strong> An NSF RAISE award, <a href=\"https://www.nsf.gov/awardsearch/showAward?AWD_ID=2229880\">MemComputing: From Software to Hardware</a>, about $0.88M from 2022.</p>\n<p><strong>What the lab could test.</strong> Whether a simulated digital machine beats a modern SAT solver on equal hardware, on instances neither was tuned for: a cheap, falsifiable check of the speed-up claim.</p>\n</div>",
+  "content_hash": "sha256:d59f960bdf010476fade3113699cde0ac3d1336eea6999055034f0ec289d74e3",
+  "media": [],
+  "generated": [
+    {
+      "sources": [],
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-03T00:51:02Z"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-03T00:51:02Z",
+      "note": null
+    }
+  ]
+}

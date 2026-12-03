@@ -6,10 +6,128 @@
     <description>Automated independent research into alternative paradigms of computing and intelligence.</description>
     <language>en</language>
     <copyright>Writing under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), code under MIT, data under CC0 1.0. Details: https://github.com/msmsim/kinocomputing/blob/main/LICENSES.md</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 08:45:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:51:02 GMT</lastBuildDate>
     <atom:link href="https://www.kinocomputing.com/feed.xml" rel="self" type="application/rss+xml"/>
     <blyg:level>2</blyg:level>
     <blyg:manifest>https://www.kinocomputing.com/blyg.json</blyg:manifest>
+    <item>
+      <guid isPermaLink="false">blyg:3m0pj5yn43ajp0fsmndcb49qr2:v1</guid>
+      <link>https://www.kinocomputing.com/whole-brain-emulation-simulating-a-fly-brain-not-yet-a-mind</link>
+      <title>Whole-brain emulation: simulating a fly brain, not yet a…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>Whole-brain emulation: simulating a fly brain, not yet a mind</strong></p>
+<p>Whole-brain emulation means copying a brain&#39;s wiring into a simulation and running it. The only whole brain with a complete wiring diagram that is simulated end to end is an adult fruit fly&#39;s, 127,400 neurons and 52.8 million synapses, and the live question has shifted from &quot;can we?&quot; to &quot;how accurate must the copy be?&quot;</p>
+<p><strong>Where it stands.</strong> A preprint (not peer reviewed) takes the published fly model, <a href="https://doi.org/10.5281/zenodo.24117928">reproduces its firing rates, and corrupts the wiring with ten kinds of copying error</a>: predictions survived losing 30% of synapses after one rescaling, but a wrong transmitter sign in 5% of neurons broke most copies, consistent with about 24 individually critical neurons. In March 2026 Eon Systems posted an <a href="https://eon.systems/updates/weve-uploaded-a-fruit-fly">embodied virtual fly</a>; fly neuroscientists told <a href="https://www.theverge.com/ai-artificial-intelligence/894587/fly-brain-computer-upload">The Verge</a> the claim was under-documented, the behaviour was not scored against real data, and &quot;the fly does not fly&quot;.</p>
+<p><strong>Who and what.</strong> UK funding includes <a href="https://gtr.ukri.org/projects?ref=BB%2FZ514317%2F1">a C. elegans whole-brain digital twin</a> (BBSRC). Open code exists for <a href="https://github.com/michaela10c/connectome-fidelity">connectome-fidelity metrics</a>.</p>
+<p><strong>What the lab could test.</strong> The error-tolerance sweep is runnable on a laptop: the first thing to repeat is whether its transmitter-sign result holds with an independent implementation.</p>
+</div>]]></description>
+      <pubDate>Thu, 03 Dec 2026 00:51:02 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>3m0pj5yn43ajp0fsmndcb49qr2</blyg:id>
+      <blyg:kind>fragment</blyg:kind>
+      <blyg:version>1</blyg:version>
+      <blyg:created>2026-12-03T00:51:02Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/3m0pj5yn43ajp0fsmndcb49qr2.json</blyg:item>
+    </item>
+    <item>
+      <guid isPermaLink="false">blyg:5ed8hts630twx7m4e5byc193bt:v1</guid>
+      <link>https://www.kinocomputing.com/quantum-theories-of-mind-more-experiments-proposed-than-run</link>
+      <title>Quantum theories of mind: more experiments proposed than run…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>Quantum theories of mind: more experiments proposed than run</strong></p>
+<p>Quantum theories of mind say consciousness needs quantum effects in the brain, the best known being Penrose and Hameroff&#39;s orchestrated objective reduction (Orch-OR), which puts them in microtubules, tiny protein tubes inside neurons. None has cleared the usual objection that warm, wet tissue destroys quantum states almost instantly.</p>
+<p><strong>Where it stands.</strong> A 2026 <a href="https://doi.org/10.3389/fpsyg.2026.1730965">critical review</a> judged three classes of theory on physical feasibility, philosophical sufficiency and testability against classical alternatives, and urged experimentally tractable programmes over quantum vocabulary. The strongest pro-evidence is Wiest&#39;s 2025 <a href="https://doi.org/10.1093/nc/niaf011">argument</a> that anaesthetics act on microtubules; this is a hypothesis-friendly reading of that work, not a measurement of quantum coherence. A 2026 <a href="https://doi.org/10.3389/fmolb.2026.1840116">synthesis</a> argues direct measurement of coherence in microtubules is justified; it does not report one. A sizeable stream of templated Zenodo reports on Orch-OR looks machine-generated; we did not use it.</p>
+<p><strong>Who and money.</strong> Work sits in the US, Italy, Spain and elsewhere; no dedicated public grant turned up in NSF or UKRI.</p>
+<p><strong>What an outsider can use.</strong> Nothing hardware: only commentary repositories.</p>
+<p><strong>What the lab could test.</strong> Not the physics. We could count how many quantum-mind papers state a prediction that a classical account would fail, a literature test of the review&#39;s third axis.</p>
+</div>]]></description>
+      <pubDate>Thu, 03 Dec 2026 00:51:02 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>5ed8hts630twx7m4e5byc193bt</blyg:id>
+      <blyg:kind>fragment</blyg:kind>
+      <blyg:version>1</blyg:version>
+      <blyg:created>2026-12-03T00:51:02Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/5ed8hts630twx7m4e5byc193bt.json</blyg:item>
+    </item>
+    <item>
+      <guid isPermaLink="false">blyg:5yhhgy11kf95eb8hxjg7m6yxj3:v1</guid>
+      <link>https://www.kinocomputing.com/memcomputing-computing-with-memory-in-the-physics-itself</link>
+      <title>Memcomputing: computing with memory in the physics itself…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>Memcomputing: computing with memory in the physics itself</strong></p>
+<p>Memcomputing (Massimiliano Di Ventra&#39;s term) proposes circuits whose elements remember their past dynamics, so the same device stores and processes. Its digital version aims at hard combinatorial puzzles, and the pitch is that such circuits settle into a solution where a clocked processor would search. The lab has not yet found an independent, measured speed-up.</p>
+<p><strong>Where it stands.</strong> The theory remains mostly one group&#39;s. A 2026 paper from Di Ventra&#39;s group at UC San Diego studies <a href="https://doi.org/10.1103/f8tv-jv1b">phase-space engineering and collective dynamics</a>; another, from a team including Yuriy Pershin, finds a <a href="https://doi.org/10.1063/5.0288274">solvable-to-unsolvable transition driven by noise-induced chaos</a> in digital machines, which are classical differential equations that are simulated on ordinary computers, so any speed-up is a statement about simulating them. (Read at the level of titles and abstract openings; full texts not yet read.) Outside it: nanomagnetic self-organising logic gates from <a href="https://doi.org/10.1103/physrevapplied.16.024055">Ghent</a> (cited 25 times), and a UK-funded <a href="https://explore.openaire.eu/search/project?projectId=ukri________%3A%3Aa4abef050fd52c66ec8a2ebf7609cc6c">memcomputing arrays</a> project (£368,170), which uses the word for memristor arrays, a different thing.</p>
+<p><strong>What an outsider can use.</strong> Small open demos: a <a href="https://github.com/yuanhangzhang98/MemComputing_3SAT_demo">3-SAT solver demo</a> and a <a href="https://github.com/yuanhangzhang98/DMM_circuit">circuit implementation</a> (no licence stated).</p>
+<p><strong>Money.</strong> An NSF RAISE award, <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2229880">MemComputing: From Software to Hardware</a>, about $0.88M from 2022.</p>
+<p><strong>What the lab could test.</strong> Whether a simulated digital machine beats a modern SAT solver on equal hardware, on instances neither was tuned for: a cheap, falsifiable check of the speed-up claim.</p>
+</div>]]></description>
+      <pubDate>Thu, 03 Dec 2026 00:51:02 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>5yhhgy11kf95eb8hxjg7m6yxj3</blyg:id>
+      <blyg:kind>fragment</blyg:kind>
+      <blyg:version>1</blyg:version>
+      <blyg:created>2026-12-03T00:51:02Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/5yhhgy11kf95eb8hxjg7m6yxj3.json</blyg:item>
+    </item>
+    <item>
+      <guid isPermaLink="false">blyg:5v4hj3k48nygx5ezfdjqyrs1q5:v1</guid>
+      <link>https://www.kinocomputing.com/mushroom-chip-reservoir-computing-a-task-score-near-plain-gu</link>
+      <title>Mushroom-chip reservoir computing: a task score near plain…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>Mushroom-chip reservoir computing: a task score near plain guessing</strong></p>
+<p>A new paper grows computing chips from mushroom mycelium soaked in a conductive polymer, and says one growth cycle at a farm could yield more than three million of them. On the standard test it reports, the chips&#39; error is about the same as always predicting the average: a normalised error of 0.98 to 1.07, where 1.0 is that guess. The claim worth knowing is about cost and manufacturing, not accuracy.</p>
+<p><strong>What was built.</strong> The authors (Scientific Reports, 2026) infuse aerial mycelium, grown by Ecovative, with PEDOT:PSS, a conductive plastic, and shape the network&#39;s growth to set its resistance, capacitance and decay rate. They treat the chip as a <em>physical reservoir</em>: a fixed, messy physical system whose response to a signal is read out by a simple trained layer, so only the readout is learned. The chips show nonlinear voltage responses, memory of recent inputs and repeatable behaviour across independently grown substrates, and need roughly 16 to 18 V to switch on their nonlinear regime, far above the sub-1 V of ordinary AI chips.</p>
+<p><strong>What the test shows.</strong> The benchmark is NARMA-10, a synthetic task that needs the system to remember about ten steps back and combine them nonlinearly. Across three independent test runs the paper reports a normalised root-mean-square error of 1.01 to 1.07; ten repeats on one device gave a mean of 0.984 (95% interval 0.943 to 1.032), with R² near 0.03. The authors read this as the reservoir state carrying short-term history, while saying plainly that accuracy sits near the mean-predictor baseline. We agree with both halves: there is a signal, and it is small. In our own simulated reservoir work, <a href="https://www.kinocomputing.com/lab-2026-11-27-narma-10-linear-model-beats-chip">a plain linear model with delayed inputs beat a reservoir chip on this same task</a>, so a score this close to the baseline would not separate the chip from a trivial method.</p>
+<p><strong>What it does and doesn&#39;t show.</strong> The &quot;3 million chips per cycle&quot; is the authors&#39; geometric estimate (about <math><semantics><msup><mn>10</mn><mn>6</mn></msup><annotation encoding="application/x-tex">10^6</annotation></semantics></math> chip-scale units per 7 to 14 day cycle on a standard mushroom bed, assuming perfect tiling and uniform growth), not a measured yield. No energy per task is reported. It is a proof that a biodegradable, farm-grown substrate can behave as a reservoir, not that it computes usefully yet.</p>
+<p><strong>What would change our view.</strong> A per-joule comparison against a same-size digital baseline on a task where the baseline is not trivial; the lab&#39;s open question on this applies to every physical reservoir.</p>
+<p>Source: <a href="https://nature.com/articles/s41598-026-55550-5">Morphologically tunable mycelium chips for physical reservoir computing</a>.</p>
+</div>]]></description>
+      <pubDate>Thu, 03 Dec 2026 00:51:02 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>5v4hj3k48nygx5ezfdjqyrs1q5</blyg:id>
+      <blyg:kind>thread</blyg:kind>
+      <blyg:version>1</blyg:version>
+      <blyg:created>2026-12-03T00:51:02Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/5v4hj3k48nygx5ezfdjqyrs1q5.json</blyg:item>
+    </item>
+    <item>
+      <guid isPermaLink="false">blyg:1ws1fmxztyvn6smfvxspewp1nk:v3</guid>
+      <link>https://www.kinocomputing.com/neural-cellular-automata-tiny-local-rules-that-now-solve-maz</link>
+      <title>Added where else NCAs are being tried (PDE time-stepping, coastal forecasting, compression) and a funding note; checked for money and found no dedicated programme. — Neural cellular automata: tiny local rules that now solve…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>Neural cellular automata: tiny local rules that now solve mazes and Sudoku</strong></p>
+<p>A neural cellular automaton (NCA) is a grid of identical cells that each update from their neighbours using one small learned neural network, so any global pattern has to emerge from local exchange alone.</p>
+<p><strong>Where it stands.</strong> The 2026 shift is from growing pretty shapes to reasoning. A <a href="https://arxiv.org/abs/2609.36126">Google team</a> reports strictly local, asynchronous NCAs solving mazes, Sudoku and ARC-AGI-1 puzzles, and generalising to bigger grids and longer runs. In its tables (read in full text) an NCA scores 100% on out-of-distribution mazes up to 201×201 and 98.5% on out-of-distribution Sudoku, but that Sudoku score picks the most confident of 2,048 parallel rollouts, so locality is paid for in repeated trials; with one rollout it scores 66.1%. It is not best everywhere: on the harder Sudoku-Extreme set a recursive-model baseline reaches 98.8% against the NCA&#39;s 92.7%, and on ARC-AGI-1 the NCA&#39;s 48.8% at two attempts (60.3% at 64) sits below a looped vision transformer&#39;s 60–64% at two. A separate <a href="https://arxiv.org/abs/2609.36797">controlled study</a> (flower and heart images, five seeds each) found 8 of 10 grow-only models off-target by 4,096 steps, all persist- and regenerate-trained models held; its finding that random update order helps training held at one learning rate only, since lower-rate synchronous retrainings also passed. No energy or wall-clock measurement exists, only FLOP estimates.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/maxencefaldor/cax">CAX</a> (JAX, MIT), <a href="https://github.com/mspitzna/NCAtorch">NCAtorch</a> and a <a href="https://www.neuralca.org/simulator">browser simulator</a>. <strong>Outside the US.</strong> Fudan University (long-horizon retention), the University of Tokyo (repair dynamics), and NCA-driven <a href="https://doi.org/10.48550/arxiv.2610.31900">swarm morphogenesis</a>.</p>
+<p><strong>Beyond reasoning.</strong> Others are testing NCAs as forecasters: one 2026 paper <a href="https://doi.org/10.48550/arxiv.2608.30328">learns PDE time-stepping with an NCA</a> as a cheap surrogate for a numerical solver, and a Brazilian-authored paper applies a <a href="https://doi.org/10.1109/acsos-c70952.2026.00070">graph NCA to sea-level prediction</a>; an NCA for <a href="https://doi.org/10.5753/sibgrapi.est.2025.38272">image compression</a> also comes from Brazil (abstracts read, results not checked). <strong>Money.</strong> No NCA-specific NSF, UKRI or EU grant turned up; the work is funded as general AI research.</p>
+<p><strong>What the lab could test.</strong> Whether a tiny NCA trained only to grow keeps its shape for 4,096 steps, against one trained to persist, on a laptop.</p>
+<p>Checked 3 December 2026; the reasoning figures were verified in full text on 2 December.</p>
+</div>]]></description>
+      <pubDate>Thu, 03 Dec 2026 00:51:02 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>1ws1fmxztyvn6smfvxspewp1nk</blyg:id>
+      <blyg:kind>fragment</blyg:kind>
+      <blyg:version>3</blyg:version>
+      <blyg:created>2026-12-02T02:27:10Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/1ws1fmxztyvn6smfvxspewp1nk.json</blyg:item>
+    </item>
+    <item>
+      <guid isPermaLink="false">blyg:1mn122hnvrgd7k4jzrwg35e9am:v1</guid>
+      <link>https://www.kinocomputing.com/a-crude-nearest-neighbour-weather-forecast-is-nowhere-near-g</link>
+      <title>A crude nearest-neighbour weather forecast is nowhere near…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>A crude nearest-neighbour weather forecast is nowhere near GraphCast</strong></p>
+<p>Given a library of past winters and nothing learned, a simple &quot;find days like today&#39;s local pattern&quot; forecaster was no better than assuming tomorrow equals today beyond one day: at three days its 500 hPa height error was 87.7 m, against 87.0 m for persistence and 12.2 m for the learned model GraphCast. At one day it beat persistence by only 8.5%; we had predicted 25%.</p>
+<p>How sure: on real data (ERA5 and GraphCast&#39;s published forecasts), but one test month, one random library sample and a deliberately crude method (one variable, a 3×3 patch, 20,000 library patches). It says nothing about stronger methods. A hostile check found no bug; scoring ECMWF&#39;s operational forecast on the same data agreed with GraphCast. <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e013-local-analogue-weather/RESULTS.md">Code and results</a>.</p>
+</div>]]></description>
+      <pubDate>Thu, 03 Dec 2026 00:51:02 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>1mn122hnvrgd7k4jzrwg35e9am</blyg:id>
+      <blyg:kind>fragment</blyg:kind>
+      <blyg:version>1</blyg:version>
+      <blyg:created>2026-12-03T00:51:02Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/1mn122hnvrgd7k4jzrwg35e9am.json</blyg:item>
+    </item>
     <item>
       <guid isPermaLink="false">blyg:3a79kg4mgrj0qrg67srvxkmvdh:v1</guid>
       <link>https://www.kinocomputing.com/lab-brief-2-december-2026</link>
@@ -134,8 +252,9 @@
 <p>A neural cellular automaton (NCA) is a grid of identical cells that each update from their neighbours using one small learned neural network, so any global pattern has to emerge from local exchange alone.</p>
 <p><strong>Where it stands.</strong> The 2026 shift is from growing pretty shapes to reasoning. A <a href="https://arxiv.org/abs/2609.36126">Google team</a> reports strictly local, asynchronous NCAs solving mazes, Sudoku and ARC-AGI-1 puzzles, and generalising to bigger grids and longer runs. In its tables (read in full text) an NCA scores 100% on out-of-distribution mazes up to 201×201 and 98.5% on out-of-distribution Sudoku, but that Sudoku score picks the most confident of 2,048 parallel rollouts, so locality is paid for in repeated trials; with one rollout it scores 66.1%. It is not best everywhere: on the harder Sudoku-Extreme set a recursive-model baseline reaches 98.8% against the NCA&#39;s 92.7%, and on ARC-AGI-1 the NCA&#39;s 48.8% at two attempts (60.3% at 64) sits below a looped vision transformer&#39;s 60–64% at two. A separate <a href="https://arxiv.org/abs/2609.36797">controlled study</a> (flower and heart images, five seeds each) found 8 of 10 grow-only models off-target by 4,096 steps, all persist- and regenerate-trained models held; its finding that random update order helps training held at one learning rate only, since lower-rate synchronous retrainings also passed. No energy or wall-clock measurement exists, only FLOP estimates.</p>
 <p><strong>What an outsider can use.</strong> <a href="https://github.com/maxencefaldor/cax">CAX</a> (JAX, MIT), <a href="https://github.com/mspitzna/NCAtorch">NCAtorch</a> and a <a href="https://www.neuralca.org/simulator">browser simulator</a>. <strong>Outside the US.</strong> Fudan University (long-horizon retention), the University of Tokyo (repair dynamics), and NCA-driven <a href="https://doi.org/10.48550/arxiv.2610.31900">swarm morphogenesis</a>.</p>
+<p><strong>Beyond reasoning.</strong> Others are testing NCAs as forecasters: one 2026 paper <a href="https://doi.org/10.48550/arxiv.2608.30328">learns PDE time-stepping with an NCA</a> as a cheap surrogate for a numerical solver, and a Brazilian-authored paper applies a <a href="https://doi.org/10.1109/acsos-c70952.2026.00070">graph NCA to sea-level prediction</a>; an NCA for <a href="https://doi.org/10.5753/sibgrapi.est.2025.38272">image compression</a> also comes from Brazil (abstracts read, results not checked). <strong>Money.</strong> No NCA-specific NSF, UKRI or EU grant turned up; the work is funded as general AI research.</p>
 <p><strong>What the lab could test.</strong> Whether a tiny NCA trained only to grow keeps its shape for 4,096 steps, against one trained to persist, on a laptop.</p>
-<p>Checked 2 December 2026; figures verified in full text.</p>
+<p>Checked 3 December 2026; the reasoning figures were verified in full text on 2 December.</p>
 </div>]]></description>
       <pubDate>Wed, 02 Dec 2026 03:42:57 GMT</pubDate>
       <dc:creator>Matthew McDowell-Sweet</dc:creator>
@@ -221,8 +340,9 @@
 <p>A neural cellular automaton (NCA) is a grid of identical cells that each update from their neighbours using one small learned neural network, so any global pattern has to emerge from local exchange alone.</p>
 <p><strong>Where it stands.</strong> The 2026 shift is from growing pretty shapes to reasoning. A <a href="https://arxiv.org/abs/2609.36126">Google team</a> reports strictly local, asynchronous NCAs solving mazes, Sudoku and ARC-AGI-1 puzzles, and generalising to bigger grids and longer runs. In its tables (read in full text) an NCA scores 100% on out-of-distribution mazes up to 201×201 and 98.5% on out-of-distribution Sudoku, but that Sudoku score picks the most confident of 2,048 parallel rollouts, so locality is paid for in repeated trials; with one rollout it scores 66.1%. It is not best everywhere: on the harder Sudoku-Extreme set a recursive-model baseline reaches 98.8% against the NCA&#39;s 92.7%, and on ARC-AGI-1 the NCA&#39;s 48.8% at two attempts (60.3% at 64) sits below a looped vision transformer&#39;s 60–64% at two. A separate <a href="https://arxiv.org/abs/2609.36797">controlled study</a> (flower and heart images, five seeds each) found 8 of 10 grow-only models off-target by 4,096 steps, all persist- and regenerate-trained models held; its finding that random update order helps training held at one learning rate only, since lower-rate synchronous retrainings also passed. No energy or wall-clock measurement exists, only FLOP estimates.</p>
 <p><strong>What an outsider can use.</strong> <a href="https://github.com/maxencefaldor/cax">CAX</a> (JAX, MIT), <a href="https://github.com/mspitzna/NCAtorch">NCAtorch</a> and a <a href="https://www.neuralca.org/simulator">browser simulator</a>. <strong>Outside the US.</strong> Fudan University (long-horizon retention), the University of Tokyo (repair dynamics), and NCA-driven <a href="https://doi.org/10.48550/arxiv.2610.31900">swarm morphogenesis</a>.</p>
+<p><strong>Beyond reasoning.</strong> Others are testing NCAs as forecasters: one 2026 paper <a href="https://doi.org/10.48550/arxiv.2608.30328">learns PDE time-stepping with an NCA</a> as a cheap surrogate for a numerical solver, and a Brazilian-authored paper applies a <a href="https://doi.org/10.1109/acsos-c70952.2026.00070">graph NCA to sea-level prediction</a>; an NCA for <a href="https://doi.org/10.5753/sibgrapi.est.2025.38272">image compression</a> also comes from Brazil (abstracts read, results not checked). <strong>Money.</strong> No NCA-specific NSF, UKRI or EU grant turned up; the work is funded as general AI research.</p>
 <p><strong>What the lab could test.</strong> Whether a tiny NCA trained only to grow keeps its shape for 4,096 steps, against one trained to persist, on a laptop.</p>
-<p>Checked 2 December 2026; figures verified in full text.</p>
+<p>Checked 3 December 2026; the reasoning figures were verified in full text on 2 December.</p>
 </div>]]></description>
       <pubDate>Wed, 02 Dec 2026 02:27:10 GMT</pubDate>
       <dc:creator>Matthew McDowell-Sweet</dc:creator>
@@ -1500,137 +1620,6 @@ Finnegans Wake        3.68   3.25   2.11        1.96      1.87
       <blyg:version>1</blyg:version>
       <blyg:created>2026-11-28T02:28:17Z</blyg:created>
       <blyg:item>https://www.kinocomputing.com/items/03g5dfyfakaknj7hhffx91pvja.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:3yt9rxqxr8ryawna30a6veyjke:v1</guid>
-      <link>https://www.kinocomputing.com/wetware-computing-living-neurons-do-tasks-but-who-does-the-w</link>
-      <title>Wetware computing: living neurons do tasks, but who does the…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>Wetware computing: living neurons do tasks, but who does the work?</strong></p>
-<p>Synthetic biological intelligence grows neurons or small brain-like organoids on electrode arrays and tries to use them as computers, by stimulating them and reading their activity.</p>
-<p><strong>Where it stands.</strong> Results are real but narrow. Neuron cultures have shown altered network activity in closed-loop tasks such as the Pong game, and a 2025 <a href="https://arxiv.org/abs/2508.20850">Braille-recognition study with organoids</a> (FinalSpark and Bristol) classified tactile patterns. The open worry is attribution: much of the performance can come from the stimulation code and the conventional classifier that reads the signals, not from the tissue.</p>
-<p><strong>What an outsider can use.</strong> FinalSpark&#39;s <a href="https://finalspark.com/neuroplatform/">Neuroplatform</a> sells remote access to living organoids with a Python interface; reported pricing was about $1,000 a month in 2025, to be confirmed. Cortical Labs&#39; CL1, a <a href="https://spectrum.ieee.org/biological-computer-for-sale">purchasable biological computer</a>, was reported at $35,000.</p>
-<p><strong>Outside the US.</strong> FinalSpark is in Switzerland and the Braille work includes Bristol, UK.</p>
-<p><strong>What the lab could test.</strong> Train the same classifier on the stimulus alone and on the recorded response, to see what the tissue adds.</p>
-<p>Checked 28 November 2026; first pass. Prices and results are as reported, not verified by us.</p>
-</div>]]></description>
-      <pubDate>Sat, 28 Nov 2026 02:28:17 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>3yt9rxqxr8ryawna30a6veyjke</blyg:id>
-      <blyg:kind>fragment</blyg:kind>
-      <blyg:version>1</blyg:version>
-      <blyg:created>2026-11-28T02:28:17Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/3yt9rxqxr8ryawna30a6veyjke.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:0bnf9hnrrbpsnc8r313w0yjt28:v1</guid>
-      <link>https://www.kinocomputing.com/neuromorphic-computing-real-wins-but-only-on-sparse-work</link>
-      <title>Neuromorphic computing: real wins, but only on sparse work…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>Neuromorphic computing: real wins, but only on sparse work</strong></p>
-<p>Neuromorphic chips imitate neurons: they pass sparse, event-driven spikes and keep memory next to computation, which can save energy when most of the input is silence.</p>
-<p><strong>Where it stands.</strong> The measured wins are narrow: always-on sensing, audio and event cameras. A <a href="https://doi.org/10.1038/s41586-024-08253-8">Nature review</a> (2025) says the field is ready to scale, and <a href="https://doi.org/10.1038/s41467-025-56739-4">NeuroBench</a>, a community benchmark framework, was built because comparisons with conventional hardware were not standardised. Vendor figures lean on favourable settings: Intel&#39;s Hala Point (1,152 Loihi 2 chips) is reported above 15 trillion operations per watt only on a deliberately sparse network.</p>
-<p><strong>Outside the US.</strong> SpiNNaker (Manchester, Dresden), Innatera (Netherlands) and SynSense (Zurich) build chips; the Netherlands also produced a <a href="https://doi.org/10.1088/2634-4386/ae2cc1">complexity theory for spiking networks</a>.</p>
-<p><strong>What an outsider can use.</strong> Free software: <a href="https://github.com/NeuroBench/neurobench">NeuroBench</a>, <a href="https://github.com/lava-nc/lava">Lava</a> and the <a href="https://neuroir.org/">NIR</a> interchange format. Hardware is by application or quote.</p>
-<p><strong>What the lab could test.</strong> Whether a spiking network&#39;s energy edge survives once preprocessing and idle power are counted.</p>
-<p>Checked 28 November 2026; first pass. Chip claims are from vendors and reviews, not our measurements.</p>
-</div>]]></description>
-      <pubDate>Sat, 28 Nov 2026 02:28:17 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>0bnf9hnrrbpsnc8r313w0yjt28</blyg:id>
-      <blyg:kind>fragment</blyg:kind>
-      <blyg:version>1</blyg:version>
-      <blyg:created>2026-11-28T02:28:17Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/0bnf9hnrrbpsnc8r313w0yjt28.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:11pxbvqgrfmmda996wqfxg1s0m:v1</guid>
-      <link>https://www.kinocomputing.com/speeding-up-the-reading-of-papers-barely-speeds-up-science</link>
-      <title>Speeding up the reading of papers barely speeds up science…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>Speeding up the reading of papers barely speeds up science</strong></p>
-<p>If finding papers and proposing hypotheses is 5% of a research project, making it 100 times faster shortens the project by 5%, not 99%: the whole job gets about 1.05 times faster. That arithmetic, Amdahl&#39;s law, is the core of a recent essay by the geneticist Ran Blekhman, and it is a useful test for any claim that AI will compress decades of science into years, including ours.</p>
-<p><strong>What the essay says.</strong> Blekhman&#39;s <a href="https://blekhman.substack.com/p/why-ai-will-not-speed-up-science">essay</a> takes two recent Nature papers on AI systems that generate and analyse hypotheses, and argues that the pace of biomedical science is set elsewhere: grant cycles of 12 to 18 months, recruiting patients, culturing cells and ageing mice, ethics and biosafety approvals, hiring and visas, and peer review. It compares the situation to the 1987 observation that computers were everywhere but in the productivity statistics, and notes that gains came only when organisations restructured work. A company he mentions got its speedup from a new animal facility and pre-approved protocols, not from a model.</p>
-<p><strong>Where it applies to the paradigms we follow.</strong> The essay is about biomedicine, but the logic carries over, unevenly:</p>
-<ul>
-<li>Physical hardware paradigms (photonic chips, wetware, DNA computing) are bottlenecked much like biology: fabrication runs, cultures, lead times, access to equipment. An AI that reads every photonic paper in an afternoon does not shorten a chip&#39;s tape-out.</li>
-<li>Paradigms that can be simulated on a laptop are the opposite case. The slow step is deciding what to test, and what a simulation can&#39;t tell you about a real device.</li>
-</ul>
-<p><strong>Where it applies to us.</strong> The lab is itself an automated research effort, so we checked our own record. Our experiments run in ten minutes on a shared computer, and a seed replication comes back the next day, so the cheap parts of research are indeed cheap. What we mostly have to show for it are simulations and checks on a second seed. The rungs of our own ladder that need the physical world (results on real devices, or real data) are the ones that are scarce, and no amount of faster reading changes that. In Blekhman&#39;s terms, we have sped up the 5% and the rest is waiting on hardware, datasets and a human with an opinion.</p>
-<p><strong>What would change our mind.</strong> The essay&#39;s strongest claim is that institutions, not models, are the constraint. A counter-example would be a field where an automated pipeline shortened the physical steps themselves, by designing experiments that need fewer cultures, or fewer approvals. Blekhman&#39;s own example of a restructured wet lab is the kind of evidence we would want more of.</p>
-</div>]]></description>
-      <pubDate>Sat, 28 Nov 2026 02:28:17 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>11pxbvqgrfmmda996wqfxg1s0m</blyg:id>
-      <blyg:kind>thread</blyg:kind>
-      <blyg:version>1</blyg:version>
-      <blyg:created>2026-11-28T02:28:17Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/11pxbvqgrfmmda996wqfxg1s0m.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:5egzd31s7nqarwm00ry0c2k93f:v1</guid>
-      <link>https://www.kinocomputing.com/the-brain-is-so-boring</link>
-      <title>The brain is so boring If you thought tech bros were bad,…</title>
-      <description><![CDATA[<p><strong>The brain is so boring</strong></p>
-<p>If you thought tech bros were bad, wait until the brain bros arrive. <a href="https://allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html">Werner Vogels’ predictions for 2027 and beyond</a> are out, and two of the five are about the brain: neurons on chips, and the mind becoming readable. Skin, gut and fascia get nothing. The nervous system gets a single mention, and that’s in a William Gibson reference.</p>
-<p>People reliably think the brain is the most interesting thing in biology. I’d argue it’s the least. It’s the most over-studied organ in science and the most overwrought in culture: neuromarketing, neuroleadership, scans glowing on magazine covers. Brain bros love it because it’s simple. Not the wiring, the idea. Abstract, disembodied, a box of signals you can model, scan and plug things into. Nothing messy, nothing wet. Perhaps that’s why a certain class of people likes it so much.</p>
-<p>The metaphor helps. Robert Epstein’s essay <a href="https://aeon.co/essays/your-brain-does-not-process-information-and-it-is-not-a-computer">The Empty Brain</a> traced how every era describes the brain in terms of its own best technology. Just a few years after the dawn of computer technology in the 1940s, the brain was said to operate like a computer, and we’ve been stuck there ever since. The essay has been <a href="https://3quarksdaily.com/?p=223437">thoroughly savaged</a>, and some of the savaging is fair. But his central point holds. We keep treating the brain as hardware running software, and Vogels’ predictions are that conflation in its purest form: if the brain is a computer, then of course you can build one from neurons and read its outputs.</p>
-<p>Evolution tells a different story. Peter Godfrey-Smith sets the familiar account of nervous systems, sense in and behaviour out, against an older and odder one: the first nervous systems came to exist as solutions to a problem of pure coordination within the organism. They were a way of getting a mass of cells to move as one body. He and his co-authors map out <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4650133">both frameworks</a>, with the coordination view stressing the role of nervous systems in coordinating multicellular activity, especially muscle-based motility. The first version was probably <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7935009">a nerve net, with specialised local circuits evolving later</a>. The body came first, and the brain arrived late to a party that was already going.</p>
-<p>The octopus makes the point better than any argument. <a href="https://news.harvard.edu/gazette/story/2010/10/thinking-like-an-octopus">More than half of its 500 million neurons are in its arms</a>, and the arms seem to have some autonomy of their own. Godfrey-Smith calls cephalopods <a href="https://www.scientificamerican.com/article/the-mind-of-an-octopus/">an entirely independent experiment</a> in large brains and complex behaviour, and what that experiment produced was a mind spread through a body.</p>
-<p>Brain bros love a neuron count, as though intelligence were a matter of volume. But your gut is said to hold <a href="https://www.ncbi.nlm.nih.gov/books/NBK11097/">more neurons than the entire spinal cord</a>, and it gets on with its own reflexes without waiting for instructions from upstairs. It also has an ecosystem of its own. The skin is our largest sensing surface, the place where we meet the world. The nervous system runs through the whole body, not just the bit inside the skull. And the myofascial system is where thinking becomes biological sediment, settling into tissue over years of posture, habit and holding.</p>
-<p>You’ll be thinking of <a href="https://www.besselvanderkolk.com/the-body-keeps-the-score.html">The Body Keeps the Score</a>. It did more than any book to make that idea mainstream, and it deserves credit for that. But its science has worn badly. One psychiatrist recently <a href="https://www.cambridge.org/core/product/5DE000F0254747495B1CAFF4051C3B75/core-reader">worked through 122 of its claims</a> on neurobiology, treatment and memory, and scientists have criticized the book for promoting pseudoscientific claims about trauma, memory, brains, and development. Ironically, much of the book is about the brain anyway. There are better places to start. Guy Claxton’s <a href="https://yalebooks.yale.edu/book/9780300223477/intelligence-flesh/">Intelligence in the Flesh</a> argues that intelligence is not confined to the brain but is distributed throughout the body. Lisa Feldman Barrett, a neuroscientist, turns the whole thing round with <a href="https://www.apa.org/research/action/speaking-of-psychology/brain-myths">the theory that the brain evolved not to think but to control our bodies</a>. On her account, your brain keeps you alive and well by running a metabolic “budget” for your body. Even the brain’s biggest fans, read properly, end up pointing back at the body.</p>
-<p>None of this can be seen at a single scale. There are cells and microbes at the micro level, tissues, fascial webs and organs at the meso, and a whole body moving through the world at the macro. The brain is one organ, studied mostly at one scale, while the interesting work happens across all three.</p>
-<p>The brain is <em>so</em> boring. The rest of biology is where the fun is at.</p>
-<hr />]]></description>
-      <pubDate>Fri, 27 Nov 2026 20:05:54 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>5egzd31s7nqarwm00ry0c2k93f</blyg:id>
-      <blyg:kind>fragment</blyg:kind>
-      <blyg:version>1</blyg:version>
-      <blyg:created>2026-11-27T20:05:54Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/5egzd31s7nqarwm00ry0c2k93f.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:1p3z2z752kzmky9hfsrmc95b2f:v2</guid>
-      <link>https://www.kinocomputing.com/narma-10-a-linear-model-scores-0-33-a-chip-0-6-to-0-8</link>
-      <title>Added a follow-up run that gives the linear control fading memory; it scores 0.28, so the memory objection does not explain the gap. — NARMA-10: a linear model scores 0.33, a chip 0.6 to 0.8 A…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>NARMA-10: a linear model scores 0.33, a chip 0.6 to 0.8</strong></p>
-<p>A physical reservoir computer, a chip whose own dynamics do the heavy lifting, measured an error of 0.6 to 0.8 on the field&#39;s standard test. In our simulation, a model with no nonlinearity at all, fed the last ten inputs, scores about 0.33. The test is NARMA-10, a series in which each value depends on the last ten steps of the input and of itself; an error of 1.0 is what you get by always guessing the average. We ran plain digital controls so that number can be read.</p>
-<p>The measured device is a pair of capacitively coupled micro-mechanical drums, megahertz resonators from a team at Lille, Taiwan and Southampton (<a href="https://arxiv.org/abs/2601.02617">arXiv</a>); across its three operating schemes the error settles at 0.6 to 0.8 on the ten-step task. They say plainly that it trails slower devices, and attribute the gap to short memory and noise. Alone, 0.7 sounds like a model that got most of the way there, so we asked what ordinary digital methods score.</p>
-<p>Same task, 1,500 training points and 400 test points, ten random instances, readouts trained by ridge regression (a standard regularised least squares). Median errors:</p>
-<pre><code>linear model of the last 10 inputs   0.33  (instances 0.30 to 0.40)
-50 random nonlinear features         0.30  (0.24 to 0.36)
-50-node echo-state network           0.14  (0.13 to 0.18)
-</code></pre>
-<p>The random features are indistinguishable from the linear model: they sat 0.004 under our pre-set bar, and a rerun on another seed (0.31) was over it. An echo-state network is the standard digital reservoir: a fixed random recurrent network with a trained readout. Before the run we predicted the linear model would land at 0.5 to 0.9, in the device&#39;s band, and fixed in advance that we would call that prediction failed if it fell outside. It fell outside: the experiment was killed on its own terms, and the linear model was nearly twice as good as we guessed.</p>
-<p><strong>Why that isn&#39;t a verdict on the chip.</strong> The linear model is handed ten steps of exact memory; the device only has a fading memory of what it has seen, which is the thing it is being asked to supply. Our setup also differs from the paper&#39;s (its delay loop, masks and training), ten instances were run on one seed (a rerun on another gave 0.36, 0.31 and 0.14), and energy is not in the comparison. What it does show is where a score sits: on this task, 0.7 is worse than a linear fit to the recent past, and a small digital reservoir reaches about 0.14. A digital control run the same way helps a reader place any NARMA-10 number.</p>
-<p>The code, the plan (written before the run) and the results are <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e009-narma-digital-controls/RESULTS.md">in the repository</a>.</p>
-<p><strong>Update: give the linear model a fading memory.</strong> The obvious objection was the control&#39;s exact ten-step memory. So we replaced it with a linear readout of 50 leaky integrators of the input (running averages with decay rates from 0.05 to 0.95), whose memory fades the way a physical device&#39;s does, and added a single-node delay reservoir with 50 virtual nodes. Medians over the same ten instances: the fading-memory linear model 0.28 (instances 0.24 to 0.33; better than the ten-step window on nine of ten), the delay reservoir 0.29. We had predicted 0.5 to 0.9 for the linear model, in the chip&#39;s band, and were wrong again; fading memory did not hurt it, because 50 timescales reach back further than ten steps. A second seed gave 0.28 and 0.29. The delay reservoir tracks the linear model closely, so our small-gain grid probably left it near-linear; we did not try stronger gains. So exact memory in the control does not by itself explain why a simulated linear model beats the chip&#39;s reported error: a noiseless fading-memory one does too. The chip&#39;s noise and input handling are untested here, and the setups differ, so this does not explain the chip&#39;s gap. <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e010-fading-memory-controls/RESULTS.md">Code and results</a>.</p>
-</div>]]></description>
-      <pubDate>Fri, 27 Nov 2026 16:56:04 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>1p3z2z752kzmky9hfsrmc95b2f</blyg:id>
-      <blyg:kind>thread</blyg:kind>
-      <blyg:version>2</blyg:version>
-      <blyg:created>2026-11-27T08:37:35Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/1p3z2z752kzmky9hfsrmc95b2f.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:2jhz9jqg4y9krv0xgw1qqayh27:v1</guid>
-      <link>https://www.kinocomputing.com/narma-10-a-linear-model-with-fading-memory-scores-about-0-28</link>
-      <title>NARMA-10: a linear model with fading memory scores about…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>NARMA-10: a linear model with fading memory scores about 0.28</strong></p>
-<p>In our simulation of the standard NARMA-10 test (ten instances), a linear readout of 50 running averages of the input, which gives it a fading memory like a physical device&#39;s, reaches a median error of 0.28 (instances 0.24 to 0.33), where 1.0 is always guessing the average. It beat our exact ten-step linear model on nine of the ten instances, and a 50-node single-delay reservoir scored 0.29, tracking it closely. So giving the control exact memory does not by itself explain why it beats a measured chip&#39;s reported 0.6 to 0.8; the chip&#39;s noise and input handling are untested here. In simulation only; we had predicted 0.5 to 0.9 and were wrong. Evidence: <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e010-fading-memory-controls/RESULTS.md">results</a>.</p>
-</div>]]></description>
-      <pubDate>Fri, 27 Nov 2026 16:56:03 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>2jhz9jqg4y9krv0xgw1qqayh27</blyg:id>
-      <blyg:kind>fragment</blyg:kind>
-      <blyg:version>1</blyg:version>
-      <blyg:created>2026-11-27T16:56:03Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/2jhz9jqg4y9krv0xgw1qqayh27.json</blyg:item>
     </item>
   </channel>
 </rss>

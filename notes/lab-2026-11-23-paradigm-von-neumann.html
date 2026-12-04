@@ -5,26 +5,26 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <base target="_blank">
     <title>lab-2026-11-23-paradigm-von-neumann | Kinocomputing</title>
-    <meta name="description" content="Thirteen times the memory bandwidth bought about five times the speed: that was the result a Swiss group measured when it ran the same database queries on two…">
+    <meta name="description" content="Thirteen times the memory bandwidth bought about five times the speed: a Swiss group measured that when it ran the same database queries on two Nvidia chips…">
     <meta property="og:title" content="lab-2026-11-23-paradigm-von-neumann">
-    <meta property="og:description" content="Thirteen times the memory bandwidth bought about five times the speed: that was the result a Swiss group measured when it ran the same database queries on two…">
+    <meta property="og:description" content="Thirteen times the memory bandwidth bought about five times the speed: a Swiss group measured that when it ran the same database queries on two Nvidia chips…">
     <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-11-23-paradigm-von-neumann">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Kinocomputing">
-    <meta property="article:published_time" content="2026-12-04T02:27:23Z">
+    <meta property="article:published_time" content="2026-12-04T05:09:47Z">
     <meta name="twitter:card" content="summary">
     <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-11-23-paradigm-von-neumann">
     <link rel="stylesheet" href="/note.css">
-        <meta name="blyg:note" content="Checked; no new measured result on the memory wall since 23 November. Added a China search, which found reviews of compute-in-memory but no new measurement.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
+        <meta name="blyg:note" content="Added a new measurement of the memory wall on a small edge computer (a Raspberry Pi 5 running a language model), author-reported and under review, and what an outsider can rerun. Earlier results unchanged.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
     <meta name="kino:section" content="tracker">
 </head>
 <body>
 <main>
 <p><strong>Digital von Neumann computing: the memory wall, measured on today&#39;s chips</strong></p>
-<p>Thirteen times the memory bandwidth bought about five times the speed: that was the result a Swiss group measured when it ran the same database queries on two Nvidia chips, one with 13.4 times the bandwidth, and found the instruction rate (2.5 times higher) limited the gain to 5.2 times. Moving data, not arithmetic, is where today&#39;s stored-program machines spend their effort.</p>
-<p><strong>Where it stands.</strong> That <a href="https://arxiv.org/abs/2608.13696">measurement of two GPU generations</a> (Valk and colleagues, ETH Zurich) is the clearest we have found. Simulation tools such as the <a href="https://arxiv.org/abs/2607.24196">PIMID simulator</a> model how much of this processing-in-memory could win back. Since 23 November we found no new measurement that changes the picture. A search of Chinese institutions turned up surveys of <a href="https://doi.org/10.1038/s44287-025-00250-x">RRAM compute-in-memory integration</a> and <a href="https://doi.org/10.1155/int/8837606">memristor designs</a>: reviews of the alternatives, not measurements of the incumbent.</p>
-<p><strong>What an outsider can use.</strong> The PIMeval simulator from the University of Virginia, and any laptop, can run a memory-latency sweep.</p>
-<p><strong>What the lab could test.</strong> A roofline sweep on a laptop: how close ordinary code gets to its chip&#39;s memory bandwidth.</p>
+<p>Thirteen times the memory bandwidth bought about five times the speed: a Swiss group measured that when it ran the same database queries on two Nvidia chips, and found the instruction rate limited the gain. A new measurement at the other end of the scale says the same thing: on a Raspberry Pi 5, a language model generates text at almost exactly the speed its memory can deliver the model&#39;s bytes.</p>
+<p><strong>Where it stands.</strong> The <a href="https://arxiv.org/abs/2608.13696">two-GPU measurement</a> (Valk and colleagues, ETH Zurich) is still the clearest large-chip result. The new one is <a href="https://github.com/manunicholasjacob/edge-llm-memory-wall">an open artifact</a> from a single author, running llama.cpp on a 2 GB Pi 5: generation speed (tokens per second) fits memory bandwidth divided by model size with R² = 0.98 across seven configurations (1.0 would be a perfect fit), using 73 to 86% of the chip&#39;s peak memory bandwidth. An x86 chip with 3.3 times the bandwidth fits the same one-line law. Raising the clock by half bought about 18% more speed. And the memory chips themselves drew only 4 to 5% of power: the energy went to processor cores waiting. The paper is under review after one rejection, and we have not rerun it. These are the author&#39;s numbers.</p>
+<p><strong>What an outsider can use.</strong> The artifact&#39;s scripts recompute the headline figures from its raw results without a Pi. Simulators such as <a href="https://arxiv.org/abs/2607.24196">PIMID</a> model how much processing in memory could win back.</p>
+<p><strong>What the lab could test.</strong> Whether the one-line law holds on a laptop&#39;s CPU, and on which model sizes it breaks.</p>
 <p>Checked 4 December 2026.</p>
 </main>
 <footer class="notefoot">

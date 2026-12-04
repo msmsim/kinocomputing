@@ -184,14 +184,44 @@
       "used_in": []
     },
     {
-      "id": "890-violet-toads",
+      "id": "r-f27b7a1d03",
+      "url": "https://github.com/manunicholasjacob/edge-llm-memory-wall",
+      "title": "The Memory Wall at the Edge of Language: LLM Inference on a 2 GB CPU",
+      "site": "github.com",
+      "added": "2026-12-04",
+      "from": "lab",
+      "paradigms": [
+        "von-neumann"
+      ],
+      "why": "Open artifact, author-reported and under review: on a Raspberry Pi 5, LLM decode speed fits memory bandwidth over model size (R²=0.98); DRAM draws only 4-5% of power.",
+      "used_in": [
+        "lab-2026-11-23-paradigm-von-neumann"
+      ]
+    },
+    {
+      "id": "906-plum-crabs",
       "url": "https://blyg.aneeshsathe.com/t/2gy0saddz70yhxhdbns5t13mmw",
       "title": "The Thicket as an ecology of high-entropy thinking",
       "site": "blyg.aneeshsathe.com",
       "added": "2026-12-04",
       "from": "pi",
       "paradigms": [],
-      "why": "Essay on environments that keep many possibilities open, and on AI as flattening or widening them.",
+      "why": "An essay on habitats that hold many possibilities open, with islands of stability to explore from, and on whether AI flattens or enriches them. Read in excerpt only; the page blocks automated readers.",
+      "used_in": [
+        "lab-2026-12-04-a-thicket-is-islands-in-a-continuum"
+      ]
+    },
+    {
+      "id": "r-07dcf803e5",
+      "url": "https://doi.org/10.1016/j.biosystems.2026.105921",
+      "title": "Thermodynamic constraints as organizing principles of neural efficiency and cognitive architecture",
+      "site": "doi.org",
+      "added": "2026-12-04",
+      "from": "lab",
+      "paradigms": [
+        "physical-limits"
+      ],
+      "why": "A 2026 BioSystems paper that replaces the '2 bits per synapse' convention with a firing-statistics model; a corrigendum followed in October. Abstract only; not yet read in full.",
       "used_in": []
     },
     {

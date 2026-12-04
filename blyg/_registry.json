@@ -958,10 +958,10 @@
     "lab-2026-11-23-paradigm-von-neumann": {
       "id": "60chsx26dacxabzfn1y0kg0nbv",
       "created": "2026-11-23T11:06:21Z",
-      "hash": "sha256:2ebb219117d0fd0133a3fea21494f5d12c6cee60bc2f05de16e6ace169129d92",
+      "hash": "sha256:0b5c6e9c6a03ce75832e1138506858cfd3ff78f84f4c56cf82aded97d73c4843",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-04T02:27:23Z"
+        "at": "2026-12-04T05:09:47Z"
       },
       "changelog": [
         {
@@ -973,9 +973,14 @@
           "version": 2,
           "at": "2026-12-04T02:27:23Z",
           "note": "Checked; no new measured result on the memory wall since 23 November. Added a China search, which found reviews of compute-in-memory but no new measurement."
+        },
+        {
+          "version": 3,
+          "at": "2026-12-04T05:09:47Z",
+          "note": "Added a new measurement of the memory wall on a small edge computer (a Raspberry Pi 5 running a language model), author-reported and under review, and what an outsider can rerun. Earlier results unchanged."
         }
       ],
-      "seen": "c5872dfd6f90105f",
+      "seen": "716f05eaf5d8991d",
       "page": "digital-von-neumann-computing-the-memory-wall-measured-on-to",
       "moved_from": [
         "digital-von-neumann-computing-the-wall-moves-it-doesnt-vanis"
@@ -2913,6 +2918,25 @@
       ],
       "seen": "14c728f3e360d95c",
       "page": "a-check-against-old-skills-protected-them-by-refusing-to-lea"
+    },
+    "lab-2026-12-04-a-thicket-is-islands-in-a-continuum": {
+      "id": "70xn2f7v87b0ar7gx2zwerxtk1",
+      "created": "2026-12-04T05:09:47Z",
+      "hash": "sha256:4889b0202bee87d05c4ae0494dc31b240340040e828958b787f6b9eef46a64a7",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-04T05:09:47Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-04T05:09:47Z",
+          "note": null
+        }
+      ],
+      "seen": "e9147f27ec3e52b9",
+      "page": "a-thicket-is-islands-of-stability-in-a-continuum"
     },
     "lab-2026-12-04-ai-vs-physics-on-record-extremes-depends-on-how-you-score": {
       "id": "47zrnt2frrm6ehpyspnmctbqkh",

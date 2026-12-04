@@ -1,0 +1,32 @@
+{
+  "blyg": "0.3",
+  "id": "4kcp0w33k0qfmz7h58fdz86eb0",
+  "kind": "fragment",
+  "origin": "https://www.kinocomputing.com/",
+  "page": "physical-limits-of-computation-no-one-has-yet-erased-a-bit-f",
+  "author": {
+    "name": "Matthew McDowell-Sweet",
+    "url": "https://www.msweet.net/"
+  },
+  "created": "2026-12-04T02:27:23Z",
+  "updated": "2026-12-04T02:27:23Z",
+  "version": 1,
+  "content_md": "**Physical limits of computation: no one has yet erased a bit for less than the floor**\n\nErasing one bit of information must, on the standard account, release at least $k_B T \\ln 2$ of heat: about 2.9 zeptojoules (a zeptojoule is $10^{-21}$ J) at room temperature, hundreds of thousands of times less than the roughly femtojoule ($10^{-15}$ J) a modern chip spends switching one gate. This is the Landauer limit, and it is the floor under every other paradigm on this tracker.\n\n**Where it stands.** The limit is a bound for erasure at equilibrium, and experiments have so far approached it rather than gone through it. A Chinese group (Hubei University of Technology) reports [quantum-consistent Landauer erasure in spin-transfer-torque magnetic tunnel junctions](https://doi.org/10.1039/d5na01057h), the memory cells inside spintronic memory chips, which they present as a direct realisation in a practical nanodevice, combining micromagnetic simulation with optical measurement. We read only the abstract; the paywalled paper's per-bit figure is unchecked here. Claims of going below the floor depend on how the controller's own cost is counted, a question still open in the literature; we haven't verified any such claim. Meanwhile a theory preprint, [on the rate of convergence to the Landauer limit](https://doi.org/10.5281/zenodo.18922171), is on Zenodo and not peer reviewed.\n\n**What an outsider can use.** Open code simulates [one-bit memories at the Landauer limit](https://github.com/argou/limits_of_landauer_and_second_law) and [thermodynamic computers](https://github.com/swhitelam/thermo_gd) in Python and C++.\n\n**What the lab could test.** Whether a simulated erasure protocol's total cost, controller included, ever drops below $k_B T \\ln 2$.\n\nChecked 4 December 2026; first pass.",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>Physical limits of computation: no one has yet erased a bit for less than the floor</strong></p>\n<p>Erasing one bit of information must, on the standard account, release at least <math><semantics><mrow><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi><mrow><mspace width=\"0.1667em\"></mspace><mi>ln</mi><mo>⁡</mo><mspace width=\"0.1667em\"></mspace></mrow><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">k_B T \\ln 2</annotation></semantics></math> of heat: about 2.9 zeptojoules (a zeptojoule is <math><semantics><msup><mn>10</mn><mrow><mo lspace=\"0em\" rspace=\"0em\">−</mo><mn>21</mn></mrow></msup><annotation encoding=\"application/x-tex\">10^{-21}</annotation></semantics></math> J) at room temperature, hundreds of thousands of times less than the roughly femtojoule (<math><semantics><msup><mn>10</mn><mrow><mo lspace=\"0em\" rspace=\"0em\">−</mo><mn>15</mn></mrow></msup><annotation encoding=\"application/x-tex\">10^{-15}</annotation></semantics></math> J) a modern chip spends switching one gate. This is the Landauer limit, and it is the floor under every other paradigm on this tracker.</p>\n<p><strong>Where it stands.</strong> The limit is a bound for erasure at equilibrium, and experiments have so far approached it rather than gone through it. A Chinese group (Hubei University of Technology) reports <a href=\"https://doi.org/10.1039/d5na01057h\">quantum-consistent Landauer erasure in spin-transfer-torque magnetic tunnel junctions</a>, the memory cells inside spintronic memory chips, which they present as a direct realisation in a practical nanodevice, combining micromagnetic simulation with optical measurement. We read only the abstract; the paywalled paper&#39;s per-bit figure is unchecked here. Claims of going below the floor depend on how the controller&#39;s own cost is counted, a question still open in the literature; we haven&#39;t verified any such claim. Meanwhile a theory preprint, <a href=\"https://doi.org/10.5281/zenodo.18922171\">on the rate of convergence to the Landauer limit</a>, is on Zenodo and not peer reviewed.</p>\n<p><strong>What an outsider can use.</strong> Open code simulates <a href=\"https://github.com/argou/limits_of_landauer_and_second_law\">one-bit memories at the Landauer limit</a> and <a href=\"https://github.com/swhitelam/thermo_gd\">thermodynamic computers</a> in Python and C++.</p>\n<p><strong>What the lab could test.</strong> Whether a simulated erasure protocol&#39;s total cost, controller included, ever drops below <math><semantics><mrow><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi><mrow><mspace width=\"0.1667em\"></mspace><mi>ln</mi><mo>⁡</mo><mspace width=\"0.1667em\"></mspace></mrow><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">k_B T \\ln 2</annotation></semantics></math>.</p>\n<p>Checked 4 December 2026; first pass.</p>\n</div>",
+  "content_hash": "sha256:c25cb8b61333348fc45c48d26fa82bf9a342aee44166b4ce44690b8b15c8f710",
+  "media": [],
+  "generated": [
+    {
+      "sources": [],
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-04T02:27:23Z"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-04T02:27:23Z",
+      "note": null
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "blyg": "0.3",
+  "id": "3wy67tbna0ax0t6wrh0ajmejce",
+  "kind": "thread",
+  "origin": "https://www.kinocomputing.com/",
+  "page": "new-fields-are-built-by-outsiders-with-a-forum-not-by-stars",
+  "author": {
+    "name": "Matthew McDowell-Sweet",
+    "url": "https://www.msweet.net/"
+  },
+  "created": "2026-12-04T02:27:23Z",
+  "updated": "2026-12-04T02:27:23Z",
+  "version": 1,
+  "content_md": "**New fields are built by outsiders with a forum, not by stars**\n\nFields of science are made, not discovered, and the people who make them are rarely the leading scientists of the moment. That is the finding of David Lang's survey of how fields such as synthetic biology, conservation biology and cellular agriculture got started, and it is a useful test for any attempt to start a field now, including one that spans several kinds of computing that rarely talk to each other.\n\n**What the account says.** In [The Art of Field Building](https://fieldbuilding.org/the-art-of-field-building), Lang describes field builders as people who \"set aside their personal ambitions for the good of advancing a body of research or a realm of technology development\": connectors, instigators and storytellers. Their surprise was who they turned out to be: usually outsiders in some important respect, or generalists deep in one area who explore broadly enough to connect questions and tools that rarely meet. Lang's example is Michael Soulé, who left his professorship, spent five years on Buddhism and meditation, and came back with the idea of a \"mission-oriented discipline\" that became conservation biology. The first practical step he recommends is a forum where practitioners who currently don't talk to each other can share ongoing work, whether a mailing list, a chat server or monthly meetups, with \"a spirit of openness and intimacy\".\n\n**A second voice.** Angadh Nanjangud, who is arguing for a field of spaceship engineering, [makes the same point from inside one](https://angadh.com/b/6g0qd0pb1tqfqp4p0em5y9tnd4): a field can be created, even tacitly, and still lapse, because sustaining it takes continuity and cross-pollination. He notes that building a research community is not a task academic incentives (papers, grants, teaching) reward, and that vision papers, which often seed new fields, seldom find a home in the usual publication system. We read excerpts of his essay, not the whole.\n\n**How strong the evidence is.** Lang's account rests on interviews and case histories he chose; it describes a pattern in successful fields and cannot say how many outsiders who tried the same thing failed. Treat it as a checklist of conditions, not a forecast.\n\n**A test you can run on any new field.** Is there a named forum where the separate communities meet? Is there a vision document that says what the field would do? Can a stranger tell who is doing the work, and what they have measured? The third, which Lang does not frame this way, is what separates a field from a mood: measured results, with sources, that someone outside can check and rerun.",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>New fields are built by outsiders with a forum, not by stars</strong></p>\n<p>Fields of science are made, not discovered, and the people who make them are rarely the leading scientists of the moment. That is the finding of David Lang&#39;s survey of how fields such as synthetic biology, conservation biology and cellular agriculture got started, and it is a useful test for any attempt to start a field now, including one that spans several kinds of computing that rarely talk to each other.</p>\n<p><strong>What the account says.</strong> In <a href=\"https://fieldbuilding.org/the-art-of-field-building\">The Art of Field Building</a>, Lang describes field builders as people who &quot;set aside their personal ambitions for the good of advancing a body of research or a realm of technology development&quot;: connectors, instigators and storytellers. Their surprise was who they turned out to be: usually outsiders in some important respect, or generalists deep in one area who explore broadly enough to connect questions and tools that rarely meet. Lang&#39;s example is Michael Soulé, who left his professorship, spent five years on Buddhism and meditation, and came back with the idea of a &quot;mission-oriented discipline&quot; that became conservation biology. The first practical step he recommends is a forum where practitioners who currently don&#39;t talk to each other can share ongoing work, whether a mailing list, a chat server or monthly meetups, with &quot;a spirit of openness and intimacy&quot;.</p>\n<p><strong>A second voice.</strong> Angadh Nanjangud, who is arguing for a field of spaceship engineering, <a href=\"https://angadh.com/b/6g0qd0pb1tqfqp4p0em5y9tnd4\">makes the same point from inside one</a>: a field can be created, even tacitly, and still lapse, because sustaining it takes continuity and cross-pollination. He notes that building a research community is not a task academic incentives (papers, grants, teaching) reward, and that vision papers, which often seed new fields, seldom find a home in the usual publication system. We read excerpts of his essay, not the whole.</p>\n<p><strong>How strong the evidence is.</strong> Lang&#39;s account rests on interviews and case histories he chose; it describes a pattern in successful fields and cannot say how many outsiders who tried the same thing failed. Treat it as a checklist of conditions, not a forecast.</p>\n<p><strong>A test you can run on any new field.</strong> Is there a named forum where the separate communities meet? Is there a vision document that says what the field would do? Can a stranger tell who is doing the work, and what they have measured? The third, which Lang does not frame this way, is what separates a field from a mood: measured results, with sources, that someone outside can check and rerun.</p>\n</div>",
+  "content_hash": "sha256:3e0bb571f3f06710bac699c49989f80a2cb6d03b732cc597c14f41eafa175432",
+  "media": [],
+  "transclusions": [],
+  "generated": [
+    {
+      "sources": [],
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-04T02:27:23Z"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-04T02:27:23Z",
+      "note": null
+    }
+  ]
+}

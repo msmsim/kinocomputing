@@ -935,38 +935,51 @@
     "lab-2026-11-23-paradigm-gpus": {
       "id": "0p0h1w1qy0mvg576tk10hc1p8z",
       "created": "2026-11-23T11:06:21Z",
-      "hash": "sha256:e530242f4f1c928cab7fe2a32d6688e6f44ca5bad010cf95d0735043e8dbde63",
+      "hash": "sha256:dee694e3486d66c4c1515e8a1f50e36436ca4a7b171226612715b54956971178",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-11-23T11:06:21Z"
+        "at": "2026-12-04T02:27:23Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-11-23T11:06:21Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-04T02:27:23Z",
+          "note": "Added a measurement study of phone-class accelerators (CPU, GPU, NPU) from Chinese groups; the data-centre picture is unchanged since 23 November."
         }
       ],
-      "seen": "86b140836c0084f4",
+      "seen": "f02ab58a5ab71138",
       "page": "gpus-the-leaderboard-is-public-the-energy-numbers-arent"
     },
     "lab-2026-11-23-paradigm-von-neumann": {
       "id": "60chsx26dacxabzfn1y0kg0nbv",
       "created": "2026-11-23T11:06:21Z",
-      "hash": "sha256:6286309645e5fadaa305b2185040c00c3c2c4f7b83bd2ad485a749fb08cd4eac",
+      "hash": "sha256:2ebb219117d0fd0133a3fea21494f5d12c6cee60bc2f05de16e6ace169129d92",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-11-23T11:06:21Z"
+        "at": "2026-12-04T02:27:23Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-11-23T11:06:21Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-04T02:27:23Z",
+          "note": "Checked; no new measured result on the memory wall since 23 November. Added a China search, which found reviews of compute-in-memory but no new measurement."
         }
       ],
-      "seen": "22c10ff948b8a6c3",
-      "page": "digital-von-neumann-computing-the-wall-moves-it-doesnt-vanis"
+      "seen": "c5872dfd6f90105f",
+      "page": "digital-von-neumann-computing-the-memory-wall-measured-on-to",
+      "moved_from": [
+        "digital-von-neumann-computing-the-wall-moves-it-doesnt-vanis"
+      ]
     },
     "lab-2026-11-24-brief": {
       "id": "646s88mw77rf0psrgtt32k9mx7",
@@ -2900,6 +2913,62 @@
       ],
       "seen": "14c728f3e360d95c",
       "page": "a-check-against-old-skills-protected-them-by-refusing-to-lea"
+    },
+    "lab-2026-12-04-ai-vs-physics-on-record-extremes-depends-on-how-you-score": {
+      "id": "47zrnt2frrm6ehpyspnmctbqkh",
+      "created": "2026-12-04T02:27:23Z",
+      "hash": "sha256:f4e5f16a0f7fe314c68f3b9900ae9348062fb963b96431be0100e77de7fc838d",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-04T02:27:23Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-04T02:27:23Z",
+          "note": null
+        }
+      ],
+      "seen": "408b343dd60be29e",
+      "page": "ai-vs-physics-on-record-extremes-depends-on-how-you-score"
+    },
+    "lab-2026-12-04-new-fields-are-built-by-outsiders-with-a-forum": {
+      "id": "3wy67tbna0ax0t6wrh0ajmejce",
+      "created": "2026-12-04T02:27:23Z",
+      "hash": "sha256:3e0bb571f3f06710bac699c49989f80a2cb6d03b732cc597c14f41eafa175432",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-04T02:27:23Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-04T02:27:23Z",
+          "note": null
+        }
+      ],
+      "seen": "56fd43decadd88cd",
+      "page": "new-fields-are-built-by-outsiders-with-a-forum-not-by-stars"
+    },
+    "lab-2026-12-04-paradigm-physical-limits": {
+      "id": "4kcp0w33k0qfmz7h58fdz86eb0",
+      "created": "2026-12-04T02:27:23Z",
+      "hash": "sha256:c25cb8b61333348fc45c48d26fa82bf9a342aee44166b4ce44690b8b15c8f710",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-04T02:27:23Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-04T02:27:23Z",
+          "note": null
+        }
+      ],
+      "seen": "59fb89b1e15e582c",
+      "page": "physical-limits-of-computation-no-one-has-yet-erased-a-bit-f"
     }
   }
 }

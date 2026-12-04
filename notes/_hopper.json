@@ -1,6 +1,234 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "items": [
+    {
+      "id": "938-coral-deer",
+      "url": "https://angadh.com/b/6g0qd0pb1tqfqp4p0em5y9tnd4",
+      "title": "A Blog-shaped Case for a Field of Spaceship Engineering",
+      "site": "angadh.com",
+      "added": "2026-12-04",
+      "from": "pi",
+      "paradigms": [],
+      "why": "Essay on how fields are created and sustained, from someone arguing for spaceship engineering.",
+      "used_in": [
+        "lab-2026-12-04-new-fields-are-built-by-outsiders-with-a-forum"
+      ]
+    },
+    {
+      "id": "874-flax-geese",
+      "url": "https://arxiv.org/abs/2410.14932",
+      "title": "Can AI weather models predict out-of-distribution gray swan tropical cyclones?",
+      "site": "arxiv.org",
+      "added": "2026-12-04",
+      "from": "pi",
+      "paradigms": [],
+      "why": "FourCastNet trained without Category 3-5 storms cannot forecast Category 5 ones; some cross-basin generalisation.",
+      "used_in": [
+        "lab-2026-12-04-ai-vs-physics-on-record-extremes-depends-on-how-you-score"
+      ]
+    },
+    {
+      "id": "828-ochre-eels",
+      "url": "https://knowledge.uchicago.edu/records/xwpxq-kn249",
+      "title": "Can AI weather models predict out-of-distribution gray swan tropical cyclones? (UChicago Knowledge)",
+      "site": "knowledge.uchicago.edu",
+      "added": "2026-12-04",
+      "from": "pi",
+      "paradigms": [],
+      "why": "Repository record of the gray-swan cyclone paper.",
+      "used_in": [
+        "lab-2026-12-04-ai-vs-physics-on-record-extremes-depends-on-how-you-score"
+      ]
+    },
+    {
+      "id": "800-ivory-moles",
+      "url": "https://climate.uchicago.edu/insights/forecasting-the-unseen-ai-weather-models-and-gray-swan-extreme-events",
+      "title": "Forecasting the Unseen: AI Weather Models and Gray Swan Extreme Events",
+      "site": "climate.uchicago.edu",
+      "added": "2026-12-04",
+      "from": "pi",
+      "paradigms": [],
+      "why": "Institute summary of the gray-swan cyclone study.",
+      "used_in": [
+        "lab-2026-12-04-ai-vs-physics-on-record-extremes-depends-on-how-you-score"
+      ]
+    },
+    {
+      "id": "r-7976432a56",
+      "url": "https://doi.org/10.1145/3857370",
+      "title": "Is Your NPU Ready for LLMs? Dissecting the Hidden Efficiency Bottlenecks in Mobile LLM Inference",
+      "site": "doi.org",
+      "added": "2026-12-04",
+      "from": "lab",
+      "paradigms": [
+        "gpus"
+      ],
+      "why": "Measurement study of LLM inference on phone CPU, GPU and NPU with a new power profiler.",
+      "used_in": [
+        "lab-2026-11-23-paradigm-gpus"
+      ]
+    },
+    {
+      "id": "968-rust-lynxes",
+      "url": "https://publikationen.bibliothek.kit.edu/1000192852/180384477",
+      "title": "KIT publication 1000192852 (unread)",
+      "site": "publikationen.bibliothek.kit.edu",
+      "added": "2026-12-04",
+      "from": "pi",
+      "paradigms": [],
+      "why": "A KIT library record shared without notes; not opened.",
+      "used_in": []
+    },
+    {
+      "id": "752-amber-stoats",
+      "url": "https://legibility.fyi/",
+      "title": "Legibility: how easily something can be understood",
+      "site": "legibility.fyi",
+      "added": "2026-12-04",
+      "from": "pi",
+      "paradigms": [],
+      "why": "Short essay defining legibility for places, people, companies, products, concepts and interfaces.",
+      "used_in": []
+    },
+    {
+      "id": "r-57a019843a",
+      "url": "https://github.com/argou/limits_of_landauer_and_second_law",
+      "title": "limits_of_landauer_and_second_law",
+      "site": "github.com",
+      "added": "2026-12-04",
+      "from": "lab",
+      "paradigms": [
+        "physical-limits"
+      ],
+      "why": "Open Python simulations of one-bit memories at the Landauer limit.",
+      "used_in": [
+        "lab-2026-12-04-paradigm-physical-limits"
+      ]
+    },
+    {
+      "id": "736-crimson-otters",
+      "url": "https://arxiv.org/abs/2508.15724",
+      "title": "Numerical models outperform AI weather forecasts of record-breaking extremes",
+      "site": "arxiv.org",
+      "added": "2026-12-04",
+      "from": "pi",
+      "paradigms": [],
+      "why": "Physics model HRES beats GraphCast, Pangu and Fuxi on record heat, cold and wind; AI models underestimate records.",
+      "used_in": [
+        "lab-2026-12-04-ai-vs-physics-on-record-extremes-depends-on-how-you-score"
+      ]
+    },
+    {
+      "id": "916-rust-herons",
+      "url": "https://physicsworld.com/a/physics-based-models-still-beat-ai-for-predicting-extreme-weather-events",
+      "title": "Physics-based models still beat AI for predicting extreme weather events",
+      "site": "physicsworld.com",
+      "added": "2026-12-04",
+      "from": "pi",
+      "paradigms": [],
+      "why": "Press coverage of the same comparison.",
+      "used_in": [
+        "lab-2026-12-04-ai-vs-physics-on-record-extremes-depends-on-how-you-score"
+      ]
+    },
+    {
+      "id": "718-jade-bitterns",
+      "url": "https://arxiv.org/abs/2610.20519",
+      "title": "Probabilistic AI models outperform numerical weather prediction models on record breaking heat extremes",
+      "site": "arxiv.org",
+      "added": "2026-12-04",
+      "from": "pi",
+      "paradigms": [],
+      "why": "Reports probabilistic AI forecasters beating the ECMWF ensemble on record heat; argues deterministic scoring understates them.",
+      "used_in": [
+        "lab-2026-12-04-ai-vs-physics-on-record-extremes-depends-on-how-you-score"
+      ]
+    },
+    {
+      "id": "r-0a05a79a17",
+      "url": "https://doi.org/10.1039/d5na01057h",
+      "title": "Quantum Landauer erasure using magnetic tunneling junctions",
+      "site": "doi.org",
+      "added": "2026-12-04",
+      "from": "lab",
+      "paradigms": [
+        "physical-limits"
+      ],
+      "why": "Experimental Landauer-erasure study in spin-transfer-torque memory cells (Hubei University of Technology); abstract read only.",
+      "used_in": [
+        "lab-2026-12-04-paradigm-physical-limits"
+      ]
+    },
+    {
+      "id": "662-moss-wrens",
+      "url": "https://fieldbuilding.org/the-art-of-field-building",
+      "title": "The Art of Field Building",
+      "site": "fieldbuilding.org",
+      "added": "2026-12-04",
+      "from": "pi",
+      "paradigms": [],
+      "why": "David Lang's survey of how new fields start: outsiders and generalists, a forum for practitioners, vision papers.",
+      "used_in": [
+        "lab-2026-12-04-new-fields-are-built-by-outsiders-with-a-forum"
+      ]
+    },
+    {
+      "id": "744-pearl-foxes",
+      "url": "https://worksinprogress.co/issue/the-greatest-architect-youve-never-heard-of-is-in-pakistan",
+      "title": "The greatest architect you've never heard of is in Pakistan",
+      "site": "worksinprogress.co",
+      "added": "2026-12-04",
+      "from": "pi",
+      "paradigms": [],
+      "why": "Profile of the Pakistani architect Kamil Khan Mumtaz, who works with hereditary craftsmen to revive lost building techniques; excerpts only.",
+      "used_in": []
+    },
+    {
+      "id": "890-violet-toads",
+      "url": "https://blyg.aneeshsathe.com/t/2gy0saddz70yhxhdbns5t13mmw",
+      "title": "The Thicket as an ecology of high-entropy thinking",
+      "site": "blyg.aneeshsathe.com",
+      "added": "2026-12-04",
+      "from": "pi",
+      "paradigms": [],
+      "why": "Essay on environments that keep many possibilities open, and on AI as flattening or widening them.",
+      "used_in": []
+    },
+    {
+      "id": "555-bronze-otters",
+      "url": "https://blyg.aneeshsathe.com/t/5j3hwq6xgy57qs485szf6j6jv6",
+      "title": "Thicketing is an ecology of becoming",
+      "site": "blyg.aneeshsathe.com",
+      "added": "2026-12-04",
+      "from": "pi",
+      "paradigms": [],
+      "why": "Essay arguing freedom needs environments that generate new options: particularity, friction, diversity, protection.",
+      "used_in": []
+    },
+    {
+      "id": "569-crimson-ravens",
+      "url": "https://carbonbrief.org/traditional-models-still-outperform-ai-for-extreme-weather-forecasts",
+      "title": "Traditional models still outperform AI for extreme weather forecasts",
+      "site": "carbonbrief.org",
+      "added": "2026-12-04",
+      "from": "pi",
+      "paradigms": [],
+      "why": "Press coverage of the record-extremes comparison of physics and AI forecasts.",
+      "used_in": [
+        "lab-2026-12-04-ai-vs-physics-on-record-extremes-depends-on-how-you-score"
+      ]
+    },
+    {
+      "id": "606-rust-bees",
+      "url": "https://angadh.com/spaceship-engineering-1",
+      "title": "What is a spaceship?",
+      "site": "angadh.com",
+      "added": "2026-12-04",
+      "from": "pi",
+      "paradigms": [],
+      "why": "Essay proposing spaceship-class orbital structures and an inflatable multilayer shell approach.",
+      "used_in": []
+    },
     {
       "id": "847-maroon-eels",
       "url": "https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean",

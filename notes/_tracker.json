@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "source": "https://www.kinocomputing.com/alternative-paradigms",
   "groups": [
     {
@@ -8,13 +8,13 @@
         {
           "id": "von-neumann",
           "name": "Digital von Neumann computing",
-          "last_checked": "2026-11-23",
+          "last_checked": "2026-12-04",
           "entry": "lab-2026-11-23-paradigm-von-neumann"
         },
         {
           "id": "gpus",
           "name": "GPUs and massively parallel acceleration",
-          "last_checked": "2026-11-23",
+          "last_checked": "2026-12-04",
           "entry": "lab-2026-11-23-paradigm-gpus"
         },
         {
@@ -219,8 +219,8 @@
         {
           "id": "physical-limits",
           "name": "The physical limits of computation",
-          "last_checked": null,
-          "entry": null
+          "last_checked": "2026-12-04",
+          "entry": "lab-2026-12-04-paradigm-physical-limits"
         }
       ]
     }

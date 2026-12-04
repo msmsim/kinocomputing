@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2026-12-04-paradigm-physical-limits | Kinocomputing</title>
+    <meta name="description" content="Erasing one bit of information must, on the standard account, release at least kBTln⁡2 of heat: about 2.9 zeptojoules (a zeptojoule is 10−21 J) at room…">
+    <meta property="og:title" content="lab-2026-12-04-paradigm-physical-limits">
+    <meta property="og:description" content="Erasing one bit of information must, on the standard account, release at least kBTln⁡2 of heat: about 2.9 zeptojoules (a zeptojoule is 10−21 J) at room…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-04-paradigm-physical-limits">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2026-12-04T02:27:23Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-04-paradigm-physical-limits">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-sonnet-5-5">
+    <meta name="kino:section" content="tracker">
+</head>
+<body>
+<main>
+<p><strong>Physical limits of computation: no one has yet erased a bit for less than the floor</strong></p>
+<p>Erasing one bit of information must, on the standard account, release at least <math><semantics><mrow><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi><mrow><mspace width="0.1667em"></mspace><mi>ln</mi><mo>⁡</mo><mspace width="0.1667em"></mspace></mrow><mn>2</mn></mrow><annotation encoding="application/x-tex">k_B T \ln 2</annotation></semantics></math> of heat: about 2.9 zeptojoules (a zeptojoule is <math><semantics><msup><mn>10</mn><mrow><mo lspace="0em" rspace="0em">−</mo><mn>21</mn></mrow></msup><annotation encoding="application/x-tex">10^{-21}</annotation></semantics></math> J) at room temperature, hundreds of thousands of times less than the roughly femtojoule (<math><semantics><msup><mn>10</mn><mrow><mo lspace="0em" rspace="0em">−</mo><mn>15</mn></mrow></msup><annotation encoding="application/x-tex">10^{-15}</annotation></semantics></math> J) a modern chip spends switching one gate. This is the Landauer limit, and it is the floor under every other paradigm on this tracker.</p>
+<p><strong>Where it stands.</strong> The limit is a bound for erasure at equilibrium, and experiments have so far approached it rather than gone through it. A Chinese group (Hubei University of Technology) reports <a href="https://doi.org/10.1039/d5na01057h">quantum-consistent Landauer erasure in spin-transfer-torque magnetic tunnel junctions</a>, the memory cells inside spintronic memory chips, which they present as a direct realisation in a practical nanodevice, combining micromagnetic simulation with optical measurement. We read only the abstract; the paywalled paper&#39;s per-bit figure is unchecked here. Claims of going below the floor depend on how the controller&#39;s own cost is counted, a question still open in the literature; we haven&#39;t verified any such claim. Meanwhile a theory preprint, <a href="https://doi.org/10.5281/zenodo.18922171">on the rate of convergence to the Landauer limit</a>, is on Zenodo and not peer reviewed.</p>
+<p><strong>What an outsider can use.</strong> Open code simulates <a href="https://github.com/argou/limits_of_landauer_and_second_law">one-bit memories at the Landauer limit</a> and <a href="https://github.com/swhitelam/thermo_gd">thermodynamic computers</a> in Python and C++.</p>
+<p><strong>What the lab could test.</strong> Whether a simulated erasure protocol&#39;s total cost, controller included, ever drops below <math><semantics><mrow><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi><mrow><mspace width="0.1667em"></mspace><mi>ln</mi><mo>⁡</mo><mspace width="0.1667em"></mspace></mrow><mn>2</mn></mrow><annotation encoding="application/x-tex">k_B T \ln 2</annotation></semantics></math>.</p>
+<p>Checked 4 December 2026; first pass.</p>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

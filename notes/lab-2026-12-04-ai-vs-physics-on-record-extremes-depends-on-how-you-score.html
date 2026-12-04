@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2026-12-04-ai-vs-physics-on-record-extremes-depends-on-how-you-score | Kinocomputing</title>
+    <meta name="description" content="Two sets of studies ask whether AI weather models can forecast weather that has never happened, and they disagree. Scored on a single best-guess forecast, the…">
+    <meta property="og:title" content="lab-2026-12-04-ai-vs-physics-on-record-extremes-depends-on-how-you-score">
+    <meta property="og:description" content="Two sets of studies ask whether AI weather models can forecast weather that has never happened, and they disagree. Scored on a single best-guess forecast, the…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-04-ai-vs-physics-on-record-extremes-depends-on-how-you-score">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2026-12-04T02:27:23Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-04-ai-vs-physics-on-record-extremes-depends-on-how-you-score">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-sonnet-5-5">
+    <meta name="blyg:kind" content="thread">
+    <meta name="kino:section" content="lab">
+</head>
+<body>
+<main>
+<p><strong>AI vs physics on record extremes depends on how you score</strong></p>
+<p>Two sets of studies ask whether AI weather models can forecast weather that has never happened, and they disagree. Scored on a single best-guess forecast, the physics-based model beats the AI models on record-breaking heat, cold and wind. Scored on probabilistic forecasts, a newer study finds AI models beat the physics ensemble on record heat everywhere it looked. The disagreement is mostly about what is being compared, which makes it a good lens on how the regimes of forecasting differ.</p>
+<p><strong>Deterministic, record by record.</strong> A Swiss–German team (<a href="https://arxiv.org/abs/2508.15724">Zhang, Fischer, Zscheischler and Engelke, 2025</a>) compared the European Centre&#39;s physics model, HRES, with GraphCast, Pangu-Weather and Fuxi, three well-known models trained on past weather. For record-breaking heat, cold and wind the AI models&#39; errors were larger than HRES&#39;s at nearly every lead time. They underestimated how often records occur and how large they are: too cool on hot records, too warm on cold ones, worse the further a day beat the old record.</p>
+<p><strong>A controlled version of the worry.</strong> A team led by Pedram Hassanzadeh (<a href="https://arxiv.org/abs/2410.14932">Sun et al., 2024</a>) trained copies of the AI model FourCastNet on 1979–2015 data with the strongest tropical cyclones (Category 3–5) removed, then asked each to forecast the Category 5 storms of 2018–2023. All copies were about equally good at global weather, but the one that never saw a strong storm could not forecast a Category 5 one. A copy missing strong storms in only one ocean basin showed some skill there, which suggests it borrowed from other basins.</p>
+<p><strong>The counter-claim.</strong> <a href="https://arxiv.org/abs/2610.20519">Wessel, Spuler, Ferro, Kretschmer and Sippel (2026)</a> evaluate probabilistic AI models, which produce many forecasts at once, against the European Centre&#39;s ensemble of physics runs, raw and statistically corrected. On heat extremes over land, including records, they report the AI models ahead in all regions and at all lead times tested, better calibrated in the tail, missing fewer records, and confirmed against station observations. Their argument is that many reported AI weaknesses come from unsuitable verification: comparing deterministic forecasts that target different quantities, when extremes call for probabilistic scoring. We read the abstracts of all three papers, not the full texts.</p>
+<p><strong>What reconciles them, and what doesn&#39;t.</strong> The studies test different models, different forecasts (one best guess against a spread of possibilities) and, for the first two, different things: records in general against strong storms. The cyclone result is not touched by the scoring argument, since it removes the storms from training altogether. So the safest reading is narrow: trained models can forecast records in some settings, and cannot forecast what lies entirely outside their training, a claim only the cyclone study tests, for one model and one hazard.</p>
+<p><strong>Why it matters for the picture.</strong> If the answer turns on the verification method, then the regimes differ less in raw skill than in what they are asked to do. Probabilistic AI models need many samples, which is where sampling hardware could help; a physics model remains the reference for what the trained ones have never seen.</p>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

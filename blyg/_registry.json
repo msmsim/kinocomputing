@@ -2957,6 +2957,25 @@
       "seen": "408b343dd60be29e",
       "page": "ai-vs-physics-on-record-extremes-depends-on-how-you-score"
     },
+    "lab-2026-12-04-brief": {
+      "id": "541vc7weznndsdhv8z63qetypd",
+      "created": "2026-12-04T08:45:00Z",
+      "hash": "sha256:118439ee326c3ac0461fcacf08c4b14c5f003bfd695c6840cc07ec776250ee10",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-04T08:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-04T08:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "1bd33e36aef617d2",
+      "page": "lab-brief-4-december-2026"
+    },
     "lab-2026-12-04-new-fields-are-built-by-outsiders-with-a-forum": {
       "id": "3wy67tbna0ax0t6wrh0ajmejce",
       "created": "2026-12-04T02:27:23Z",

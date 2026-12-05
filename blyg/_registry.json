@@ -3052,6 +3052,25 @@
       "seen": "920f1420754302e0",
       "page": "ai-weather-models-21-to-1-273-times-less-energy-once-trained"
     },
+    "lab-2026-12-05-brief": {
+      "id": "4f9t6w93wta10tf2qz3yb2e4cd",
+      "created": "2026-12-05T08:45:00Z",
+      "hash": "sha256:6c41ee01ae420de1497bdc488858a2c6ca3422c3d56404fa560a74647a125823",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-05T08:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-05T08:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "b0176df6aafb4316",
+      "page": "lab-brief-5-december-2026"
+    },
     "lab-2026-12-05-conditioning-models-steer-frozen-ones": {
       "id": "3ajsd7274dsnr43fk6e08hdx1y",
       "created": "2026-12-05T02:29:11Z",

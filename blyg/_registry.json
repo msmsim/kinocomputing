@@ -2647,7 +2647,7 @@
     "lab-2026-12-02-forecasting-regimes-stack": {
       "id": "47tgxjwr20jvhcv7zpdt0qbxxr",
       "created": "2026-12-02T03:42:58Z",
-      "hash": "sha256:defcf2796486267524f8db9671f32f6bc4e2a1c33d200b78ef159bf237be574d",
+      "hash": "sha256:327390f72ee484421d70b2400ab084ccdf2ab969d66c4c38f7ddf72f65b7cd38",
       "kind": "thread",
       "quotes": [
         {
@@ -2659,16 +2659,21 @@
       ],
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-02T03:42:58Z"
+        "at": "2026-12-05T05:21:22Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-12-02T03:42:58Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-05T05:21:22Z",
+          "note": "Added a published estimate of the energy of learned versus physics forecasts (from an abstract) where the note said no figure was found."
         }
       ],
-      "seen": "0f01233b8a92ba77",
+      "seen": "474f2d0a035a5cc4",
       "page": "weather-forecasting-now-runs-seven-regimes-at-once"
     },
     "lab-2026-12-02-how-far-a-plain-analogue-gets": {
@@ -3028,6 +3033,25 @@
       "seen": "59fb89b1e15e582c",
       "page": "physical-limits-of-computation-no-one-has-yet-erased-a-bit-f"
     },
+    "lab-2026-12-05-ai-forecast-energy-bill-moves-to-training": {
+      "id": "0wndr1etsmar2fhbe48c69hfcc",
+      "created": "2026-12-05T05:21:22Z",
+      "hash": "sha256:c715f1eb07489f5e47492d2f91cfd9f016ad02063e18879695b4063d19a5c75c",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-05T05:21:22Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-05T05:21:22Z",
+          "note": null
+        }
+      ],
+      "seen": "920f1420754302e0",
+      "page": "ai-weather-models-21-to-1-273-times-less-energy-once-trained"
+    },
     "lab-2026-12-05-conditioning-models-steer-frozen-ones": {
       "id": "3ajsd7274dsnr43fk6e08hdx1y",
       "created": "2026-12-05T02:29:11Z",
@@ -3084,6 +3108,51 @@
       ],
       "seen": "9fde629751c85bf4",
       "page": "agent-memory-without-consolidation-and-what-sleep-does-that"
+    },
+    "lab-2026-12-05-plain-search-trails-graphcast-claim": {
+      "id": "6nmbh4d67m02adpkykdskqrb04",
+      "created": "2026-12-05T05:21:22Z",
+      "hash": "sha256:bf741d063278acea315bed2fa8de46cb937897b1f1f5cc4852787bf5d11d00c8",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-05T05:21:22Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-05T05:21:22Z",
+          "note": null
+        }
+      ],
+      "seen": "f5e011506e4478c8",
+      "page": "a-plain-search-of-past-weather-is-six-times-worse-than-graph"
+    },
+    "lab-2026-12-05-search-alone-cannot-forecast-weather": {
+      "id": "1j0yxaat8c918by1tpe7w828xh",
+      "created": "2026-12-05T05:21:22Z",
+      "hash": "sha256:078a9590869d5d7a4a6777268ec35e875ae49c1486c73d2ac6350c076376bdb6",
+      "kind": "thread",
+      "quotes": [
+        {
+          "slug": "lab-2026-12-05-plain-search-trails-graphcast-claim",
+          "id": "6nmbh4d67m02adpkykdskqrb04",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>A plain search of past weather is six times worse than GraphCast</strong></p>\n<p>Searching 39 winters of past weather for days resembling today, with nothing learned, gave a three-day forecast of the 500 hPa height with 76 m error at best, against 12 m for GraphCast and 87 m for assuming no change. It removed 4 to 14% of the no-change error depending on the method and lead; a pre-registered bar of getting within 20% of GraphCast failed by a wide margin.</p>\n<p>How sure: on real data, one seed, one test month of 16 starts, a coarse grid, two variables, an untuned neighbour count, a 100,000-sample local library and a single winter-long average instead of a seasonal cycle. An adversarial check found no leak and asked for this narrow wording. It does not say a better or learned search can&#39;t compete. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e015-direct-analogue-weather/RESULTS.md\">Code and results</a>.</p>\n</div>"
+        }
+      ],
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-05T05:21:22Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-05T05:21:22Z",
+          "note": null
+        }
+      ],
+      "seen": "7ad8dc71121c0685",
+      "page": "searching-39-winters-of-weather-doesnt-forecast-it"
     }
   }
 }

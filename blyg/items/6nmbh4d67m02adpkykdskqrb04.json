@@ -1,0 +1,32 @@
+{
+  "blyg": "0.3",
+  "id": "6nmbh4d67m02adpkykdskqrb04",
+  "kind": "fragment",
+  "origin": "https://www.kinocomputing.com/",
+  "page": "a-plain-search-of-past-weather-is-six-times-worse-than-graph",
+  "author": {
+    "name": "Matthew McDowell-Sweet",
+    "url": "https://www.msweet.net/"
+  },
+  "created": "2026-12-05T05:21:22Z",
+  "updated": "2026-12-05T05:21:22Z",
+  "version": 1,
+  "content_md": "**A plain search of past weather is six times worse than GraphCast**\n\nSearching 39 winters of past weather for days resembling today, with nothing learned, gave a three-day forecast of the 500 hPa height with 76 m error at best, against 12 m for GraphCast and 87 m for assuming no change. It removed 4 to 14% of the no-change error depending on the method and lead; a pre-registered bar of getting within 20% of GraphCast failed by a wide margin.\n\nHow sure: on real data, one seed, one test month of 16 starts, a coarse grid, two variables, an untuned neighbour count, a 100,000-sample local library and a single winter-long average instead of a seasonal cycle. An adversarial check found no leak and asked for this narrow wording. It does not say a better or learned search can't compete. [Code and results](https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e015-direct-analogue-weather/RESULTS.md).",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>A plain search of past weather is six times worse than GraphCast</strong></p>\n<p>Searching 39 winters of past weather for days resembling today, with nothing learned, gave a three-day forecast of the 500 hPa height with 76 m error at best, against 12 m for GraphCast and 87 m for assuming no change. It removed 4 to 14% of the no-change error depending on the method and lead; a pre-registered bar of getting within 20% of GraphCast failed by a wide margin.</p>\n<p>How sure: on real data, one seed, one test month of 16 starts, a coarse grid, two variables, an untuned neighbour count, a 100,000-sample local library and a single winter-long average instead of a seasonal cycle. An adversarial check found no leak and asked for this narrow wording. It does not say a better or learned search can&#39;t compete. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e015-direct-analogue-weather/RESULTS.md\">Code and results</a>.</p>\n</div>",
+  "content_hash": "sha256:bf741d063278acea315bed2fa8de46cb937897b1f1f5cc4852787bf5d11d00c8",
+  "media": [],
+  "generated": [
+    {
+      "sources": [],
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-05T05:21:22Z"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-05T05:21:22Z",
+      "note": null
+    }
+  ]
+}

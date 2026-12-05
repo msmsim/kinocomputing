@@ -1,6 +1,176 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "items": [
+    {
+      "id": "r-3c25963477",
+      "url": "https://www.cerebras.ai/blog/cerebras-launches-disaggregated-inference",
+      "title": "Cerebras Launches Disaggregated Inference",
+      "site": "cerebras.ai",
+      "added": "2026-12-05",
+      "from": "lab",
+      "paradigms": [
+        "ai-accelerators"
+      ],
+      "why": "Vendor post: GPUs do prompt processing and Cerebras wafer-scale chips do decoding, claimed to give five times more tokens per megawatt in production. No method or baseline published.",
+      "used_in": [
+        "lab-2026-11-23-paradigm-ai-accelerators"
+      ]
+    },
+    {
+      "id": "882-coral-voles",
+      "url": "https://devotionlabs.ai/#approach",
+      "title": "Devotion Labs: Specific intelligence",
+      "site": "devotionlabs.ai",
+      "added": "2026-12-05",
+      "from": "pi",
+      "paradigms": [
+        "transformers-scaling"
+      ],
+      "why": "Startup page describing 'Conditioning Models' that steer a frontier model and learn an organisation's knowledge. No numbers published; a design to test, not a result.",
+      "used_in": [
+        "lab-2026-12-05-conditioning-models-steer-frozen-ones"
+      ]
+    },
+    {
+      "id": "r-d7637c6839",
+      "url": "https://arxiv.org/abs/2612.04439",
+      "title": "EMLUT: A Programmable Nonlinear Function Accelerator for Edge AI",
+      "site": "arxiv.org",
+      "added": "2026-12-05",
+      "from": "lab",
+      "paradigms": [
+        "ai-accelerators"
+      ],
+      "why": "Korean group's accelerator for activation, normalisation and softmax on shared hardware; abstract read only.",
+      "used_in": [
+        "lab-2026-11-23-paradigm-ai-accelerators"
+      ]
+    },
+    {
+      "id": "r-5565262c5d",
+      "url": "https://doi.org/10.5281/zenodo.24559922",
+      "title": "From HPC Energy Measurement to LLM Inference",
+      "site": "doi.org",
+      "added": "2026-12-05",
+      "from": "lab",
+      "paradigms": [
+        "ai-accelerators"
+      ],
+      "why": "Preprint review of 92 studies: how LLM-inference energy is measured decides what number you get, so efficiency claims need the operating conditions stated.",
+      "used_in": [
+        "lab-2026-11-23-paradigm-ai-accelerators"
+      ]
+    },
+    {
+      "id": "r-b8766ac32a",
+      "url": "https://doi.org/10.1126/science.8036517",
+      "title": "Reactivation of Hippocampal Ensemble Memories During Sleep",
+      "site": "doi.org",
+      "added": "2026-12-05",
+      "from": "lab",
+      "paradigms": [],
+      "why": "Wilson and McNaughton (1994): place cells that fired together in a maze fire together again in later slow-wave sleep, the first direct sign of replay.",
+      "used_in": [
+        "lab-2026-12-05-memory-consolidation-descendability"
+      ]
+    },
+    {
+      "id": "r-71ada5796d",
+      "url": "https://doi.org/10.1016/j.neuron.2013.12.025",
+      "title": "Sleep and the Price of Plasticity",
+      "site": "doi.org",
+      "added": "2026-12-05",
+      "from": "lab",
+      "paradigms": [],
+      "why": "Tononi and Cirelli (2014) review of the case that sleep scales synapses back down, so forgetting is part of how memories are consolidated.",
+      "used_in": [
+        "lab-2026-12-05-memory-consolidation-descendability"
+      ]
+    },
+    {
+      "id": "989-amber-moles",
+      "url": "https://euler.bio/blog/stronger-a-decade-longer",
+      "title": "Stronger, a decade longer: Euler Biologics",
+      "site": "euler.bio",
+      "added": "2026-12-05",
+      "from": "pi",
+      "paradigms": [],
+      "why": "Drug-development startup post on an AI co-pilot platform and a bone-rebuilding drug candidate; company claims of team productivity, no measured comparison. Outside the lab's paradigms.",
+      "used_in": []
+    },
+    {
+      "id": "700-onyx-frogs",
+      "url": "https://github.com/tacitresearch/lanes",
+      "title": "tacitresearch/lanes: an extended standard library and concurrent runtime for Lean 4",
+      "site": "github.com",
+      "added": "2026-12-05",
+      "from": "pi",
+      "paradigms": [
+        "symbolic-ai"
+      ],
+      "why": "Early-preview web framework in Lean 4 where transactions are pure code checked by a counterexample finder, a model checker and kernel proofs of invariants. Built for agent-written software.",
+      "used_in": [
+        "lab-2026-12-05-lanes-checks-code-against-the-rule"
+      ]
+    },
+    {
+      "id": "631-amber-eels",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "title": "The bitter lesson for agent memory",
+      "site": "hatchery.build",
+      "added": "2026-12-05",
+      "from": "pi",
+      "paradigms": [
+        "transformers-scaling"
+      ],
+      "why": "Engineering write-up: an agent that searches its own raw event log with SQL matches or beats specialised memory systems on five benchmarks; sleep-time note-writing helps only weaker models. Company report, not peer reviewed.",
+      "used_in": [
+        "lab-2026-12-05-memory-consolidation-descendability"
+      ]
+    },
+    {
+      "id": "r-e385e31470",
+      "url": "https://purl.stanford.edu/nw314gc8770",
+      "title": "VeriBench: End-to-End Formal Verification Benchmark for AI Coding Agents in Lean 4",
+      "site": "purl.stanford.edu",
+      "added": "2026-12-05",
+      "from": "lab",
+      "paradigms": [
+        "symbolic-ai"
+      ],
+      "why": "884-task benchmark: agents' Lean files typecheck but the stated theorem matches the intended one at most 15.6% of the time (AI-judge estimate). Verifier acceptance is not correctness.",
+      "used_in": [
+        "lab-2026-11-24-paradigm-symbolic-ai"
+      ]
+    },
+    {
+      "id": "r-c8e597638b",
+      "url": "https://arxiv.org/abs/2611.40821",
+      "title": "Wattribution: Every Joule, Every Layer",
+      "site": "arxiv.org",
+      "added": "2026-12-05",
+      "from": "lab",
+      "paradigms": [
+        "transformers-scaling"
+      ],
+      "why": "Per-layer GPU energy attribution from 20 ms power samples over 1,548 runs of 11 models; long-prompt prefill can take two thirds of the energy. Open tool and data; abstract read.",
+      "used_in": [
+        "lab-2026-11-24-paradigm-transformers-scaling"
+      ]
+    },
+    {
+      "id": "r-12552cdbfc",
+      "url": "https://doi.org/10.1016/j.tics.2016.05.004",
+      "title": "What Learning Systems do Intelligent Agents Need? Complementary Learning Systems Theory Updated",
+      "site": "doi.org",
+      "added": "2026-12-05",
+      "from": "lab",
+      "paradigms": [],
+      "why": "Kumaran, Hassabis and McClelland (2016): why an agent needs a fast episodic store plus a slow learner trained by replay, the neuroscience case for consolidation.",
+      "used_in": [
+        "lab-2026-12-05-memory-consolidation-descendability"
+      ]
+    },
     {
       "id": "938-coral-deer",
       "url": "https://angadh.com/b/6g0qd0pb1tqfqp4p0em5y9tnd4",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "source": "https://www.kinocomputing.com/alternative-paradigms",
   "groups": [
     {
@@ -20,13 +20,13 @@
         {
           "id": "ai-accelerators",
           "name": "Domain-specific AI accelerators",
-          "last_checked": "2026-11-23",
+          "last_checked": "2026-12-05",
           "entry": "lab-2026-11-23-paradigm-ai-accelerators"
         },
         {
           "id": "symbolic-ai",
           "name": "Symbolic AI",
-          "last_checked": "2026-11-24",
+          "last_checked": "2026-12-05",
           "entry": "lab-2026-11-24-paradigm-symbolic-ai"
         },
         {
@@ -38,7 +38,7 @@
         {
           "id": "transformers-scaling",
           "name": "Transformers and the scaling hypothesis",
-          "last_checked": "2026-11-24",
+          "last_checked": "2026-12-05",
           "entry": "lab-2026-11-24-paradigm-transformers-scaling"
         }
       ]

@@ -917,19 +917,24 @@
     "lab-2026-11-23-paradigm-ai-accelerators": {
       "id": "7n6wjmzjnnv5ytgy7j4hr2zvz8",
       "created": "2026-11-23T11:06:21Z",
-      "hash": "sha256:7682e5326cfeceb4f9027cb084b5131b72f0b6b8b3d33d1d5a82496902c78c4d",
+      "hash": "sha256:d11aa874c7fdab93369744d4a6c8934405834eb4bc37082b78aa2b3a0aef35fe",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-11-23T11:06:21Z"
+        "at": "2026-12-05T02:29:11Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-11-23T11:06:21Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-05T02:29:11Z",
+          "note": "Added Cerebras's production claim for splitting prompt processing from output generation, a review of 92 energy-measurement studies, and a Korean nonlinear-function accelerator; the earlier numbers are unchanged."
         }
       ],
-      "seen": "649076dc844d0d21",
+      "seen": "f661372416e6a8fd",
       "page": "ai-accelerators-who-wins-depends-on-the-model-and-precision"
     },
     "lab-2026-11-23-paradigm-gpus": {
@@ -1074,37 +1079,47 @@
     "lab-2026-11-24-paradigm-symbolic-ai": {
       "id": "5ardw35vhxr14aq0r2sp83wyq7",
       "created": "2026-11-24T12:47:20Z",
-      "hash": "sha256:f250638b17f36349a8c481aae0a2a9af4cc6a48a711d6f5e48a9df9de89b60fd",
+      "hash": "sha256:fa3762453a25dc9fc60ac68edc7e22bad12a0e3d4cdec88b8979b4fe05238916",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-11-24T12:47:20Z"
+        "at": "2026-12-05T02:29:11Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-11-24T12:47:20Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-05T02:29:11Z",
+          "note": "Added VeriBench, a new benchmark showing that AI coding agents' Lean proofs typecheck but rarely state the intended theorem; the earlier results are unchanged."
         }
       ],
-      "seen": "7c34cb17f091d917",
+      "seen": "312f8495916dd195",
       "page": "symbolic-ai-is-now-the-verifier-not-the-brain"
     },
     "lab-2026-11-24-paradigm-transformers-scaling": {
       "id": "54hx22h4b56rvxw6rvbe05jtq5",
       "created": "2026-11-24T12:47:20Z",
-      "hash": "sha256:0cf31be1501e7c2a69af6975f8c9cdfe035ce3efcd8803418e209c2e9b2f2582",
+      "hash": "sha256:4c86dcb2d576a95f7f47e3dbaf41fd97d7c8d26b831882f2513221b07d443f3f",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-11-24T12:47:20Z"
+        "at": "2026-12-05T02:29:11Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-11-24T12:47:20Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-05T02:29:11Z",
+          "note": "Added Wattribution, a layer-by-layer energy measurement showing prompt processing can take two thirds of a long-prompt run's energy; the earlier results are unchanged."
         }
       ],
-      "seen": "745b59012604fc86",
+      "seen": "80554e75add99a3c",
       "page": "scaling-laws-bigger-still-helps-but-shape-and-energy-matter"
     },
     "lab-2026-11-24-synapse-flash-memory-wall": {
@@ -3012,6 +3027,63 @@
       ],
       "seen": "59fb89b1e15e582c",
       "page": "physical-limits-of-computation-no-one-has-yet-erased-a-bit-f"
+    },
+    "lab-2026-12-05-conditioning-models-steer-frozen-ones": {
+      "id": "3ajsd7274dsnr43fk6e08hdx1y",
+      "created": "2026-12-05T02:29:11Z",
+      "hash": "sha256:f15a3e2817e0d60eaa97991c9ca0b96f33f7ad24a97a6db47ca1a2cbe4a176f0",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-05T02:29:11Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-05T02:29:11Z",
+          "note": null
+        }
+      ],
+      "seen": "02aef94f1103e39e",
+      "page": "conditioning-models-a-small-learner-that-steers-a-frozen-mod"
+    },
+    "lab-2026-12-05-lanes-checks-code-against-the-rule": {
+      "id": "4dznv2sgt455zpan1wmp6v2ej2",
+      "created": "2026-12-05T02:29:11Z",
+      "hash": "sha256:7a6c115eb3a46f41b4ab70427399b9c29e651f16f9d88b7c26a837cdba4ca3a9",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-05T02:29:11Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-05T02:29:11Z",
+          "note": null
+        }
+      ],
+      "seen": "844550bd0a232528",
+      "page": "lanes-a-web-framework-where-the-business-rule-reaches-the-ru"
+    },
+    "lab-2026-12-05-memory-consolidation-descendability": {
+      "id": "058rp5jkhzqebrmbt12d6pmn7f",
+      "created": "2026-12-05T02:29:11Z",
+      "hash": "sha256:0e8f0b9f0302950390bc19bd638b8ba90b7c6635022b7e9e91954c7a0e7ff0f6",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-05T02:29:11Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-05T02:29:11Z",
+          "note": null
+        }
+      ],
+      "seen": "9fde629751c85bf4",
+      "page": "agent-memory-without-consolidation-and-what-sleep-does-that"
     }
   }
 }

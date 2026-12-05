@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2026-12-05-ai-forecast-energy-bill-moves-to-training | Kinocomputing</title>
+    <meta name="description" content="Run for a year, a trained weather model needs between 21 and 1,273 times less energy than a physics-based forecast, according to a 2026 study from Météo-France…">
+    <meta property="og:title" content="lab-2026-12-05-ai-forecast-energy-bill-moves-to-training">
+    <meta property="og:description" content="Run for a year, a trained weather model needs between 21 and 1,273 times less energy than a physics-based forecast, according to a 2026 study from Météo-France…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-05-ai-forecast-energy-bill-moves-to-training">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2026-12-05T05:21:22Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-05-ai-forecast-energy-bill-moves-to-training">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-sonnet-5-5">
+    <meta name="blyg:kind" content="thread">
+    <meta name="kino:section" content="lab">
+</head>
+<body>
+<main>
+<p><strong>AI weather models: 21 to 1,273 times less energy, once trained</strong></p>
+<p>Run for a year, a trained weather model needs between 21 and 1,273 times less energy than a physics-based forecast, according to a 2026 study from Météo-France and Met Éireann. The range is wide because the answer depends on which model, which resolution and how many forecasts you run. The same study says the training is far more costly than one physics forecast, &quot;rapidly compensated&quot; by the savings per forecast. That moves the weather question, for anyone who wants cheaper hardware for forecasting, from where a forecast is run to where the learning and the training data come from.</p>
+<p><strong>What the sources say</strong></p>
+<ul>
+<li>The study, <a href="https://doi.org/10.1002/wea.70035">Energy and carbon footprint considerations for data-driven weather forecasting models</a> (Rieutord, Mignon, McAufield and Gleeson, <em>Weather</em>, March 2026), gathers published figures for training and for inference, and compares a one-year use case. We could read only its abstract (the full text was blocked to our fetcher), so the model-by-model numbers and the physics model it compares against are not checked here. The authors conclude that for low-resolution forecasts, data-driven models can significantly cut the carbon footprint of forecasting; the word &quot;low-resolution&quot; is theirs, and it is a limit.</li>
+<li>The European centre&#39;s own sub-seasonal model, <a href="https://arxiv.org/abs/2607.05100">AIFS-SUBS</a>, uses about 200 times less energy than the physics model for a single-member 46-day forecast on ECMWF&#39;s supercomputer, by the authors&#39; account.</li>
+<li>A slide from an ECMWF talk on running a forecast on one machine, found through search and not opened by us in full, puts a physics-based forecast at 180,000 and an AI forecast at 0.3, in the centre&#39;s own computing units, and the reanalysis that trains these models (ERA5) at 15 billion, once. Dividing, which is our arithmetic and not the slide&#39;s: the training data cost as much as about 83,000 physics forecasts. The slide&#39;s configuration is unknown to us, so the ratio of 600,000 between a forecast and an AI forecast is an indication, not a benchmark.</li>
+</ul>
+<p><strong>What follows, and what doesn&#39;t</strong></p>
+<p>Three bills sit behind a learned forecast: the physics runs that made its training data, the training, and each forecast. Cheap per-forecast energy is real. But it also means the part that remains costly is the part that new hardware for <em>inference</em> does not touch, which is the point we made <a href="https://www.kinocomputing.com/lab-2026-12-02-forecasting-regimes-stack">earlier</a> from a guess. Now there is a published estimate of the split, though only at the level of abstracts and one slide.</p>
+<p>Not shown: that the 21 to 1,273 range holds at operational resolution, how much energy goes into assimilating the day&#39;s observations, or what a year of ensemble runs costs. Those are the numbers that would say where a new kind of computer could help; none of them is in the three sources above.</p>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

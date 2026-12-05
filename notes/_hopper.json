@@ -2,6 +2,19 @@
   "updated": "2026-12-05",
   "items": [
     {
+      "id": "r-bc85a54a48",
+      "url": "https://arxiv.org/abs/2607.05100",
+      "title": "AIFS-SUBS: Extending Data-Driven Forecasting to Sub-Seasonal Timescales",
+      "site": "arxiv.org",
+      "added": "2026-12-05",
+      "from": "lab",
+      "paradigms": [],
+      "why": "ECMWF's first sub-seasonal machine-learning model; the authors report about 200 times less energy than the physics model for one 46-day member.",
+      "used_in": [
+        "lab-2026-12-05-ai-forecast-energy-bill-moves-to-training"
+      ]
+    },
+    {
       "id": "r-3c25963477",
       "url": "https://www.cerebras.ai/blog/cerebras-launches-disaggregated-inference",
       "title": "Cerebras Launches Disaggregated Inference",
@@ -44,6 +57,20 @@
       "why": "Korean group's accelerator for activation, normalisation and softmax on shared hardware; abstract read only.",
       "used_in": [
         "lab-2026-11-23-paradigm-ai-accelerators"
+      ]
+    },
+    {
+      "id": "r-a6d74433a0",
+      "url": "https://doi.org/10.1002/wea.70035",
+      "title": "Energy and carbon footprint considerations for data-driven weather forecasting models",
+      "site": "doi.org",
+      "added": "2026-12-05",
+      "from": "lab",
+      "paradigms": [],
+      "why": "2026 study pooling published figures: training is costly, but a year of use makes data-driven forecasts 21 to 1,273 times cheaper in energy than a physics model. Abstract read only.",
+      "used_in": [
+        "lab-2026-12-05-ai-forecast-energy-bill-moves-to-training",
+        "lab-2026-12-02-forecasting-regimes-stack"
       ]
     },
     {
@@ -1311,9 +1338,10 @@
       "added": "2026-11-29",
       "from": "lab",
       "paradigms": [],
-      "why": "Van den Dool 1994: matching a whole hemisphere to observational error would need a library of order 10^30 years; the need shrinks fast with fewer degrees of freedom.",
+      "why": "Van den Dool's 1994 estimate that matching a whole hemisphere's weather to observation accuracy needs a library of order 10^30 years; the reason analogue forecasting stays local.",
       "used_in": [
-        "lab-2026-11-29-weather-analogue-returns"
+        "lab-2026-11-29-weather-analogue-returns",
+        "lab-2026-12-05-search-alone-cannot-forecast-weather"
       ]
     },
     {

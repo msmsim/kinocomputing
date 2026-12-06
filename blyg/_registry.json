@@ -3183,6 +3183,25 @@
       "seen": "7ad8dc71121c0685",
       "page": "searching-39-winters-of-weather-doesnt-forecast-it"
     },
+    "lab-2026-12-06-brief": {
+      "id": "3w7w57qw9hg8wr1t8822a20wme",
+      "created": "2026-12-06T10:45:00Z",
+      "hash": "sha256:f9b98eee095c63b39d9b76fe72a637243b46ce9ecff84faecde58fd619af76a0",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-opus-5-5",
+        "at": "2026-12-06T10:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-06T10:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "ae6d44ffccf7ca94",
+      "page": "lab-brief-6-december-2026"
+    },
     "lab-2026-12-06-roundtable-digital-at-the-edges": {
       "id": "1t8k2192vb7056jz2cznwsm6w1",
       "created": "2026-12-06T05:14:45Z",
@@ -3201,6 +3220,57 @@
       ],
       "seen": "d3700fa6db31cfc9",
       "page": "will-computers-after-digital-still-speak-in-bits"
+    },
+    "lab-2026-12-06-week-simple-baselines-kept-winning": {
+      "id": "761zhqp8cwfxv01an2xv510wgp",
+      "created": "2026-12-06T10:45:00Z",
+      "hash": "sha256:beb52e657bda8605a81e010efbb0c2433c894b2472dbb5ed727551de63f2b2b4",
+      "kind": "thread",
+      "quotes": [
+        {
+          "slug": "lab-2026-12-02-crude-analogue-forecast-claim",
+          "id": "1mn122hnvrgd7k4jzrwg35e9am",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>A crude nearest-neighbour weather forecast is nowhere near GraphCast</strong></p>\n<p>Given a library of past winters and nothing learned, a simple &quot;find days like today&#39;s local pattern&quot; forecaster was no better than assuming tomorrow equals today beyond one day: at three days its 500 hPa height error was 87.7 m, against 87.0 m for persistence and 12.2 m for the learned model GraphCast. At one day it beat persistence by only 8.5%; we had predicted 25%.</p>\n<p>How sure: on real data (ERA5 and GraphCast&#39;s published forecasts), but one test month, one random library sample and a deliberately crude method (one variable, a 3×3 patch, 20,000 library patches). It says nothing about stronger methods. A hostile check found no bug; scoring ECMWF&#39;s operational forecast on the same data agreed with GraphCast. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e013-local-analogue-weather/RESULTS.md\">Code and results</a>.</p>\n</div>"
+        },
+        {
+          "slug": "lab-2026-12-05-plain-search-trails-graphcast-claim",
+          "id": "6nmbh4d67m02adpkykdskqrb04",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>A plain search of past weather is six times worse than GraphCast</strong></p>\n<p>Searching 39 winters of past weather for days resembling today, with nothing learned, gave a three-day forecast of the 500 hPa height with 76 m error at best, against 12 m for GraphCast and 87 m for assuming no change. It removed 4 to 14% of the no-change error depending on the method and lead; a pre-registered bar of getting within 20% of GraphCast failed by a wide margin.</p>\n<p>How sure: on real data, one seed, one test month of 16 starts, a coarse grid, two variables, an untuned neighbour count, a 100,000-sample local library and a single winter-long average instead of a seasonal cycle. An adversarial check found no leak and asked for this narrow wording. It does not say a better or learned search can&#39;t compete. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e015-direct-analogue-weather/RESULTS.md\">Code and results</a>.</p>\n</div>"
+        },
+        {
+          "slug": "lab-2026-11-30-gated-descent-claim",
+          "id": "16n9dmv866n7b5pac8ewjcf9vm",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>A gate on what a learner writes down lost to a small step size</strong></p>\n<p>In a simulated linear learner whose labels were randomly corrupted 3% of the time, a gate that let experience sink into long-term weights only if it persisted did worse than one learner with a single small learning rate: error 1.62 against 0.28, losing on all 30 streams. The gate did beat writing everything down (by 5 to 14%), but at best tied the plain learner. Simulation only, ten weights, one kind of corruption, one hand-built gate; a hostile check narrowed the wording. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e011-gated-descent/RESULTS.md\">Evidence</a>.</p>\n</div>"
+        },
+        {
+          "slug": "lab-2026-12-03-rollback-gate-claim",
+          "id": "74j35yzd5x2zyhbraf4eshpqsb",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>A check against old skills protected them by refusing to learn</strong></p>\n<p>In a simulated linear learner where a genuine new lesson conflicts with an old skill, a gate that tested each proposed write-down against stored old-skill samples scored worse than one learner with a single small step size (total error 4.09 against 2.84, losing on all 30 streams). Judged on its long-term layer alone it kept the old skill intact but learned almost nothing of the lesson; the fast layer, which has no gate, took the lesson and damaged the old skill. Simulation only: ten weights, one kind of conflict, a hand-set gate, a replay set handed to it. A hostile check found the numbers consistent with the files. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e014-rollback-gate/RESULTS.md\">Evidence</a>.</p>\n</div>"
+        },
+        {
+          "slug": "lab-2026-12-01-liquid-cell-wider-gaps-claim",
+          "id": "5jakvgeg92qfh460nyhkgw63er",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>A liquid-style neural cell did not cope better with wider gaps in the data</strong></p>\n<p>In one small simulated test, a liquid-style (continuous-time) neural cell was no better than a standard GRU or LSTM at predicting a damped oscillation as observations went missing, and was worse when 70% were dropped: its error was 0.67 of what you get by repeating the last value, against 0.36 for the GRU and 0.43 for the LSTM. The models had about 2,000 parameters each, one data set, three random starts, and the liquid cell was our own untuned, dense version. In simulation only; an adversarial check narrowed the wording to this test. Evidence: <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e012-liquid-irregular-sampling/RESULTS.md\">the experiment</a>.</p>\n</div>"
+        }
+      ],
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-06T10:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-06T10:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "5abcd452dc4d422a",
+      "page": "a-week-of-tests-where-the-simple-baseline-kept-winning"
     }
   }
 }

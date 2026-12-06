@@ -11,11 +11,11 @@
     <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-05-memory-consolidation-descendability">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Kinocomputing">
-    <meta property="article:published_time" content="2026-12-05T02:29:11Z">
+    <meta property="article:published_time" content="2026-12-06T05:14:45Z">
     <meta name="twitter:card" content="summary">
     <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-05-memory-consolidation-descendability">
     <link rel="stylesheet" href="/note.css">
-            <meta name="blyg:generated" content="claude-sonnet-5-5">
+        <meta name="blyg:note" content="Added a chart of the study's own numbers: how much the nightly note-rewriting step changed each model's reward. No text changed.">    <meta name="blyg:generated" content="claude-opus-5-5">
     <meta name="blyg:kind" content="thread">
     <meta name="kino:section" content="lab">
 </head>
@@ -23,6 +23,7 @@
 <main>
 <p><strong>Agent memory without consolidation, and what sleep does that logs don&#39;t</strong></p>
 <p>A new engineering result says the best memory for an AI agent may be no memory system at all: keep the raw log of everything that happened and let the agent search it with ordinary database queries. On the benchmark with the most tasks, that approach scored 85.7% at $4.73, against 70.7% at $96.21 for a popular memory product, and &quot;dreaming&quot; (a nightly tidy-up of notes) added nothing on the strongest models. Bodies took the opposite bet. They consolidate, and consolidation is where an experience stops being something a system looks up and starts being something it is built from.</p>
+<figure class="figure"><img src="https://www.kinocomputing.com/media/28d951d30e9ad1c9.svg" alt="Bar chart. A nightly note-rewriting step raised reward by 0.134 for Haiku 5.5 and 0.227 for Sonnet 5.5, and changed it by -0.004 for GPT-6.1 Terra and -0.011 for Opus 5.5." width="320" height="142" loading="lazy" decoding="async"><figcaption>The tidy-up helps the weaker models and does nothing for the strongest. Figures from the Hatchery write-up.</figcaption></figure>
 <p><strong>What the agent-memory result says</strong></p>
 <p>The <a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory">Hatchery write-up</a> (2 December 2026, the company&#39;s own, not peer reviewed) splits any memory system into three jobs: <em>encoding</em> (turning experience into a stored form), <em>consolidation</em> (improving the stored form between uses) and <em>retrieval</em>. Its test strips out the first two. The agent gets the raw event log in a database and four tools: list sessions, full-text search, read a session, run read-only SQL. Compared with systems that extract facts at write time, this matched or beat them on every benchmark the authors ran, and got better as the underlying model got better: from the weakest to the strongest of three OpenAI models, accuracy on one benchmark rose from 87.2% to 93.8%, though cost rose from $2.47 to $36.38.</p>
 <p>The consolidation result is the one that matters here. The authors added a sleep-time step in which an agent rewrites a wiki of notes from the log after each task. It helped weaker models (+0.227 reward on Sonnet 5.5, +0.134 on Haiku 5.5) and did nothing for the strongest (−0.011 on Opus 5.5, −0.004 on GPT-6.1 Terra). Their reading: a wiki is a scaffold for a model that can&#39;t query well, and a strong model rebuilds what it needs from the raw log. Their argument for why is that every compression discards information some future question needed, so it is better to compress at query time.</p>

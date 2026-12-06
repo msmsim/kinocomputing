@@ -2,6 +2,34 @@
   "updated": "2026-12-06",
   "items": [
     {
+      "id": "r-fca44f8b55",
+      "url": "https://github.com/bmurmann/ADC-survey",
+      "title": "ADC Performance Survey 1997-2025 (Boris Murmann)",
+      "site": "github.com",
+      "added": "2026-12-06",
+      "from": "lab",
+      "paradigms": [
+        "analog-in-memory"
+      ],
+      "why": "Long-running open dataset of published analog-to-digital converters, from ISSCC and VLSI papers: the standard place to see how converter energy grows with each extra bit of resolution.",
+      "used_in": [
+        "lab-2026-12-06-roundtable-digital-at-the-edges"
+      ]
+    },
+    {
+      "id": "r-c2dbcd1736",
+      "url": "https://doi.org/10.1073/pnas.71.10.4135",
+      "title": "Kinetic Proofreading: A New Mechanism for Reducing Errors in Biosynthetic Processes Requiring High Specificity",
+      "site": "doi.org",
+      "added": "2026-12-06",
+      "from": "lab",
+      "paradigms": [],
+      "why": "Hopfield's 1974 paper: cells spend energy to push copying errors below what chemical binding alone allows, a living example of paying for a clean discrete output.",
+      "used_in": [
+        "lab-2026-12-06-roundtable-digital-at-the-edges"
+      ]
+    },
+    {
       "id": "r-bc85a54a48",
       "url": "https://arxiv.org/abs/2607.05100",
       "title": "AIFS-SUBS: Extending Data-Driven Forecasting to Sub-Seasonal Timescales",
@@ -396,7 +424,7 @@
       ]
     },
     {
-      "id": "906-plum-crabs",
+      "id": "890-violet-toads",
       "url": "https://blyg.aneeshsathe.com/t/2gy0saddz70yhxhdbns5t13mmw",
       "title": "The Thicket as an ecology of high-entropy thinking",
       "site": "blyg.aneeshsathe.com",
@@ -1294,7 +1322,7 @@
       "used_in": []
     },
     {
-      "id": "749-ash-swifts",
+      "id": "733-pearl-frogs",
       "url": "https://x.com/fleetingbits/status/2126722292558561414",
       "title": "Notes on lab-in-the-loop companies",
       "site": "x.com",

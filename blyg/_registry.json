@@ -1309,10 +1309,10 @@
     "lab-2026-11-25-paradigm-analog-in-memory": {
       "id": "46t9sb1adz494ec8knwh8ebz3d",
       "created": "2026-11-25T02:26:58Z",
-      "hash": "sha256:03a0d7f3852f9c82d853f63928efcd2ca32215c038481b2a35dd71adb8bf0d34",
+      "hash": "sha256:90671ef7b2af9848350d9402588d91b151b0618f469d1b990768dcf314d0fe26",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-07T02:27:30Z"
+        "at": "2026-12-07T05:16:42Z"
       },
       "changelog": [
         {
@@ -1324,9 +1324,14 @@
           "version": 2,
           "at": "2026-12-07T02:27:30Z",
           "note": "Added a new result on which kind of language model tolerates analog-chip noise best, with measurements on a 16-chip cluster."
+        },
+        {
+          "version": 3,
+          "at": "2026-12-07T05:16:42Z",
+          "note": "Added a regional search (outside the US and Europe) and a look at open code and data; no change to the measured results."
         }
       ],
-      "seen": "dd974d50e564a949",
+      "seen": "8c894d1155f49547",
       "page": "analog-in-memory-chips-diffusion-models-tolerate-noise",
       "moved_from": [
         "analog-in-memory-computing-real-chips-hard-to-compare-number"
@@ -1358,10 +1363,10 @@
     "lab-2026-11-25-paradigm-photonic": {
       "id": "0bz0270vemqqxkh18fxz2qzcr2",
       "created": "2026-11-25T02:26:58Z",
-      "hash": "sha256:5b438b1ebe802f5825af252d03b96ec99a6044fcf6c80230242eb7e9bd685259",
+      "hash": "sha256:7572f6cb36aaea96937c8cc785f8bee6fef673be501847669c1704d17d806fdb",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-07T02:27:30Z"
+        "at": "2026-12-07T05:16:42Z"
       },
       "changelog": [
         {
@@ -1373,9 +1378,14 @@
           "version": 2,
           "at": "2026-12-07T02:27:30Z",
           "note": "Added an independent supercomputing-centre evaluation of a commercial photonic accelerator, with what it does and does not show about energy."
+        },
+        {
+          "version": 3,
+          "at": "2026-12-07T05:16:42Z",
+          "note": "Added a regional search (outside the US and Europe) and open-data leads; no change to the measured results."
         }
       ],
-      "seen": "1628994a83ce5f88",
+      "seen": "cc8d52e49fa3392a",
       "page": "photonic-computing-an-outside-lab-tested-a-real-card",
       "moved_from": [
         "photonic-computing-tiny-optical-energy-bigger-system-bill"
@@ -3349,6 +3359,25 @@
       ],
       "seen": "849c8737d17f5cc8",
       "page": "a-long-prompt-can-cost-two-thirds-of-a-chatbots-energy"
+    },
+    "lab-2026-12-07-when-distilling-beats-searching-a-log": {
+      "id": "4zxsad5t0552cxxxy9vf9755dz",
+      "created": "2026-12-07T05:16:42Z",
+      "hash": "sha256:1734fee3969537689fa4f61208cbf83c2dff48fbd8b3766ec721e7326a1909a9",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-07T05:16:42Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-07T05:16:42Z",
+          "note": null
+        }
+      ],
+      "seen": "b1d0e20408319dd4",
+      "page": "distilling-beats-log-search-in-ten-queries-in-a-toy"
     }
   }
 }

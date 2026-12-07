@@ -2,6 +2,36 @@
   "updated": "2026-12-07",
   "items": [
     {
+      "id": "r-3fb57e75ce",
+      "url": "https://doi.org/10.5281/zenodo.24080930",
+      "title": "A Time-Space-Wavelength Multiplexed Photonic Tensor Core using WDM SiGe EAM array chiplets",
+      "site": "doi.org",
+      "added": "2026-12-07",
+      "from": "lab",
+      "paradigms": [
+        "photonic"
+      ],
+      "why": "Open-access record of an experimentally tested 8x8 photonic tensor core on silicon-germanium modulators and a wavelength router; abstract-level read only.",
+      "used_in": [
+        "lab-2026-11-25-paradigm-photonic"
+      ]
+    },
+    {
+      "id": "r-a1f0be09c0",
+      "url": "https://doi.org/10.1002/adfm.202504688",
+      "title": "All-in-One Analog AI Hardware: On-Chip Training and Inference with CMO/HfOx ReRAM Devices",
+      "site": "doi.org",
+      "added": "2026-12-07",
+      "from": "lab",
+      "paradigms": [
+        "analog-in-memory"
+      ],
+      "why": "A 2025 paper reporting one analog in-memory platform that does on-chip training, weight retention and inference; abstract-level read only.",
+      "used_in": [
+        "lab-2026-11-25-paradigm-analog-in-memory"
+      ]
+    },
+    {
       "id": "r-c4bc45d242",
       "url": "https://arxiv.org/abs/2611.32223",
       "title": "Beyond Autoregression: Diffusion Language Model is All Analog In-Memory Computing Need",
@@ -45,6 +75,36 @@
       "why": "Independent supercomputing-centre benchmark of a commercial photonic accelerator: ~25-50x per-card gain between generations, fixed-point only, early maturity.",
       "used_in": [
         "lab-2026-11-25-paradigm-photonic"
+      ]
+    },
+    {
+      "id": "r-6a0e37d9b8",
+      "url": "https://doi.org/10.1515/nanoph-2024-0593",
+      "title": "Photonic neural networks at the edge of spatiotemporal chaos in multimode fibers",
+      "site": "doi.org",
+      "added": "2026-12-07",
+      "from": "lab",
+      "paradigms": [
+        "photonic"
+      ],
+      "why": "Koç University simulation and experiments: chaotic light propagation in multimode fibre as a computing medium for machine learning. Abstract-level read only.",
+      "used_in": [
+        "lab-2026-11-25-paradigm-photonic"
+      ]
+    },
+    {
+      "id": "r-86b959731b",
+      "url": "https://doi.org/10.5281/zenodo.24602232",
+      "title": "Predicting Trivial-Solution Collapse in Hardware-Aware Training of Analog In-Memory Neural Networks (code and data)",
+      "site": "doi.org",
+      "added": "2026-12-07",
+      "from": "lab",
+      "paradigms": [
+        "analog-in-memory"
+      ],
+      "why": "Open code, logs and weights for a paper on when training an analog in-memory network with a noisy forward pass collapses to a trivial solution. Abstract-level read only.",
+      "used_in": [
+        "lab-2026-11-25-paradigm-analog-in-memory"
       ]
     },
     {

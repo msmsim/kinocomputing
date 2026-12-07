@@ -1,6 +1,68 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "items": [
+    {
+      "id": "r-c4bc45d242",
+      "url": "https://arxiv.org/abs/2611.32223",
+      "title": "Beyond Autoregression: Diffusion Language Model is All Analog In-Memory Computing Need",
+      "site": "arxiv.org",
+      "added": "2026-12-07",
+      "from": "lab",
+      "paradigms": [
+        "analog-in-memory"
+      ],
+      "why": "Reports diffusion language models tolerate 1.4-3x larger weight noise than autoregressive ones on a 16-chip analog flash cluster, with a delayed-commitment mechanism.",
+      "used_in": [
+        "lab-2026-11-25-paradigm-analog-in-memory",
+        "lab-2026-12-07-diffusion-models-and-analog-noise"
+      ]
+    },
+    {
+      "id": "r-c7846164ca",
+      "url": "https://github.com/polimi-nedl/loopuss",
+      "title": "loopus2: analog in-memory circuit simulation framework",
+      "site": "github.com",
+      "added": "2026-12-07",
+      "from": "lab",
+      "paradigms": [
+        "analog-in-memory"
+      ],
+      "why": "Open Python framework for behavioural and SPICE-backed simulation of analog in-memory arrays, converters, energy and latency.",
+      "used_in": [
+        "lab-2026-11-25-paradigm-analog-in-memory"
+      ]
+    },
+    {
+      "id": "r-47b87dd5ca",
+      "url": "https://zenodo.org/records/24112408",
+      "title": "LRZ evaluation of Q.ANT photonic NPUs (Gen-1, Gen-2)",
+      "site": "zenodo.org",
+      "added": "2026-12-07",
+      "from": "lab",
+      "paradigms": [
+        "photonic"
+      ],
+      "why": "Independent supercomputing-centre benchmark of a commercial photonic accelerator: ~25-50x per-card gain between generations, fixed-point only, early maturity.",
+      "used_in": [
+        "lab-2026-11-25-paradigm-photonic"
+      ]
+    },
+    {
+      "id": "795-slate-kites",
+      "url": "https://scalingtrust.org.uk/blog/scaling-physical-verification",
+      "title": "Scaling Physical Verification",
+      "site": "scalingtrust.org.uk",
+      "added": "2026-12-07",
+      "from": "pi",
+      "paradigms": [
+        "dna-molecular",
+        "wetware"
+      ],
+      "why": "Announces eleven seed projects on physical verification (PUFs, DNA signatures, self-attesting biology) under ARIA; a funder's bets, no results yet.",
+      "used_in": [
+        "lab-2026-12-07-physical-verification-nature-cryptography"
+      ]
+    },
     {
       "id": "r-fca44f8b55",
       "url": "https://github.com/bmurmann/ADC-survey",
@@ -206,11 +268,14 @@
       "added": "2026-12-05",
       "from": "lab",
       "paradigms": [
-        "transformers-scaling"
+        "transformers-scaling",
+        "connectionism"
       ],
-      "why": "Per-layer GPU energy attribution from 20 ms power samples over 1,548 runs of 11 models; long-prompt prefill can take two thirds of the energy. Open tool and data; abstract read.",
+      "why": "Measures GPU energy inside real language-model runs every 20 ms across 11 models; finds long-prompt prefill can take two thirds of a run's energy and predicts energy to 4.8% median error.",
       "used_in": [
-        "lab-2026-11-24-paradigm-transformers-scaling"
+        "lab-2026-11-24-paradigm-transformers-scaling",
+        "lab-2026-11-25-paradigm-connectionism",
+        "lab-2026-12-07-reading-a-prompt-costs-two-thirds-of-the-energy"
       ]
     },
     {

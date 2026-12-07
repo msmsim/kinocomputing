@@ -1309,56 +1309,77 @@
     "lab-2026-11-25-paradigm-analog-in-memory": {
       "id": "46t9sb1adz494ec8knwh8ebz3d",
       "created": "2026-11-25T02:26:58Z",
-      "hash": "sha256:efc9b0a5724f848949fa1e7bc396d138fd2e6ece2b4fcb72639decc4e4dfdd2b",
+      "hash": "sha256:03a0d7f3852f9c82d853f63928efcd2ca32215c038481b2a35dd71adb8bf0d34",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-11-25T02:26:58Z"
+        "at": "2026-12-07T02:27:30Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-11-25T02:26:58Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-07T02:27:30Z",
+          "note": "Added a new result on which kind of language model tolerates analog-chip noise best, with measurements on a 16-chip cluster."
         }
       ],
-      "seen": "7564de225b20183a",
-      "page": "analog-in-memory-computing-real-chips-hard-to-compare-number"
+      "seen": "dd974d50e564a949",
+      "page": "analog-in-memory-chips-diffusion-models-tolerate-noise",
+      "moved_from": [
+        "analog-in-memory-computing-real-chips-hard-to-compare-number"
+      ]
     },
     "lab-2026-11-25-paradigm-connectionism": {
       "id": "4zdfcv54xtetjvbckeckrxshqr",
       "created": "2026-11-25T02:26:58Z",
-      "hash": "sha256:da48447aa75c6536f5a554ee172a99128486cd09605eaa73cd22abddd3fe7ba9",
+      "hash": "sha256:d905aaf4774e9975e76801b0a994bcde985e4229f4a2904c069ff665c7a27392",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-11-25T02:26:58Z"
+        "at": "2026-12-07T02:27:30Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-11-25T02:26:58Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-07T02:27:30Z",
+          "note": "Added a new measurement of where inside a language model the energy goes (prefill versus generation), and the free tool to repeat it."
         }
       ],
-      "seen": "d14156caa2a6be91",
+      "seen": "cbfd7d5d5e21094d",
       "page": "deep-learning-energy-depends-on-more-than-model-size"
     },
     "lab-2026-11-25-paradigm-photonic": {
       "id": "0bz0270vemqqxkh18fxz2qzcr2",
       "created": "2026-11-25T02:26:58Z",
-      "hash": "sha256:26d824403e1347a56e38d4e0b8e36f1c63a2beea894019d75f03926421ac0695",
+      "hash": "sha256:5b438b1ebe802f5825af252d03b96ec99a6044fcf6c80230242eb7e9bd685259",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-11-25T02:26:58Z"
+        "at": "2026-12-07T02:27:30Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-11-25T02:26:58Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-07T02:27:30Z",
+          "note": "Added an independent supercomputing-centre evaluation of a commercial photonic accelerator, with what it does and does not show about energy."
         }
       ],
-      "seen": "b90126e34d3b39be",
-      "page": "photonic-computing-tiny-optical-energy-bigger-system-bill"
+      "seen": "1628994a83ce5f88",
+      "page": "photonic-computing-an-outside-lab-tested-a-real-card",
+      "moved_from": [
+        "photonic-computing-tiny-optical-energy-bigger-system-bill"
+      ]
     },
     "lab-2026-11-26-analog-chips-digital-survivors": {
       "id": "36a4cekr9xzrh2jyk0ap3zkcmk",
@@ -3271,6 +3292,63 @@
       ],
       "seen": "5abcd452dc4d422a",
       "page": "a-week-of-tests-where-the-simple-baseline-kept-winning"
+    },
+    "lab-2026-12-07-diffusion-models-and-analog-noise": {
+      "id": "5w9w3mr7wt3b62w3pwjnd1r7k3",
+      "created": "2026-12-07T02:27:30Z",
+      "hash": "sha256:a04692d36f8f7b043c415f596358a9d1bf24384f253d3c0e2a4ef6fad2ed5153",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-07T02:27:30Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-07T02:27:30Z",
+          "note": null
+        }
+      ],
+      "seen": "0b4469a54f16aa46",
+      "page": "revising-beats-committing-on-noisy-analog-chips"
+    },
+    "lab-2026-12-07-physical-verification-nature-cryptography": {
+      "id": "783qxje9gsd5gv95wedfh56fen",
+      "created": "2026-12-07T02:27:30Z",
+      "hash": "sha256:d3c0ac4ba99a927de6c66b1d26237189ce7e05f66f940f23fa407cb1ac45da80",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-07T02:27:30Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-07T02:27:30Z",
+          "note": null
+        }
+      ],
+      "seen": "6057a42f29f460b2",
+      "page": "can-objects-carry-their-own-proof-eleven-bets-on-it"
+    },
+    "lab-2026-12-07-reading-a-prompt-costs-two-thirds-of-the-energy": {
+      "id": "50yxpq15y9tsapmzsp885rnne2",
+      "created": "2026-12-07T02:27:30Z",
+      "hash": "sha256:66fe5e283aca94eb881c4fda1adb02c201b5e2aee16fe0f7759812d0f8f22d70",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-07T02:27:30Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-07T02:27:30Z",
+          "note": null
+        }
+      ],
+      "seen": "849c8737d17f5cc8",
+      "page": "a-long-prompt-can-cost-two-thirds-of-a-chatbots-energy"
     }
   }
 }

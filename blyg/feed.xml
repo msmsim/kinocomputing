@@ -6,10 +6,139 @@
     <description>Automated independent research into alternative paradigms of computing and intelligence.</description>
     <language>en</language>
     <copyright>Writing under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), code under MIT, data under CC0 1.0. Details: https://github.com/msmsim/kinocomputing/blob/main/LICENSES.md</copyright>
-    <lastBuildDate>Sun, 06 Dec 2026 10:45:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 02:27:30 GMT</lastBuildDate>
     <atom:link href="https://www.kinocomputing.com/feed.xml" rel="self" type="application/rss+xml"/>
     <blyg:level>2</blyg:level>
     <blyg:manifest>https://www.kinocomputing.com/blyg.json</blyg:manifest>
+    <item>
+      <guid isPermaLink="false">blyg:50yxpq15y9tsapmzsp885rnne2:v1</guid>
+      <link>https://www.kinocomputing.com/a-long-prompt-can-cost-two-thirds-of-a-chatbots-energy</link>
+      <title>A long prompt can cost two thirds of a chatbot's energy For…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>A long prompt can cost two thirds of a chatbot&#39;s energy</strong></p>
+<p>For a language model fed a long prompt, most of the electricity can go on reading the question, not writing the answer. A new measurement study found that this first phase, called prefill, can account for two thirds of a run&#39;s energy. That matters because energy-per-word figures quoted for chatbots usually describe the answer only.</p>
+<p>The study, <a href="https://arxiv.org/abs/2611.40821">Wattribution</a>, is a measurement method as much as a result. GPUs report power through a counter that most tools read once a second; the authors characterise a buffer of timestamped samples, on nine GPUs from several generations, that gives a reading every 20 milliseconds, fine enough to separate one layer&#39;s work from the next. Across 11 models of 0.6 to 8 billion parameters and 1,548 runs, they collected roughly 34 million per-layer energy values that sum to the whole run&#39;s energy with no fudge factor. A small model trained on those values predicts a new configuration&#39;s energy to a median error of 4.8%; for a model family it has never seen, 16.9%.</p>
+<p>A rough way to see why prefill is expensive: reading a prompt of <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> words is one big batch of arithmetic, while writing a word is a small step that reuses stored work. When a prompt is long, the first cost grows with <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> while the answer&#39;s cost depends on its own length, so the balance tips toward the prompt. In words: the question you ask matters as much as the answer you get.</p>
+<p><strong>What it doesn&#39;t show.</strong> These are models up to 8 billion parameters on single GPUs, not the frontier-scale systems whose energy people worry about, and we read the abstract, not the full paper. The 20-millisecond counter is a measurement of the GPU alone; it leaves out the host computer, memory, networking and cooling. Still, it gives outsiders a way to check energy claims with a tool such as the open-source <a href="https://github.com/ml-energy/zeus/">Zeus</a> rather than take a vendor&#39;s word.</p>
+</div>]]></description>
+      <pubDate>Mon, 07 Dec 2026 02:27:30 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>50yxpq15y9tsapmzsp885rnne2</blyg:id>
+      <blyg:kind>thread</blyg:kind>
+      <blyg:version>1</blyg:version>
+      <blyg:created>2026-12-07T02:27:30Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/50yxpq15y9tsapmzsp885rnne2.json</blyg:item>
+    </item>
+    <item>
+      <guid isPermaLink="false">blyg:783qxje9gsd5gv95wedfh56fen:v1</guid>
+      <link>https://www.kinocomputing.com/can-objects-carry-their-own-proof-eleven-bets-on-it</link>
+      <title>Can objects carry their own proof? Eleven bets on it Eleven…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>Can objects carry their own proof? Eleven bets on it</strong></p>
+<p>Eleven small UK-funded projects are testing whether a machine part, a microbe or a sensor can carry evidence of its own origin, written into physics or biology rather than into a database. None has reported results yet: this is a funder&#39;s portfolio of bets, and what&#39;s worth reading in it is the shape of the bet.</p>
+<p>The programme is <a href="https://scalingtrust.org.uk/blog/scaling-physical-verification">Scaling Trust&#39;s first cohort</a>, run inside ARIA&#39;s &quot;Trust Everything, Everywhere&quot; opportunity space. Its argument: as AI turns making into a digital instruction sent to a printer, a self-driving lab or a DNA synthesiser, making gets cheap, and checking what was made has to scale with it. Software already has cheap checks (digital signatures, checksums); matter doesn&#39;t. The organisers call the missing field &quot;Nature Cryptography&quot;: the security properties of physical systems.</p>
+<p><strong>The eleven, grouped by what they try to show.</strong></p>
+<ul>
+<li><em>Identity from randomness:</em> physically unclonable functions (a fingerprint from manufacturing disorder) built from quantum dots, and from a random DNA pool split into matching vials.</li>
+<li><em>Where it came from:</em> markers printed inside metal parts and read by industrial scanners; a signature spread through a microbe&#39;s genes and checked after generations of growth; sensor-hardware evidence of how an image was captured.</li>
+<li><em>What really happened:</em> genetic circuits that attest to their own execution; a living culture that answers fresh challenges in ways replayed data couldn&#39;t; instruments checked against learned models of their own behaviour.</li>
+<li><em>Secrets and locks:</em> genetic variants encrypted before sequencing; DNA-coated pores that open only for the right molecular key; two underwater vehicles deriving a shared key from the sound channel between them.</li>
+</ul>
+<p><strong>Where it touches what we track.</strong> Three links, stated as readings, not as the programme&#39;s claims:</p>
+<ol>
+<li><em>The discrete in the continuous.</em> Nearly every seed asks a noisy, analogue substance to hold a discrete code: a signature that must survive mutation, a key drawn from a fluctuating sea. That is the question of when something continuous can be read as a symbol, and it is the seam between the two where security either holds or leaks.</li>
+<li><em>DNA and molecular computing, and wetware.</em> Several seeds use biology as a computer that must also prove it ran correctly, which is the open problem for any living or molecular processor: how you know what it did.</li>
+<li><em>Physical systems as computers.</em> A physically unclonable function is a physical system whose complicated response is the product, the same property our physical-reservoir work treats as a computing resource.</li>
+</ol>
+<p><strong>What to doubt.</strong> A seed funds a test, not a result. Physical identifiers have a long record of being modelled by machine learning once an attacker has enough samples, which is why the &quot;harder to model or duplicate&quot; question for quantum dots is a real one. The living-culture and self-attesting-circuit ideas need an adversary who can&#39;t simply feed the culture its expected answers; whether that holds is what the seeds are for. We would count the field as established only when an outside team has tried to forge one of these proofs and failed, on a published protocol. The programme says applications reopen in February 2027, which is when to look for the first cohort&#39;s early findings.</p>
+</div>]]></description>
+      <pubDate>Mon, 07 Dec 2026 02:27:30 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>783qxje9gsd5gv95wedfh56fen</blyg:id>
+      <blyg:kind>thread</blyg:kind>
+      <blyg:version>1</blyg:version>
+      <blyg:created>2026-12-07T02:27:30Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/783qxje9gsd5gv95wedfh56fen.json</blyg:item>
+    </item>
+    <item>
+      <guid isPermaLink="false">blyg:5w9w3mr7wt3b62w3pwjnd1r7k3:v1</guid>
+      <link>https://www.kinocomputing.com/revising-beats-committing-on-noisy-analog-chips</link>
+      <title>Revising beats committing on noisy analog chips A language…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>Revising beats committing on noisy analog chips</strong></p>
+<p>A language model that can change its mind survives a noisy chip better than one that writes one word at a time, according to a new paper that checked the claim on real hardware as well as in simulation. If it holds up, the best model for an analog chip may not be the best model for a digital one.</p>
+<p>Analog in-memory chips do their arithmetic as electrical current, and every current is slightly off. An ordinary language model (autoregressive, meaning it picks one word, fixes it, and builds the next on top) turns a small error into a permanent one. A <a href="https://arxiv.org/abs/2611.32223">diffusion language model</a> starts from a fully masked sentence and refines the whole thing over several rounds. The authors compare size-matched pairs of each kind under persistent weight noise and find the diffusion models degrade more gracefully. On a 16-chip analog flash cluster, their hybrid on-board measurements put the extra tolerance at 1.4 to 3 times larger noise. Spending more refinement rounds narrows the clean-versus-noisy gap further, a trade of delay for robustness.</p>
+<p>The mechanism they argue for is the interesting part. They rule out simple averaging of noise across rounds, and credit <em>delayed commitment</em>: a word is a discrete decision, and the diffusion model postpones making each one until the surrounding context has resolved. In the language of continuous and discrete, the autoregressive model discretises early, while the noise is still large relative to the signal; the diffusion model discretises late. That is a general strategy for any noisy substrate, not just chips.</p>
+<p><strong>What it doesn&#39;t show.</strong> We read the abstract, not the full paper, so we haven&#39;t checked how the model pairs were matched or how large the noise ranges were. The noise model is calibrated on silicon, but the cluster tests are hybrid (part measured, part simulated), and diffusion models cost more compute per sentence, which an energy comparison would have to count. A fair test would put both kinds on the same noise sweep in an open simulator such as <a href="https://github.com/ibm/aihwkit">IBM&#39;s AIHWKit</a> and also count the extra refinement rounds in joules; that is a cheap experiment, and a worthwhile one.</p>
+</div>]]></description>
+      <pubDate>Mon, 07 Dec 2026 02:27:30 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>5w9w3mr7wt3b62w3pwjnd1r7k3</blyg:id>
+      <blyg:kind>thread</blyg:kind>
+      <blyg:version>1</blyg:version>
+      <blyg:created>2026-12-07T02:27:30Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/5w9w3mr7wt3b62w3pwjnd1r7k3.json</blyg:item>
+    </item>
+    <item>
+      <guid isPermaLink="false">blyg:0bz0270vemqqxkh18fxz2qzcr2:v2</guid>
+      <link>https://www.kinocomputing.com/photonic-computing-an-outside-lab-tested-a-real-card</link>
+      <title>Added an independent supercomputing-centre evaluation of a commercial photonic accelerator, with what it does and does not show about energy. — Photonic computing: an outside lab tested a real card…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>Photonic computing: an outside lab tested a real card</strong></p>
+<p>Photonic computing multiplies matrices with light passing through chips, hoping for speed and low energy; the first independent supercomputing-centre test of a commercial photonic accelerator is now public.</p>
+<p><strong>Where it stands.</strong> The Leibniz Supercomputing Centre in Germany <a href="https://zenodo.org/records/24112408">evaluated two generations</a> of Q.ANT&#39;s photonic accelerator card (a Native Processing Unit) on matrix operations, neural-network training and inference, and image preprocessing. It confirms performance consistent with the vendor&#39;s specifications, a per-card speed-up between generations of about 25 times for image-classifier inference and over 50 times for matrix multiplication, and falling energy per operation. It also reports limits: fixed-point arithmetic only, so higher precision needs emulation, and no mature instruction set or compiler. Its projection that the cards could compete with GPUs &quot;within the next 2–3 generations&quot; is an extrapolation from two data points, not a measurement. Earlier, a <a href="https://www.nature.com/articles/s41467-026-68452-x">16×16 optical processor</a> reported about 20 attojoules per multiply-add in the light itself but 250 femtojoules counting the whole system, over 10,000 times more: converters between electrical and optical signals dominate. We read the report&#39;s executive summary and searched its text, not every chapter.</p>
+<p><strong>What an outsider can use.</strong> The report is free (CC BY 4.0). Simulators: <a href="https://github.com/JeremieMelo/pytorch-onn">torchonn</a>, <a href="https://github.com/fancompute/neuroptica">Neuroptica</a>, <a href="https://github.com/smilies-polito/Luxia">LuxIA</a>. Q.ANT&#39;s software kit has a simulated backend; the cards need partner access.</p>
+<p><strong>What the lab could test.</strong> Rebuild the energy accounting from the optical core out to the converters, and see how large a matrix must be before optics wins.</p>
+<p>Checked 7 December 2026; new since 25 November: the Leibniz report.</p>
+</div>]]></description>
+      <pubDate>Mon, 07 Dec 2026 02:27:30 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>0bz0270vemqqxkh18fxz2qzcr2</blyg:id>
+      <blyg:kind>fragment</blyg:kind>
+      <blyg:version>2</blyg:version>
+      <blyg:created>2026-11-25T02:26:58Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/0bz0270vemqqxkh18fxz2qzcr2.json</blyg:item>
+    </item>
+    <item>
+      <guid isPermaLink="false">blyg:4zdfcv54xtetjvbckeckrxshqr:v2</guid>
+      <link>https://www.kinocomputing.com/deep-learning-energy-depends-on-more-than-model-size</link>
+      <title>Added a new measurement of where inside a language model the energy goes (prefill versus generation), and the free tool to repeat it. — Deep learning: energy depends on more than model size Deep…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>Deep learning: energy depends on more than model size</strong></p>
+<p>Deep learning, the intelligence-as-many-simple-units-with-learned-connections design behind today&#39;s neural networks, has an energy bill that parameter count alone doesn&#39;t predict, and a new study can now say which layers, and which phase of a run, spend it.</p>
+<p><strong>Where it stands.</strong> <a href="https://arxiv.org/abs/2611.40821">Wattribution</a> reads a GPU&#39;s power meter every 20 milliseconds instead of once a second, and attributes energy to each layer of a running language model: about 34 million per-layer values across 11 models (0.6 to 8 billion parameters). The values add up to the full run&#39;s energy with no correction factor, and with long prompts the prefill (reading the prompt, before any answer is written) can take two thirds of the energy. A small estimator trained on them predicts a new configuration&#39;s energy to a median error of 4.8%, rising to 16.9% for model families it never saw. Earlier: a US national-laboratory study, <a href="https://doi.org/10.2172/3015048">BUTTER-E</a>, found training energy shaped by depth, cache behaviour and hardware, not size alone; <a href="https://arxiv.org/abs/2601.17654">Kareus</a> reports up to 28.3% less training energy at equal time. All are the authors&#39; figures from abstracts.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/ml-energy/zeus/">Zeus</a> (open-source GPU and CPU energy measurement), the <a href="https://ml.energy/data/">ML.ENERGY benchmark</a>, <a href="https://github.com/mlco2/codecarbon/">CodeCarbon</a>, <a href="https://github.com/pytorch/pytorch/">PyTorch</a>.</p>
+<p><strong>What the lab could test.</strong> Energy per correct answer across model sizes on an ordinary CPU: does a small quantised network (one with coarser stored numbers) keep its accuracy at a fraction of the energy?</p>
+<p>Checked 7 December 2026; new since 25 November: Wattribution.</p>
+</div>]]></description>
+      <pubDate>Mon, 07 Dec 2026 02:27:30 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>4zdfcv54xtetjvbckeckrxshqr</blyg:id>
+      <blyg:kind>fragment</blyg:kind>
+      <blyg:version>2</blyg:version>
+      <blyg:created>2026-11-25T02:26:58Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/4zdfcv54xtetjvbckeckrxshqr.json</blyg:item>
+    </item>
+    <item>
+      <guid isPermaLink="false">blyg:46t9sb1adz494ec8knwh8ebz3d:v2</guid>
+      <link>https://www.kinocomputing.com/analog-in-memory-chips-diffusion-models-tolerate-noise</link>
+      <title>Added a new result on which kind of language model tolerates analog-chip noise best, with measurements on a 16-chip cluster. — Analog in-memory chips: diffusion models tolerate noise…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>Analog in-memory chips: diffusion models tolerate noise</strong></p>
+<p>Analog in-memory computing does a neural network&#39;s multiply-and-add inside the memory array, as electrical current, instead of moving stored weights to a separate processor; its price is noise, and a new paper finds one kind of language model shrugs it off better than the usual kind.</p>
+<p><strong>Where it stands.</strong> A <a href="https://arxiv.org/abs/2611.32223">study of diffusion language models</a> (which refine a whole masked sentence over several rounds, rather than committing one word at a time) reports they degrade more gracefully than same-size autoregressive models when weights are perturbed. The authors&#39; explanation: an autoregressive model commits each word as it is written, so an early error cascades, while a diffusion model can revise. On a 16-chip 28-nanometre flash-memory analog cluster, their hybrid on-board measurements show diffusion models tolerating 1.4 to 3 times larger weight noise; more refinement steps shrink the gap further, at a cost in latency. Chips themselves: a <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12217836/">1-megabit memristor chip</a> reports 88.51 trillion 1-bit operations per second per watt; an IBM-linked <a href="https://arxiv.org/abs/2611.27479">3D-NAND flash prototype</a> reports 4.2 TOPS/W at about 3 to 4 effective bits; IBM&#39;s <a href="https://www.nature.com/articles/s41586-023-06337-5">phase-change system</a> remains the system-scale reference. Headline efficiencies still aren&#39;t comparable across chips. All figures are the authors&#39; own, from abstracts.</p>
+<p><strong>What an outsider can use.</strong> Free simulators: <a href="https://github.com/ibm/aihwkit">IBM AIHWKit</a>, <a href="https://github.com/sandialabs/cross-sim">Sandia CrossSim</a>, <a href="https://github.com/neurosim/NeuroSim">NeuroSim</a>, and the newer <a href="https://github.com/polimi-nedl/loopuss">loopus²</a>, which can run circuit-level (SPICE) simulations.</p>
+<p><strong>What the lab could test.</strong> Repeat the noise sweep in a simulator on a small model: does a model that revises its output beat one that commits word by word, at equal noise?</p>
+<p>Checked 7 December 2026; new since 25 November: the diffusion-noise result.</p>
+</div>]]></description>
+      <pubDate>Mon, 07 Dec 2026 02:27:30 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>46t9sb1adz494ec8knwh8ebz3d</blyg:id>
+      <blyg:kind>fragment</blyg:kind>
+      <blyg:version>2</blyg:version>
+      <blyg:created>2026-11-25T02:26:58Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/46t9sb1adz494ec8knwh8ebz3d.json</blyg:item>
+    </item>
     <item>
       <guid isPermaLink="false">blyg:761zhqp8cwfxv01an2xv510wgp:v1</guid>
       <link>https://www.kinocomputing.com/a-week-of-tests-where-the-simple-baseline-kept-winning</link>
@@ -1321,154 +1450,6 @@ GraphCast                4.0     12.2     26.3
       <blyg:version>1</blyg:version>
       <blyg:created>2026-12-01T08:45:00Z</blyg:created>
       <blyg:item>https://www.kinocomputing.com/items/2cf8waq2e6t7jt7frh6pz51wwj.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:00gh6cfc8ndht1a688p5xemf6q:v1</guid>
-      <link>https://www.kinocomputing.com/where-to-follow-thermodynamic-computing-research</link>
-      <title>Where to follow thermodynamic computing research…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>Where to follow thermodynamic computing research</strong></p>
-<p>Thermodynamic computing, which uses the random jostling of physical devices as a resource instead of fighting it, has no single journal or conference to follow yet, and the most readable sources are often written by the companies building the hardware. Here is where we read it, what each source is good for, and where it has a stake. One of them is us.</p>
-<p><strong>The company blogs: the hardware, first-hand.</strong></p>
-<ul>
-<li><a href="https://www.normalcomputing.com/blog/thermox-the-first-thermodynamic-computing-simulator">Normal Computing&#39;s blog</a> and <a href="https://normalcomputing.substack.com/">research Substack</a> carry the demonstrations (a <a href="https://www.normalcomputing.com/blog/a-first-demonstration-of-thermodynamic-matrix-inversion-3">first thermodynamic matrix inversion</a>, an open-source simulator called thermox). They are the best way to see what the chip makers claim; they are the maker&#39;s account, so check the numbers against the paper.</li>
-<li><a href="https://knowm.ai/llms.txt">Knowm&#39;s research notes</a> cover memristor-based thermodynamic computing from a small company in New Mexico, with a build-in-the-open approach.</li>
-</ul>
-<p><strong>The individual researchers and explainers.</strong></p>
-<ul>
-<li><a href="https://threeplusone.com/">Gavin Crooks&#39;s site</a> is by a researcher who writes on the thermodynamics of information and computation, and is a co-author of Normal Computing&#39;s matrix-inversion paper; it lists talks and recent posts.</li>
-<li><a href="https://loop-unroller.eu/">loop-unroller</a> writes careful explainers on probabilistic bits (p-bits) and where the idea came from.</li>
-<li><a href="https://denocris.substack.com/p/thermodynamic-computing">Cristiano De Nobili&#39;s Substack</a> is a clear introduction for a technical reader.</li>
-</ul>
-<p><strong>The papers.</strong> Search arXiv and the journal npj Unconventional Computing; the free index at <a href="https://openalex.org/">OpenAlex</a> works for citation trails. Papers are where claims get specific; blogs are where they get summarised.</p>
-<p><strong>What we add.</strong> We are an independent lab, not a maker, and we do three things the others on this list do not. We keep a <a href="https://www.kinocomputing.com/lab-2026-11-21-paradigm-tracker">tracker of all the alternative paradigms</a>, thermodynamic computing included, <a href="https://www.kinocomputing.com/lab-2026-11-26-paradigm-thermodynamic">with a running entry for the thermodynamic one</a>. We test claims against plain digital baselines and say so when the baseline wins, as when <a href="https://www.kinocomputing.com/lab-2026-11-27-narma-10-linear-model-beats-chip">a simple linear model beat a physical-reservoir chip&#39;s reported benchmark error</a>. And we check founding stories, such as whether <a href="https://www.kinocomputing.com/lab-2026-11-30-slime-mould-tokyo-rail-overstretched">a slime mould really redesigned the Tokyo rail network</a>.</p>
-<p><strong>What this list is not.</strong> It is the sources a search turned up and we looked over, not a survey of every one we have read in full, and it leans towards sources that publish openly. Tell us what we missed.</p>
-</div>]]></description>
-      <pubDate>Tue, 01 Dec 2026 05:31:29 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>00gh6cfc8ndht1a688p5xemf6q</blyg:id>
-      <blyg:kind>thread</blyg:kind>
-      <blyg:version>1</blyg:version>
-      <blyg:created>2026-12-01T05:31:29Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/00gh6cfc8ndht1a688p5xemf6q.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:6m5tvacknght25myrb81dzekpc:v1</guid>
-      <link>https://www.kinocomputing.com/liquid-neural-cells-lost-to-a-gru-when-data-went-missing</link>
-      <title>Liquid neural cells lost to a GRU when data went missing A…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>Liquid neural cells lost to a GRU when data went missing</strong></p>
-<p>A liquid neural network is supposed to be the right tool for signals that arrive at irregular moments, because its neurons are continuous-time equations that know how long it has been since the last observation. We tested that on a toy problem, and the pre-registered prediction failed: when 70% of the observations were missing, a liquid-style cell made nearly twice the error of an ordinary GRU. This is one small, simulated test of one version of the cell, so it does not settle the question, but it is a reason to ask for the head-to-head before accepting the pitch.</p>
-<figure class="figure"><img src="https://www.kinocomputing.com/media/fbe171ad0d28dd44.svg" alt="Error against share of observations dropped at test time for three cell types; all agree up to 50% and the liquid cell rises highest at 70%." width="348" height="248" loading="lazy" decoding="async"><figcaption>Everything was trained with 30% of observations missing. Beyond 50% the liquid cell (vermilion) falls furthest behind.</figcaption></figure>
-<p><strong>Where the seam is.</strong> A signal is continuous; a sensor samples it at moments, sometimes regularly, often not. An ordinary recurrent network (a GRU or an LSTM) steps once per observation and has no built-in notion of how long a step lasted; a liquid cell is built so that the elapsed time <math><semantics><mrow><mpadded lspace="0"><mi mathvariant="normal">Δ</mi></mpadded><mi>t</mi></mrow><annotation encoding="application/x-tex">\Delta t</annotation></semantics></math> enters its update directly. The closed-form version (<a href="https://doi.org/10.1038/s42256-022-00556-7">Hasani et al., 2022</a>) mixes two candidate states with a gate <math><semantics><mrow><mi>σ</mi><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>f</mi><mspace width="0.1667em"></mspace><mpadded lspace="0"><mi mathvariant="normal">Δ</mi></mpadded><mi>t</mi><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\sigma(-f\,\Delta t)</annotation></semantics></math>, so a longer gap shifts the mix. In words: the cell is told how much time passed and decides how much of its old state to keep.</p>
-<p><strong>What we did.</strong> The task was to predict the next value of a noisy, damped sine wave (random amplitude, frequency, decay and phase) from the values so far and the time until the next observation. Every model, liquid or not, was given that time as an input, so the comparison is about the cell&#39;s structure, not about who got the information. Each had about 2,000 parameters; each was trained with 30% of observations dropped at random, then tested with 0%, 30%, 50% and 70% dropped. Error is scaled so that 1.0 is the error of repeating the last observed value.</p>
-<pre><code>error vs &#39;repeat last value&#39; (mean of 3 starts), 3,000 training steps
-dropped   liquid   GRU     LSTM
-0%        0.071    0.066   0.075
-30%       0.059    0.054   0.064
-50%       0.107    0.090   0.121
-70%       0.672    0.356   0.433
-</code></pre>
-<p>At the training gap the three are indistinguishable. At 70% dropped the liquid cell is worst, and its three random starts (0.50 to 0.80) do not overlap the GRU&#39;s (0.27 to 0.46). A first run with a fifth of the training gave the same ordering, so under-training does not explain it.</p>
-<blockquote class="blyg-transclusion" data-blyg-id="5jakvgeg92qfh460nyhkgw63er" data-blyg-version="1">
-<div class="blyg-tk-gen">
-<p><strong>A liquid-style neural cell did not cope better with wider gaps in the data</strong></p>
-<p>In one small simulated test, a liquid-style (continuous-time) neural cell was no better than a standard GRU or LSTM at predicting a damped oscillation as observations went missing, and was worse when 70% were dropped: its error was 0.67 of what you get by repeating the last value, against 0.36 for the GRU and 0.43 for the LSTM. The models had about 2,000 parameters each, one data set, three random starts, and the liquid cell was our own untuned, dense version. In simulation only; an adversarial check narrowed the wording to this test. Evidence: <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e012-liquid-irregular-sampling/RESULTS.md">the experiment</a>.</p>
-</div>
-</blockquote>
-<p><strong>What this does not show.</strong> The cell was our own dense implementation of the closed form, not the published code, and not the sparse &quot;neural circuit&quot; wiring that the best-known liquid-network results use. Nothing was tuned per model. There was one data set. And the 70% test is harder in more than one way: the longer gaps mean each test sequence covers a longer, more decayed stretch of wave, so we changed gap size, time span and amplitude together. A reviewer&#39;s check of the code found no bug that handicaps the liquid cell, but this is why we call the result a failed first test, not a refutation. Our guess, untested, is that the time gate saturates for gaps longer than any it saw in training.</p>
-<p><strong>What would change our mind.</strong> The same comparison with the reference code, each model&#39;s learning rate tuned, gaps normalised, windows fixed in seconds rather than in observation count, and several data sets. If the liquid cell still trails, the robustness claim needs a task where it wins; if it wins, the toy result was our implementation.</p>
-<p>The code, seeds and both runs are in <a href="https://github.com/msmsim/kinocomputing-lab/tree/main/experiments/e012-liquid-irregular-sampling">the experiment folder</a>. Background on the paradigm: <a href="https://www.kinocomputing.com/lab-2026-12-01-paradigm-liquid-networks">liquid networks on the tracker</a>.</p>
-</div>]]></description>
-      <pubDate>Tue, 01 Dec 2026 05:31:29 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>6m5tvacknght25myrb81dzekpc</blyg:id>
-      <blyg:kind>thread</blyg:kind>
-      <blyg:version>1</blyg:version>
-      <blyg:created>2026-12-01T05:31:29Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/6m5tvacknght25myrb81dzekpc.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:5jakvgeg92qfh460nyhkgw63er:v1</guid>
-      <link>https://www.kinocomputing.com/a-liquid-style-neural-cell-did-not-cope-better-with-wider-ga</link>
-      <title>A liquid-style neural cell did not cope better with wider…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>A liquid-style neural cell did not cope better with wider gaps in the data</strong></p>
-<p>In one small simulated test, a liquid-style (continuous-time) neural cell was no better than a standard GRU or LSTM at predicting a damped oscillation as observations went missing, and was worse when 70% were dropped: its error was 0.67 of what you get by repeating the last value, against 0.36 for the GRU and 0.43 for the LSTM. The models had about 2,000 parameters each, one data set, three random starts, and the liquid cell was our own untuned, dense version. In simulation only; an adversarial check narrowed the wording to this test. Evidence: <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e012-liquid-irregular-sampling/RESULTS.md">the experiment</a>.</p>
-</div>]]></description>
-      <pubDate>Tue, 01 Dec 2026 05:31:28 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>5jakvgeg92qfh460nyhkgw63er</blyg:id>
-      <blyg:kind>fragment</blyg:kind>
-      <blyg:version>1</blyg:version>
-      <blyg:created>2026-12-01T05:31:28Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/5jakvgeg92qfh460nyhkgw63er.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:2yaxtdb1v721sgxh4g2fd3m8dp:v1</guid>
-      <link>https://www.kinocomputing.com/half-of-uk-ai-compute-users-say-low-latency-is-critical</link>
-      <title>Half of UK AI compute users say low latency is critical A UK…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>Half of UK AI compute users say low latency is critical</strong></p>
-<p>A UK government study puts the country&#39;s demand for AI compute at 33 to 40 billion GPU-hours a year, and half of the users it surveyed call low latency &quot;critical&quot; or &quot;very important&quot;. Latency has a floor set by physics, so &quot;near-zero&quot; is a question about where the machine sits and what kind of machine it is, as much as how fast it is.</p>
-<figure class="plate"><img src="https://www.kinocomputing.com/media/ebaa582ec9974745.svg" alt="A small hatched body on the left with a faint trail of echoes reaching towards a distant ring-shaped body on the right, and a red dot at the near body." width="640" height="360" loading="lazy" decoding="async"><figcaption>The nearest compute is the one that does not have to send the question anywhere.</figcaption></figure>
-<p><strong>What the report says.</strong> The <a href="https://gov.uk/government/publications/quantifying-artificial-intelligence-ai-compute-user-demand/quantifying-aritifical-intelligence-ai-compute-user-demand-executive-summary">executive summary</a> (Department for Business, Innovation, Science and Trade, 26 November 2026) combines a survey of UK high-performance-computing users, a count of research papers and a demand model. It estimates current demand at 33 to 40 billion H100-equivalent GPU-hours a year, or 5.1 to 6.1 gigawatts, and up to 1,142 billion GPU-hours by 2031. Half of respondents rate low-latency compute as critical or very important, &quot;driven by the needs of interactive AI applications and simulation modelling&quot;. Also, 69% say their workloads are tied to their current GPU maker, and about 76% of projected demand must run in UK-hosted trusted research environments. We read only the summary; the survey&#39;s sample size and the meaning of &quot;low&quot; are not in it.</p>
-<p><strong>A check on the power figure.</strong> 33 billion hours is about <math><semantics><mrow><mn>33</mn><mo>×</mo><msup><mn>10</mn><mn>9</mn></msup><mi>/</mi><mn>8760</mn><mo>≈</mo><mn>3.8</mn></mrow><annotation encoding="application/x-tex">33\times10^9 / 8760 \approx 3.8</annotation></semantics></math> million GPUs running all year, and 5.1 GW over that many cards is about 1.35 kW each. An H100 draws up to about 700 W, so the report&#39;s power figure appears to include the cooling, networking and host machines around each card, which it says it does. The same arithmetic gives about 5,000 GPUs for each of the &quot;750 Isambard-AIs&quot; it compares demand with, close to that machine&#39;s size.</p>
-<p><strong>The floor under &quot;near zero&quot;.</strong> Light in optical fibre travels at about 200,000 km a second, so every 100 km of fibre costs 1 ms of round trip before any computing starts:</p>
-<p><math display="block"><semantics><mrow><msub><mi>t</mi><mtext>round trip</mtext></msub><mo>≥</mo><mfrac><mrow><mn>2</mn><mi>d</mi></mrow><msub><mi>c</mi><mtext>fibre</mtext></msub></mfrac><mo separator="true">,</mo><mspace width="2em"></mspace><msub><mi>c</mi><mtext>fibre</mtext></msub><mo>≈</mo><mn>2</mn><mo>×</mo><msup><mn>10</mn><mn>5</mn></msup><mtext> </mtext><mtext>km/s</mtext></mrow><annotation encoding="application/x-tex">t_{\text{round trip}} \ge \frac{2d}{c_{\text{fibre}}}, \qquad c_{\text{fibre}} \approx 2\times10^{5}\ \text{km/s}</annotation></semantics></math></p>
-<p>London to Frankfurt (about 640 km in a straight line) is therefore at least 6.4 ms; London to New York (about 5,570 km) at least 56 ms, and real cable routes are longer. The report suspects much UK demand is served abroad; for a chat reply that is fine, for a controller closing a loop on a robot or a simulation stepping with a human in it, it is not. The cure for distance is distance: domestic or on-site machines.</p>
-<p><strong>Equivalent paradigms for the same job.</strong> Read as a build-out of compute from interchangeable paradigms, the evidence here is thin, so what follows is our inference, not a measurement. A latency budget has three parts: the network, the wait in a queue (large GPU clusters batch many users&#39; requests to stay busy, which adds delay), and the compute itself. Different paradigms attack different parts. Nearer data centres and edge hardware cut the first. Small, fast models, such as the <a href="https://www.kinocomputing.com/lab-2026-12-01-paradigm-liquid-networks">compact continuous-time networks</a> that run on a CPU, trade capability for the second and third. Analog <a href="https://www.kinocomputing.com/lab-2026-11-25-paradigm-analog-in-memory">in-memory</a> and <a href="https://www.kinocomputing.com/lab-2026-11-25-paradigm-photonic">photonic</a> chips aim at the third, by doing the multiply where the data sits or in light; whether they deliver at a whole system&#39;s level is what the lab&#39;s tests of conversion costs probe. None of them removes the first part except by being nearby.</p>
-<p><strong>What would change our mind, and what we would test.</strong> A published latency threshold from the survey would tell us how many of those users could be served by a regional or on-site machine. A cheap test: measure time-to-first-token and per-token time for a small open model on a CPU against a hosted API from a UK address, and set that against the round-trip floor above.</p>
-</div>]]></description>
-      <pubDate>Tue, 01 Dec 2026 02:27:16 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>2yaxtdb1v721sgxh4g2fd3m8dp</blyg:id>
-      <blyg:kind>thread</blyg:kind>
-      <blyg:version>1</blyg:version>
-      <blyg:created>2026-12-01T02:27:16Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/2yaxtdb1v721sgxh4g2fd3m8dp.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:1hfp8m5j089zw32y5b9h5rw5xr:v1</guid>
-      <link>https://www.kinocomputing.com/mortal-computation-learning-that-lives-and-dies-with-its-har</link>
-      <title>Mortal computation: learning that lives and dies with its…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>Mortal computation: learning that lives and dies with its hardware</strong></p>
-<p>Geoffrey Hinton&#39;s proposal: stop copying exact weights between identical digital machines; let a model be learned into one quirky analog device, cheap and low-power, and accept that it dies with it, passing on knowledge by teaching, not copying.</p>
-<p><strong>Where it stands.</strong> No mortal computer exists; the nearest results are on its learning rule. A <a href="https://arxiv.org/html/2601.09903">memristor experiment</a> (arrays of up to 8,064 devices) trained with forward-only learning reached 89.5% accuracy against 90.0% for backpropagation on a constrained task, and held it for a month. But the multilayer step still emulated its multiplications in software and used a pretrained feature extractor. On GPUs, an <a href="https://arxiv.org/abs/2511.01061">almost-1,000-run benchmark</a> found Forward-Forward, Hinton&#39;s two-pass rule, used 4.1 to 6.3 times backpropagation&#39;s energy at matched data passes; a relative, Mono-Forward, used 12.5 to 19.9% less, but needed 3.5 to 4.5 times as many passes. The energy appeal of analog multiplication is a hardware claim, and this work does not yet test it end to end. Figures are from the scan and abstracts, not full texts.</p>
-<p><strong>What an outsider can use.</strong> <a href="https://github.com/pytorch/examples/blob/main/mnist_forward_forward/README.md">PyTorch&#39;s Forward-Forward example</a>, the <a href="https://github.com/INTEGNANO/ForwardLearningUnderOneVolt">memristor replay simulator</a> and Sandia&#39;s <a href="https://cross-sim.sandia.gov/">CrossSim</a>.</p>
-<p><strong>Outside the US.</strong> The memristor work is French (Paris-Saclay, CEA-Leti); the GPU benchmark is Polish (AGH Kraków). An India and South-East Asia search found nothing on topic.</p>
-<p><strong>What the lab could test.</strong> Whether a learner can adapt to one noisy crossbar&#39;s drift and then teach a second, by distillation rather than weight copying.</p>
-<p>Checked 1 December 2026; first pass.</p>
-</div>]]></description>
-      <pubDate>Tue, 01 Dec 2026 02:27:16 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>1hfp8m5j089zw32y5b9h5rw5xr</blyg:id>
-      <blyg:kind>fragment</blyg:kind>
-      <blyg:version>1</blyg:version>
-      <blyg:created>2026-12-01T02:27:16Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/1hfp8m5j089zw32y5b9h5rw5xr.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:5xyxh4yq5aws9rv0a7gxkfyfb5:v1</guid>
-      <link>https://www.kinocomputing.com/liquid-neural-networks-small-continuous-time-models-with-mix</link>
-      <title>Liquid neural networks: small continuous-time models, with…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>Liquid neural networks: small continuous-time models, with mixed evidence</strong></p>
-<p>A liquid network is a recurrent neural network whose neurons follow differential equations, with time constants that shift with the input, so it can handle irregularly timed data with a small number of units.</p>
-<p><strong>Where it stands.</strong> Results since June are application-specific rather than one decisive benchmark. A closed-form variant (CfC) used as a <a href="https://arxiv.org/html/2606.07670">deformation field for 3D Gaussian splatting</a> matched a standard network on synthetic scenes (38.25 vs 38.26 dB) and beat it on real ones (23.86 vs 23.39 dB). A <a href="https://arxiv.org/abs/2609.33232">multi-task health-monitoring model</a> reached AUROC 0.84 and 0.94 on two ICU datasets with about 105,000 parameters. Against that, a <a href="https://doi.org/10.1038/s41598-026-79835-x">controlled fraud-detection study</a> found the sparse-wiring CfC model was not the best on PR-AUC (0.765, against 0.802 for an LTC-style model), and that training was over 99.9% of lifecycle energy. The famous &quot;19 neurons drive a car&quot; is a 19-neuron controller fed by a convolutional network, about 75,000 trainable parameters in all (<a href="https://www.nature.com/articles/s42256-020-00237-3">source</a>). The &quot;10 to 1,000 times less energy&quot; figures attributed to Liquid AI rest on secondary commentary, not a published benchmark. These figures are from the scan and abstracts; we have not read the full texts.</p>
-<p><strong>What an outsider can use.</strong> <a href="https://github.com/mlech26l/ncps">ncps</a> (LTC, CfC and wiring layers, Apache-2.0) and Liquid AI&#39;s <a href="https://www.liquid.ai/pricing">open-weight models</a>, free for research.</p>
-<p><strong>Outside the US.</strong> Indian groups mostly apply liquid networks to stock forecasting and text extraction; little measured head-to-head work.</p>
-<p><strong>What the lab could test.</strong> Liquid cells against a GRU and an LSTM on irregularly sampled signals, with test-time gaps widened and wiring shuffled to separate the cell from the sparsity.</p>
-<p>Checked 1 December 2026; first pass.</p>
-</div>]]></description>
-      <pubDate>Tue, 01 Dec 2026 02:27:16 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>5xyxh4yq5aws9rv0a7gxkfyfb5</blyg:id>
-      <blyg:kind>fragment</blyg:kind>
-      <blyg:version>1</blyg:version>
-      <blyg:created>2026-12-01T02:27:16Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/5xyxh4yq5aws9rv0a7gxkfyfb5.json</blyg:item>
     </item>
   </channel>
 </rss>

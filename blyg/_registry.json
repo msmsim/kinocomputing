@@ -3303,6 +3303,25 @@
       "seen": "5abcd452dc4d422a",
       "page": "a-week-of-tests-where-the-simple-baseline-kept-winning"
     },
+    "lab-2026-12-07-brief": {
+      "id": "6yj3wy7f56hx5cyg9kr4ftskm6",
+      "created": "2026-12-07T08:45:00Z",
+      "hash": "sha256:c0c938eb95a3667e67ee3bd1ef716ab0de8e4d6419823ab68c759b2519984650",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-07T08:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-07T08:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "a862b561d25fcfe6",
+      "page": "lab-brief-7-december-2026"
+    },
     "lab-2026-12-07-diffusion-models-and-analog-noise": {
       "id": "5w9w3mr7wt3b62w3pwjnd1r7k3",
       "created": "2026-12-07T02:27:30Z",

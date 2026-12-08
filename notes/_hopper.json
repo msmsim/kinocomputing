@@ -2,6 +2,21 @@
   "updated": "2026-12-08",
   "items": [
     {
+      "id": "r-51aa7fc0e7",
+      "url": "https://arxiv.org/abs/2609.07907",
+      "title": "A 28nm 27,648-Spin Multichip Digital Ising Accelerator with Pegasus Connectivity",
+      "site": "arxiv.org",
+      "added": "2026-12-08",
+      "from": "lab",
+      "paradigms": [
+        "thermodynamic"
+      ],
+      "why": "Four-chip digital Ising machine: 30.24G peak updates/s at 1.2 pJ/update including I/O power, the lower of two energy figures reported for the same chip family.",
+      "used_in": [
+        "lab-2026-11-26-paradigm-thermodynamic"
+      ]
+    },
+    {
       "id": "r-1a41216070",
       "url": "https://arxiv.org/abs/2611.23883",
       "title": "Accelerating Distributed Digital Ising Machines",
@@ -59,6 +74,19 @@
       "why": "Logical qubits stored in one trapped ion with an entangling gate whose errors the code can detect: infidelity 1.9e-5 conditional on no detected error.",
       "used_in": [
         "lab-2026-11-26-paradigm-quantum"
+      ]
+    },
+    {
+      "id": "r-4152ad5845",
+      "url": "https://arxiv.org/abs/2612.09865",
+      "title": "High ENSO Self-Predictability in CM4-Trained SamudrACE Does Not Translate into Better Forecast Skill",
+      "site": "arxiv.org",
+      "added": "2026-12-08",
+      "from": "lab",
+      "paradigms": [],
+      "why": "An AI climate emulator forecasts its own El Niño better than its physics teacher does itself, yet no better against real data: high self-skill came with more regular, altered variability.",
+      "used_in": [
+        "lab-2026-12-08-an-ai-climate-twin-forecasts-itself-better-than-the-real-thing"
       ]
     },
     {

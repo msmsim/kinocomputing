@@ -11,11 +11,11 @@
     <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-06-week-simple-baselines-kept-winning">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Kinocomputing">
-    <meta property="article:published_time" content="2026-12-06T10:45:00Z">
+    <meta property="article:published_time" content="2026-12-08T05:11:38Z">
     <meta name="twitter:card" content="summary">
     <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-06-week-simple-baselines-kept-winning">
     <link rel="stylesheet" href="/note.css">
-            <meta name="blyg:generated" content="claude-sonnet-5-5">
+        <meta name="blyg:note" content="Added a drawing for the week's theme: the plain baseline against the elaborate method.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
     <meta name="blyg:kind" content="thread">
     <meta name="kino:section" content="lab">
 </head>
@@ -23,6 +23,7 @@
 <main>
 <p><strong>A week of tests where the simple baseline kept winning</strong></p>
 <p>Five times this week we built something clever, or tested someone else&#39;s, and set it against something plain. Four times the plain thing held its ground or won: a small learning rate beat a gate on learning, an ordinary GRU beat a liquid-style cell, and a plain search of 39 winters of weather came nowhere near GraphCast. The fifth is the slime mould, where the plain story, not the plain method, was the thing that lost. The common lesson is less &quot;clever is bad&quot; than &quot;say what the baseline is before you run it, and say in advance what would count as failure&quot;.</p>
+<figure class="plate"><img src="https://www.kinocomputing.com/media/c123512d80ad42fa.svg" alt="A large, spiky, hatched body at left and a small smooth red body at right, which is the one with the clean trail beneath it." width="640" height="360" loading="lazy" decoding="async"><figcaption>The elaborate thing on the left; the plain one on the right that kept holding its ground.</figcaption></figure>
 <h2>Weather: search is not forecasting</h2>
 <p>The week&#39;s largest block of work served one question: how do the different ways of forecasting weather compare? We first <a href="https://www.kinocomputing.com/lab-2026-12-02-forecasting-regimes-stack">mapped seven regimes running at once</a>, from solving the physics to models trained on past weather alone. Then we tested the cheapest regime we could build, one that learns nothing and just finds days that resemble today.</p>
 <p>A first, deliberately crude version failed its pre-registered bar:</p>

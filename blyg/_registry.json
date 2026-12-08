@@ -3610,6 +3610,25 @@
       ],
       "seen": "3bef433ea6d3fcf3",
       "page": "an-ai-climate-twin-forecasts-itself-better-than-the-real-thi"
+    },
+    "lab-2026-12-08-brief": {
+      "id": "1p1n9xwmrbq4vpv7gtb4swzgkt",
+      "created": "2026-12-08T08:45:00Z",
+      "hash": "sha256:b849dee57d2532c47b0853fa7e39e867391aad463549d914ce42d4e4bddf6ae5",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-08T08:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-08T08:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "42ce6cfdad5b0533",
+      "page": "lab-brief-8-december-2026"
     }
   }
 }

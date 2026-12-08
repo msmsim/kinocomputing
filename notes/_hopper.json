@@ -1,6 +1,111 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "items": [
+    {
+      "id": "r-1a41216070",
+      "url": "https://arxiv.org/abs/2611.23883",
+      "title": "Accelerating Distributed Digital Ising Machines",
+      "site": "arxiv.org",
+      "added": "2026-12-08",
+      "from": "lab",
+      "paradigms": [
+        "thermodynamic"
+      ],
+      "why": "A calibrated cost model of digital Ising machines across GPUs, FPGAs and an ASIC; the digital baseline any probabilistic chip must beat, with a reported 4.81 pJ per spin update.",
+      "used_in": [
+        "lab-2026-11-26-paradigm-thermodynamic"
+      ]
+    },
+    {
+      "id": "r-21c77d347d",
+      "url": "https://doi.org/10.48550/arxiv.2607.06219",
+      "title": "Classical Reversible Computation by Quantum Coherence",
+      "site": "doi.org",
+      "added": "2026-12-08",
+      "from": "lab",
+      "paradigms": [
+        "reversible"
+      ],
+      "why": "A proposal for classical reversible logic carried out coherently; theory, no hardware yet.",
+      "used_in": [
+        "lab-2026-11-26-paradigm-reversible"
+      ]
+    },
+    {
+      "id": "r-a56cb096c6",
+      "url": "https://doi.org/10.48550/arxiv.2601.04358",
+      "title": "Energy-Time-Accuracy Tradeoffs in Thermodynamic Computing",
+      "site": "doi.org",
+      "added": "2026-12-08",
+      "from": "lab",
+      "paradigms": [
+        "thermodynamic"
+      ],
+      "why": "Theory of what a thermodynamic computer can and cannot save in energy once time and accuracy are fixed; a yardstick for vendor claims.",
+      "used_in": [
+        "lab-2026-11-26-paradigm-thermodynamic"
+      ]
+    },
+    {
+      "id": "r-73c798c4b2",
+      "url": "https://arxiv.org/abs/2611.40935",
+      "title": "Error-tolerant gate set for single-ion logical qubits",
+      "site": "arxiv.org",
+      "added": "2026-12-08",
+      "from": "lab",
+      "paradigms": [
+        "quantum"
+      ],
+      "why": "Logical qubits stored in one trapped ion with an entangling gate whose errors the code can detect: infidelity 1.9e-5 conditional on no detected error.",
+      "used_in": [
+        "lab-2026-11-26-paradigm-quantum"
+      ]
+    },
+    {
+      "id": "r-f1ba2d3849",
+      "url": "https://github.com/quantumlib/Stim",
+      "title": "Stim",
+      "site": "github.com",
+      "added": "2026-12-08",
+      "from": "lab",
+      "paradigms": [
+        "quantum"
+      ],
+      "why": "Open stabilizer-circuit simulator for sampling surface-code circuits; the practical tool for testing error-correction claims on a laptop.",
+      "used_in": [
+        "lab-2026-11-26-paradigm-quantum"
+      ]
+    },
+    {
+      "id": "r-6673869bb2",
+      "url": "https://www.science.org/doi/10.1126/science.aek2102",
+      "title": "Surface-code logical operations on a 107-qubit superconducting processor",
+      "site": "science.org",
+      "added": "2026-12-08",
+      "from": "lab",
+      "paradigms": [
+        "quantum"
+      ],
+      "why": "Active distance-three surface-code patch operations and logical gates without discarding runs, with neural-network decoding.",
+      "used_in": [
+        "lab-2026-11-26-paradigm-quantum"
+      ]
+    },
+    {
+      "id": "r-9e88ab534c",
+      "url": "https://doi.org/10.48550/arxiv.2610.33193",
+      "title": "The Thermodynamic Complexity of Circuits",
+      "site": "doi.org",
+      "added": "2026-12-08",
+      "from": "lab",
+      "paradigms": [
+        "reversible"
+      ],
+      "why": "Theory paper on the unrecoverable heat that logically irreversible steps cost above the Landauer limit.",
+      "used_in": [
+        "lab-2026-11-26-paradigm-reversible"
+      ]
+    },
     {
       "id": "r-3fb57e75ce",
       "url": "https://doi.org/10.5281/zenodo.24080930",
@@ -2109,21 +2214,6 @@
       "used_in": []
     },
     {
-      "id": "r-48ff5f8dc9",
-      "url": "https://arxiv.org/abs/2611.14782",
-      "title": "Bayesian inference with a polymer probabilistic computer",
-      "site": "arxiv.org",
-      "added": "2026-11-26",
-      "from": "lab",
-      "paradigms": [
-        "thermodynamic"
-      ],
-      "why": "Four conjugated-polymer probabilistic bits sampling 16-state Bayesian posteriors within the spread expected of ideal bits.",
-      "used_in": [
-        "lab-2026-11-26-paradigm-thermodynamic"
-      ]
-    },
-    {
       "id": "784-ivory-foxes",
       "url": "https://symmetrybroken.com/coherence-at-300-kelvin",
       "title": "Coherence at 300 Kelvin (symmetry, broken)",
@@ -2309,6 +2399,21 @@
       ],
       "why": "An outreach article on Carsetti's view that natural computation is embodied and cannot be reduced to purely syntactic processing; a position, not a measurement.",
       "used_in": []
+    },
+    {
+      "id": "r-48ff5f8dc9",
+      "url": "https://arxiv.org/abs/2611.14782",
+      "title": "Polymer-memristor p-bits sampling Bayesian posteriors",
+      "site": "arxiv.org",
+      "added": "2026-11-26",
+      "from": "lab",
+      "paradigms": [
+        "thermodynamic"
+      ],
+      "why": "Four conjugated-polymer p-bits sampled 16-state Bayesian problems within the spread of ideal bits, with runs lasting about 50 hours.",
+      "used_in": [
+        "lab-2026-11-26-paradigm-thermodynamic"
+      ]
     },
     {
       "id": "r-4c8b425dad",

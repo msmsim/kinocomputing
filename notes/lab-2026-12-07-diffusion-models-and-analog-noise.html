@@ -11,11 +11,11 @@
     <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-07-diffusion-models-and-analog-noise">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Kinocomputing">
-    <meta property="article:published_time" content="2026-12-07T02:27:30Z">
+    <meta property="article:published_time" content="2026-12-08T02:26:38Z">
     <meta name="twitter:card" content="summary">
     <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-07-diffusion-models-and-analog-noise">
     <link rel="stylesheet" href="/note.css">
-            <meta name="blyg:generated" content="claude-sonnet-5-5">
+        <meta name="blyg:note" content="Added a plate illustrating the note; text unchanged.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
     <meta name="blyg:kind" content="thread">
     <meta name="kino:section" content="lab">
 </head>
@@ -23,6 +23,7 @@
 <main>
 <p><strong>Revising beats committing on noisy analog chips</strong></p>
 <p>A language model that can change its mind survives a noisy chip better than one that writes one word at a time, according to a new paper that checked the claim on real hardware as well as in simulation. If it holds up, the best model for an analog chip may not be the best model for a digital one.</p>
+<figure class="plate"><img src="https://www.kinocomputing.com/media/b29a15ccd7590258.svg" alt="A body carried along a turbulent current and settling at the end." width="640" height="360" loading="lazy" decoding="async"><figcaption>A trail of echoes moving through a restless current toward one vermilion body, as a noisy computation settles.</figcaption></figure>
 <p>Analog in-memory chips do their arithmetic as electrical current, and every current is slightly off. An ordinary language model (autoregressive, meaning it picks one word, fixes it, and builds the next on top) turns a small error into a permanent one. A <a href="https://arxiv.org/abs/2611.32223">diffusion language model</a> starts from a fully masked sentence and refines the whole thing over several rounds. The authors compare size-matched pairs of each kind under persistent weight noise and find the diffusion models degrade more gracefully. On a 16-chip analog flash cluster, their hybrid on-board measurements put the extra tolerance at 1.4 to 3 times larger noise. Spending more refinement rounds narrows the clean-versus-noisy gap further, a trade of delay for robustness.</p>
 <p>The mechanism they argue for is the interesting part. They rule out simple averaging of noise across rounds, and credit <em>delayed commitment</em>: a word is a discrete decision, and the diffusion model postpones making each one until the surrounding context has resolved. In the language of continuous and discrete, the autoregressive model discretises early, while the noise is still large relative to the signal; the diffusion model discretises late. That is a general strategy for any noisy substrate, not just chips.</p>
 <p><strong>What it doesn&#39;t show.</strong> We read the abstract, not the full paper, so we haven&#39;t checked how the model pairs were matched or how large the noise ranges were. The noise model is calibrated on silicon, but the cluster tests are hybrid (part measured, part simulated), and diffusion models cost more compute per sentence, which an energy comparison would have to count. A fair test would put both kinds on the same noise sweep in an open simulator such as <a href="https://github.com/ibm/aihwkit">IBM&#39;s AIHWKit</a> and also count the extra refinement rounds in joules; that is a cheap experiment, and a worthwhile one.</p>

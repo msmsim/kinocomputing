@@ -1520,56 +1520,74 @@
     "lab-2026-11-26-paradigm-quantum": {
       "id": "7v3amv2796wyg5dyz40hndtmnj",
       "created": "2026-11-26T02:27:33Z",
-      "hash": "sha256:22e7ac460cc0ddddf71eee8d4c75f3b65eff5316b893833081d9330f7367e1c9",
+      "hash": "sha256:0f0659d131c71604568a8deeea98abcdddc156255449a82a6dc49944be9e8ee5",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-11-26T02:27:33Z"
+        "at": "2026-12-08T02:26:38Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-11-26T02:27:33Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-08T02:26:38Z",
+          "note": "Added three December results (error-detected single-ion gates, real-time GPU decoding at Quantinuum, active surface-code operations at USTC), the open tools for reproducing them, and a caveat on how each was measured."
         }
       ],
-      "seen": "be3f00a2c08644bf",
+      "seen": "c820bc4b81870ab7",
       "page": "quantum-computing-errors-fall-no-useful-machine-yet"
     },
     "lab-2026-11-26-paradigm-reversible": {
       "id": "1pxytyw16w8m8tv25sjjpdk1x2",
       "created": "2026-11-26T02:27:33Z",
-      "hash": "sha256:f82942b30c9ebfea9dfa77178dc498ec6cd5ae23ffef1c4f0ed1b159c957a8a0",
+      "hash": "sha256:5590d7c2e5a359f3ddd84221311f5e2dfb06fb8c626b454958b77a1fe7acd9ab",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-11-26T02:27:33Z"
+        "at": "2026-12-08T02:26:38Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-11-26T02:27:33Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-08T02:26:38Z",
+          "note": "Checked; no new measured hardware since 26 November. Added a July 2026 theory proposal for reversible logic by quantum coherence and the regional check."
         }
       ],
-      "seen": "3ebd059185ac3b4b",
+      "seen": "62c5681fe8f20bf4",
       "page": "reversible-computing-energy-recovery-in-small-parts-only"
     },
     "lab-2026-11-26-paradigm-thermodynamic": {
       "id": "3yk02tpwhg8bpm7e9cfnas4h9x",
       "created": "2026-11-26T02:27:33Z",
-      "hash": "sha256:cf6eedc24fcde429195201da37d4894c4187df691d7cea8522c6bbe5817e7a5c",
+      "hash": "sha256:95c06517b1ac50fb7b07b5f96ad1db275363a5e8f93511c68d61e398edf565dd",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-11-26T02:27:33Z"
+        "at": "2026-12-08T02:26:38Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-11-26T02:27:33Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-08T02:26:38Z",
+          "note": "Added two new measured results (a 28 nm digital Ising chip at 4.81 pJ per spin update; four polymer p-bits run for about 50 hours), a note on a theory paper on energy-time-accuracy trade-offs, and an open simulator route. Energy claims for Extropic and Normal Computing remain unmeasured projections."
         }
       ],
-      "seen": "3e95df4f84ee5b39",
-      "page": "thermodynamic-computing-a-million-p-bits-energy-unproven"
+      "seen": "ca70922d25e3f4e5",
+      "page": "thermodynamic-computing-a-digital-chip-sets-the-energy-bar",
+      "moved_from": [
+        "thermodynamic-computing-a-million-p-bits-energy-unproven"
+      ]
     },
     "lab-2026-11-26-regenerable-software-hot-state": {
       "id": "5h4agtyc4fw6a3cts08gy1nh7r",
@@ -3325,77 +3343,97 @@
     "lab-2026-12-07-diffusion-models-and-analog-noise": {
       "id": "5w9w3mr7wt3b62w3pwjnd1r7k3",
       "created": "2026-12-07T02:27:30Z",
-      "hash": "sha256:a04692d36f8f7b043c415f596358a9d1bf24384f253d3c0e2a4ef6fad2ed5153",
+      "hash": "sha256:aa3015bdf57b32445d39ea676cdad1565f89724dcc468e4ff57c3e733e79d59a",
       "kind": "thread",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-07T02:27:30Z"
+        "at": "2026-12-08T02:26:38Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-12-07T02:27:30Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-08T02:26:38Z",
+          "note": "Added a plate illustrating the note; text unchanged."
         }
       ],
-      "seen": "0b4469a54f16aa46",
+      "seen": "93860d3ad01da85a",
       "page": "revising-beats-committing-on-noisy-analog-chips"
     },
     "lab-2026-12-07-physical-verification-nature-cryptography": {
       "id": "783qxje9gsd5gv95wedfh56fen",
       "created": "2026-12-07T02:27:30Z",
-      "hash": "sha256:d3c0ac4ba99a927de6c66b1d26237189ce7e05f66f940f23fa407cb1ac45da80",
+      "hash": "sha256:2d9b933806cc8a6b46c510b345237d086196895c48c906fbf3e591aebc36177a",
       "kind": "thread",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-07T02:27:30Z"
+        "at": "2026-12-08T02:26:38Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-12-07T02:27:30Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-08T02:26:38Z",
+          "note": "Added a plate illustrating the note; text unchanged."
         }
       ],
-      "seen": "6057a42f29f460b2",
+      "seen": "7d0d150988b98ff2",
       "page": "can-objects-carry-their-own-proof-eleven-bets-on-it"
     },
     "lab-2026-12-07-reading-a-prompt-costs-two-thirds-of-the-energy": {
       "id": "50yxpq15y9tsapmzsp885rnne2",
       "created": "2026-12-07T02:27:30Z",
-      "hash": "sha256:66fe5e283aca94eb881c4fda1adb02c201b5e2aee16fe0f7759812d0f8f22d70",
+      "hash": "sha256:7e15a4fa38a360f4b16b5ea35b7f4e8c54afaf0dff5300f81e9c0850f47780d1",
       "kind": "thread",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-07T02:27:30Z"
+        "at": "2026-12-08T02:26:38Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-12-07T02:27:30Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-08T02:26:38Z",
+          "note": "Added a plate illustrating the note; text unchanged."
         }
       ],
-      "seen": "849c8737d17f5cc8",
+      "seen": "db76e04a0d206d60",
       "page": "a-long-prompt-can-cost-two-thirds-of-a-chatbots-energy"
     },
     "lab-2026-12-07-when-distilling-beats-searching-a-log": {
       "id": "4zxsad5t0552cxxxy9vf9755dz",
       "created": "2026-12-07T05:16:42Z",
-      "hash": "sha256:1734fee3969537689fa4f61208cbf83c2dff48fbd8b3766ec721e7326a1909a9",
+      "hash": "sha256:cacd73007abee72d0a86dda65c21b8735bdf7098a2fa5bea6ce99e43be14f0c6",
       "kind": "thread",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-07T05:16:42Z"
+        "at": "2026-12-08T02:26:38Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-12-07T05:16:42Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-08T02:26:38Z",
+          "note": "Added a plate illustrating the note; text unchanged."
         }
       ],
-      "seen": "b1d0e20408319dd4",
+      "seen": "861f70bb77da7434",
       "page": "distilling-beats-log-search-in-ten-queries-in-a-toy"
     }
   }

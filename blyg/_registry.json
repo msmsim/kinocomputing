@@ -3650,6 +3650,25 @@
       "seen": "42ce6cfdad5b0533",
       "page": "lab-brief-8-december-2026"
     },
+    "lab-2026-12-09-brief": {
+      "id": "5q4bqx2x5qvtz417mrsxr29hc6",
+      "created": "2026-12-09T08:45:00Z",
+      "hash": "sha256:2de4c3621e7ab8e4944c6699b42a0438897850b1c3d555873f36b9fc687cef50",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-09T08:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-09T08:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "eb8a6a4f50649cc3",
+      "page": "lab-brief-9-december-2026"
+    },
     "lab-2026-12-09-forgetting-claim": {
       "id": "3vwad7d2gd4sq6st0xphs9w41m",
       "created": "2026-12-09T05:15:40Z",

@@ -724,7 +724,7 @@
           "note": "Refreshed every quoted entry to its current version (digital computing, memory wall, analog in-memory, photonic, thermodynamic, reversible and quantum among them), and added the entries for the remaining groups, so all 32 paradigms now appear."
         }
       ],
-      "seen": "6cabaddb411efe4c",
+      "seen": "a0861d794581b2ce",
       "page": "the-alternative-paradigms-tracker"
     },
     "lab-2026-11-21-physical-reservoir-wider": {
@@ -3650,6 +3650,42 @@
       "seen": "42ce6cfdad5b0533",
       "page": "lab-brief-8-december-2026"
     },
+    "lab-2026-12-09-forgetting-claim": {
+      "id": "3vwad7d2gd4sq6st0xphs9w41m",
+      "created": "2026-12-09T05:15:40Z",
+      "hash": "sha256:a23d2b18214b9cc00fddfadffe3f7c4faee535fef440f0118e32a2916f3e74ee",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-09T05:15:40Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-09T05:15:40Z",
+          "note": null
+        }
+      ],
+      "seen": "879987075fa83d76",
+      "page": "a-rule-learned-from-all-history-cannot-unlearn-one-that-forg"
+    },
+    "lab-2026-12-09-forgetting-detector-claim": {
+      "id": "3ha5qgcc9q22x2sw0bjh3nhtsa",
+      "created": "2026-12-09T05:15:40Z",
+      "hash": "sha256:a7c6a3d5538a09ef56ea72c003c6c4d1c90a341092623af10efb24bcfbe1f192",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-09T05:15:40Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-09T05:15:40Z",
+          "note": null
+        }
+      ],
+      "seen": "98e6d9e97511b1b6",
+      "page": "forgetting-on-evidence-beat-forgetting-on-a-timetable-in-a-t"
+    },
     "lab-2026-12-09-what-a-thermodynamic-computer-owes-time-and-heat": {
       "id": "6hzewr156f50373s3kwvp7480s",
       "created": "2026-12-09T02:29:02Z",
@@ -3668,6 +3704,39 @@
       ],
       "seen": "a4684814ed763009",
       "page": "thermodynamic-computers-pay-for-accuracy-in-heat-and-time"
+    },
+    "lab-2026-12-09-why-a-learning-system-must-forget-to-adapt": {
+      "id": "5c5m553737r839yjte59748rvy",
+      "created": "2026-12-09T05:15:40Z",
+      "hash": "sha256:0b27dd0cfe3d375fba68074de8025b5e1ac4b9df1a57f71beb17b7cf6ce5ae59",
+      "kind": "thread",
+      "quotes": [
+        {
+          "slug": "lab-2026-12-09-forgetting-claim",
+          "id": "3vwad7d2gd4sq6st0xphs9w41m",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>A rule learned from all history cannot unlearn; one that forgets can</strong></p>\n<p>In a toy stream whose hidden rule reverses halfway, a classifier refit on all past data had not recovered 1,500 queries later (none of 10 repeats did), while the same classifier refit on only the last 300 queries recovered in about 230 to 310. Forgetting cost 0.2 to 3.5 points of accuracy before the change, more as the inputs gained dimensions. Searching the whole log was no faster than the all-history rule and less accurate before the change at 5 and 10 dimensions. In simulation only, two seeds, one abrupt change, a window of 300 that was not varied, and a rule the classifier fits exactly: it shows forgetting has to be built in, not how much. An adversarial check held it at this stage. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e017-drift-unlearning/RESULTS.md\">Evidence</a>.</p>\n</div>"
+        },
+        {
+          "slug": "lab-2026-12-09-forgetting-detector-claim",
+          "id": "3ha5qgcc9q22x2sw0bjh3nhtsa",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>Forgetting on evidence beat forgetting on a timetable, in a toy</strong></p>\n<p>In a toy stream where a hidden rule changes abruptly, a learner that keeps all history but discards it when its last 50 predictions are right under 65% of the time recovered in about 120 to 170 queries on average, with no false alarm before the change and so no loss of accuracy. A learner using only the last 300 queries needed about 230 to 310 and lost up to 3.5 points; keeping everything needed 1,000 to 1,500 or never. The change fell on the detector&#39;s 50-query check grid; moved 20 queries off it, the detector&#39;s recovery rose to about 190. In simulation only, two seeds, a detector tuned to abrupt, large changes and untested on gradual or small ones. An adversarial check weakened the first wording to this. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e018-forgetting-designs/RESULTS.md\">Evidence</a>.</p>\n</div>"
+        }
+      ],
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-09T05:15:40Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-09T05:15:40Z",
+          "note": null
+        }
+      ],
+      "seen": "2f3eef43abd2e4a0",
+      "page": "why-a-learning-system-that-keeps-everything-cannot-adapt"
     }
   }
 }

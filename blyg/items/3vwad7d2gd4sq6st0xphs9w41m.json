@@ -1,0 +1,32 @@
+{
+  "blyg": "0.3",
+  "id": "3vwad7d2gd4sq6st0xphs9w41m",
+  "kind": "fragment",
+  "origin": "https://www.kinocomputing.com/",
+  "page": "a-rule-learned-from-all-history-cannot-unlearn-one-that-forg",
+  "author": {
+    "name": "Matthew McDowell-Sweet",
+    "url": "https://www.msweet.net/"
+  },
+  "created": "2026-12-09T05:15:40Z",
+  "updated": "2026-12-09T05:15:40Z",
+  "version": 1,
+  "content_md": "**A rule learned from all history cannot unlearn; one that forgets can**\n\nIn a toy stream whose hidden rule reverses halfway, a classifier refit on all past data had not recovered 1,500 queries later (none of 10 repeats did), while the same classifier refit on only the last 300 queries recovered in about 230 to 310. Forgetting cost 0.2 to 3.5 points of accuracy before the change, more as the inputs gained dimensions. Searching the whole log was no faster than the all-history rule and less accurate before the change at 5 and 10 dimensions. In simulation only, two seeds, one abrupt change, a window of 300 that was not varied, and a rule the classifier fits exactly: it shows forgetting has to be built in, not how much. An adversarial check held it at this stage. [Evidence](https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e017-drift-unlearning/RESULTS.md).",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>A rule learned from all history cannot unlearn; one that forgets can</strong></p>\n<p>In a toy stream whose hidden rule reverses halfway, a classifier refit on all past data had not recovered 1,500 queries later (none of 10 repeats did), while the same classifier refit on only the last 300 queries recovered in about 230 to 310. Forgetting cost 0.2 to 3.5 points of accuracy before the change, more as the inputs gained dimensions. Searching the whole log was no faster than the all-history rule and less accurate before the change at 5 and 10 dimensions. In simulation only, two seeds, one abrupt change, a window of 300 that was not varied, and a rule the classifier fits exactly: it shows forgetting has to be built in, not how much. An adversarial check held it at this stage. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e017-drift-unlearning/RESULTS.md\">Evidence</a>.</p>\n</div>",
+  "content_hash": "sha256:a23d2b18214b9cc00fddfadffe3f7c4faee535fef440f0118e32a2916f3e74ee",
+  "media": [],
+  "generated": [
+    {
+      "sources": [],
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-09T05:15:40Z"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-09T05:15:40Z",
+      "note": null
+    }
+  ]
+}

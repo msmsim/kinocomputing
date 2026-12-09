@@ -11,21 +11,22 @@
     <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-11-27-paradigm-physical-reservoir">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Kinocomputing">
-    <meta property="article:published_time" content="2026-11-27T08:37:35Z">
+    <meta property="article:published_time" content="2026-12-09T02:29:02Z">
     <meta name="twitter:card" content="summary">
     <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-11-27-paradigm-physical-reservoir">
     <link rel="stylesheet" href="/note.css">
-        <meta name="blyg:note" content="Added the first measured hardware result, a coupled-drum chip, read in full text: its 12.5 femtojoule energy figure counts only the electrical drive, and its NARMA-10 error is poor (0.6 to 0.8).">    <meta name="blyg:generated" content="claude-sonnet-5-5">
+        <meta name="blyg:note" content="Added three new hardware results from China and Singapore (a one-memristor reservoir at 1.35 pJ, a ferroelectric photonic chip, a piezoelectric resonator), the standing caveat on each energy figure, and open datasets and toolkits.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
     <meta name="kino:section" content="tracker">
 </head>
 <body>
 <main>
 <p><strong>Physical reservoir computing: tiny energy figures, thin comparisons</strong></p>
 <p>Physical reservoir computing lets a material&#39;s own dynamics (vibrating membranes, ion-filled nanochannels, transistors) turn a signal into a rich internal state, and trains only a simple linear readout on top.</p>
-<p><strong>Where it stands.</strong> A measured chip: two capacitively coupled <a href="https://arxiv.org/abs/2601.02617">micromechanical drums</a> score 0.6 to 0.8 on the standard NARMA-10 task, where 1.0 is the error of always guessing the average; the authors say they trail slower MEMS devices. They quote 12.5 femtojoules per input, but that is the electrical drive alone; mechanical dissipation over the 40 milliseconds each input takes is 8.3 picojoules, about 660 times more, and the instruments around the chip are not counted. A simulated <a href="https://arxiv.org/abs/2601.14986">iontronic circuit</a> predicts a chaotic series at error near 0.06 for an estimated 15.8 picowatts. A <a href="https://doi.org/10.1002/advs.75476">2026 review</a> stresses that low-power claims rarely count sensing, conversion and readout.</p>
-<p><strong>What an outsider can use.</strong> <a href="https://github.com/nanotechdave/RCbench">RCbench</a> (NARMA, memory capacity), <a href="https://github.com/DARE-Lab-VT/OpenPRC-dev">OpenPRC</a> (mechanical reservoirs).</p>
+<p><strong>Where it stands.</strong> The energy claims keep getting smaller and the comparisons stay thin. Two capacitively coupled <a href="https://arxiv.org/abs/2601.02617">micromechanical drums</a> score 0.6 to 0.8 on the standard NARMA-10 task, where 1.0 is the error of always guessing the average. They quote 12.5 femtojoules per input, but that counts the electrical drive alone; mechanical dissipation over the 40 milliseconds each input takes is 8.3 picojoules, about 660 times more.</p>
+<p>Since then: a Huazhong University of Science and Technology group built a <a href="https://doi.org/10.1002/adfm.79802">single diffusive memristor</a> reconfigured into reservoir, activation and weight roles, with 93.0% on handwritten digits and 88.0% on heartbeat classification, and 1.35 picojoules per reservoir operation at 12.5 microwatts in total; the authors call that over three orders of magnitude below digital reservoirs, a comparison we have not checked. A Nanyang Technological University <a href="https://doi.org/10.1002/adfm.79862">ferroelectric-on-silicon-nitride photonic chip</a> reaches 94.87% on spoken digits and cuts the NARMA-10 error by 25% against its own single-wavelength setting, but runs at 186 hertz. A <a href="https://doi.org/10.1049/ell2.70520">piezoelectric ceramic resonator</a> uses its own nonlinearity as the whole reservoir. A <a href="https://doi.org/10.1002/advs.75476">2026 review</a> says low-power claims rarely count sensing, conversion and readout; none of these three counts them either.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/nanotechdave/RCbench">RCbench</a> (NARMA, memory capacity), <a href="https://github.com/DARE-Lab-VT/OpenPRC-dev">OpenPRC</a> (mechanical reservoirs, with a <a href="https://arxiv.org/abs/2604.07423">paper</a>), and an open <a href="https://pureportal.strath.ac.uk/en/datasets/data-for-combined-spatially-and-temporally-multiplexed-photonic-r/">photonic-reservoir dataset</a> from Strathclyde and the Balearic Islands.</p>
 <p><strong>What the lab could test.</strong> Run a digital echo-state network, a delay reservoir and random features through one pipeline, to see how much of a physical advantage survives.</p>
-<p>Checked 27 November 2026.</p>
+<p>Checked 9 December 2026.</p>
 </main>
 <footer class="notefoot">
 <nav class="adjacent">

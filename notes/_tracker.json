@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "source": "https://www.kinocomputing.com/alternative-paradigms",
   "groups": [
     {
@@ -61,7 +61,7 @@
         {
           "id": "thermodynamic",
           "name": "Thermodynamic / probabilistic computing",
-          "last_checked": "2026-12-08",
+          "last_checked": "2026-12-09",
           "entry": "lab-2026-11-26-paradigm-thermodynamic"
         },
         {
@@ -79,19 +79,19 @@
         {
           "id": "physical-reservoir",
           "name": "Physical reservoir computing",
-          "last_checked": "2026-11-27",
+          "last_checked": "2026-12-09",
           "entry": "lab-2026-11-27-paradigm-physical-reservoir"
         },
         {
           "id": "physical-neural-networks",
           "name": "Physical neural networks",
-          "last_checked": "2026-11-27",
+          "last_checked": "2026-12-09",
           "entry": "lab-2026-11-27-paradigm-physical-neural-networks"
         },
         {
           "id": "dna-molecular",
           "name": "DNA / molecular computing",
-          "last_checked": "2026-11-27",
+          "last_checked": "2026-12-09",
           "entry": "lab-2026-11-27-paradigm-dna-molecular"
         }
       ]

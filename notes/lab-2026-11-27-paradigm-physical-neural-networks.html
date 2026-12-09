@@ -11,21 +11,22 @@
     <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-11-27-paradigm-physical-neural-networks">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Kinocomputing">
-    <meta property="article:published_time" content="2026-11-27T02:28:54Z">
+    <meta property="article:published_time" content="2026-12-09T02:29:02Z">
     <meta name="twitter:card" content="summary">
     <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-11-27-paradigm-physical-neural-networks">
     <link rel="stylesheet" href="/note.css">
-            <meta name="blyg:generated" content="claude-sonnet-5-5">
+        <meta name="blyg:note" content="Added the newest training methods (a local information-bottleneck method, a mechanical-electrical analogy for recurrent networks, Ising-machine training from China) and a phononic mechanical classifier; still no complete energy audit.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
     <meta name="kino:section" content="tracker">
 </head>
 <body>
 <main>
 <p><strong>Physical neural networks: training is the live problem</strong></p>
 <p>Physical neural networks run a network&#39;s layers in physics (light in a chip, resistor arrays, mechanical lattices), so the hard part is training them when their internal state can&#39;t be read or differentiated.</p>
-<p><strong>Where it stands.</strong> A 2025 <a href="https://doi.org/10.1038/s41586-025-09384-2">Nature review</a> frames the training methods. On a <a href="https://doi.org/10.1038/s41467-026-68470-9">microring-resonator chip</a>, sharpness-aware training reached 97% on handwritten digits against 80% for backpropagation when the chip&#39;s digital model was wrong; a 2 °C swing dropped backpropagation to 17%. A <a href="https://doi.org/10.1038/s43588-026-01075-w">Tokyo and NTT optoelectronic system</a> cut computation about 40%, by the authors&#39; figure. Both report accuracy and robustness, not a full energy audit of lasers, converters and control. Elsewhere: an Israeli <a href="https://doi.org/10.1002/aisy.202400694">bistable mechanical network</a>.</p>
+<p><strong>Where it stands.</strong> A 2025 <a href="https://doi.org/10.1038/s41586-025-09384-2">Nature review</a> frames the training methods. On a <a href="https://doi.org/10.1038/s41467-026-68470-9">microring-resonator chip</a>, sharpness-aware training reached 97% on handwritten digits against 80% for backpropagation when the chip&#39;s digital model was wrong; a 2 °C swing dropped backpropagation to 17%. A <a href="https://doi.org/10.1038/s43588-026-01075-w">Tokyo and NTT optoelectronic system</a> cut computation about 40%, by the authors&#39; figure.</p>
+<p>Three more routes appeared in 2026, found by a search limited to China, Hong Kong and Macao institutions (we have only read abstracts). A <a href="https://doi.org/10.48550/arxiv.2602.09569">Physical Information Bottleneck</a> proposes training deep physical networks layer by layer with local learning under arbitrary dynamics. An <a href="https://doi.org/10.48550/arxiv.2604.17277">analog resonant recurrent network</a> maps a trained recurrent network one-to-one onto coupled resonators through a mechanical-electrical analogy, so memory comes from the physics. And a <a href="https://doi.org/10.1007/s11433-026-3105-4">coherent Ising machine</a> was used to train energy-based networks. A University of Michigan <a href="https://news.engin.umich.edu/2026/12/building-mechanical-intelligence-through-phononic-wave-dynamics/">news release</a> reports a 33 × 33 cm phononic metastructure that sorted squares, triangles and crosses at 100% on its test set; we have not seen the paper. None of these reports a full energy audit of lasers, converters and control.</p>
 <p><strong>What an outsider can use.</strong> <a href="https://github.com/JeremieMelo/pytorch-onn">PyTorch-ONN</a>, <a href="https://github.com/solgaardlab/neurophox/">Neurophox</a> and <a href="https://github.com/Vivswan/AnalogVNN">AnalogVNN</a> simulate optical and analog nets with noise.</p>
 <p><strong>What the lab could test.</strong> Train a small network against a deliberately wrong digital twin; compare ordinary training, noise injection and sharpness-aware training.</p>
-<p>Checked 27 November 2026; first pass.</p>
+<p>Checked 9 December 2026.</p>
 </main>
 <footer class="notefoot">
 <nav class="adjacent">

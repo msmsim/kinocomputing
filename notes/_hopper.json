@@ -1,6 +1,126 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "items": [
+    {
+      "id": "r-6ab3d9706c",
+      "url": "https://arxiv.org/abs/2612.10587",
+      "title": "A Programmable CMOS-Magnetic Tunnel Junction Probabilistic Ising Machine for Real-World Optimization in Computational Biology",
+      "site": "arxiv.org",
+      "added": "2026-12-09",
+      "from": "lab",
+      "paradigms": [
+        "thermodynamic"
+      ],
+      "why": "A magnetic-tunnel-junction probabilistic chip folds a 73-nucleotide tRNA at 0.2 W dynamic power: a real-problem demonstration, with no comparison to a conventional solver.",
+      "used_in": [
+        "lab-2026-11-26-paradigm-thermodynamic"
+      ]
+    },
+    {
+      "id": "r-2a778f8de0",
+      "url": "https://doi.org/10.48550/arxiv.2604.17277",
+      "title": "Analog Resonant Recurrent Neural Networks via Metacircuits",
+      "site": "doi.org",
+      "added": "2026-12-09",
+      "from": "lab",
+      "paradigms": [
+        "physical-neural-networks"
+      ],
+      "why": "Maps a trained recurrent network one-to-one onto coupled resonators so physical memory does the recurrence.",
+      "used_in": [
+        "lab-2026-11-27-paradigm-physical-neural-networks"
+      ]
+    },
+    {
+      "id": "r-fd21f4bacf",
+      "url": "https://pureportal.strath.ac.uk/en/datasets/data-for-combined-spatially-and-temporally-multiplexed-photonic-r/",
+      "title": "Data for combined spatially and temporally multiplexed photonic reservoir computing",
+      "site": "pureportal.strath.ac.uk",
+      "added": "2026-12-09",
+      "from": "lab",
+      "paradigms": [
+        "physical-reservoir"
+      ],
+      "why": "Open experimental data from a diffractively coupled VCSEL-array reservoir, for anyone who wants to test readouts without a lab.",
+      "used_in": [
+        "lab-2026-11-27-paradigm-physical-reservoir"
+      ]
+    },
+    {
+      "id": "r-c9f1067b67",
+      "url": "https://arxiv.org/abs/2601.04358",
+      "title": "Energy-Time-Accuracy Tradeoffs in Thermodynamic Computing",
+      "site": "arxiv.org",
+      "added": "2026-12-09",
+      "from": "lab",
+      "paradigms": [
+        "thermodynamic"
+      ],
+      "why": "Theory: bounds the product of energy, time and accuracy shortfall for thermodynamic sampling hardware, and gives drive schedules that need no prior knowledge of the answer.",
+      "used_in": [
+        "lab-2026-11-26-paradigm-thermodynamic"
+      ]
+    },
+    {
+      "id": "r-823769a9d5",
+      "url": "https://github.com/CUT-Labs/FUNDNA",
+      "title": "FUNDNA",
+      "site": "github.com",
+      "added": "2026-12-09",
+      "from": "lab",
+      "paradigms": [
+        "dna-molecular"
+      ],
+      "why": "Open Python code that compiles a one-variable function into a chemical reaction network and simulates it at DNA level.",
+      "used_in": [
+        "lab-2026-11-27-paradigm-dna-molecular"
+      ]
+    },
+    {
+      "id": "r-50590c4941",
+      "url": "https://doi.org/10.1002/adfm.79862",
+      "title": "Multi-Node Reservoir Computing With a 2D Ferroelectric-Integrated Photonic Chip",
+      "site": "doi.org",
+      "added": "2026-12-09",
+      "from": "lab",
+      "paradigms": [
+        "physical-reservoir"
+      ],
+      "why": "A ferroelectric-on-microring photonic reservoir with 94.87% spoken-digit accuracy at 186 Hz; a modest NARMA-10 gain over its own single-wavelength mode.",
+      "used_in": [
+        "lab-2026-11-27-paradigm-physical-reservoir"
+      ]
+    },
+    {
+      "id": "r-c32d98712a",
+      "url": "https://doi.org/10.1002/adfm.79802",
+      "title": "Reconfigurable Diffusive Single-Memristor for Fully Memristive Reservoir Computing",
+      "site": "doi.org",
+      "added": "2026-12-09",
+      "from": "lab",
+      "paradigms": [
+        "physical-reservoir"
+      ],
+      "why": "One memristor plays reservoir, activation and weights; authors report 1.35 pJ per reservoir operation, 12.5 uW total, and 93% on MNIST.",
+      "used_in": [
+        "lab-2026-11-27-paradigm-physical-reservoir"
+      ]
+    },
+    {
+      "id": "r-8783f69480",
+      "url": "https://doi.org/10.1038/s44335-026-00098-w",
+      "title": "Theoretical analysis of thermodynamic matrix inversion: first-order equivalence to preconditioned gradient descent",
+      "site": "doi.org",
+      "added": "2026-12-09",
+      "from": "lab",
+      "paradigms": [
+        "thermodynamic"
+      ],
+      "why": "Shows thermodynamic matrix inversion behaves, to first order, like a known digital iterative method.",
+      "used_in": [
+        "lab-2026-11-26-paradigm-thermodynamic"
+      ]
+    },
     {
       "id": "r-51aa7fc0e7",
       "url": "https://arxiv.org/abs/2609.07907",

@@ -62,6 +62,32 @@
       ]
     },
     {
+      "id": "r-b7960ad26a",
+      "url": "https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e017-drift-unlearning/RESULTS.md",
+      "title": "Forgetting after a rule change: a toy experiment",
+      "site": "github.com",
+      "added": "2026-12-09",
+      "from": "lab",
+      "paradigms": [],
+      "why": "The lab's own code and numbers: a rule fit to all history never recovers from a reversal in 1,500 queries; one fit to the last 300 recovers in about 300.",
+      "used_in": [
+        "lab-2026-12-09-why-a-learning-system-must-forget-to-adapt"
+      ]
+    },
+    {
+      "id": "r-bca833fdf4",
+      "url": "https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e018-forgetting-designs/RESULTS.md",
+      "title": "Forgetting designs after a rule change: a toy experiment",
+      "site": "github.com",
+      "added": "2026-12-09",
+      "from": "lab",
+      "paradigms": [],
+      "why": "The lab's own code and numbers comparing windows, age-weighting and a change detector for how fast a learner recovers when its world changes, and what each costs.",
+      "used_in": [
+        "lab-2026-12-09-why-a-learning-system-must-forget-to-adapt"
+      ]
+    },
+    {
       "id": "r-823769a9d5",
       "url": "https://github.com/CUT-Labs/FUNDNA",
       "title": "FUNDNA",

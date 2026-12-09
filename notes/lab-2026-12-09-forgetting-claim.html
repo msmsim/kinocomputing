@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2026-12-09-forgetting-claim | Kinocomputing</title>
+    <meta name="description" content="In a toy stream whose hidden rule reverses halfway, a classifier refit on all past data had not recovered 1,500 queries later (none of 10 repeats did), while…">
+    <meta property="og:title" content="lab-2026-12-09-forgetting-claim">
+    <meta property="og:description" content="In a toy stream whose hidden rule reverses halfway, a classifier refit on all past data had not recovered 1,500 queries later (none of 10 repeats did), while…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-09-forgetting-claim">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2026-12-09T05:15:40Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-09-forgetting-claim">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-sonnet-5-5">
+    <meta name="kino:section" content="lab">
+</head>
+<body>
+<main>
+<p><strong>A rule learned from all history cannot unlearn; one that forgets can</strong></p>
+<p>In a toy stream whose hidden rule reverses halfway, a classifier refit on all past data had not recovered 1,500 queries later (none of 10 repeats did), while the same classifier refit on only the last 300 queries recovered in about 230 to 310. Forgetting cost 0.2 to 3.5 points of accuracy before the change, more as the inputs gained dimensions. Searching the whole log was no faster than the all-history rule and less accurate before the change at 5 and 10 dimensions. In simulation only, two seeds, one abrupt change, a window of 300 that was not varied, and a rule the classifier fits exactly: it shows forgetting has to be built in, not how much. An adversarial check held it at this stage. <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e017-drift-unlearning/RESULTS.md">Evidence</a>.</p>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

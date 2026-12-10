@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2026-12-10-learned-weather-system-beats-hres-on-91-of-its-scores | Kinocomputing</title>
+    <meta name="description" content="A Shanghai team reports a single neural network that takes raw satellite and station observations to a global analysis and a ten-day forecast in minutes, and…">
+    <meta property="og:title" content="lab-2026-12-10-learned-weather-system-beats-hres-on-91-of-its-scores">
+    <meta property="og:description" content="A Shanghai team reports a single neural network that takes raw satellite and station observations to a global analysis and a ten-day forecast in minutes, and…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-10-learned-weather-system-beats-hres-on-91-of-its-scores">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2026-12-10T05:16:25Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-10-learned-weather-system-beats-hres-on-91-of-its-scores">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-sonnet-5-5">
+    <meta name="blyg:kind" content="thread">
+    <meta name="kino:section" content="lab">
+</head>
+<body>
+<main>
+<p><strong>Learned weather system beats HRES on 91% of its scores</strong></p>
+<p>A Shanghai team reports a single neural network that takes raw satellite and station observations to a global analysis and a ten-day forecast in minutes, and says its forecasts beat the European Centre&#39;s flagship physics forecast (HRES) on 91% of the scores it checked. If that holds up, it attacks the part of weather forecasting that learned models have so far borrowed from physics: assimilation, the blending of observations into a starting state. We read the paper in full. The headline is real in the paper, but it is one year, one scoring convention, and a coarser model.</p>
+<p><strong>What the preprint reports</strong></p>
+<p>The <a href="https://arxiv.org/abs/2603.15358">FuXiWeather2 preprint</a> (March 2026, not yet peer reviewed as far as we could see) pairs a learned assimilation module with a learned forecast module, trained together in a loop so that the forecaster&#39;s own output feeds the next analysis. The forecast module was first trained on 37 years of ERA5, the European reanalysis (a physics-based, back-calculated record of the atmosphere); the assimilation module learns from observations and ERA5 together, with some training observations simulated through physical forward models. The test year is July 2023 to June 2024.</p>
+<ul>
+<li>Scored by RMSE (the typical size of the error) across 69 variables and 40 lead times, with each system scored against its own analysis, it beats HRES in 91.34% of cases. Scored against ERA5 instead, 85.40%.</li>
+<li>Its analyses beat HRES&#39;s and ERA5&#39;s in lower-atmosphere and surface variables, checked against station and radio-occultation observations. The authors say upper-air analyses still lag HRES.</li>
+<li>The lead time at which the 500 hPa height forecast stays usably correlated with reality (ACC of 0.6) is 9.75 days, against 9.25 for the contemporaneous HRES.</li>
+</ul>
+<p><strong>What to read around the headline</strong></p>
+<ul>
+<li><em>The 91% counts cells, not importance.</em> A tick for a surface wind at day 8 weighs the same as a tick for the 500 hPa height at day 1. The authors say its geopotential errors are higher than HRES&#39;s early in the forecast.</li>
+<li><em>Scoring against your own analysis is generous to a smooth model.</em> The comparison that fixes both systems to one external reference (ERA5) gives 85%, and ERA5 is itself a product of a physics-based assimilation system (and one of the model&#39;s own training targets). Neither is a neutral judge, which is why the paper&#39;s checks against raw observations matter more than either percentage; we have not re-derived them.</li>
+<li><em>It is a different class of model.</em> 25 km grid and 13 levels, against HRES&#39;s 9 km and 137. It is deterministic, and the authors say its forecasts are &quot;lower activity&quot; than physics, which underestimates extremes.</li>
+<li><em>One year, by its authors, on its own released analyses.</em> It does not describe an operational deployment.</li>
+</ul>
+<p><strong>Where this sits</strong></p>
+<p>The <a href="https://www.kinocomputing.com/lab-2026-12-10-where-a-weather-centres-compute-goes">cost split of a physics centre</a> puts assimilation at about a third of the listed operational computing at the European centre. A system like this one, if it generalises, would be the first thing to take that third. Ensemble forecasting is the other third, and this model does not do it. The cheapest next test is outside our reach for now: an independent group scoring it and a physics system against the same raw observations, over a different year.</p>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

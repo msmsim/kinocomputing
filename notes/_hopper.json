@@ -2,6 +2,32 @@
   "updated": "2026-12-10",
   "items": [
     {
+      "id": "r-dfefa7e112",
+      "url": "https://arxiv.org/abs/2412.15832",
+      "title": "AIFS-CRPS: Ensemble forecasting using a model trained with a loss function based on the Continuous Ranked Probability Score",
+      "site": "arxiv.org",
+      "added": "2026-12-10",
+      "from": "lab",
+      "paradigms": [],
+      "why": "ECMWF's learned ensemble model: one 15-day member in about a minute on one GPU, beats the physics ensemble on most upper-air variables, but still starts from physics analyses.",
+      "used_in": [
+        "lab-2026-12-10-where-a-weather-centres-compute-goes"
+      ]
+    },
+    {
+      "id": "r-6b68667685",
+      "url": "https://www.ecmwf.int/sites/default/files/elibrary/2014/13816-data-assimilation-and-scalability-ecmwf.pdf",
+      "title": "Data Assimilation and Scalability at ECMWF",
+      "site": "ecmwf.int",
+      "added": "2026-12-10",
+      "from": "lab",
+      "paradigms": [],
+      "why": "2014 slides: the whole 4D-Var analysis costs about as much as one 10-day forecast, and the forecast model is 80% of its run time.",
+      "used_in": [
+        "lab-2026-12-10-where-a-weather-centres-compute-goes"
+      ]
+    },
+    {
       "id": "560-plum-falcons",
       "url": "https://venkateshrao.com/blyg/t/2vy6xzv7kr6jt8k1q4rfj6xt2e",
       "title": "Deconstructing non-verifiability (blyg post)",
@@ -11,6 +37,19 @@
       "paradigms": [],
       "why": "Argues 'non-verifiable' tasks are a fake category: verifiability is a spectrum, and reward design, simulation and automated data will erode today's limits. An assertion, not a measurement.",
       "used_in": []
+    },
+    {
+      "id": "r-a0944754de",
+      "url": "https://www.ecmwf.int/sites/default/files/elibrary/2006/14416-development-ecmwf-forecasting-system.pdf",
+      "title": "Development of the ECMWF forecasting system",
+      "site": "ecmwf.int",
+      "added": "2026-12-10",
+      "from": "lab",
+      "paradigms": [],
+      "why": "Slides by Adrian Simmons with a breakdown of ECMWF's core computing, 1979 to 2006: the single forecast's share fell from 80% to 17% as ensembles grew to 61%.",
+      "used_in": [
+        "lab-2026-12-10-where-a-weather-centres-compute-goes"
+      ]
     },
     {
       "id": "713-bronze-toads",
@@ -23,6 +62,19 @@
       "why": "Sakana AI's memory and fast-weight extensions of the Continuous Thought Machine; reports gains over 21 baselines and that some plastic networks do not use their plasticity.",
       "used_in": [
         "lab-2026-12-10-fast-weights-are-the-shallow-descent"
+      ]
+    },
+    {
+      "id": "r-dbdd42766c",
+      "url": "https://arxiv.org/abs/2603.15358",
+      "title": "FuXiWeather2: Learning accurate atmospheric state estimation for operational global weather forecasting",
+      "site": "arxiv.org",
+      "added": "2026-12-10",
+      "from": "lab",
+      "paradigms": [],
+      "why": "A learned system that goes from raw observations to analyses and 10-day forecasts in minutes; its authors report beating ECMWF's HRES on 91% of metrics over one year. A preprint, not an operational test.",
+      "used_in": [
+        "lab-2026-12-10-where-a-weather-centres-compute-goes"
       ]
     },
     {
@@ -124,6 +176,19 @@
       "why": "Essay arguing digital numerics (a finite grid of binary fractions) cannot support behavioural rationality in a continuous world; concedes the noise result that limits real-valued computation.",
       "used_in": [
         "lab-2026-12-10-does-digital-lack-the-continuum"
+      ]
+    },
+    {
+      "id": "r-5ad40eb118",
+      "url": "https://www.ecmwf.int/sites/default/files/elibrary/2020/19380-ecmwf-scalability-programme-progress-and-plans.pdf",
+      "title": "The ECMWF Scalability Programme: Progress and Plans",
+      "site": "ecmwf.int",
+      "added": "2026-12-10",
+      "from": "lab",
+      "paradigms": [],
+      "why": "ECMWF's 2020 report; Table 1 lists each operational suite's share of the centre's supercomputer, the only published split of a weather centre's compute by task that we found.",
+      "used_in": [
+        "lab-2026-12-10-where-a-weather-centres-compute-goes"
       ]
     },
     {

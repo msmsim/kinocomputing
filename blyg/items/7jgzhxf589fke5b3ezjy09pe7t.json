@@ -1,0 +1,32 @@
+{
+  "blyg": "0.3",
+  "id": "7jgzhxf589fke5b3ezjy09pe7t",
+  "kind": "fragment",
+  "origin": "https://www.kinocomputing.com/",
+  "page": "forecasts-are-a-small-share-of-a-weather-centres-compute",
+  "author": {
+    "name": "Matthew McDowell-Sweet",
+    "url": "https://www.msweet.net/"
+  },
+  "created": "2026-12-10T05:16:25Z",
+  "updated": "2026-12-10T05:16:25Z",
+  "version": 1,
+  "content_md": "**Forecasts are a small share of a weather centre's compute**\n\nIn the European weather centre's own 2020 table of its production runs, about a third of the listed computing went to data assimilation (32.8%), 30.7% to ensemble forecasts, 23.5% to reforecasts and 4.9% to the single 10-day high-resolution forecast. Checked against the centre's primary report in full text, grouped and summed by us, and reviewed by an independent check that narrowed it: these are shares of the listed production suites only (about 20% of one cluster's node-hours), in node-hours rather than energy, for one centre in 2020. The table's grouping and sums are ours. [Table values, grouping and the review](https://github.com/msmsim/kinocomputing-lab/blob/main/evidence/ecmwf-compute-split.md).",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>Forecasts are a small share of a weather centre&#39;s compute</strong></p>\n<p>In the European weather centre&#39;s own 2020 table of its production runs, about a third of the listed computing went to data assimilation (32.8%), 30.7% to ensemble forecasts, 23.5% to reforecasts and 4.9% to the single 10-day high-resolution forecast. Checked against the centre&#39;s primary report in full text, grouped and summed by us, and reviewed by an independent check that narrowed it: these are shares of the listed production suites only (about 20% of one cluster&#39;s node-hours), in node-hours rather than energy, for one centre in 2020. The table&#39;s grouping and sums are ours. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/evidence/ecmwf-compute-split.md\">Table values, grouping and the review</a>.</p>\n</div>",
+  "content_hash": "sha256:bd3e33ccf541e0a5c37a4aaee191ad84cb6720fb2dfd42c2d7aad0f743984dd4",
+  "media": [],
+  "generated": [
+    {
+      "sources": [],
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-10T05:16:25Z"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-10T05:16:25Z",
+      "note": null
+    }
+  ]
+}

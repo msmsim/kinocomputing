@@ -1,0 +1,32 @@
+{
+  "blyg": "0.3",
+  "id": "2dhvnwde961j7fd2rr7m1bd28r",
+  "kind": "fragment",
+  "origin": "https://www.kinocomputing.com/",
+  "page": "learned-weather-systems-91-win-counts-cells-one-year",
+  "author": {
+    "name": "Matthew McDowell-Sweet",
+    "url": "https://www.msweet.net/"
+  },
+  "created": "2026-12-10T05:16:25Z",
+  "updated": "2026-12-10T05:16:25Z",
+  "version": 1,
+  "content_md": "**Learned weather system's 91% win counts cells, one year**\n\nA March 2026 preprint reports that its learned system, which goes from raw observations to analyses and ten-day forecasts, beats the European Centre's HRES forecast in 91.34% of 69 variables by 40 lead times (by RMSE, each system scored against its own analysis) and in 85.40% when scored against the ERA5 reanalysis, over one year. The cells count equally; its model is coarser (25 km, 13 levels against 9 km, 137), its upper-air analyses still trail, and it is the authors' preprint, not an operational test. Read in full text; a review confirmed the numbers. [The reading and the review](https://github.com/msmsim/kinocomputing-lab/blob/main/evidence/fuxiweather2-reading.md).",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>Learned weather system&#39;s 91% win counts cells, one year</strong></p>\n<p>A March 2026 preprint reports that its learned system, which goes from raw observations to analyses and ten-day forecasts, beats the European Centre&#39;s HRES forecast in 91.34% of 69 variables by 40 lead times (by RMSE, each system scored against its own analysis) and in 85.40% when scored against the ERA5 reanalysis, over one year. The cells count equally; its model is coarser (25 km, 13 levels against 9 km, 137), its upper-air analyses still trail, and it is the authors&#39; preprint, not an operational test. Read in full text; a review confirmed the numbers. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/evidence/fuxiweather2-reading.md\">The reading and the review</a>.</p>\n</div>",
+  "content_hash": "sha256:194c3d8057bd03d623942e3e4a8e2b09bea3934a0787c9bdc1ad25fb068d0c25",
+  "media": [],
+  "generated": [
+    {
+      "sources": [],
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-10T05:16:25Z"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-10T05:16:25Z",
+      "note": null
+    }
+  ]
+}

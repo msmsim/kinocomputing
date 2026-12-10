@@ -724,7 +724,7 @@
           "note": "Refreshed every quoted entry to its current version (digital computing, memory wall, analog in-memory, photonic, thermodynamic, reversible and quantum among them), and added the entries for the remaining groups, so all 32 paradigms now appear."
         }
       ],
-      "seen": "a0861d794581b2ce",
+      "seen": "893d8b5e079002e9",
       "page": "the-alternative-paradigms-tracker"
     },
     "lab-2026-11-21-physical-reservoir-wider": {
@@ -3794,6 +3794,24 @@
       "seen": "7135782f0d535fb5",
       "page": "digital-ai-lives-on-a-grid-but-noise-puts-analog-there-too"
     },
+    "lab-2026-12-10-ecmwf-compute-split-claim": {
+      "id": "7jgzhxf589fke5b3ezjy09pe7t",
+      "created": "2026-12-10T05:16:25Z",
+      "hash": "sha256:bd3e33ccf541e0a5c37a4aaee191ad84cb6720fb2dfd42c2d7aad0f743984dd4",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-10T05:16:25Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-10T05:16:25Z",
+          "note": null
+        }
+      ],
+      "seen": "987815f5684ecbc7",
+      "page": "forecasts-are-a-small-share-of-a-weather-centres-compute"
+    },
     "lab-2026-12-10-fast-weights-are-the-shallow-descent": {
       "id": "6cfsbwdbnmxs0n1revyaq6s3jj",
       "created": "2026-12-10T02:29:39Z",
@@ -3813,6 +3831,43 @@
       "seen": "79229127b17512c5",
       "page": "fast-weights-let-a-network-learn-in-context-but-not-for-good"
     },
+    "lab-2026-12-10-learned-weather-91-percent-claim": {
+      "id": "2dhvnwde961j7fd2rr7m1bd28r",
+      "created": "2026-12-10T05:16:25Z",
+      "hash": "sha256:194c3d8057bd03d623942e3e4a8e2b09bea3934a0787c9bdc1ad25fb068d0c25",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-10T05:16:25Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-10T05:16:25Z",
+          "note": null
+        }
+      ],
+      "seen": "5474a1afc223e8d0",
+      "page": "learned-weather-systems-91-win-counts-cells-one-year"
+    },
+    "lab-2026-12-10-learned-weather-system-beats-hres-on-91-of-its-scores": {
+      "id": "5qsekfp825zfx61tmk1wtr35ax",
+      "created": "2026-12-10T05:16:25Z",
+      "hash": "sha256:103bc79f9d8ec14c08d6b9d82a36dcbf0c0ec756d5948818408fec5390addce3",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-10T05:16:25Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-10T05:16:25Z",
+          "note": null
+        }
+      ],
+      "seen": "f259f3eaaa1bb985",
+      "page": "learned-weather-system-beats-hres-on-91-of-its-scores"
+    },
     "lab-2026-12-10-mind-modelled-from-the-outside-in": {
       "id": "4we88xgedfh5wsbyntxfvkwee6",
       "created": "2026-12-10T02:29:39Z",
@@ -3831,6 +3886,25 @@
       ],
       "seen": "09d2d26cc5555d25",
       "page": "a-language-model-has-only-the-outermost-layer-of-a-mind"
+    },
+    "lab-2026-12-10-where-a-weather-centres-compute-goes": {
+      "id": "5gmvfhvkc63555sn4dkkzb39fw",
+      "created": "2026-12-10T05:16:25Z",
+      "hash": "sha256:e2b12d99e8b0765e148d440627a42500014bb61a411bb051d931b0b639b133fb",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-10T05:16:25Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-10T05:16:25Z",
+          "note": null
+        }
+      ],
+      "seen": "2aadef7c94845470",
+      "page": "a-third-of-weather-compute-goes-to-the-step-ai-borrows"
     }
   }
 }

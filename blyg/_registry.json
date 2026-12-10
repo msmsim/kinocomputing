@@ -2196,37 +2196,50 @@
     "lab-2026-11-28-paradigm-hyperdimensional": {
       "id": "33v154616bv4t1ewb183g79t5n",
       "created": "2026-11-28T05:12:28Z",
-      "hash": "sha256:ec449e72b4dadbc0cd53147803554da1425e4ae2255eb957aae40da59ef1d106",
+      "hash": "sha256:d13df193dfb4f674f39d39d88d38bf18df510b7dff568c07ace0c7ab0332417f",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-11-28T05:12:28Z"
+        "at": "2026-12-10T02:29:39Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-11-28T05:12:28Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-10T02:29:39Z",
+          "note": "Added the new survey of hypervector encodings and two 2026 applications from Korea; checked, and no new measured energy comparison since 28 November."
         }
       ],
-      "seen": "0ced7bcd8ee36e87",
-      "page": "hyperdimensional-computing-lean-but-not-yet-better-than-svms"
+      "seen": "5bc08bb104d8c00c",
+      "page": "hyperdimensional-computing-robust-and-cheap-to-train-rarely",
+      "moved_from": [
+        "hyperdimensional-computing-lean-but-not-yet-better-than-svms"
+      ]
     },
     "lab-2026-11-28-paradigm-neuromorphic": {
       "id": "0bnf9hnrrbpsnc8r313w0yjt28",
       "created": "2026-11-28T02:28:17Z",
-      "hash": "sha256:39273139e67ea48a480e035e3d77b643665fd0ae5c4aeb1cd80f9d021bc66584",
+      "hash": "sha256:6712faa3069179d7e46ee6338794ce63d48c5e3026bfa288af38446e51b32622",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-11-28T02:28:17Z"
+        "at": "2026-12-10T02:29:39Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-11-28T02:28:17Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-10T02:29:39Z",
+          "note": "Added a new open simulator from Seoul that counts what spiking-network energy figures usually leave out, and the size of the gap it reports."
         }
       ],
-      "seen": "ef2d5005f4242129",
+      "seen": "679b1c5d35aaeab7",
       "page": "neuromorphic-computing-real-wins-but-only-on-sparse-work"
     },
     "lab-2026-11-28-paradigm-organoids": {
@@ -2250,19 +2263,24 @@
     "lab-2026-11-28-paradigm-wetware": {
       "id": "3yt9rxqxr8ryawna30a6veyjke",
       "created": "2026-11-28T02:28:17Z",
-      "hash": "sha256:0acf35ae6e0d35ae3ccaa35ca86a007752fe63718a3bb6ee37956b42c20b1cd6",
+      "hash": "sha256:37320c1fe003730910757b5ceaee24537050ddf8cd25731ed7878a2b84c03f77",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-11-28T02:28:17Z"
+        "at": "2026-12-10T02:29:39Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-11-28T02:28:17Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-10T02:29:39Z",
+          "note": "Added a preprint showing cortical cultures improving across days of training, a free scoring tool for organoid computing, and the Cortical Labs simulator."
         }
       ],
-      "seen": "ac851ce27d7372a1",
+      "seen": "eaefc94fadcdf9c6",
       "page": "wetware-computing-living-neurons-do-tasks-but-who-does-the-w"
     },
     "lab-2026-11-28-vogels-brain-computing-bet": {
@@ -3756,6 +3774,63 @@
       ],
       "seen": "2f3eef43abd2e4a0",
       "page": "why-a-learning-system-that-keeps-everything-cannot-adapt"
+    },
+    "lab-2026-12-10-does-digital-lack-the-continuum": {
+      "id": "49zyvgym6j9277j870nfebjwcs",
+      "created": "2026-12-10T02:29:39Z",
+      "hash": "sha256:345d11daec06123c0d64179174663076b0b9aed9732271ba9ffc9f2934c52bc2",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-10T02:29:39Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-10T02:29:39Z",
+          "note": null
+        }
+      ],
+      "seen": "7135782f0d535fb5",
+      "page": "digital-ai-lives-on-a-grid-but-noise-puts-analog-there-too"
+    },
+    "lab-2026-12-10-fast-weights-are-the-shallow-descent": {
+      "id": "6cfsbwdbnmxs0n1revyaq6s3jj",
+      "created": "2026-12-10T02:29:39Z",
+      "hash": "sha256:e02e11ee656f9acb4048dfd63d2ff0321b59dc8b6123fd8d92d295147d2ea2d1",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-10T02:29:39Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-10T02:29:39Z",
+          "note": null
+        }
+      ],
+      "seen": "79229127b17512c5",
+      "page": "fast-weights-let-a-network-learn-in-context-but-not-for-good"
+    },
+    "lab-2026-12-10-mind-modelled-from-the-outside-in": {
+      "id": "4we88xgedfh5wsbyntxfvkwee6",
+      "created": "2026-12-10T02:29:39Z",
+      "hash": "sha256:de969763cb8e90853ff5b272033a12e9475b58312066665b2afa4b090e9abc5f",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-10T02:29:39Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-10T02:29:39Z",
+          "note": null
+        }
+      ],
+      "seen": "09d2d26cc5555d25",
+      "page": "a-language-model-has-only-the-outermost-layer-of-a-mind"
     }
   }
 }

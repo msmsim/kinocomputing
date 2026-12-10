@@ -3,23 +3,23 @@
   "id": "33v154616bv4t1ewb183g79t5n",
   "kind": "fragment",
   "origin": "https://www.kinocomputing.com/",
-  "page": "hyperdimensional-computing-lean-but-not-yet-better-than-svms",
+  "page": "hyperdimensional-computing-robust-and-cheap-to-train-rarely",
   "author": {
     "name": "Matthew McDowell-Sweet",
     "url": "https://www.msweet.net/"
   },
   "created": "2026-11-28T05:12:28Z",
-  "updated": "2026-11-28T05:12:28Z",
-  "version": 1,
-  "content_md": "**Hyperdimensional computing: lean, but not yet better than SVMs**\n\nHyperdimensional computing (also called vector-symbolic architectures) represents everything as very long random vectors, thousands of values each, combined with a few simple operations. Learning is cheap and tolerant of noise.\n\n**Where it stands.** The best controlled comparison is a 2025 [review that reran many methods](https://doi.org/10.1007/s10462-025-11181-2) on seven hyperdimensional benchmarks and 121 tabular tasks: light learning, but conventional classifiers often stay more accurate on tabular data. Hardware is more credible, such as an Italian [RISC-V extension for hyperdimensional operations](https://doi.org/10.1109/tc.2025.3642250), but headline energy figures are often design estimates for a specialised accelerator, not whole-system measurements.\n\n**Outside the US.** Italy leads on open hardware ([AXI-HDC-Accelerator](https://github.com/RoMartino/AXI-HDC-Accelerator)); Italian and Swedish authors studied [modular composite representations](https://doi.org/10.48550/arxiv.2511.09708).\n\n**What an outsider can use.** [Torchhd](https://github.com/hyperdimensional-computing/torchhd), an MIT-licensed PyTorch library, runs on a laptop.\n\n**What the lab could test.** A tuned SVM against hyperdimensional learning at equal memory, encoding cost counted.\n\nChecked 28 November 2026; first pass.",
-  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>Hyperdimensional computing: lean, but not yet better than SVMs</strong></p>\n<p>Hyperdimensional computing (also called vector-symbolic architectures) represents everything as very long random vectors, thousands of values each, combined with a few simple operations. Learning is cheap and tolerant of noise.</p>\n<p><strong>Where it stands.</strong> The best controlled comparison is a 2025 <a href=\"https://doi.org/10.1007/s10462-025-11181-2\">review that reran many methods</a> on seven hyperdimensional benchmarks and 121 tabular tasks: light learning, but conventional classifiers often stay more accurate on tabular data. Hardware is more credible, such as an Italian <a href=\"https://doi.org/10.1109/tc.2025.3642250\">RISC-V extension for hyperdimensional operations</a>, but headline energy figures are often design estimates for a specialised accelerator, not whole-system measurements.</p>\n<p><strong>Outside the US.</strong> Italy leads on open hardware (<a href=\"https://github.com/RoMartino/AXI-HDC-Accelerator\">AXI-HDC-Accelerator</a>); Italian and Swedish authors studied <a href=\"https://doi.org/10.48550/arxiv.2511.09708\">modular composite representations</a>.</p>\n<p><strong>What an outsider can use.</strong> <a href=\"https://github.com/hyperdimensional-computing/torchhd\">Torchhd</a>, an MIT-licensed PyTorch library, runs on a laptop.</p>\n<p><strong>What the lab could test.</strong> A tuned SVM against hyperdimensional learning at equal memory, encoding cost counted.</p>\n<p>Checked 28 November 2026; first pass.</p>\n</div>",
-  "content_hash": "sha256:ec449e72b4dadbc0cd53147803554da1425e4ae2255eb957aae40da59ef1d106",
+  "updated": "2026-12-10T02:29:39Z",
+  "version": 2,
+  "content_md": "**Hyperdimensional computing: robust and cheap to train, rarely benchmarked fairly**\n\nHyperdimensional computing represents everything as very long random vectors, thousands of dimensions wide, and computes by combining them with a few simple operations; its appeal is that it tolerates noise and trains in one pass.\n\n**Where it stands.** A 2025 [review with comparative analysis](https://doi.org/10.1007/s10462-025-11181-2) found that simple classical classifiers often match it on tabular tasks. New since 28 November: a [survey of hypervector encodings](https://doi.org/10.1145/3863975) (Aygün, Najafi, Imani and others, November 2026), which has already drawn a cluster of citations, and two Korean applications that show where the idea is being used: [direction-of-arrival estimation for radar and sonar signals](https://doi.org/10.1109/icassp55912.2026.11464439) and [text-to-video search over a million videos](https://doi.org/10.1145/3767295.3803610), which squeezes each video into one 3,072-bit vector. We read the abstracts, not the papers. We found no new head-to-head energy measurement against a tuned conventional model.\n\n**What an outsider can use.** [Torchhd](https://github.com/hyperdimensional-computing/torchhd), an MIT-licensed Python library, runs on a laptop.\n\n**What the lab could test.** A tuned small classifier against a hyperdimensional one at equal memory, with the cost of encoding the input counted.\n\nChecked 10 December 2026; nothing here is our own measurement.",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>Hyperdimensional computing: robust and cheap to train, rarely benchmarked fairly</strong></p>\n<p>Hyperdimensional computing represents everything as very long random vectors, thousands of dimensions wide, and computes by combining them with a few simple operations; its appeal is that it tolerates noise and trains in one pass.</p>\n<p><strong>Where it stands.</strong> A 2025 <a href=\"https://doi.org/10.1007/s10462-025-11181-2\">review with comparative analysis</a> found that simple classical classifiers often match it on tabular tasks. New since 28 November: a <a href=\"https://doi.org/10.1145/3863975\">survey of hypervector encodings</a> (Aygün, Najafi, Imani and others, November 2026), which has already drawn a cluster of citations, and two Korean applications that show where the idea is being used: <a href=\"https://doi.org/10.1109/icassp55912.2026.11464439\">direction-of-arrival estimation for radar and sonar signals</a> and <a href=\"https://doi.org/10.1145/3767295.3803610\">text-to-video search over a million videos</a>, which squeezes each video into one 3,072-bit vector. We read the abstracts, not the papers. We found no new head-to-head energy measurement against a tuned conventional model.</p>\n<p><strong>What an outsider can use.</strong> <a href=\"https://github.com/hyperdimensional-computing/torchhd\">Torchhd</a>, an MIT-licensed Python library, runs on a laptop.</p>\n<p><strong>What the lab could test.</strong> A tuned small classifier against a hyperdimensional one at equal memory, with the cost of encoding the input counted.</p>\n<p>Checked 10 December 2026; nothing here is our own measurement.</p>\n</div>",
+  "content_hash": "sha256:d13df193dfb4f674f39d39d88d38bf18df510b7dff568c07ace0c7ab0332417f",
   "media": [],
   "generated": [
     {
       "sources": [],
       "model": "claude-sonnet-5-5",
-      "at": "2026-11-28T05:12:28Z"
+      "at": "2026-12-10T02:29:39Z"
     }
   ],
   "changelog": [
@@ -27,6 +27,11 @@
       "version": 1,
       "at": "2026-11-28T05:12:28Z",
       "note": null
+    },
+    {
+      "version": 2,
+      "at": "2026-12-10T02:29:39Z",
+      "note": "Added the new survey of hypervector encodings and two 2026 applications from Korea; checked, and no new measured energy comparison since 28 November."
     }
   ]
 }

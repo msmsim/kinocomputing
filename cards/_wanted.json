@@ -1,5 +1,11 @@
 [
   {
+    "key": "adbb77e976a09fe0",
+    "title": "Lab brief: 10 December 2026",
+    "date": "",
+    "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><path class=\"o\" d=\"M10 1.1L13.9 5L10 8.9L6.1 5Z\"/><rect class=\"o\" x=\"17\" y=\"2\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"27\" y=\"2\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M5 11.1L8.9 15L5 18.9L1.1 15Z\"/><rect class=\"s\" x=\"22\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"32\" y=\"12\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M20 21.1L23.9 25L20 28.9L16.1 25Z\"/><rect class=\"s\" x=\"27\" y=\"22\" width=\"6\" height=\"6\"/></svg>"
+  },
+  {
     "key": "fdd9fc88584eed7e",
     "title": "Learned weather system's 91% win counts cells, one year",
     "date": "10 December 2026",

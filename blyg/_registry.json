@@ -3775,6 +3775,25 @@
       "seen": "2f3eef43abd2e4a0",
       "page": "why-a-learning-system-that-keeps-everything-cannot-adapt"
     },
+    "lab-2026-12-10-brief": {
+      "id": "6ff9k9bg72v4cs8301bjn1fm48",
+      "created": "2026-12-10T08:45:00Z",
+      "hash": "sha256:b249ac2d5e58a0e3b8dcb2a0d71b6dade7d672d223b5aa19bdbacffaf0f05939",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-10T08:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-10T08:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "57829c4bf51c28ee",
+      "page": "lab-brief-10-december-2026"
+    },
     "lab-2026-12-10-does-digital-lack-the-continuum": {
       "id": "49zyvgym6j9277j870nfebjwcs",
       "created": "2026-12-10T02:29:39Z",

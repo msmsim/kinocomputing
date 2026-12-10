@@ -11,22 +11,23 @@
     <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-11-28-paradigm-neuromorphic">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Kinocomputing">
-    <meta property="article:published_time" content="2026-11-28T02:28:17Z">
+    <meta property="article:published_time" content="2026-12-10T02:29:39Z">
     <meta name="twitter:card" content="summary">
     <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-11-28-paradigm-neuromorphic">
     <link rel="stylesheet" href="/note.css">
-            <meta name="blyg:generated" content="claude-sonnet-5-5">
+        <meta name="blyg:note" content="Added a new open simulator from Seoul that counts what spiking-network energy figures usually leave out, and the size of the gap it reports.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
     <meta name="kino:section" content="tracker">
 </head>
 <body>
 <main>
 <p><strong>Neuromorphic computing: real wins, but only on sparse work</strong></p>
-<p>Neuromorphic chips imitate neurons: they pass sparse, event-driven spikes and keep memory next to computation, which can save energy when most of the input is silence.</p>
-<p><strong>Where it stands.</strong> The measured wins are narrow: always-on sensing, audio and event cameras. A <a href="https://doi.org/10.1038/s41586-024-08253-8">Nature review</a> (2025) says the field is ready to scale, and <a href="https://doi.org/10.1038/s41467-025-56739-4">NeuroBench</a>, a community benchmark framework, was built because comparisons with conventional hardware were not standardised. Vendor figures lean on favourable settings: Intel&#39;s Hala Point (1,152 Loihi 2 chips) is reported above 15 trillion operations per watt only on a deliberately sparse network.</p>
-<p><strong>Outside the US.</strong> SpiNNaker (Manchester, Dresden), Innatera (Netherlands) and SynSense (Zurich) build chips; the Netherlands also produced a <a href="https://doi.org/10.1088/2634-4386/ae2cc1">complexity theory for spiking networks</a>.</p>
-<p><strong>What an outsider can use.</strong> Free software: <a href="https://github.com/NeuroBench/neurobench">NeuroBench</a>, <a href="https://github.com/lava-nc/lava">Lava</a> and the <a href="https://neuroir.org/">NIR</a> interchange format. Hardware is by application or quote.</p>
-<p><strong>What the lab could test.</strong> Whether a spiking network&#39;s energy edge survives once preprocessing and idle power are counted.</p>
-<p>Checked 28 November 2026; first pass. Chip claims are from vendors and reviews, not our measurements.</p>
+<p>Neuromorphic chips imitate neurons: they pass sparse, event-driven spikes and keep memory next to computation, which can save energy when most of the input is silence. The energy numbers in the papers, though, are usually estimates, and a new simulator suggests they may be low by a factor of ten or more.</p>
+<p><strong>Where it stands.</strong> The measured wins are narrow: always-on sensing, audio and event cameras. A <a href="https://doi.org/10.1038/s41586-024-08253-8">Nature review</a> (2025) says the field is ready to scale, and <a href="https://doi.org/10.1038/s41467-025-56739-4">NeuroBench</a>, a community benchmark framework, exists because comparisons with conventional hardware were not standardised. Intel&#39;s Hala Point (1,152 Loihi 2 chips) is reported above 15 trillion operations per watt only on a deliberately sparse network.</p>
+<p><strong>New since 28 November.</strong> Researchers at Seoul National University released <a href="https://doi.org/10.48550/arxiv.2611.39354">SpikeBill</a>, an open simulator of spiking-network energy. It starts from a complaint: many papers report energy as operation counts times a per-operation figure for 45 nm chips, leaving out reads of weights from memory, spike routing, synchronisation and idle power. Its authors report that three published spiking transformers would cost at least 10 to 26 times their stated estimates on Loihi 2 even under the most favourable assumptions, mostly because every synaptic event reads its weight from on-chip memory. Their caveats matter: they have no silicon measurements, and their Loihi 2 figures rest on one calibration workload. This is from the abstract; we have not rerun it.</p>
+<p><strong>Outside the US.</strong> SpiNNaker (Manchester, Dresden), Innatera (Netherlands) and SynSense (Zurich) build chips; SpikeBill and a Korean <a href="https://doi.org/10.21203/rs.3.rs-11537086/v1">single-transistor on-chip learning platform</a> (a preprint) come from Korea.</p>
+<p><strong>What an outsider can use.</strong> Free software: <a href="https://github.com/snuhcs/spikebill">SpikeBill</a>, <a href="https://github.com/NeuroBench/neurobench">NeuroBench</a>, <a href="https://github.com/lava-nc/lava">Lava</a> and the <a href="https://neuroir.org/">NIR</a> interchange format. Hardware is by application or quote.</p>
+<p><strong>What the lab could test.</strong> Take one published spiking result and re-cost it with SpikeBill&#39;s chip files, to see how much of the energy edge over a small dense network survives.</p>
+<p>Checked 10 December 2026. Chip claims are from vendors and papers, not our measurements.</p>
 </main>
 <footer class="notefoot">
 <nav class="adjacent">

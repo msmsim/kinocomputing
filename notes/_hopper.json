@@ -1,6 +1,131 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "items": [
+    {
+      "id": "560-plum-falcons",
+      "url": "https://venkateshrao.com/blyg/t/2vy6xzv7kr6jt8k1q4rfj6xt2e",
+      "title": "Deconstructing non-verifiability (blyg post)",
+      "site": "venkateshrao.com",
+      "added": "2026-12-10",
+      "from": "pi",
+      "paradigms": [],
+      "why": "Argues 'non-verifiable' tasks are a fake category: verifiability is a spectrum, and reward design, simulation and automated data will erode today's limits. An assertion, not a measurement.",
+      "used_in": []
+    },
+    {
+      "id": "713-bronze-toads",
+      "url": "https://pub.sakana.ai/cmm",
+      "title": "From Continuous Thought to Continuous Memory",
+      "site": "pub.sakana.ai",
+      "added": "2026-12-10",
+      "from": "pi",
+      "paradigms": [],
+      "why": "Sakana AI's memory and fast-weight extensions of the Continuous Thought Machine; reports gains over 21 baselines and that some plastic networks do not use their plasticity.",
+      "used_in": [
+        "lab-2026-12-10-fast-weights-are-the-shallow-descent"
+      ]
+    },
+    {
+      "id": "r-f668acddf4",
+      "url": "https://doi.org/10.64898/2026.10.15.759184",
+      "title": "Goal directed closed-loop training of network bursts in cortical cultures",
+      "site": "doi.org",
+      "added": "2026-12-10",
+      "from": "lab",
+      "paradigms": [
+        "wetware",
+        "basal-cognition"
+      ],
+      "why": "Preprint: ten rat cortical cultures trained over days to start activity bursts on a goal side; gains appear between sessions, and damaged cultures show none. Mechanism untested.",
+      "used_in": [
+        "lab-2026-11-28-paradigm-wetware"
+      ]
+    },
+    {
+      "id": "r-f76b3b07ff",
+      "url": "https://doi.org/10.1145/3863975",
+      "title": "Learning from Hypervectors: A Survey on Hyperdimensional Encoding",
+      "site": "doi.org",
+      "added": "2026-12-10",
+      "from": "lab",
+      "paradigms": [
+        "hyperdimensional"
+      ],
+      "why": "November 2026 survey of how inputs are encoded into hypervectors for hyperdimensional computing; a map of the field's design choices.",
+      "used_in": [
+        "lab-2026-11-28-paradigm-hyperdimensional"
+      ]
+    },
+    {
+      "id": "906-onyx-toads",
+      "url": "https://matterstack.ai/blog/matter-1/matter-1-lemat-genbench.html",
+      "title": "matter-1: The Materials Model That Thinks",
+      "site": "matterstack.ai",
+      "added": "2026-12-10",
+      "from": "pi",
+      "paradigms": [],
+      "why": "Vendor post on a generative crystal-structure model that scales test-time compute; claims a near-saturated benchmark and auxetic candidates, stable only in silico checks.",
+      "used_in": []
+    },
+    {
+      "id": "626-crimson-seals",
+      "url": "https://x.com/mattpirkowski/status/2130724738251051421",
+      "title": "On consciousness and social camouflage (X post)",
+      "site": "x.com",
+      "added": "2026-12-10",
+      "from": "pi",
+      "paradigms": [],
+      "why": "Post arguing machine consciousness is inferred from modelling behaviour outside in, while consciousness lives in lower regulatory layers that language models lack.",
+      "used_in": [
+        "lab-2026-12-10-mind-modelled-from-the-outside-in"
+      ]
+    },
+    {
+      "id": "r-3ce131b582",
+      "url": "https://doi.org/10.5281/zenodo.23001541",
+      "title": "Open benchmark-scoring code for organoid computing",
+      "site": "doi.org",
+      "added": "2026-12-10",
+      "from": "lab",
+      "paradigms": [
+        "wetware",
+        "organoids"
+      ],
+      "why": "MIT-licensed code on Zenodo for scoring organoid-computing results on a common footing; a tool for the attribution question (tissue versus stimulus code).",
+      "used_in": [
+        "lab-2026-11-28-paradigm-wetware"
+      ]
+    },
+    {
+      "id": "r-1e9fe2e3ea",
+      "url": "https://doi.org/10.48550/arxiv.2611.39354",
+      "title": "SpikeBill: An Open Cost Simulator for Large Spiking Neural Networks on Multi-Chip Neuromorphic Systems",
+      "site": "doi.org",
+      "added": "2026-12-10",
+      "from": "lab",
+      "paradigms": [
+        "neuromorphic"
+      ],
+      "why": "Open simulator that adds weight reads, routing and idle power to spiking-network energy estimates; reports published spiking transformers cost 10-26x their stated figures on Loihi 2. No silicon measurements.",
+      "used_in": [
+        "lab-2026-11-28-paradigm-neuromorphic"
+      ]
+    },
+    {
+      "id": "875-bronze-seals",
+      "url": "https://josephjacks.com/2026/11/28/the-continuum-imperative",
+      "title": "The Continuum Imperative",
+      "site": "josephjacks.com",
+      "added": "2026-12-10",
+      "from": "pi",
+      "paradigms": [
+        "physical-limits"
+      ],
+      "why": "Essay arguing digital numerics (a finite grid of binary fractions) cannot support behavioural rationality in a continuous world; concedes the noise result that limits real-valued computation.",
+      "used_in": [
+        "lab-2026-12-10-does-digital-lack-the-continuum"
+      ]
+    },
     {
       "id": "r-6ab3d9706c",
       "url": "https://arxiv.org/abs/2612.10587",

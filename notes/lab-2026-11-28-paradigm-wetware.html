@@ -11,22 +11,22 @@
     <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-11-28-paradigm-wetware">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Kinocomputing">
-    <meta property="article:published_time" content="2026-11-28T02:28:17Z">
+    <meta property="article:published_time" content="2026-12-10T02:29:39Z">
     <meta name="twitter:card" content="summary">
     <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-11-28-paradigm-wetware">
     <link rel="stylesheet" href="/note.css">
-            <meta name="blyg:generated" content="claude-sonnet-5-5">
+        <meta name="blyg:note" content="Added a preprint showing cortical cultures improving across days of training, a free scoring tool for organoid computing, and the Cortical Labs simulator.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
     <meta name="kino:section" content="tracker">
 </head>
 <body>
 <main>
 <p><strong>Wetware computing: living neurons do tasks, but who does the work?</strong></p>
-<p>Synthetic biological intelligence grows neurons or small brain-like organoids on electrode arrays and tries to use them as computers, by stimulating them and reading their activity.</p>
-<p><strong>Where it stands.</strong> Results are real but narrow. Neuron cultures have shown altered network activity in closed-loop tasks such as the Pong game, and a 2025 <a href="https://arxiv.org/abs/2508.20850">Braille-recognition study with organoids</a> (FinalSpark and Bristol) classified tactile patterns. The open worry is attribution: much of the performance can come from the stimulation code and the conventional classifier that reads the signals, not from the tissue.</p>
-<p><strong>What an outsider can use.</strong> FinalSpark&#39;s <a href="https://finalspark.com/neuroplatform/">Neuroplatform</a> sells remote access to living organoids with a Python interface; reported pricing was about $1,000 a month in 2025, to be confirmed. Cortical Labs&#39; CL1, a <a href="https://spectrum.ieee.org/biological-computer-for-sale">purchasable biological computer</a>, was reported at $35,000.</p>
-<p><strong>Outside the US.</strong> FinalSpark is in Switzerland and the Braille work includes Bristol, UK.</p>
+<p>Synthetic biological intelligence grows neurons or small brain-like organoids on electrode arrays and tries to use them as computers, by stimulating them and reading their activity. A new preprint shows what training such a culture can and cannot change.</p>
+<p><strong>Where it stands.</strong> Results are real but narrow. A 2025 <a href="https://arxiv.org/abs/2508.20850">Braille-recognition study with organoids</a> (FinalSpark and Bristol) classified tactile patterns, and the open worry is attribution: much of the performance can come from the stimulation code and the conventional classifier, not the tissue.</p>
+<p><strong>New since 28 November.</strong> A Tufts preprint, <a href="https://doi.org/10.64898/2026.10.15.759184">Goal-directed closed-loop training of network bursts in cortical cultures</a>, trained ten rat cortical cultures by a minimal rule: when a burst of activity started away from a chosen side of the electrode array, the culture received random stimulation until the next burst. Over days, more bursts started on the goal side. The gain appeared between sessions rather than within them, and the most robust difference from six untrained controls was recovery from wrong states. Damaged cultures with similar burst statistics showed neither effect. The authors say training reweighted patterns the culture already had, with no new ones, and that the mechanism is untested. It is a preprint, not yet peer reviewed, and we read the abstract only.</p>
+<p><strong>What an outsider can use.</strong> FinalSpark&#39;s <a href="https://finalspark.com/neuroplatform/">Neuroplatform</a> sells remote access to organoids (about $1,000 a month in 2025 reporting, unconfirmed). Cortical Labs&#39; CL1 was reported at <a href="https://spectrum.ieee.org/biological-computer-for-sale">$35,000</a>, and its <a href="https://docs.corticallabs.com/">free simulator and API</a> allow code to be written before touching tissue. Open <a href="https://doi.org/10.5281/zenodo.23001541">benchmark-scoring code for organoid computing</a> (MIT) is on Zenodo, and the Bristol Braille <a href="https://research-information.bris.ac.uk/en/datasets/encoding-tactile-stimuli-for-braille-recognition-with-organoids/">data</a> is public.</p>
 <p><strong>What the lab could test.</strong> Train the same classifier on the stimulus alone and on the recorded response, to see what the tissue adds.</p>
-<p>Checked 28 November 2026; first pass. Prices and results are as reported, not verified by us.</p>
+<p>Checked 10 December 2026. Prices and results are as reported, not verified by us.</p>
 </main>
 <footer class="notefoot">
 <nav class="adjacent">

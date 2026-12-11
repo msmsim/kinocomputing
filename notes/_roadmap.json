@@ -1944,6 +1944,91 @@
       ]
     },
     {
+      "id": "i46",
+      "headline": "The lab runs further on its own, held to TigerStyle and formal methods",
+      "status": "future",
+      "type": "internal",
+      "tags": [
+        "improvement",
+        "lab",
+        "autonomy"
+      ],
+      "note": "A direction more than one headline: more of the lab running without anyone, and its machinery held to TigerStyle and formal methods. Likely to split into smaller headlines, such as the core rules checked formally.",
+      "created": "2026-12-11",
+      "moves": [
+        {
+          "to": "future",
+          "on": "2026-12-11"
+        }
+      ],
+      "outline": [],
+      "links": [
+        {
+          "title": "issue #46",
+          "url": "https://github.com/msmsim/kinocomputing-lab/issues/46"
+        },
+        {
+          "title": "TigerStyle",
+          "url": "https://tigerstyle.dev/"
+        }
+      ],
+      "by_matt": false
+    },
+    {
+      "id": "i45",
+      "headline": "Research that finds enough signal becomes a product, on its own",
+      "status": "future",
+      "type": "external",
+      "tags": [
+        "feature",
+        "lab",
+        "products"
+      ],
+      "note": "A lightweight engine that starts when the research has gathered enough signal. Still to decide: what counts as enough signal, what a first product looks like, and who approves a launch. The paths to reality are a natural place to start.",
+      "created": "2026-12-11",
+      "moves": [
+        {
+          "to": "future",
+          "on": "2026-12-11"
+        }
+      ],
+      "outline": [],
+      "links": [
+        {
+          "title": "issue #45",
+          "url": "https://github.com/msmsim/kinocomputing-lab/issues/45"
+        }
+      ],
+      "by_matt": false
+    },
+    {
+      "id": "i44",
+      "headline": "Every paradigm has a path from simulation to real hardware",
+      "status": "future",
+      "type": "external",
+      "tags": [
+        "both",
+        "feature",
+        "tracker"
+      ],
+      "note": "For each paradigm, the steps from theory and simulation to real devices and physical tests, where that applies. Real-world work is the slow, scarce step in research, which the lab has written about.",
+      "created": "2026-12-11",
+      "moves": [
+        {
+          "to": "future",
+          "on": "2026-12-11"
+        }
+      ],
+      "outline": [],
+      "links": [
+        {
+          "title": "issue #44",
+          "url": "https://github.com/msmsim/kinocomputing-lab/issues/44"
+        }
+      ],
+      "by_matt": false
+    },
+    {
       "id": "i43",
       "headline": "Software the lab can regenerate from its specification, where that fits",
       "status": "future",

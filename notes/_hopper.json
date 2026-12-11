@@ -1,6 +1,96 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "items": [
+    {
+      "id": "r-48643eb623",
+      "url": "https://doi.org/10.7554/elife.112314",
+      "title": "A quantitative portrait of habituation in Stentor coeruleus",
+      "site": "doi.org",
+      "added": "2026-12-11",
+      "from": "lab",
+      "paradigms": [
+        "basal-cognition"
+      ],
+      "why": "eLife study of single-cell habituation: faster re-habituation after full recovery depends on stimulus frequency and is decoupled from recovery; read as abstract.",
+      "used_in": [
+        "lab-2026-12-11-a-cell-that-relearns-faster-after-forgetting",
+        "lab-2026-11-28-paradigm-basal-cognition"
+      ]
+    },
+    {
+      "id": "r-06a611583d",
+      "url": "https://doi.org/10.64898/2026.09.09.750426",
+      "title": "Brain organoid computing for robotic decision-making",
+      "site": "doi.org",
+      "added": "2026-12-11",
+      "from": "lab",
+      "paradigms": [
+        "organoids"
+      ],
+      "why": "Preprint putting a brain organoid reservoir in a humanoid robot's control loop; claims low energy use without a figure we could check; abstract only, full text blocked.",
+      "used_in": [
+        "lab-2026-11-28-paradigm-organoids"
+      ]
+    },
+    {
+      "id": "r-57b47017c7",
+      "url": "https://zenodo.org/records/24685778",
+      "title": "Experimental dataset for hypothesis-driven experimentation and Bayesian optimization of the Belousov-Zhabotinsky reaction",
+      "site": "zenodo.org",
+      "added": "2026-12-11",
+      "from": "lab",
+      "paradigms": [
+        "slime-mould-chemical"
+      ],
+      "why": "Open CC BY dataset of 768 robot-run BZ reactions with voltage traces, comparing grid search, Bayesian and LLM-guided search for oscillating conditions.",
+      "used_in": [
+        "lab-2026-11-30-paradigm-slime-mould-chemical"
+      ]
+    },
+    {
+      "id": "r-553143d8f1",
+      "url": "https://doi.org/10.64898/2026.11.29.770064",
+      "title": "Forgetting without erasure? Theory and tests for permanent, gated memory in single cells",
+      "site": "doi.org",
+      "added": "2026-12-11",
+      "from": "lab",
+      "paradigms": [
+        "basal-cognition"
+      ],
+      "why": "bioRxiv preprint proving decaying memories lose savings at long delays and proposing tests (long-delay savings, reinstatement, inheritance) that separate them from a gated permanent store.",
+      "used_in": [
+        "lab-2026-12-11-a-cell-that-relearns-faster-after-forgetting",
+        "lab-2026-11-28-paradigm-basal-cognition"
+      ]
+    },
+    {
+      "id": "r-002fc9025d",
+      "url": "https://github.com/KarstenSiemer/physarum-slime-mold",
+      "title": "physarum-slime-mold",
+      "site": "github.com",
+      "added": "2026-12-11",
+      "from": "lab",
+      "paradigms": [
+        "slime-mould-chemical"
+      ],
+      "why": "MIT-licensed browser Physarum simulator with mazes and Tokyo-rail network setups; a place to try the model, not evidence about living slime moulds.",
+      "used_in": [
+        "lab-2026-11-30-paradigm-slime-mould-chemical"
+      ]
+    },
+    {
+      "id": "r-7a20412040",
+      "url": "https://arxiv.org/abs/2405.07987",
+      "title": "The Platonic Representation Hypothesis",
+      "site": "arxiv.org",
+      "added": "2026-12-11",
+      "from": "lab",
+      "paradigms": [],
+      "why": "Huh et al. 2024 argue that representations in different deep networks are converging; the rival picture to the idea that training instils model-specific habits.",
+      "used_in": [
+        "lab-2026-12-11-ai-training-may-teach-habits-as-well-as-facts"
+      ]
+    },
     {
       "id": "r-dfefa7e112",
       "url": "https://arxiv.org/abs/2412.15832",
@@ -1993,21 +2083,6 @@
       ]
     },
     {
-      "id": "r-432571e44e",
-      "url": "https://doi.org/10.1016/j.bioactmat.2026.10.027",
-      "title": "A benchmarking framework for organoid computing",
-      "site": "doi.org",
-      "added": "2026-11-28",
-      "from": "lab",
-      "paradigms": [
-        "organoids"
-      ],
-      "why": "Proposes qualification criteria for organoids, interfaces and stimulation-evoked computation, aiming at reproducible comparison across labs. Abstract read; a framework, not a performance result.",
-      "used_in": [
-        "lab-2026-11-28-paradigm-organoids"
-      ]
-    },
-    {
       "id": "r-2b45b83abf",
       "url": "https://doi.org/10.1007/s13752-026-00548-5",
       "title": "A Mark of the Noncognitive",
@@ -2035,6 +2110,21 @@
       "why": "A mathematical model of how oscillation plus reinforcement could coordinate resources in organisms without nervous systems. Abstract read.",
       "used_in": [
         "lab-2026-11-28-paradigm-basal-cognition"
+      ]
+    },
+    {
+      "id": "r-432571e44e",
+      "url": "https://doi.org/10.1016/j.bioactmat.2026.10.027",
+      "title": "Benchmarking framework for organoid computing (Bioactive Materials)",
+      "site": "doi.org",
+      "added": "2026-11-28",
+      "from": "lab",
+      "paradigms": [
+        "organoids"
+      ],
+      "why": "Indiana University proposal for qualifying organoids, electrode interfaces and stimulation tasks before comparing organoid-computing results; a framework, not a performance comparison.",
+      "used_in": [
+        "lab-2026-11-28-paradigm-organoids"
       ]
     },
     {

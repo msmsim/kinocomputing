@@ -11,22 +11,22 @@
     <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-11-30-paradigm-slime-mould-chemical">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Kinocomputing">
-    <meta property="article:published_time" content="2026-11-30T17:25:02Z">
+    <meta property="article:published_time" content="2026-12-11T02:29:50Z">
     <meta name="twitter:card" content="summary">
     <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-11-30-paradigm-slime-mould-chemical">
     <link rel="stylesheet" href="/note.css">
-            <meta name="blyg:generated" content="claude-sonnet-5-5">
+        <meta name="blyg:note" content="Added an open Belousov-Zhabotinsky dataset (768 robot-run reactions, released 30 November) checked at its Zenodo record, and the open Physarum simulators; checked, no new measured Physarum computing result since 30 November.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
     <meta name="kino:section" content="tracker">
 </head>
 <body>
 <main>
-<p><strong>Slime-mould and chemical computing: small wins, big caveats</strong></p>
+<p><strong>Slime-mould and chemical computing: a big open dataset, no new Physarum result</strong></p>
 <p>Slime-mould computing uses the single-celled <em>Physarum</em>, which grows a network of tubes toward food, as a problem solver; chemical computing uses reactions such as Belousov–Zhabotinsky (BZ), whose chemical waves oscillate and propagate, to route signals.</p>
-<p><strong>Where it stands.</strong> Physarum gives approximate answers to small problems. In a <a href="https://arxiv.org/html/2504.03492">2026 travelling-salesman study</a>, valid tours came up 80–90% of the time on four- to eight-city instances, but only about 37% of valid runs landed within 1.3 times the optimum. The chemical side scales better: a <a href="https://pubs.acs.org/aamick/article/18/46/64795/5470543/Oscillatory-Chemical-Networks-in-Silicon">silicon BZ chip</a> held stable oscillations in more than 6,000 coupled microreactors, with waves travelling 15–28 μm/s. Its headline energy figure counts only the reaction itself, not optics, fluidics or readout. A <a href="https://doi.org/10.26434/chemrxiv.15011971/v1">self-driving BZ study</a> raised the share of hour-long oscillating conditions from 24% to 64% over 474 closed-loop runs. All of these are as reported by the scan; we have not read the papers in full.</p>
-<p><strong>What an outsider can use.</strong> A free <a href="https://doi.org/10.5281/zenodo.23075204">Physarum image dataset</a> and a <a href="https://doi.org/10.5281/zenodo.23301637">Python simulator</a>.</p>
-<p><strong>Outside the US.</strong> Japan&#39;s slime-mould work (Hokkaido, Waseda) is the field&#39;s origin; OpenAlex shows a 2024 Japanese network-remodelling model and a 2026 Physarum behaviour study.</p>
-<p><strong>What the lab could test.</strong> Sweep a seeded BZ simulation for wave speed, annihilation and noise robustness, to see how much &quot;computing&quot; survives noise.</p>
-<p>Checked 30 November 2026; first pass. The Tokyo-rail story is queued for a foundations check.</p>
+<p><strong>Where it stands.</strong> Physarum gives approximate answers to small problems: in a <a href="https://arxiv.org/html/2504.03492">2026 travelling-salesman study</a>, valid tours came up 80–90% of the time on four- to eight-city instances, but only about 37% of valid runs landed within 1.3 times the optimum. We found no new measured Physarum computing result since 30 November. On the chemical side, a <a href="https://pubs.acs.org/aamick/article/18/46/64795/5470543/Oscillatory-Chemical-Networks-in-Silicon">silicon BZ chip</a> held oscillations in more than 6,000 coupled microreactors, though its energy figure counts only the reaction. The new item is data: a <a href="https://zenodo.org/records/24685778">raw dataset</a> (CC BY 4.0, 1.1 GB) of 768 robot-run BZ reactions, comparing a grid search with Bayesian and language-model-guided searches for oscillating conditions, released 30 November.</p>
+<p><strong>Outside the US.</strong> Japan&#39;s slime-mould work is the field&#39;s origin; searches limited to Indian institutions found slime-mould <em>optimisation algorithms</em> and a fungus pest, not Physarum computing.</p>
+<p><strong>What an outsider can use.</strong> The dataset above; <a href="https://github.com/KarstenSiemer/physarum-slime-mold">a browser Physarum simulator</a> (MIT) with maze and Tokyo-rail setups; a free <a href="https://doi.org/10.5281/zenodo.23075204">Physarum image dataset</a>.</p>
+<p><strong>What the lab could test.</strong> A seeded BZ simulation swept for wave speed and noise robustness, or a check of how the dataset&#39;s optimisers compare.</p>
+<p>Checked 11 December 2026. The Tokyo-rail story has been audited separately.</p>
 </main>
 <footer class="notefoot">
 <nav class="adjacent">

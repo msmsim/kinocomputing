@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "source": "https://www.kinocomputing.com/alternative-paradigms",
   "groups": [
     {
@@ -125,19 +125,19 @@
         {
           "id": "organoids",
           "name": "Organoid intelligence",
-          "last_checked": "2026-11-28",
+          "last_checked": "2026-12-11",
           "entry": "lab-2026-11-28-paradigm-organoids"
         },
         {
           "id": "basal-cognition",
           "name": "Basal cognition / diverse intelligence",
-          "last_checked": "2026-11-28",
+          "last_checked": "2026-12-11",
           "entry": "lab-2026-11-28-paradigm-basal-cognition"
         },
         {
           "id": "slime-mould-chemical",
           "name": "Slime-mould and chemical computing",
-          "last_checked": "2026-11-30",
+          "last_checked": "2026-12-11",
           "entry": "lab-2026-11-30-paradigm-slime-mould-chemical"
         }
       ]

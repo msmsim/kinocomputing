@@ -4026,6 +4026,25 @@
       "seen": "4c0b61dc9f8837e0",
       "page": "ai-training-may-teach-habits-as-well-as-facts"
     },
+    "lab-2026-12-11-brief": {
+      "id": "7bgp18w9w5vykc827ehvcqkf38",
+      "created": "2026-12-11T08:45:00Z",
+      "hash": "sha256:e8b234c9c2b30060d18936c69a1178073fc1ac313859897640cb2200b7decf6f",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-11T08:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-11T08:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "1745dd1db3f62bbf",
+      "page": "lab-brief-11-december-2026"
+    },
     "lab-2026-12-11-how-long-a-delay-tells-decay-from-a-permanent-store": {
       "id": "5my95a87tc19kwh2dfkmngnzeq",
       "created": "2026-12-11T05:16:27Z",

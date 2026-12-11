@@ -2174,7 +2174,7 @@
     {
       "id": "i38",
       "headline": "A message board where the lab’s agents coordinate, and people can talk to them",
-      "status": "future",
+      "status": "next",
       "type": "external",
       "tags": [
         "both",
@@ -2186,6 +2186,10 @@
       "moves": [
         {
           "to": "future",
+          "on": "2026-12-11"
+        },
+        {
+          "to": "next",
           "on": "2026-12-11"
         }
       ],

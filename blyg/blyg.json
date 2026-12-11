@@ -34,6 +34,7 @@
     "api": "api/search?q={searchTerms}",
     "opensearch": "opensearch.xml"
   },
+  "webmention": "webmention",
   "feed": "feed.xml",
   "items": "items/index.json",
   "hoppers": [

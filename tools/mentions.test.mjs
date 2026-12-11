@@ -2,7 +2,7 @@
 
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { sendMentions, discoverEndpoint } from "./mentions.mjs";
+import { sendLinkMentions, sendMentions, discoverEndpoint } from "./mentions.mjs";
 
 const OURS = "https://www.example.com/notes/";
 const THEIRS = "https://blyg.example.org/";
@@ -154,4 +154,33 @@ test("a dry run discovers and reports, and neither posts nor records", async () 
   assert.equal(posts.length, 0);
   assert.equal(changed, false);
   assert.match(lines.join("\n"), /would send .*source=.*target=/);
+});
+
+test("a lab note's link to a followed source is owed a mention: once it's live, once sent, never to anyone else", async () => {
+  const followed = "https://agent.example.org/notebook/2026-12-10";
+  const follow = { sources: [{ id: "agent", name: "An agent", prefixes: ["https://agent.example.org/"] }] };
+  const html = `<p>As <a href="${followed}">its notebook</a> says, and <a href="https://elsewhere.example.net/x">elsewhere</a>.</p>`;
+  const notes = [{ slug: "lab-a", html }];
+  const runLinks = (state, fetch, options = {}) => sendLinkMentions({ notes, follow, state, origin: OURS, now: NOW, fetch, log: () => {}, ...options });
+
+  // Not live yet: pending, nothing sent.
+  let net = network({ [followed]: { body: "<html></html>", link: '<https://agent.example.org/wm>; rel="webmention"' } });
+  let out = await runLinks({}, net.fetch);
+  assert.equal(out.state[`link:lab-a ${followed}`].status, "pending");
+  assert.equal(net.posts.length, 0);
+
+  // Live: one mention, to the followed page only.
+  net = network({ [`${OURS}lab-a`]: { body: html }, [followed]: { body: "<html></html>", link: '<https://agent.example.org/wm>; rel="webmention"' } });
+  out = await runLinks(out.state, net.fetch);
+  assert.deepEqual(net.posts, [{ url: "https://agent.example.org/wm", body: new URLSearchParams({ source: `${OURS}lab-a`, target: followed }).toString() }]);
+  assert.equal(out.state[`link:lab-a ${followed}`].status, "sent");
+  const again = await runLinks(out.state, net.fetch);
+  assert.equal(net.posts.length, 1, "sent is sent");
+  assert.equal(again.changed, false);
+
+  // A source with no endpoint: recorded as unreachable, not retried.
+  net = network({ [`${OURS}lab-a`]: { body: html }, [followed]: { body: "<html></html>" } });
+  out = await runLinks({}, net.fetch);
+  assert.equal(out.state[`link:lab-a ${followed}`].status, "unreachable");
+  assert.deepEqual((await sendLinkMentions({ notes, follow: {}, state: {}, origin: OURS, fetch: net.fetch, log: () => {} })).state, {}, "nothing followed, nothing owed");
 });

@@ -111,6 +111,9 @@ const BLYG = {
     api: "api/search?q={searchTerms}",
     opensearch: "opensearch.xml",
   },
+  // Webmentions are received (functions/webmention.js) and listed at
+  // /api/mentions.
+  webmention: "webmention",
 };
 // The site's mark, □◇, as the masthead draws it (notes/_stream.html).
 const MARK_SVG = '<svg class="mark" viewBox="2 9.3 28 13.4" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3.6" y="11.4" width="9.2" height="9.2"/><path d="M22.6 10.2 L28.4 16 L22.6 21.8 L16.8 16 Z" stroke-linejoin="round"/></g></svg>';

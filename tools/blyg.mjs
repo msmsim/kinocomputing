@@ -817,6 +817,8 @@ export function buildSurfaces(registry, notes, site) {
     ...(site.licenses ? { license: site.licenses.writing.url, licenses: site.licenses } : {}),
     // Where to search the site, for programs (README, "Search").
     ...(site.search ? { search: site.search } : {}),
+    // Where to send a Webmention (§15): received, checked, and read by the lab.
+    ...(site.webmention ? { webmention: site.webmention } : {}),
     feed: "feed.xml",
     items: "items/index.json",
     // Curated lists over other people's pages (§6.1): a client construct, so

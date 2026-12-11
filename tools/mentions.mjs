@@ -141,45 +141,93 @@ export async function sendMentions({ registry, state, origin, now = new Date(), 
       continue;
     }
 
-    const body = new URLSearchParams({ source, target }).toString();
-    if (dryRun) {
-      log(`mentions: would send ${record.phase} for ${slug}: POST ${endpoint} ${body}`);
-      continue;
-    }
-
-    const attempts = record.attempts + 1;
-    let code = null;
-    try {
-      const response = await fetch(endpoint, {
-        method: "POST",
-        headers: { "content-type": "application/x-www-form-urlencoded" },
-        body,
-        redirect: "follow",
-        signal: AbortSignal.timeout(10_000),
-      });
-      code = response.status;
-    } catch (error) {
-      log(`mentions: ${slug}: ${endpoint} unreachable: ${error.message}`);
-    }
-
-    const base = { ...record, endpoint, attempts, at: toUtc(now) };
-    delete base.next_at;
-    if (code !== null && code >= 200 && code < 300) {
-      log(`mentions: sent ${record.phase} for ${slug} to ${endpoint} (${code})`);
-      save(slug, { ...base, status: "sent", code });
-    } else if (code === null || code === 429 || code >= 500) {
-      const wait = BACKOFF[attempts - 1];
-      const retry = wait === undefined
-        ? { ...base, status: "abandoned" }
-        : { ...base, status: "retry", next_at: toUtc(now.getTime() + wait * 60_000) };
-      if (code !== null) retry.code = code;
-      log(`mentions: ${slug}: ${code ?? "no answer"}; ${retry.status}${retry.next_at ? ` until ${retry.next_at}` : ""}`);
-      save(slug, retry);
-    } else {
-      log(`mentions: ${slug}: ${endpoint} refused it (${code})`);
-      save(slug, { ...base, status: "failed", code });
-    }
+    const sent = await deliver({ record, endpoint, source, target, label: `${record.phase} for ${slug}`, now, fetch, dryRun, log });
+    if (sent) save(slug, sent);
   }
 
+  return { state: next, changed };
+}
+
+/**
+ * One POST of a mention (§15.2) and the record it leaves: sent, a retry with
+ * its time, abandoned, or failed; null on a dry run, which only logs it.
+ */
+async function deliver({ record, endpoint, source, target, label, now, fetch, dryRun, log }) {
+  const body = new URLSearchParams({ source, target }).toString();
+  if (dryRun) {
+    log(`mentions: would send ${label}: POST ${endpoint} ${body}`);
+    return null;
+  }
+  const attempts = (record.attempts ?? 0) + 1;
+  let code = null;
+  try {
+    const response = await fetch(endpoint, {
+      method: "POST",
+      headers: { "content-type": "application/x-www-form-urlencoded" },
+      body,
+      redirect: "follow",
+      signal: AbortSignal.timeout(10_000),
+    });
+    code = response.status;
+  } catch (error) {
+    log(`mentions: ${label}: ${endpoint} unreachable: ${error.message}`);
+  }
+  const base = { ...record, endpoint, attempts, at: toUtc(now) };
+  delete base.next_at;
+  if (code !== null && code >= 200 && code < 300) {
+    log(`mentions: sent ${label} to ${endpoint} (${code})`);
+    return { ...base, status: "sent", code };
+  }
+  if (code === null || code === 429 || code >= 500) {
+    const wait = BACKOFF[attempts - 1];
+    const retry = wait === undefined
+      ? { ...base, status: "abandoned" }
+      : { ...base, status: "retry", next_at: toUtc(now.getTime() + wait * 60_000) };
+    if (code !== null) retry.code = code;
+    log(`mentions: ${label}: ${code ?? "no answer"}; ${retry.status}${retry.next_at ? ` until ${retry.next_at}` : ""}`);
+    return retry;
+  }
+  log(`mentions: ${label}: ${endpoint} refused it (${code})`);
+  return { ...base, status: "failed", code };
+}
+
+/**
+ * Mentions for the lab's links to the sources it follows (the lab's
+ * notes/_follow.json: each a name and the URL prefixes that are its pages):
+ * a note that quotes, cites or answers one of their pages tells them, once,
+ * when the note is live with the link. Records live beside the stubs', keyed
+ * `link:<slug> <target>`. `notes` is [{ slug, html }].
+ */
+export async function sendLinkMentions({ notes, follow, state, origin, now = new Date(), fetch = globalThis.fetch,
+  dryRun = false, log = console.log }) {
+  const next = structuredClone(state);
+  let changed = false;
+  const prefixes = (follow?.sources ?? []).flatMap((s) => s.prefixes ?? []).filter((p) => /^https:\/\//.test(p));
+  if (!prefixes.length) return { state: next, changed };
+  for (const { slug, html } of [...notes].sort((a, b) => a.slug.localeCompare(b.slug))) {
+    const targets = [...new Set([...String(html).matchAll(/<a\b[^>]*\shref="([^"]+)"/gi)].map((m) => m[1].replace(/&amp;/g, "&"))
+      .filter((href) => prefixes.some((p) => href.startsWith(p))))];
+    for (const target of targets) {
+      const key = `link:${slug} ${target}`;
+      const record = next[key] ?? { phase: "link", source: `${origin}${slug}`, target, status: "pending", attempts: 0 };
+      if (TERMINAL.has(record.status)) continue;
+      if (record.status === "retry" && Date.parse(record.next_at) > now.getTime()) continue;
+      const save = (r) => { if (dryRun) return; if (JSON.stringify(next[key]) !== JSON.stringify(r)) changed = true; next[key] = r; };
+      let live = false;
+      try {
+        const page = await get(fetch, record.source);
+        live = page.text.includes(target) || page.text.includes(target.replace(/&/g, "&amp;"));
+      } catch { /* not live yet */ }
+      if (!live) { save({ ...record, status: "pending" }); continue; }
+      const endpoint = await discoverEndpoint(new URL(target).origin + "/", target, fetch);
+      if (!endpoint) {
+        log(`mentions: ${slug}: ${target} advertises no webmention endpoint`);
+        save({ ...record, status: "unreachable", at: toUtc(now) });
+        continue;
+      }
+      const sent = await deliver({ record, endpoint, source: record.source, target, label: `link from ${slug}`, now, fetch, dryRun, log });
+      if (sent) save(sent);
+    }
+  }
   return { state: next, changed };
 }

@@ -47,7 +47,7 @@ test("roadmap rules: each broken one is named", () => {
     [[item({ status: "next", moves: [{ to: "soon", on: "2026-11-21" }] })], /a move that isn't a status and a day/],
     [[item({ type: "secret" })], /type "secret" is not one of/],
     [[item({ links: [{ title: "x", url: "javascript:alert(1)" }] })], /a link without an http\(s\) url/],
-    [[{ id: "x1", headline: "", status: "now" }], /needs an id \(rN\), a headline and a status/],
+    [[{ id: "x1", headline: "", status: "now" }], /needs an id \(rN or iN\), a headline and a status/],
   ];
   for (const [items, rule] of cases) {
     const broken = rulesOf(...items);
@@ -161,4 +161,14 @@ test("roadmap, empty: the page says so and carries no filter", () => {
   } finally {
     site.dispose();
   }
+});
+
+test("roadmap: an issue's item (iN) from the lab's issues is valid, done without a commit; the tool refuses edits but the archive's", async () => {
+  const issueItem = { id: "i12", headline: "From an issue", status: "done", type: "internal", tags: [], note: "", created: "2026-12-12", moves: [{ to: "done", on: "2026-12-13" }], outline: [], links: [{ title: "issue #12", url: "https://github.com/msmsim/kinocomputing-lab/issues/12" }], by_matt: true };
+  assert.deepEqual(rulesOf(issueItem), [], "closed as done: the issue is its record");
+  assert.match(rulesOf({ ...issueItem, id: "r12" }).join(), /r12 is done with no commit linked/, "an item from before still needs its commit");
+  const { spawnSync } = await import("node:child_process");
+  const refused = spawnSync(process.execPath, [join(TOOLS, "roadmap.mjs"), "move", "r1", "done"], { encoding: "utf8", env: { PATH: process.env.PATH } });
+  assert.equal(refused.status, 2);
+  assert.match(refused.stderr, /lives in the lab's GitHub issues now/);
 });

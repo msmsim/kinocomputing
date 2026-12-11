@@ -49,7 +49,8 @@ export const REPOS = { site: "https://github.com/msmsim/kinocomputing", lab: "ht
 
 export const NOTE_MOST = 400;
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
-const ID = /^r[1-9]\d*$/;
+// rN: an item from before the roadmap moved to the lab's issues; iN: issue N.
+const ID = /^[ri][1-9]\d*$/;
 const TAG = /^[a-z0-9][a-z0-9-]*$/;
 const today = () => new Date().toISOString().slice(0, 10);
 
@@ -66,7 +67,7 @@ export function parseRoadmap(text) {
   for (const [i, raw] of (Array.isArray(data?.items) ? data.items : []).entries()) {
     const at = `item ${i + 1}${raw?.id ? ` (${raw.id})` : ""}`;
     if (!ID.test(String(raw?.id ?? "")) || !String(raw?.headline ?? "").trim() || !STATUSES.includes(raw?.status)) {
-      errors.push(`${at}: needs an id (rN), a headline and a status (${STATUSES.join(", ")})`);
+      errors.push(`${at}: needs an id (rN or iN), a headline and a status (${STATUSES.join(", ")})`);
       continue;
     }
     const links = Array.isArray(raw.links) ? raw.links : [];
@@ -107,7 +108,8 @@ export function checkRoadmap({ items, errors }) {
     if (item.status === "now" && !item.outline.length) broken.push(`${item.id} is in Now with no outline`);
     if (item.status !== "done" && !item.note) broken.push(`${item.id} has no note`);
     if (item.note.length > NOTE_MOST) broken.push(`${item.id}'s note is ${item.note.length} characters; at most ${NOTE_MOST}`);
-    if (item.status === "done" && !item.links.some((l) => commitOf(l.url))) broken.push(`${item.id} is done with no commit linked`);
+    // An issue closed as done links itself; an item from before needed a commit.
+    if (item.status === "done" && item.id.startsWith("r") && !item.links.some((l) => commitOf(l.url))) broken.push(`${item.id} is done with no commit linked`);
   }
   return broken;
 }
@@ -238,6 +240,13 @@ export function command(args, { path = PATH, on = today() } = {}) {
 
 // Run as a script, wherever it was copied to (a temporary folder may be behind a link).
 if (process.argv[1] && realpathSync(process.argv[1]) === realpathSync(fileURLToPath(import.meta.url))) {
+  // The roadmap lives in the lab's GitHub issues now (the lab's
+  // tools/roadmap-issues.mjs writes this file): only the archive of items from
+  // before the move is edited here, and only on purpose.
+  if (process.argv[2] !== "check" && process.env.ROADMAP_ARCHIVE !== "1") {
+    console.error("The roadmap lives in the lab's GitHub issues now: https://github.com/msmsim/kinocomputing-lab/issues (labels now, next, later, future). This file is rebuilt from them; ROADMAP_ARCHIVE=1 edits the archive of items from before the move.");
+    process.exit(2);
+  }
   try {
     console.log(command(process.argv.slice(2)));
   } catch (e) {

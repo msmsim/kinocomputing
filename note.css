@@ -1072,7 +1072,8 @@ table.tracker td:not(.when) {
 
 /* IMAGES
 
-   Two kinds (the lab's config/house/STYLE.md). A plate — an illustration
+   Four kinds (the lab's config/house/STYLE.md): art and gists, below, and
+   the two older ones. A plate — an illustration
    that says something — opens a piece the way a magazine's opener does, and
    on a wide screen breaks out of the column on both sides. A figure — a
    chart or a diagram — sits in the column at its own size or less. Both
@@ -1094,17 +1095,28 @@ figure img {
   filter: var(--image-filter);
 }
 
-figure.plate img {
+figure.plate img,
+figure.art img {
   width: 100%;
 }
 
+/* Art (the lab's STYLE.md, "Art") is made on its own ground, in its own
+   colours, and shown as it was made on both pages: never turned over. A
+   gist, the lab's own drawing of a note's meaning, is drawn like a figure. */
+figure.art img {
+  filter: none;
+  border-radius: 3px;
+}
+
 @media (min-width: 62em) {
-  figure.plate {
+  figure.plate,
+  figure.art {
     margin-left: -7rem;
     margin-right: -7rem;
   }
 
-  figure.plate figcaption {
+  figure.plate figcaption,
+  figure.art figcaption {
     margin-left: 7rem;
     margin-right: 7rem;
   }

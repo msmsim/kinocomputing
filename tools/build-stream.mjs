@@ -2127,7 +2127,7 @@ const renderOpenSearch = () => [
   site.set(`${SEARCH.id}.html`, renderSearch(engineUrl));
   site.set("opensearch.xml", renderOpenSearch());
   // Pages runs functions/ only for these; everything else is served as it is.
-  site.set("_routes.json", `${JSON.stringify({ version: 1, include: [`${INDEX_PATH}search`, `${INDEX_PATH}api/*`], exclude: [] })}\n`);
+  site.set("_routes.json", `${JSON.stringify({ version: 1, include: [`${INDEX_PATH}search`, `${INDEX_PATH}api/*`, `${INDEX_PATH}webmention`], exclude: [] })}\n`);
   site.set("_headers", [
     `${INDEX_PATH}search.json`, "  Access-Control-Allow-Origin: *", "  Cache-Control: public, max-age=300",
     `${INDEX_PATH}opensearch.xml`, "  Content-Type: application/opensearchdescription+xml", "",

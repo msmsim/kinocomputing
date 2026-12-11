@@ -141,7 +141,7 @@ test("people and agents can find it: the menu, '/' on every page, the OpenSearch
     assert.deepEqual(JSON.parse(tree.get("blyg.json")).search, { index: "search.json", page: "search?q={searchTerms}", api: "api/search?q={searchTerms}", opensearch: "opensearch.xml" });
     const website = JSON.parse(tree.get("index.html").match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])["@graph"].find((n) => n["@type"] === "WebSite");
     assert.equal(website.potentialAction.target.urlTemplate, "https://www.kinocomputing.com/search?q={search_term_string}");
-    assert.deepEqual(JSON.parse(tree.get("_routes.json")), { version: 1, include: ["/search", "/api/*"], exclude: [] });
+    assert.deepEqual(JSON.parse(tree.get("_routes.json")), { version: 1, include: ["/search", "/api/*", "/webmention"], exclude: [] });
     assert.match(tree.get("_headers"), /^\/search\.json\n  Access-Control-Allow-Origin: \*/m);
   } finally {
     site.dispose();

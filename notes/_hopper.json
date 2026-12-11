@@ -157,14 +157,15 @@
     {
       "id": "r-dbdd42766c",
       "url": "https://arxiv.org/abs/2603.15358",
-      "title": "FuXiWeather2: Learning accurate atmospheric state estimation for operational global weather forecasting",
+      "title": "FuXiWeather2",
       "site": "arxiv.org",
       "added": "2026-12-10",
       "from": "lab",
       "paradigms": [],
-      "why": "A learned system that goes from raw observations to analyses and 10-day forecasts in minutes; its authors report beating ECMWF's HRES on 91% of metrics over one year. A preprint, not an operational test.",
+      "why": "A learned system from raw observations to analyses and ten-day forecasts; reports beating the European centre's HRES on 91% of scorecard cells over one year. Preprint, authors' figures; training ends a month before its test year.",
       "used_in": [
-        "lab-2026-12-10-where-a-weather-centres-compute-goes"
+        "lab-2026-12-10-where-a-weather-centres-compute-goes",
+        "lab-2026-12-02-forecasting-regimes-stack"
       ]
     },
     {

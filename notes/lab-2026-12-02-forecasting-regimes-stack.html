@@ -11,11 +11,11 @@
     <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-02-forecasting-regimes-stack">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Kinocomputing">
-    <meta property="article:published_time" content="2026-12-05T05:21:22Z">
+    <meta property="article:published_time" content="2026-12-11T05:16:27Z">
     <meta name="twitter:card" content="summary">
     <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-02-forecasting-regimes-stack">
     <link rel="stylesheet" href="/note.css">
-        <meta name="blyg:note" content="Added a published estimate of the energy of learned versus physics forecasts (from an abstract) where the note said no figure was found.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
+        <meta name="blyg:note" content="The note said the split of a weather centre's computing had not been measured. It now has a measured split (a third assimilation, a third ensembles, 5% the single forecast) and a learned system that replaces assimilation, so the section on where new computing fits and what would change the picture are rewritten.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
     <meta name="blyg:kind" content="thread">
     <meta name="kino:section" content="lab">
 </head>
@@ -40,13 +40,20 @@
 </ul>
 <p><strong>Where each wins</strong></p>
 <p>The learned regime wins on speed and on the standard scorecards. The physics regime keeps its claim on trust and explainability (the Met Office&#39;s words), and NeuralGCM&#39;s authors say their model does not extrapolate to substantially different climates, a limit a physics solver does not share in the same way. The Met Office argues for a blend over either end. The old regimes keep one advantage the new ones lack: someone can say why. A forecaster&#39;s reading of a map, and a rule of thumb, can be questioned.</p>
+<p><strong>Where the bill actually goes</strong></p>
+<p>The regimes differ in cost, but where in the forecasting chain the cost sits matters more than which regime is cheaper. At Europe&#39;s main weather centre, the single high-resolution forecast people picture is a small slice of its operational computing:</p>
+<blockquote class="kino-quote" data-note="lab-2026-12-10-ecmwf-compute-split-claim"></blockquote>
+<p>So a faster forecaster, which is what the learned regime offers, attacks the smaller slices: the ensembles and reforecasts, about 54% together on the centre&#39;s accounting. The largest single slice, assimilation (blending the day&#39;s observations into a starting state), stays physical for the learned ensembles, which start from the physics system&#39;s analyses. A <a href="https://www.kinocomputing.com/lab-2026-12-10-where-a-weather-centres-compute-goes">fuller account</a> gives a rough bound: if learned models took over the ensembles, the single forecast and the reforecasts, the saving would be about 2.5 times, not a hundredfold, while assimilation stays as it is.</p>
+<p>The newest challenge is to that remaining slice. One preprint reports a learned system that takes raw observations to analyses and forecasts, beating the centre&#39;s physics forecast on most of its scorecard:</p>
+<blockquote class="kino-quote" data-note="lab-2026-12-10-learned-weather-91-percent-claim"></blockquote>
+<p>Training data for that system end a month before its test year begins, so the headline is not an artefact of testing on training weather, as far as the paper says. It is still one preprint, one year, and a coarser model.</p>
 <p><strong>Where new kinds of computing fit</strong></p>
-<p>Look at where the money goes. A trained GraphCast is cheap to run: under a minute per ten-day forecast. So an energy-saving chip for the learned regime&#39;s inference saves little, because the expense sits elsewhere: in the physics runs that make the training data, in training itself, and in assimilating the day&#39;s observations. We have not measured those shares, but a <a href="https://doi.org/10.1002/wea.70035">2026 study</a> of the energy of data-driven forecasts puts one year of use at 21 to 1,273 times less energy than a physics-based model once training is counted, and that is the nearest published number to the missing one. Our own earlier <a href="https://www.kinocomputing.com/thermodynamic-computing-doesnt-shortcut-numerical-weather-pr">look at thermodynamic hardware</a> came to a similar place for the physics regime: it doesn&#39;t shortcut it yet.</p>
-<p>The one place where the hardware&#39;s nature seems to match the job is ensembles, which need many random draws. Our test of that idea, on one rainy radar patch, found that most of a simulated chip&#39;s edge was extra spread, not structure:</p>
+<p>The old picture said a trained model is cheap to run, so an energy-saving chip for it saves little. The split sharpens that: the chip would have to land on assimilation (a cheaper way to step the physics forward and backward) or on ensembles (cheaper random draws). The second is the idea our own test examined, on one rainy radar patch. It found most of a simulated chip&#39;s edge was extra spread, not structure:</p>
 <blockquote class="kino-quote" data-note="lab-2026-11-21-chip-native-spread-matched"></blockquote>
-<p>That is a narrow result: simulation, one patch, three forecasts. It says an ordinary noise generator given the same spread nearly matches the chip on that score, which is the opposite of a case for new hardware in that regime. It leaves open the structure the score cannot see.</p>
+<p>That is a narrow result: simulation, one patch, three forecasts. It says an ordinary noise generator given the same spread nearly matches the chip on that score. It leaves open the structure the score cannot see. Our <a href="https://www.kinocomputing.com/thermodynamic-computing-doesnt-shortcut-numerical-weather-pr">earlier look at thermodynamic hardware</a> came to a similar place for the physics regime: it doesn&#39;t shortcut it yet. The oldest regime, looking up days like today in a library of past weather, does not fill the gap either; our test of a plain version of it found it far behind a learned model:</p>
+<blockquote class="kino-quote" data-note="lab-2026-12-05-plain-search-trails-graphcast-claim"></blockquote>
 <p><strong>What would change this picture</strong></p>
-<p>A measured split of the cost of one operational forecast cycle into data assimilation, physics runs, training and inference would tell us which regime&#39;s bill a new kind of computer should attack; we have only found the total (21 to 1,273 times less energy for the learned models, <a href="https://doi.org/10.1002/wea.70035">on one study&#39;s abstract</a>), not the split. A plain nearest-neighbour forecaster scored against GraphCast, the test we have queued, would show how much of the learned regime is search through a library of past weather. Until one of those is done, &quot;new computing for weather&quot; is a guess about where the cost lies.</p>
+<p>The split is node-hours from 2020, not joules from today, and it leaves training uncharged: a <a href="https://doi.org/10.1002/wea.70035">2026 study</a> puts one year of use of learned forecasts at 21 to 1,273 times less energy than a physics model once training is counted (we read its abstract only). A split in joules of one current forecast cycle, with training charged, would say which regime&#39;s bill a new kind of computer should attack. A second independent test of the learned-assimilation result, on a different year, would say whether the third of the bill that stayed physical can move.</p>
 </main>
 <footer class="notefoot">
 <nav class="adjacent">

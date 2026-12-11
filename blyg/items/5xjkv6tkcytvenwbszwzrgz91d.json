@@ -1,0 +1,32 @@
+{
+  "blyg": "0.3",
+  "id": "5xjkv6tkcytvenwbszwzrgz91d",
+  "kind": "fragment",
+  "origin": "https://www.kinocomputing.com/",
+  "page": "a-month-long-delay-separates-a-decaying-memory-from-a-stored",
+  "author": {
+    "name": "Matthew McDowell-Sweet",
+    "url": "https://www.msweet.net/"
+  },
+  "created": "2026-12-11T05:16:27Z",
+  "updated": "2026-12-11T05:16:27Z",
+  "version": 1,
+  "content_md": "**A month-long delay separates a decaying memory from a stored one**\n\nIn a toy model of a cell's \"savings\" after it has visibly recovered, a decaying cascade of memory variables and a permanent store both fit short-delay data (up to 24 hours), and differ later. Against a simple permanent-store rival, a test at 7 days needs about 24 to 30 cells per arm (about 40 if the cascade's slowest variable lasts 100 days); two days needs about 100 to 250. Against a rival with two fast timescales, added after the first result and seed-sensitive, 7 days needs about 70 to 250 and a month about 25 to 40. Simulation only: the noise level and both model forms are our assumptions, and the sample sizes are rough (a two-sample formula that ignores fit uncertainty). An adversarial check narrowed the wording. [Code and results](https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e019-stentor-long-delay/RESULTS.md).",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>A month-long delay separates a decaying memory from a stored one</strong></p>\n<p>In a toy model of a cell&#39;s &quot;savings&quot; after it has visibly recovered, a decaying cascade of memory variables and a permanent store both fit short-delay data (up to 24 hours), and differ later. Against a simple permanent-store rival, a test at 7 days needs about 24 to 30 cells per arm (about 40 if the cascade&#39;s slowest variable lasts 100 days); two days needs about 100 to 250. Against a rival with two fast timescales, added after the first result and seed-sensitive, 7 days needs about 70 to 250 and a month about 25 to 40. Simulation only: the noise level and both model forms are our assumptions, and the sample sizes are rough (a two-sample formula that ignores fit uncertainty). An adversarial check narrowed the wording. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e019-stentor-long-delay/RESULTS.md\">Code and results</a>.</p>\n</div>",
+  "content_hash": "sha256:904e089f2a339337765fb7154333c844afb0ab89674ed82f535fd6d31b834063",
+  "media": [],
+  "generated": [
+    {
+      "sources": [],
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-11T05:16:27Z"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-11T05:16:27Z",
+      "note": null
+    }
+  ]
+}

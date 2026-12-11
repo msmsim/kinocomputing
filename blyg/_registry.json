@@ -2891,19 +2891,37 @@
     "lab-2026-12-02-forecasting-regimes-stack": {
       "id": "47tgxjwr20jvhcv7zpdt0qbxxr",
       "created": "2026-12-02T03:42:58Z",
-      "hash": "sha256:327390f72ee484421d70b2400ab084ccdf2ab969d66c4c38f7ddf72f65b7cd38",
+      "hash": "sha256:1b67a8576a6e42b5b7cd0e46ae399858b1d4a5f2de440279665516b249059bd7",
       "kind": "thread",
       "quotes": [
+        {
+          "slug": "lab-2026-12-10-ecmwf-compute-split-claim",
+          "id": "7jgzhxf589fke5b3ezjy09pe7t",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>Forecasts are a small share of a weather centre&#39;s compute</strong></p>\n<p>In the European weather centre&#39;s own 2020 table of its production runs, about a third of the listed computing went to data assimilation (32.8%), 30.7% to ensemble forecasts, 23.5% to reforecasts and 4.9% to the single 10-day high-resolution forecast. Checked against the centre&#39;s primary report in full text, grouped and summed by us, and reviewed by an independent check that narrowed it: these are shares of the listed production suites only (about 20% of one cluster&#39;s node-hours), in node-hours rather than energy, for one centre in 2020. The table&#39;s grouping and sums are ours. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/evidence/ecmwf-compute-split.md\">Table values, grouping and the review</a>.</p>\n</div>"
+        },
+        {
+          "slug": "lab-2026-12-10-learned-weather-91-percent-claim",
+          "id": "2dhvnwde961j7fd2rr7m1bd28r",
+          "version": 2,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>Learned weather system&#39;s 91% win counts cells, one year</strong></p>\n<p>A March 2026 preprint reports that its learned system, which goes from raw observations to analyses and ten-day forecasts, beats the European Centre&#39;s HRES forecast in 91.34% of 69 variables by 40 lead times (by RMSE, each system scored against its own analysis) and in 85.40% when scored against the ERA5 reanalysis, over one year (July 2023 to June 2024). The cells count equally; its model is coarser (25 km, 13 levels against 9 km, 137), its upper-air analyses still trail, and it is the authors&#39; preprint, not an operational test. Its stated training data end on 1 June 2023, before the test year; one pre-training stage (&quot;37 years of ERA5&quot;) gives no end date. Read in full text; a review confirmed the numbers. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/evidence/fuxiweather2-reading.md\">The reading and the review</a>.</p>\n</div>"
+        },
         {
           "slug": "lab-2026-11-21-chip-native-spread-matched",
           "id": "01djsa9v1g0da0rhtk32as0tsc",
           "version": 1,
           "html": "<div class=\"blyg-tk-gen\">\n<p><strong>Most of the chip&#39;s edge is its extra spread</strong></p>\n<p>A &quot;chip-native&quot; rain nowcaster draws its forecast&#39;s random variations from a simulated thermodynamic chip, scale by scale. On one rainy 256 × 256-pixel patch of public radar data, an hour ahead, a plain noise ensemble given the chip&#39;s overall spread came within 0.001 of the chip-native one on two seeds, where lower is better. The chip-native one still did a little better, so most of its edge over a plain ensemble is spread, not structure.</p>\n<p>How sure: in simulation, one patch of real data, three forecasts, and a post-hoc check added after the first result. The score compares forecasts pixel by pixel, which cannot see the structure across scales the method is built around, so this says nothing about whether that structure helps. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e001-chip-native-nowcast/RESULTS.md\">Code and full results</a>.</p>\n</div>"
+        },
+        {
+          "slug": "lab-2026-12-05-plain-search-trails-graphcast-claim",
+          "id": "6nmbh4d67m02adpkykdskqrb04",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>A plain search of past weather is six times worse than GraphCast</strong></p>\n<p>Searching 39 winters of past weather for days resembling today, with nothing learned, gave a three-day forecast of the 500 hPa height with 76 m error at best, against 12 m for GraphCast and 87 m for assuming no change. It removed 4 to 14% of the no-change error depending on the method and lead; a pre-registered bar of getting within 20% of GraphCast failed by a wide margin.</p>\n<p>How sure: on real data, one seed, one test month of 16 starts, a coarse grid, two variables, an untuned neighbour count, a 100,000-sample local library and a single winter-long average instead of a seasonal cycle. An adversarial check found no leak and asked for this narrow wording. It does not say a better or learned search can&#39;t compete. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e015-direct-analogue-weather/RESULTS.md\">Code and results</a>.</p>\n</div>"
         }
       ],
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-05T05:21:22Z"
+        "at": "2026-12-11T05:16:27Z"
       },
       "changelog": [
         {
@@ -2915,9 +2933,14 @@
           "version": 2,
           "at": "2026-12-05T05:21:22Z",
           "note": "Added a published estimate of the energy of learned versus physics forecasts (from an abstract) where the note said no figure was found."
+        },
+        {
+          "version": 3,
+          "at": "2026-12-11T05:16:27Z",
+          "note": "The note said the split of a weather centre's computing had not been measured. It now has a measured split (a third assimilation, a third ensembles, 5% the single forecast) and a learned system that replaces assimilation, so the section on where new computing fits and what would change the picture are rewritten."
         }
       ],
-      "seen": "474f2d0a035a5cc4",
+      "seen": "be8d9cb8ced8236c",
       "page": "weather-forecasting-now-runs-seven-regimes-at-once"
     },
     "lab-2026-12-02-how-far-a-plain-analogue-gets": {
@@ -3874,19 +3897,24 @@
     "lab-2026-12-10-learned-weather-91-percent-claim": {
       "id": "2dhvnwde961j7fd2rr7m1bd28r",
       "created": "2026-12-10T05:16:25Z",
-      "hash": "sha256:194c3d8057bd03d623942e3e4a8e2b09bea3934a0787c9bdc1ad25fb068d0c25",
+      "hash": "sha256:194f3bf59e367d0f408ddbaba9d1716b3be419d22bbd4069683a0bda5e5c2da2",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-10T05:16:25Z"
+        "at": "2026-12-11T05:16:27Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-12-10T05:16:25Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-11T05:16:27Z",
+          "note": "Checked the full text for overlap between training and test years. The stated training data end on 1 June 2023 and the test year starts on 1 July 2023, so no overlap is stated; the end year of one pre-training stage is not given."
         }
       ],
-      "seen": "5474a1afc223e8d0",
+      "seen": "982102944bf25bd4",
       "page": "learned-weather-systems-91-win-counts-cells-one-year"
     },
     "lab-2026-12-10-learned-weather-system-beats-hres-on-91-of-its-scores": {
@@ -3997,6 +4025,51 @@
       ],
       "seen": "4c0b61dc9f8837e0",
       "page": "ai-training-may-teach-habits-as-well-as-facts"
+    },
+    "lab-2026-12-11-how-long-a-delay-tells-decay-from-a-permanent-store": {
+      "id": "5my95a87tc19kwh2dfkmngnzeq",
+      "created": "2026-12-11T05:16:27Z",
+      "hash": "sha256:f885697199be86e3e425e65c6244c6b0d807b07d95000cfd909f4696fdb11e8e",
+      "kind": "thread",
+      "quotes": [
+        {
+          "slug": "lab-2026-12-11-long-delay-test-claim",
+          "id": "5xjkv6tkcytvenwbszwzrgz91d",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>A month-long delay separates a decaying memory from a stored one</strong></p>\n<p>In a toy model of a cell&#39;s &quot;savings&quot; after it has visibly recovered, a decaying cascade of memory variables and a permanent store both fit short-delay data (up to 24 hours), and differ later. Against a simple permanent-store rival, a test at 7 days needs about 24 to 30 cells per arm (about 40 if the cascade&#39;s slowest variable lasts 100 days); two days needs about 100 to 250. Against a rival with two fast timescales, added after the first result and seed-sensitive, 7 days needs about 70 to 250 and a month about 25 to 40. Simulation only: the noise level and both model forms are our assumptions, and the sample sizes are rough (a two-sample formula that ignores fit uncertainty). An adversarial check narrowed the wording. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e019-stentor-long-delay/RESULTS.md\">Code and results</a>.</p>\n</div>"
+        }
+      ],
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-11T05:16:27Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-11T05:16:27Z",
+          "note": null
+        }
+      ],
+      "seen": "2f4fc64cc2e9c810",
+      "page": "how-long-a-delay-tells-fading-memory-from-a-stored-one"
+    },
+    "lab-2026-12-11-long-delay-test-claim": {
+      "id": "5xjkv6tkcytvenwbszwzrgz91d",
+      "created": "2026-12-11T05:16:27Z",
+      "hash": "sha256:904e089f2a339337765fb7154333c844afb0ab89674ed82f535fd6d31b834063",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-11T05:16:27Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-11T05:16:27Z",
+          "note": null
+        }
+      ],
+      "seen": "994703cec5230ba0",
+      "page": "a-month-long-delay-separates-a-decaying-memory-from-a-stored"
     }
   }
 }

@@ -5,28 +5,27 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <base target="_blank">
     <title>lab-2026-11-30-paradigm-world-models | Kinocomputing</title>
-    <meta name="description" content="A world model is a network that predicts what happens next so an agent can plan by imagining; JEPA (joint-embedding predictive architecture) is Yann LeCun’s…">
+    <meta name="description" content="A world model is a network that predicts what happens next so an agent can plan by imagining; JEPA (joint-embedding predictive architecture) predicts a…">
     <meta property="og:title" content="lab-2026-11-30-paradigm-world-models">
-    <meta property="og:description" content="A world model is a network that predicts what happens next so an agent can plan by imagining; JEPA (joint-embedding predictive architecture) is Yann LeCun’s…">
+    <meta property="og:description" content="A world model is a network that predicts what happens next so an agent can plan by imagining; JEPA (joint-embedding predictive architecture) predicts a…">
     <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-11-30-paradigm-world-models">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Kinocomputing">
-    <meta property="article:published_time" content="2026-11-30T17:25:02Z">
+    <meta property="article:published_time" content="2026-12-12T02:38:07Z">
     <meta name="twitter:card" content="summary">
     <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-11-30-paradigm-world-models">
+    <link rel="webmention" href="/webmention">
     <link rel="stylesheet" href="/note.css">
-            <meta name="blyg:generated" content="claude-sonnet-5-5">
+        <meta name="blyg:note" content="New December results show JEPA planners failing at long goals and a lot of reported failure coming from the search step, not the model.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
     <meta name="kino:section" content="tracker">
 </head>
 <body>
 <main>
-<p><strong>World models and JEPA: predicting in meaning-space, not pixels</strong></p>
-<p>A world model is a network that predicts what happens next so an agent can plan by imagining; JEPA (joint-embedding predictive architecture) is Yann LeCun&#39;s version, which predicts a compressed representation of the future and ignores unpredictable pixel detail.</p>
-<p><strong>Where it stands.</strong> Measured results are mostly benchmarks and small robot trials. Meta&#39;s <a href="https://arxiv.org/abs/2506.09985">V-JEPA 2</a> planned robot actions after under 62 hours of robot video: 65% success grasping a cup, 25% for a box, 16 seconds per action against 4 minutes for a pixel-generating rival. <a href="https://arxiv.org/abs/2610.10515">RoboJEPA</a> reports that prediction error falls as a power law of compute from 22 million to 8 billion parameters, yet its largest model managed 27% on real pick-and-place. <a href="https://arxiv.org/abs/2611.08156">La-JEPA</a> reports 98% on the simulated LIBERO benchmark. Physical understanding stays weak: on <a href="https://ai.meta.com/research/publications/a-shortcut-aware-video-qa-benchmark-for-physical-understanding-via-minimal-video-pairs/">MVPBench</a> the best open models scored 40.2% against 92.9% for humans. These figures come from the scan and the papers&#39; abstracts; we have not read the full texts.</p>
-<p><strong>What an outsider can use.</strong> <a href="https://github.com/facebookresearch/vjepa2">V-JEPA 2 code and checkpoints</a>, free.</p>
-<p><strong>Outside the US.</strong> Korean groups published JEPA planning studies in 2026, on why planners stall and how to shape the representation.</p>
-<p><strong>What the lab could test.</strong> A toy JEPA on bouncing shapes: does latent prediction keep multi-step rollouts accurate where pixel prediction drifts?</p>
-<p>Checked 30 November 2026; first pass.</p>
+<p><strong>World models and JEPA: strong at short hops, weaker at long plans</strong></p>
+<p>A world model is a network that predicts what happens next so an agent can plan by imagining; JEPA (joint-embedding predictive architecture) predicts a compressed representation of the future and ignores unpredictable pixel detail.</p>
+<p><strong>Where it stands.</strong> Two December studies, both in simulation, say the planner matters as much as the model. A <a href="https://arxiv.org/abs/2611.41001">planner-controlled evaluation</a> found that changing only the search step (holding each action for the model&#39;s five-step block) lifted success on Push-T, Wall and PointMaze from 64.6%, 75.0% and 86.5% to 78.1%, 90.6% and 96.9%; across nine model–benchmark settings at least 55% of failures traced to search under the paper&#39;s bound, against an 11.5% model-error bound. A <a href="https://arxiv.org/html/2612.11606v1">long-horizon study</a> saw Push-T success fall from 92% at a 25-step goal to 31% at 50 steps and 17% at 75, then recover to 70% and 63% with a training-free planner that hops between nearby waypoints. Earlier <a href="https://arxiv.org/abs/2506.09985">V-JEPA 2</a> robot results (65–80% pick-and-place with image goals, Meta&#39;s figures) still stand but are short-horizon.</p>
+<p><strong>What an outsider can use.</strong> Meta&#39;s <a href="https://github.com/facebookresearch/jepa-wms">JEPA world-model code and checkpoints</a> (research licence; the robot video set is terabytes), Apache-licensed <a href="https://github.com/facebookresearch/eb_jepa">EB-JEPA examples</a>, and a small Push-T benchmark, <a href="https://github.com/halcdev/jepa-dojo">JEPA Dojo</a>, that generates data on a CPU.</p>
+<p><strong>What the lab could test.</strong> Rerun a released Push-T checkpoint with independent-action versus held-action search at identical budgets, and report model and search failures separately.</p>
 </main>
 <footer class="notefoot">
 <nav class="adjacent">

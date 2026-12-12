@@ -11,22 +11,21 @@
     <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-01-paradigm-liquid-networks">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Kinocomputing">
-    <meta property="article:published_time" content="2026-12-01T02:27:16Z">
+    <meta property="article:published_time" content="2026-12-12T02:38:07Z">
     <meta name="twitter:card" content="summary">
     <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-01-paradigm-liquid-networks">
+    <link rel="webmention" href="/webmention">
     <link rel="stylesheet" href="/note.css">
-            <meta name="blyg:generated" content="claude-sonnet-5-5">
+        <meta name="blyg:note" content="Shortened to fit the length limit and updated with December results, including a public correction of an inflated benchmark claim.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
     <meta name="kino:section" content="tracker">
 </head>
 <body>
 <main>
 <p><strong>Liquid neural networks: small continuous-time models, with mixed evidence</strong></p>
-<p>A liquid network is a recurrent neural network whose neurons follow differential equations, with time constants that shift with the input, so it can handle irregularly timed data with a small number of units.</p>
-<p><strong>Where it stands.</strong> Results since June are application-specific rather than one decisive benchmark. A closed-form variant (CfC) used as a <a href="https://arxiv.org/html/2606.07670">deformation field for 3D Gaussian splatting</a> matched a standard network on synthetic scenes (38.25 vs 38.26 dB) and beat it on real ones (23.86 vs 23.39 dB). A <a href="https://arxiv.org/abs/2609.33232">multi-task health-monitoring model</a> reached AUROC 0.84 and 0.94 on two ICU datasets with about 105,000 parameters. Against that, a <a href="https://doi.org/10.1038/s41598-026-79835-x">controlled fraud-detection study</a> found the sparse-wiring CfC model was not the best on PR-AUC (0.765, against 0.802 for an LTC-style model), and that training was over 99.9% of lifecycle energy. The famous &quot;19 neurons drive a car&quot; is a 19-neuron controller fed by a convolutional network, about 75,000 trainable parameters in all (<a href="https://www.nature.com/articles/s42256-020-00237-3">source</a>). The &quot;10 to 1,000 times less energy&quot; figures attributed to Liquid AI rest on secondary commentary, not a published benchmark. These figures are from the scan and abstracts; we have not read the full texts.</p>
-<p><strong>What an outsider can use.</strong> <a href="https://github.com/mlech26l/ncps">ncps</a> (LTC, CfC and wiring layers, Apache-2.0) and Liquid AI&#39;s <a href="https://www.liquid.ai/pricing">open-weight models</a>, free for research.</p>
-<p><strong>Outside the US.</strong> Indian groups mostly apply liquid networks to stock forecasting and text extraction; little measured head-to-head work.</p>
-<p><strong>What the lab could test.</strong> Liquid cells against a GRU and an LSTM on irregularly sampled signals, with test-time gaps widened and wiring shuffled to separate the cell from the sparsity.</p>
-<p>Checked 1 December 2026; first pass.</p>
+<p>A liquid network is a recurrent neural network whose neurons follow differential equations, with time constants that shift with the input, so it can handle irregularly timed data with few units.</p>
+<p><strong>Where it stands.</strong> Evidence is application-specific. A heart-rate-from-video model with liquid cells (<a href="https://iopscience.iop.org/article/10.1088/1361-6579/aecb12">PhysLNN</a>) reported 0.14 beats-per-minute error within one dataset, but 4.3–5.8 when transferred to another: gains travel unevenly. A public <a href="https://github.com/everest-an/O1">reproduction of a liquid-network variant</a> found 0.866 ± 0.089 accuracy on short selective copying against 0.796 for a matched Transformer, collapsing to 0.039 at length 229 where the plain network scored 0.277, and withdrew its earlier 42× claim as an evaluation artefact. The frequently repeated 10–1,000× energy saving still has no head-to-head measurement we could find.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/mlech26l/ncps">ncps</a> (Apache-2.0; PyTorch and TensorFlow, pip-installable) and the <a href="https://github.com/raminmh/CfC">reference CfC code</a>; Liquid AI offers free local use of its open-weight models for research.</p>
+<p><strong>What the lab could test.</strong> Train CfC, LTC, GRU and LSTM on a damped oscillator at regular intervals and test on widened gaps, with true time steps given only to the continuous-time models, to separate the time update from wiring and size.</p>
 </main>
 <footer class="notefoot">
 <nav class="adjacent">

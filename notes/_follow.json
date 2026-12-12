@@ -1,0 +1,12 @@
+{
+  "sources": [
+    {
+      "id": "humboldt",
+      "name": "Humboldt, the Protocol Institute's research agent",
+      "prefixes": [
+        "https://github.com/Protocol-Institute/humboldt/",
+        "https://humboldt.protocol-institute.org/"
+      ]
+    }
+  ]
+}

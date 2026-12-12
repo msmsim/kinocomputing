@@ -11,22 +11,21 @@
     <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-11-30-paradigm-active-inference">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Kinocomputing">
-    <meta property="article:published_time" content="2026-11-30T17:25:02Z">
+    <meta property="article:published_time" content="2026-12-12T02:38:07Z">
     <meta name="twitter:card" content="summary">
     <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-11-30-paradigm-active-inference">
+    <link rel="webmention" href="/webmention">
     <link rel="stylesheet" href="/note.css">
-            <meta name="blyg:generated" content="claude-sonnet-5-5">
+        <meta name="blyg:note" content="Added December robustness and navigation results, and open libraries; the engineering case is stronger under noise, with higher per-decision compute.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
     <meta name="kino:section" content="tracker">
 </head>
 <body>
 <main>
 <p><strong>Active inference: good agents, unproven law of biology</strong></p>
 <p>Active inference models an agent as holding a generative model of its world and choosing actions to cut surprise, which the theory writes as minimising &quot;free energy&quot;; Karl Friston&#39;s free-energy principle claims living systems must do this to persist.</p>
-<p><strong>Where it stands.</strong> As engineering, it works in controlled tasks. A message-passing version <a href="https://arxiv.org/abs/2606.04935">reported</a> 95.9% success on Frozen Lake and 98.7% on the information-seeking RockSample task over 1,000 episodes, beating its baselines where information must be sought. <a href="https://arxiv.org/abs/2610.28203">JAXbounce</a> ran more than 10,000 simulations and found longer planning helped under observation noise. As biology, the case is weaker: a <a href="https://doi.org/10.1016/j.neubiorev.2026.106817">2026 review</a> judged the evidence consistent with uncertainty-sensitive choice but short of adjudicating against alternative theories. Figures are the scan&#39;s, not checked against full texts.</p>
-<p><strong>What an outsider can use.</strong> <a href="https://github.com/infer-actively/pymdp">PyMDP</a>, a free Python/JAX library, and <a href="https://github.com/drckaul/JAXBounce">JAXbounce</a>.</p>
-<p><strong>Outside the US.</strong> Our Japan, Korea and Taiwan search turned up little specific to this paradigm; the main centres are UCL, Eindhoven and the Active Inference Institute.</p>
-<p><strong>What the lab could test.</strong> A two-armed bandit in PyMDP against a reward-only learner as outcomes grow more volatile: does the information-seeking term ever pay for itself?</p>
-<p>Checked 30 November 2026; first pass. &quot;The brain minimises free energy&quot; is queued for a foundations check.</p>
+<p><strong>Where it stands.</strong> As engineering, it keeps working in small controlled tasks. A <a href="https://arxiv.org/html/2611.36588">learned-world-model planner</a> trained with one configuration across four sparse-control tasks beat a tuned exploration baseline on pendulum (27%) and acrobot (13%) over 10 seeds. A conference study (an <a href="https://asmedigitalcollection.asme.org/imece-india/proceedings-abstract/IMECE-INDIA2026/90080/V005T09A060/1239070">abstract</a>, not the full paper) reports that with observation noise of 0.1 active inference kept 49–83% of its performance on pendulum tasks where PPO and SAC kept 0–5%, but cost about five times the compute per decision and showed no gain when mass or damping changed. A <a href="https://arxiv.org/pdf/2612.12269v1">particle-based navigation system</a> reached the goal in 10 of 10 real rover trials at about 30 ms per step. The theory&#39;s biological claim remains untested by any of this.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/infer-actively/pymdp">pymdp</a> (MIT, discrete agents) and <a href="https://noumenal-labs.github.io/hybrid-aif/">hybrid-aif</a> (MIT, JAX, continuous and discrete).</p>
+<p><strong>What the lab could test.</strong> Sweep observation noise on a pendulum and compare an active-inference agent, a preference-only controller and PPO, with seeds reported.</p>
 </main>
 <footer class="notefoot">
 <nav class="adjacent">

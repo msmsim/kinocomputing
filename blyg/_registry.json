@@ -4132,6 +4132,25 @@
       "seen": "1cf2b6e5e0f215c0",
       "page": "requirements-are-how-intent-descends-and-biology-revises-the"
     },
+    "lab-2026-12-12-brief": {
+      "id": "7d8z9aqm01zrb7m6s0m1b0gph5",
+      "created": "2026-12-12T08:45:00Z",
+      "hash": "sha256:0abfd658f4927b29e0b5beb615c09e0427b87e3349bb2080668d3b73f193916a",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-12T08:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-12T08:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "e56a25e41ec942b5",
+      "page": "lab-brief-12-december-2026"
+    },
     "lab-2026-12-12-no-forecasting-regime-stands-alone": {
       "id": "4pfpf0g1waka745f01dd9fz5ah",
       "created": "2026-12-12T05:13:41Z",

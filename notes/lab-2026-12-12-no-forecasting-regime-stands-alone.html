@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2026-12-12-no-forecasting-regime-stands-alone | Kinocomputing</title>
+    <meta name="description" content="Ask which method forecasts tomorrow’s weather and you get a list: a rule about red skies, a physics model on a supercomputer, a neural network that finishes…">
+    <meta property="og:title" content="lab-2026-12-12-no-forecasting-regime-stands-alone">
+    <meta property="og:description" content="Ask which method forecasts tomorrow’s weather and you get a list: a rule about red skies, a physics model on a supercomputer, a neural network that finishes…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-12-no-forecasting-regime-stands-alone">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2026-12-12T05:13:41Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-12-no-forecasting-regime-stands-alone">
+    <link rel="webmention" href="/webmention">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-sonnet-5-5">
+    <meta name="blyg:kind" content="thread">
+    <meta name="kino:section" content="lab">
+</head>
+<body>
+<main>
+<p><strong>No weather forecasting regime stands alone</strong></p>
+<p>Ask which method forecasts tomorrow&#39;s weather and you get a list: a rule about red skies, a physics model on a supercomputer, a neural network that finishes ten days of global weather in under a minute. Ask what each one is fed by and the list turns into a chain. Every regime above the oldest is trained, calibrated or started from the output of one below it, and the newest learned systems are the first serious attempt to cut that chain at its most expensive link.</p>
+<figure class="figure"><img src="https://www.kinocomputing.com/media/133c9bd5059cbb0f.svg" alt="A table of six forecasting regimes: weather lore, trained observer, physics, hybrid, augmented and learned, each with what feeds it and what it costs to run. The learned row is marked." width="543" height="304" loading="lazy" decoding="async"><figcaption>What each regime is fed by, and what one run costs, as reported by the sources linked below. The marked row is the one the newest work tries to free from physics.</figcaption></figure>
+<p><strong>The chain, from the bottom</strong></p>
+<ul>
+<li><strong>Weather lore</strong> compresses many remembered skies into a rule and throws the memories away. It costs nothing to run and is fed by generations of looking.</li>
+<li><strong>The single trained observer</strong> is the same search for &quot;a day like today&quot;, run on one person&#39;s memory of one patch of sky. We <a href="https://www.kinocomputing.com/lab-2026-11-29-weather-analogue-returns">told that story</a> at length, and <a href="https://www.kinocomputing.com/lab-2026-12-05-search-alone-cannot-forecast-weather">measured how far a plain version of it gets</a> on global weather: far behind a learned model.</li>
+<li><strong>Physics</strong> (numerical weather prediction) steps the equations of fluid flow forward from a starting state. That state comes from data assimilation, which blends the day&#39;s observations into the model. Its cost is the supercomputer, and the <a href="https://www.kinocomputing.com/lab-2026-12-10-where-a-weather-centres-compute-goes">centre we examined</a> spends about a third of its listed operational computing on assimilation, and only about 5% on the single forecast people picture.</li>
+<li><strong>Hybrid</strong> systems such as <a href="https://doi.org/10.1038/s41586-024-07744-y">NeuralGCM</a> keep a physics solver for the large-scale flow and learn the small-scale parts, such as cloud formation, from reanalysis (past weather re-run through a fixed physics model and observations). Their authors report competitive skill at far less computation than conventional models.</li>
+<li><strong>Augmented</strong> forecasts correct or downscale a finished physics forecast. They consume a physics run by definition.</li>
+<li><strong>Learned</strong> models such as <a href="https://doi.org/10.1126/science.adi2336">GraphCast</a> are trained on the ERA5 reanalysis, itself produced by physics and assimilation, and run in under a minute, as their authors report.</li>
+</ul>
+<p>The pattern: going up the chain, the cost to run falls and the dependence on the layer beneath does not. A learned model is cheap per forecast because the expensive work was done earlier, by physics, to make the data it learned from.</p>
+<p><strong>Where the dependence shows</strong></p>
+<p>At forecast time the dependence can be sharper than at training time. The European centre&#39;s learned ensemble model says in its own paper that it <a href="https://arxiv.org/abs/2412.15832">&quot;relies on the analysis states of ECMWF&#39;s physics-based NWP model for both training and forecasting&quot;</a>. Its forecasts start where physics&#39; assimilation ends. So the most expensive third of the bill stays physical.</p>
+<p>The newest work tries to cut that link. Aardvark Weather (<a href="https://doi.org/10.1038/s41586-025-08897-0">Nature, 2025</a>) reports an end-to-end model that takes raw observations in and gives forecasts out. A March 2026 preprint from Shanghai reports the same ambition at global scale, and claims forecasts that beat the centre&#39;s physics forecast on 91% of its scorecard:</p>
+<blockquote class="kino-quote" data-note="lab-2026-12-10-learned-weather-91-percent-claim"></blockquote>
+<p>Even here, our reading of the paper found two ties left. Its forecast module is pre-trained on 37 years of ERA5, and part of its training observations are simulated by passing physics-model output through forward models. It is a preprint, one year of test data, at a coarser resolution than the physics model. It shows the chain can be loosened; it does not yet show it can be cut.</p>
+<p><strong>What this means for new kinds of computing</strong></p>
+<p>If the question is where a new computer could help, the chain gives a sharper answer than &quot;learned models are cheap already&quot;. Hardware aimed at running a trained model attacks the smallest slice. The slices that are left, assimilation and the physics runs that produce training data, are the ones a hardware idea would have to reach. Our own earlier test of one such idea, a noisy chip for ensemble draws, found that most of its apparent edge was <a href="https://www.kinocomputing.com/thermodynamic-computing-doesnt-shortcut-numerical-weather-pr">extra spread an ordinary noise generator supplies</a>.</p>
+<p><strong>What this does not show</strong></p>
+<p>The table is a reading, not a measurement: &quot;fed by&quot; is our summary of each source, and the costs are the authors&#39; own, in different units (minutes, node-hours), so nothing here ranks regimes by energy. We have not read every paper in full text; the hybrid and learned descriptions rest on abstracts and on lab notes that cite them. What would change our mind is a learned system that matches physics forecasts after training only on observations, with no reanalysis or physics-simulated data anywhere in the loop.</p>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

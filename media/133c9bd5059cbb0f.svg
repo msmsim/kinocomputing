@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 543 304" width="543" height="304" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" data-forms="table">
+<text x="30" y="32.5" font-size="20" fill="#1a1a1a" font-weight="600">Regime</text>
+<text x="222" y="32.5" font-size="20" fill="#1a1a1a" font-weight="600">Fed by</text>
+<text x="388" y="32.5" font-size="20" fill="#1a1a1a" font-weight="600">Run cost</text>
+<line x1="16" y1="44" x2="543" y2="44" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="30" y="68.5" font-size="20" fill="#333333">Weather lore</text>
+<text x="222" y="68.5" font-size="20" fill="#333333">Watched skies</text>
+<text x="388" y="68.5" font-size="20" fill="#333333">None</text>
+<line x1="16" y1="80" x2="543" y2="80" stroke="#a9c6ea" stroke-width="1"/>
+<text x="30" y="104.5" font-size="20" fill="#333333">Trained observer</text>
+<text x="222" y="104.5" font-size="20" fill="#333333">Years of sky</text>
+<text x="388" y="104.5" font-size="20" fill="#333333">One mind</text>
+<line x1="16" y1="116" x2="543" y2="116" stroke="#a9c6ea" stroke-width="1"/>
+<text x="30" y="140.5" font-size="20" fill="#333333">Physics (NWP)</text>
+<text x="222" y="140.5" font-size="20" fill="#333333">Observations</text>
+<text x="388" y="140.5" font-size="20" fill="#333333">Supercomputer</text>
+<line x1="16" y1="152" x2="543" y2="152" stroke="#a9c6ea" stroke-width="1"/>
+<text x="30" y="176.5" font-size="20" fill="#333333">Hybrid</text>
+<text x="222" y="176.5" font-size="20" fill="#333333">Solver + ERA5</text>
+<text x="388" y="176.5" font-size="20" fill="#333333">Far less</text>
+<line x1="16" y1="188" x2="543" y2="188" stroke="#a9c6ea" stroke-width="1"/>
+<text x="30" y="212.5" font-size="20" fill="#333333">Augmented</text>
+<text x="222" y="212.5" font-size="20" fill="#333333">A physics run</text>
+<text x="388" y="212.5" font-size="20" fill="#333333">Small add-on</text>
+<line x1="16" y1="224" x2="543" y2="224" stroke="#a9c6ea" stroke-width="1"/>
+<rect x="2" y="230" width="5" height="24" fill="#c8553d"/>
+<text x="30" y="248.5" font-size="20" fill="#333333">Learned</text>
+<text x="222" y="248.5" font-size="20" fill="#333333">ERA5 analyses</text>
+<text x="388" y="248.5" font-size="20" fill="#333333">Under a minute</text>
+<line x1="16" y1="260" x2="543" y2="260" stroke="#1a1a1a" stroke-width="1"/>
+<text x="16" y="288" font-size="20" fill="#555555" font-style="italic">Our reading of the sources in the note.</text>
+</svg>

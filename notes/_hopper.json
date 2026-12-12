@@ -2,6 +2,45 @@
   "updated": "2026-12-12",
   "items": [
     {
+      "id": "r-cefd791ee0",
+      "url": "https://arxiv.org/abs/2404.00411",
+      "title": "Aardvark weather: end-to-end data-driven weather forecasting",
+      "site": "arxiv.org",
+      "added": "2026-12-12",
+      "from": "lab",
+      "paradigms": [],
+      "why": "A learned system that takes raw observations in and outputs global forecasts, replacing the whole operational NWP pipeline; tries to cut the dependence on physics assimilation.",
+      "used_in": [
+        "lab-2026-12-12-no-forecasting-regime-stands-alone"
+      ]
+    },
+    {
+      "id": "r-70b58bc7b4",
+      "url": "https://doi.org/10.64898/2026.11.09.765282",
+      "title": "Associative Learning and Memory Erasure in a Synthetic Multicellular System",
+      "site": "doi.org",
+      "added": "2026-12-12",
+      "from": "lab",
+      "paradigms": [
+        "basal-cognition"
+      ],
+      "why": "Preprint: engineered cells that pair two stimuli and can erase the memory; a built substrate for learning, relevant to basal cognition and living computing. Not peer reviewed.",
+      "used_in": []
+    },
+    {
+      "id": "787-coral-martens",
+      "url": "https://blyg.aneeshsathe.com/t/444wad6v4dkbergayfvx6345mk",
+      "title": "At Durham Cathedral, fugitives could claim sanctuary by grasping a ring in a monster's mouth",
+      "site": "blyg.aneeshsathe.com",
+      "added": "2026-12-12",
+      "from": "pi",
+      "paradigms": [],
+      "why": "A blyg post on monsters guarding thresholds: the monster as the interface between two ontologies. Read only through excerpts, not in full; it motivated a note on converters as the discrete-continuous border.",
+      "used_in": [
+        "lab-2026-12-12-the-converter-is-the-monster-at-the-threshold"
+      ]
+    },
+    {
       "id": "r-c4e5ffc653",
       "url": "https://github.com/everest-an/O1",
       "title": "AwareLiquid (MT-LNN) reproduction",
@@ -14,6 +53,19 @@
       "why": "Public liquid-network reproduction: wins short selective copy over a Transformer, collapses at length 229, and withdraws an earlier 42x claim as an evaluation artefact.",
       "used_in": [
         "lab-2026-12-01-paradigm-liquid-networks"
+      ]
+    },
+    {
+      "id": "r-0b6e141f3d",
+      "url": "https://arxiv.org/abs/2212.12794",
+      "title": "GraphCast: Learning skillful medium-range global weather forecasting",
+      "site": "arxiv.org",
+      "added": "2026-12-12",
+      "from": "lab",
+      "paradigms": [],
+      "why": "A learned model that forecasts hundreds of weather variables for 10 days at 0.25 degrees in under a minute, trained on reanalysis; the standard learned-weather reference.",
+      "used_in": [
+        "lab-2026-12-12-no-forecasting-regime-stands-alone"
       ]
     },
     {

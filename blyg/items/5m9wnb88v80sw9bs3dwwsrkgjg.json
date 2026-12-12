@@ -1,0 +1,33 @@
+{
+  "blyg": "0.3",
+  "id": "5m9wnb88v80sw9bs3dwwsrkgjg",
+  "kind": "thread",
+  "origin": "https://www.kinocomputing.com/",
+  "page": "requirements-are-how-intent-descends-and-biology-revises-the",
+  "author": {
+    "name": "Matthew McDowell-Sweet",
+    "url": "https://www.msweet.net/"
+  },
+  "created": "2026-12-12T02:38:07Z",
+  "updated": "2026-12-12T02:38:07Z",
+  "version": 1,
+  "content_md": "**Requirements are how intent descends, and biology revises them**\n\nA preprint argues that the better AI gets at writing code, the more a project depends on a correct, complete, human-written specification: its \"Specification Paradox\". Read as a problem of layers, it describes the top-down half of what we call descendability, and biology suggests what the software version is missing.\n\n**What the paper says.** In [The Specification Paradox](https://arxiv.org/abs/2608.16618) the authors argue that AI cuts the effort of writing source code but not the complexity of professional software; the difficulty moves to understanding the domain, eliciting requirements, writing and validating specifications, and maintaining them. They name risks: automation bias, ambiguity that spreads from one layer to the next, \"specification overfitting\", and \"specification debt\" that accumulates as the intended behaviour drifts from what is written down. It is a position paper; we found no measurements in the abstract.\n\n**The layering.** Descendability, as we use it, is experience at the top of a system writing itself down through the layers beneath. A requirement runs the other way first: intent at the top, descending into design, code and tests. The paper's worry is that nothing flows back. When a deployed system teaches its users what they actually wanted, that lesson reaches the specification only through people, slowly, and often not at all. That is specification debt: a lower layer that learned something the upper one never recorded.\n\n**What biology does differently.** An organism also holds requirements at the top: a body temperature, a blood-sugar range, in some animals a target body shape that damaged tissue rebuilds towards. The lower layers satisfy them by whatever means work. The difference is that these set points are not fixed. In allostasis, a standard idea in physiology, the body shifts its targets in anticipation of demand, so experience rewrites the requirement itself, not just the machinery meeting it. That is the part we think the software version lacks: a requirement that is a revisable target, with a channel for the layers below to change it, rather than a document someone must remember to edit.\n\n**What would change our mind.** This is an inference from a position paper and a general physiological idea, not a test. If projects that give the layers below an explicit, audited way to propose revisions to the specification (for instance, test failures that must be resolved by amending the spec or the code, never silently by either) show no less specification debt than those that don't, the analogy fails. We would like to see that measured.",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>Requirements are how intent descends, and biology revises them</strong></p>\n<p>A preprint argues that the better AI gets at writing code, the more a project depends on a correct, complete, human-written specification: its &quot;Specification Paradox&quot;. Read as a problem of layers, it describes the top-down half of what we call descendability, and biology suggests what the software version is missing.</p>\n<p><strong>What the paper says.</strong> In <a href=\"https://arxiv.org/abs/2608.16618\">The Specification Paradox</a> the authors argue that AI cuts the effort of writing source code but not the complexity of professional software; the difficulty moves to understanding the domain, eliciting requirements, writing and validating specifications, and maintaining them. They name risks: automation bias, ambiguity that spreads from one layer to the next, &quot;specification overfitting&quot;, and &quot;specification debt&quot; that accumulates as the intended behaviour drifts from what is written down. It is a position paper; we found no measurements in the abstract.</p>\n<p><strong>The layering.</strong> Descendability, as we use it, is experience at the top of a system writing itself down through the layers beneath. A requirement runs the other way first: intent at the top, descending into design, code and tests. The paper&#39;s worry is that nothing flows back. When a deployed system teaches its users what they actually wanted, that lesson reaches the specification only through people, slowly, and often not at all. That is specification debt: a lower layer that learned something the upper one never recorded.</p>\n<p><strong>What biology does differently.</strong> An organism also holds requirements at the top: a body temperature, a blood-sugar range, in some animals a target body shape that damaged tissue rebuilds towards. The lower layers satisfy them by whatever means work. The difference is that these set points are not fixed. In allostasis, a standard idea in physiology, the body shifts its targets in anticipation of demand, so experience rewrites the requirement itself, not just the machinery meeting it. That is the part we think the software version lacks: a requirement that is a revisable target, with a channel for the layers below to change it, rather than a document someone must remember to edit.</p>\n<p><strong>What would change our mind.</strong> This is an inference from a position paper and a general physiological idea, not a test. If projects that give the layers below an explicit, audited way to propose revisions to the specification (for instance, test failures that must be resolved by amending the spec or the code, never silently by either) show no less specification debt than those that don&#39;t, the analogy fails. We would like to see that measured.</p>\n</div>",
+  "content_hash": "sha256:ca67339a604998ccc6f008b728a78b62615a80681bfb7a9231a5ec46fecd451e",
+  "media": [],
+  "transclusions": [],
+  "generated": [
+    {
+      "sources": [],
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-12T02:38:07Z"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-12T02:38:07Z",
+      "note": null
+    }
+  ]
+}

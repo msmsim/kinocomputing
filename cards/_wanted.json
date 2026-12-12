@@ -1,5 +1,35 @@
 [
   {
+    "key": "31248e706ef3ed10",
+    "title": "World models and JEPA: strong at short hops, weaker at long plans",
+    "date": "12 December 2026",
+    "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><path class=\"o\" d=\"M10 1.1L13.9 5L10 8.9L6.1 5Z\"/><rect class=\"o\" x=\"17\" y=\"2\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"27\" y=\"2\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"2\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"22\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"32\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"7\" y=\"22\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"17\" y=\"22\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"27\" y=\"22\" width=\"6\" height=\"6\"/></svg>"
+  },
+  {
+    "key": "de7e15a61ff66053",
+    "title": "Requirements are how intent descends, and biology revises them",
+    "date": "12 December 2026",
+    "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><path class=\"o\" d=\"M20 1.1L23.9 5L20 8.9L16.1 5Z\"/><rect class=\"o\" x=\"2\" y=\"12\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M15 11.1L18.9 15L15 18.9L11.1 15Z\"/><rect class=\"s\" x=\"22\" y=\"12\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M35 11.1L38.9 15L35 18.9L31.1 15Z\"/><rect class=\"o\" x=\"7\" y=\"22\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"17\" y=\"22\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"27\" y=\"22\" width=\"6\" height=\"6\"/></svg>"
+  },
+  {
+    "key": "b690555cad637569",
+    "title": "Liquid neural networks: small continuous-time models, with mixed evidence",
+    "date": "12 December 2026",
+    "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><rect class=\"s\" x=\"7\" y=\"2\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"17\" y=\"2\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M30 1.1L33.9 5L30 8.9L26.1 5Z\"/><path class=\"s\" d=\"M5 11.1L8.9 15L5 18.9L1.1 15Z\"/><rect class=\"o\" x=\"12\" y=\"12\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M25 11.1L28.9 15L25 18.9L21.1 15Z\"/><rect class=\"s\" x=\"32\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"7\" y=\"22\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M30 21.1L33.9 25L30 28.9L26.1 25Z\"/></svg>"
+  },
+  {
+    "key": "7f9625a490de558d",
+    "title": "At the discrete–continuous border, the cost lives in the converter",
+    "date": "12 December 2026",
+    "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><path class=\"o\" d=\"M20 1.1L23.9 5L20 8.9L16.1 5Z\"/><rect class=\"s\" x=\"27\" y=\"2\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M5 11.1L8.9 15L5 18.9L1.1 15Z\"/><rect class=\"o\" x=\"12\" y=\"12\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M25 11.1L28.9 15L25 18.9L21.1 15Z\"/><rect class=\"o\" x=\"7\" y=\"22\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"17\" y=\"22\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M30 21.1L33.9 25L30 28.9L26.1 25Z\"/></svg>"
+  },
+  {
+    "key": "c5092c9ce140246a",
+    "title": "Active inference: good agents, unproven law of biology",
+    "date": "12 December 2026",
+    "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><path class=\"s\" d=\"M10 1.1L13.9 5L10 8.9L6.1 5Z\"/><path class=\"s\" d=\"M20 1.1L23.9 5L20 8.9L16.1 5Z\"/><rect class=\"o\" x=\"27\" y=\"2\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"12\" y=\"12\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M25 11.1L28.9 15L25 18.9L21.1 15Z\"/><rect class=\"s\" x=\"32\" y=\"12\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M10 21.1L13.9 25L10 28.9L6.1 25Z\"/><rect class=\"o\" x=\"27\" y=\"22\" width=\"6\" height=\"6\"/></svg>"
+  },
+  {
     "key": "fa0ef6d0414305bd",
     "title": "Lab brief: 11 December 2026",
     "date": "",
@@ -504,12 +534,6 @@
     "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><rect class=\"s\" x=\"7\" y=\"2\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M20 1.1L23.9 5L20 8.9L16.1 5Z\"/><rect class=\"o\" x=\"27\" y=\"2\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"2\" y=\"12\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M15 11.1L18.9 15L15 18.9L11.1 15Z\"/><rect class=\"o\" x=\"22\" y=\"12\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M35 11.1L38.9 15L35 18.9L31.1 15Z\"/><path class=\"o\" d=\"M10 21.1L13.9 25L10 28.9L6.1 25Z\"/><rect class=\"s\" x=\"17\" y=\"22\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"27\" y=\"22\" width=\"6\" height=\"6\"/></svg>"
   },
   {
-    "key": "55e8e0a0d248d112",
-    "title": "Liquid neural networks: small continuous-time models, with mixed evidence",
-    "date": "1 December 2026",
-    "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><rect class=\"s\" x=\"7\" y=\"2\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"17\" y=\"2\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M30 1.1L33.9 5L30 8.9L26.1 5Z\"/><path class=\"s\" d=\"M5 11.1L8.9 15L5 18.9L1.1 15Z\"/><rect class=\"o\" x=\"12\" y=\"12\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M25 11.1L28.9 15L25 18.9L21.1 15Z\"/><rect class=\"s\" x=\"32\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"7\" y=\"22\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M30 21.1L33.9 25L30 28.9L26.1 25Z\"/></svg>"
-  },
-  {
     "key": "6814fa451ea640fb",
     "title": "Half of UK AI compute users say low latency is critical",
     "date": "1 December 2026",
@@ -528,22 +552,10 @@
     "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><rect class=\"o\" x=\"7\" y=\"2\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"17\" y=\"2\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M30 1.1L33.9 5L30 8.9L26.1 5Z\"/><rect class=\"s\" x=\"12\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"22\" y=\"12\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M35 11.1L38.9 15L35 18.9L31.1 15Z\"/><rect class=\"s\" x=\"17\" y=\"22\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M30 21.1L33.9 25L30 28.9L26.1 25Z\"/></svg>"
   },
   {
-    "key": "bf0b96fbaeb858d9",
-    "title": "World models and JEPA: predicting in meaning-space, not pixels",
-    "date": "30 November 2026",
-    "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><path class=\"o\" d=\"M10 1.1L13.9 5L10 8.9L6.1 5Z\"/><rect class=\"o\" x=\"17\" y=\"2\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"27\" y=\"2\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"2\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"22\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"32\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"7\" y=\"22\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"17\" y=\"22\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"27\" y=\"22\" width=\"6\" height=\"6\"/></svg>"
-  },
-  {
     "key": "5afcadf8ef942152",
     "title": "Lab brief: 30 November 2026",
     "date": "",
     "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><path class=\"o\" d=\"M10 1.1L13.9 5L10 8.9L6.1 5Z\"/><rect class=\"s\" x=\"27\" y=\"2\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"2\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"12\" y=\"12\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M35 11.1L38.9 15L35 18.9L31.1 15Z\"/><path class=\"o\" d=\"M10 21.1L13.9 25L10 28.9L6.1 25Z\"/><rect class=\"o\" x=\"17\" y=\"22\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M30 21.1L33.9 25L30 28.9L26.1 25Z\"/></svg>"
-  },
-  {
-    "key": "1ac2a2a661dc9deb",
-    "title": "Active inference: good agents, unproven law of biology",
-    "date": "30 November 2026",
-    "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><path class=\"s\" d=\"M10 1.1L13.9 5L10 8.9L6.1 5Z\"/><path class=\"s\" d=\"M20 1.1L23.9 5L20 8.9L16.1 5Z\"/><rect class=\"o\" x=\"27\" y=\"2\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"12\" y=\"12\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M25 11.1L28.9 15L25 18.9L21.1 15Z\"/><rect class=\"s\" x=\"32\" y=\"12\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M10 21.1L13.9 25L10 28.9L6.1 25Z\"/><rect class=\"o\" x=\"27\" y=\"22\" width=\"6\" height=\"6\"/></svg>"
   },
   {
     "key": "f0a0f58674976d6c",

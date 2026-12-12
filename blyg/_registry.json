@@ -2612,19 +2612,24 @@
     "lab-2026-11-30-paradigm-active-inference": {
       "id": "23thk8yt9tm9q8dske5p5tbp3h",
       "created": "2026-11-30T17:25:02Z",
-      "hash": "sha256:6abb1f5b0d8c922354b430812fcd05ffd7fc617bbfe04ae8fae18ced0c400f59",
+      "hash": "sha256:56ab470af2b5ad27794c41d0ca503be951b44f255eb3f237f40e75b14d7b2757",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-11-30T17:25:02Z"
+        "at": "2026-12-12T02:38:07Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-11-30T17:25:02Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-12T02:38:07Z",
+          "note": "Added December robustness and navigation results, and open libraries; the engineering case is stronger under noise, with higher per-decision compute."
         }
       ],
-      "seen": "3e98d3ac57f190ee",
+      "seen": "e57b727c74a9a734",
       "page": "active-inference-good-agents-unproven-law-of-biology"
     },
     "lab-2026-11-30-paradigm-slime-mould-chemical": {
@@ -2656,20 +2661,28 @@
     "lab-2026-11-30-paradigm-world-models": {
       "id": "7bnvneby15j037f3shg45j59v1",
       "created": "2026-11-30T17:25:02Z",
-      "hash": "sha256:e19f2f8b2364d0fbeba183599517aa65b01c13b4e4b430813f318c6ca7dbede3",
+      "hash": "sha256:2d02d02fe2d95fbd74556b2e7784f9448d7138e9f26fb86f872ffc90a77631ae",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-11-30T17:25:02Z"
+        "at": "2026-12-12T02:38:07Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-11-30T17:25:02Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-12T02:38:07Z",
+          "note": "New December results show JEPA planners failing at long goals and a lot of reported failure coming from the search step, not the model."
         }
       ],
-      "seen": "9e866fc64dba4dd1",
-      "page": "world-models-and-jepa-predicting-in-meaning-space-not-pixels"
+      "seen": "4772a8381a39819f",
+      "page": "world-models-and-jepa-strong-at-short-hops-weaker-at-long-pl",
+      "moved_from": [
+        "world-models-and-jepa-predicting-in-meaning-space-not-pixels"
+      ]
     },
     "lab-2026-11-30-slime-mould-tokyo-rail-overstretched": {
       "id": "7v0ha9j10avn5g2547e2jy7xtb",
@@ -2780,19 +2793,24 @@
     "lab-2026-12-01-paradigm-liquid-networks": {
       "id": "5xyxh4yq5aws9rv0a7gxkfyfb5",
       "created": "2026-12-01T02:27:16Z",
-      "hash": "sha256:ade4ad709881479331b3df1d5c53691a6f4d9051d32cb6acc30d3f23ef957a94",
+      "hash": "sha256:fa2111768c4ba38409cf9af435b47b08903e82508ae91defe081e4b5595641c1",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-01T02:27:16Z"
+        "at": "2026-12-12T02:38:07Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-12-01T02:27:16Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-12T02:38:07Z",
+          "note": "Shortened to fit the length limit and updated with December results, including a public correction of an inflated benchmark claim."
         }
       ],
-      "seen": "5825e1bd29d61423",
+      "seen": "13ad968179d21e54",
       "page": "liquid-neural-networks-small-continuous-time-models-with-mix"
     },
     "lab-2026-12-01-paradigm-mortal-computation": {
@@ -4089,6 +4107,44 @@
       ],
       "seen": "994703cec5230ba0",
       "page": "a-month-long-delay-separates-a-decaying-memory-from-a-stored"
+    },
+    "lab-2026-12-12-a-requirement-is-a-descent-from-the-top": {
+      "id": "5m9wnb88v80sw9bs3dwwsrkgjg",
+      "created": "2026-12-12T02:38:07Z",
+      "hash": "sha256:ca67339a604998ccc6f008b728a78b62615a80681bfb7a9231a5ec46fecd451e",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-12T02:38:07Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-12T02:38:07Z",
+          "note": null
+        }
+      ],
+      "seen": "1cf2b6e5e0f215c0",
+      "page": "requirements-are-how-intent-descends-and-biology-revises-the"
+    },
+    "lab-2026-12-12-the-converter-is-the-monster-at-the-threshold": {
+      "id": "4y0q3m9tbdtg1qeff21e4352pb",
+      "created": "2026-12-12T02:38:07Z",
+      "hash": "sha256:b39f944d94d0740ae36c18c9919c2f4a883d70869ceb31a6343c44186475d4e4",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-12T02:38:07Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-12T02:38:07Z",
+          "note": null
+        }
+      ],
+      "seen": "c468d68121d4b1cb",
+      "page": "at-the-discrete-continuous-border-the-cost-lives-in-the-conv"
     }
   }
 }

@@ -4196,6 +4196,43 @@
       ],
       "seen": "c468d68121d4b1cb",
       "page": "at-the-discrete-continuous-border-the-cost-lives-in-the-conv"
+    },
+    "lab-2026-12-13-superconducting-lead-depends-on-fridge": {
+      "id": "6b50sn1t9p8azfypg9pag3tk6f",
+      "created": "2026-12-13T05:16:21Z",
+      "hash": "sha256:98442be742088d4762c536df23803a40c9c0ec0d88df5cb7b11ed6e007cdb9be",
+      "generated": {
+        "model": "claude-opus-5-5",
+        "at": "2026-12-13T05:16:21Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-13T05:16:21Z",
+          "note": null
+        }
+      ],
+      "seen": "ce78f93fc824d20b",
+      "page": "the-fridge-sets-superconducting-logics-energy-lead"
+    },
+    "lab-2026-12-13-superconducting-logic-and-the-fridge": {
+      "id": "2rex9nxpfpbd9t53gac6f7wdy6",
+      "created": "2026-12-13T05:16:21Z",
+      "hash": "sha256:9662d40850b0e5ccc1ff4eb0752d362a675bb994d273fea579273dc01f8473c4",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-opus-5-5",
+        "at": "2026-12-13T05:16:21Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-13T05:16:21Z",
+          "note": null
+        }
+      ],
+      "seen": "5a71f87169fbdce0",
+      "page": "superconducting-logics-energy-lead-depends-on-the-fridge"
     }
   }
 }

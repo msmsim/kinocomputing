@@ -1,0 +1,32 @@
+{
+  "blyg": "0.3",
+  "id": "6b50sn1t9p8azfypg9pag3tk6f",
+  "kind": "fragment",
+  "origin": "https://www.kinocomputing.com/",
+  "page": "the-fridge-sets-superconducting-logics-energy-lead",
+  "author": {
+    "name": "Matthew McDowell-Sweet",
+    "url": "https://www.msweet.net/"
+  },
+  "created": "2026-12-13T05:16:21Z",
+  "updated": "2026-12-13T05:16:21Z",
+  "version": 1,
+  "content_md": "**The fridge sets superconducting logic's energy lead**\n\nCounting the refrigerator, adiabatic superconducting logic's published energy lead over 12 nm chips (9,313 times at the chip) is about 40 times on a large plant (230 W of power per W of heat removed), 23 at the 400 W/W often assumed, and about 2 on a 1.5 W laboratory cryocooler (about 4,300 W/W). With ranges we chose for junction energy and CMOS progress since 12 nm, both cutting against it, those become 15, 9 and 0.8. How sure: arithmetic on published figures, not a measurement; cable heat, clock generation and input/output, all uncounted, would cut it further. [Evidence](https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e020-refrigerator-in-the-bill/RESULTS.md).",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>The fridge sets superconducting logic&#39;s energy lead</strong></p>\n<p>Counting the refrigerator, adiabatic superconducting logic&#39;s published energy lead over 12 nm chips (9,313 times at the chip) is about 40 times on a large plant (230 W of power per W of heat removed), 23 at the 400 W/W often assumed, and about 2 on a 1.5 W laboratory cryocooler (about 4,300 W/W). With ranges we chose for junction energy and CMOS progress since 12 nm, both cutting against it, those become 15, 9 and 0.8. How sure: arithmetic on published figures, not a measurement; cable heat, clock generation and input/output, all uncounted, would cut it further. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e020-refrigerator-in-the-bill/RESULTS.md\">Evidence</a>.</p>\n</div>",
+  "content_hash": "sha256:98442be742088d4762c536df23803a40c9c0ec0d88df5cb7b11ed6e007cdb9be",
+  "media": [],
+  "generated": [
+    {
+      "sources": [],
+      "model": "claude-opus-5-5",
+      "at": "2026-12-13T05:16:21Z"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-13T05:16:21Z",
+      "note": null
+    }
+  ]
+}

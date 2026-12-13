@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "items": [
+    {
+      "id": "968-indigo-newts",
+      "url": "https://blyg.bricolage.io/t/1bapb1t91hbdq4e94zj6qkme4e",
+      "title": "Industrializing Variety",
+      "site": "blyg.bricolage.io",
+      "added": "2026-12-13",
+      "from": "pi",
+      "paradigms": [],
+      "why": "An essay arguing industrialization made the world computable by cutting its variety, and that AI and robotics could instead widen a controller's responses, via Ashby's law of requisite variety. Read through excerpts only.",
+      "used_in": [
+        "lab-2026-12-13-industrializing-variety-across-paradigms"
+      ]
+    },
     {
       "id": "r-cefd791ee0",
       "url": "https://arxiv.org/abs/2404.00411",

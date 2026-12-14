@@ -2,6 +2,19 @@
   "updated": "2026-12-14",
   "items": [
     {
+      "id": "r-93081ab161",
+      "url": "https://arxiv.org/abs/2610.22077",
+      "title": "Can AI Forecast the Extremes? Evaluating Probabilistic Weather Models on Tropical Cyclones",
+      "site": "arxiv.org",
+      "added": "2026-12-14",
+      "from": "lab",
+      "paradigms": [],
+      "why": "Benchmark of three learned probabilistic models against the physics ensemble on 178 storms: better tracks, underestimated intensity, rapid intensification missed by all.",
+      "used_in": [
+        "lab-2026-12-14-cyclones-test-the-forecasting-regimes"
+      ]
+    },
+    {
       "id": "r-2b367dce77",
       "url": "https://arxiv.org/abs/2610.27910",
       "title": "Device-calibrated local learning on measured memristor trajectories",
@@ -14,6 +27,19 @@
       "why": "Replays recorded trajectories from 1,189 phase-change and 1,268 memristor devices: a local rule matches backpropagation on one type and beats it on the other. Replay, not a closed-loop chip.",
       "used_in": [
         "lab-2026-12-01-paradigm-mortal-computation"
+      ]
+    },
+    {
+      "id": "r-8dd2f29af2",
+      "url": "https://doi.org/10.1029/2025jh000594",
+      "title": "Evaluating Global Machine Learning Models for Tropical Cyclone Dynamics and Thermodynamics",
+      "site": "doi.org",
+      "added": "2026-12-14",
+      "from": "lab",
+      "paradigms": [],
+      "why": "Four learned models against three physics models on cyclones worldwide: track errors under 200 km at four days, but low-biased intensity linked to training-data bias.",
+      "used_in": [
+        "lab-2026-12-14-cyclones-test-the-forecasting-regimes"
       ]
     },
     {
@@ -59,6 +85,19 @@
       "why": "Flux-pulse cells measured at 16 millikelvin on under 0.5 microwatts: the circuit-to-qubit interface case.",
       "used_in": [
         "lab-2026-12-02-paradigm-superconducting-logic"
+      ]
+    },
+    {
+      "id": "r-7c239b1773",
+      "url": "https://doi.org/10.1038/s41586-026-10953-2",
+      "title": "Operational tropical cyclone forecasting with AI",
+      "site": "doi.org",
+      "added": "2026-12-14",
+      "from": "lab",
+      "paradigms": [],
+      "why": "A learned global ensemble trained on analyses plus a cyclone database; its authors report a lead-time gain of a day or more over leading operational models on track, intensity and size.",
+      "used_in": [
+        "lab-2026-12-14-cyclones-test-the-forecasting-regimes"
       ]
     },
     {

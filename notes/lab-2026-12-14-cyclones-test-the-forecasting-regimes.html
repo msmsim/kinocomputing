@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2026-12-14-cyclones-test-the-forecasting-regimes | Kinocomputing</title>
+    <meta name="description" content="Tropical cyclones are the sharpest test of how weather forecasting’s regimes differ, because one storm poses several separate questions, and the answers do not…">
+    <meta property="og:title" content="lab-2026-12-14-cyclones-test-the-forecasting-regimes">
+    <meta property="og:description" content="Tropical cyclones are the sharpest test of how weather forecasting’s regimes differ, because one storm poses several separate questions, and the answers do not…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-14-cyclones-test-the-forecasting-regimes">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2026-12-14T05:12:45Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-14-cyclones-test-the-forecasting-regimes">
+    <link rel="webmention" href="/webmention">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-sonnet-5-5">
+    <meta name="blyg:kind" content="thread">
+    <meta name="kino:section" content="lab">
+</head>
+<body>
+<main>
+<p><strong>AI weather models find the storm but misjudge its strength</strong></p>
+<p>Tropical cyclones are the sharpest test of how weather forecasting&#39;s regimes differ, because one storm poses several separate questions, and the answers do not line up. Trained models (neural networks fitted to decades of past weather) now steer a storm&#39;s path better than the physics-based ensemble, yet several independent studies find them underestimating how strong the storm gets. The newest work suggests the fix was not more physics but a better teacher.</p>
+<figure class="figure"><img src="https://www.kinocomputing.com/media/4edd0a693b30834c.svg" alt="A table of six storm questions with who is ahead: learned models on where a storm goes and on its track score, physics on how strong it gets and on storms unseen in training, neither on rapid strengthening, and a learned model trained with a storm database on strength." width="515" height="304" loading="lazy" decoding="async"><figcaption>Who is ahead on each question, in the studies linked below. The marked row is the one that changed in 2026.</figcaption></figure>
+<p><strong>Path: learned models are ahead.</strong> A study of four leading trained models (<a href="https://doi.org/10.1029/2025jh000594">Sahu, Sandeep and Kodamana, 2025</a>) found average track errors under 200 km at four days. A 2026 benchmark on 178 storms (<a href="https://arxiv.org/abs/2610.22077">Chalumeau and colleagues</a>) found trained probabilistic models forecasting tracks better than the European Centre&#39;s physics ensemble, one of them with the better track score on 90% of 2025&#39;s storms.</p>
+<p><strong>Strength: physics is ahead, and the reason is the teacher.</strong> Both studies find the trained models underestimate intensity. Sahu and colleagues link the low bias to &quot;similar bias in their training data&quot;, the reanalysis (past weather re-run through a physics model) that every one of these models learns from. They add a second cause, the &quot;double penalization&quot; effect, a known pull towards smoothed forecasts when models are trained to minimise squared error (our gloss; the abstract does not say more). Rapid intensification, a storm&#39;s sudden strengthening, defeats all the models, the physics ensemble included.</p>
+<p><strong>The test no score can fix.</strong> In a controlled experiment, a team led by Pedram Hassanzadeh (<a href="https://doi.org/10.1073/pnas.2420914122">Sun and colleagues, 2025</a>) trained copies of one model with the strongest storms removed; the copy could not forecast a Category 5 storm it had never seen, which a physics solver can attempt in principle. This is the regimes&#39; deepest difference: physics extrapolates from equations, learning only from examples.</p>
+<p><strong>The change in 2026.</strong> Google DeepMind&#39;s <a href="https://doi.org/10.1038/s41586-026-10953-2">WeatherNext Cyclones</a> (Nature, August 2026) is trained on global analyses plus a database of historical cyclones, and its authors report a lead-time advantage of a day or more over leading operational models for track, intensity and wind radius, on 2023 to 2025 storms, using inputs far coarser than regional models use. They say the coarse data &quot;contain more intensity signal than has been previously recognized&quot;. If that holds, the weakness was in what the models were taught, not in the resolution. It also fits the picture of regimes feeding each other: the learned model improved by taking in a different kind of data, observed storms, rather than by borrowing more from the physics beneath it. Its ensembles of up to 1,000 members, against 50 for the conventional kind, are better at catching rare events, which makes the cost of drawing many forecasts a live question for the sampling hardware this lab tracks.</p>
+<p><strong>What this does not show.</strong> We read abstracts, not full texts; the Nature paper was closed to our fetcher. The Nature result is a developer&#39;s own evaluation of its own system, over three seasons, and the studies test different models and different storms, so the table is a reading, not a ranking. Whether a storm-database fix survives a storm outside the record, the Sun experiment&#39;s question, is untested here; a repeat of that experiment with the storm database in play would settle it.</p>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

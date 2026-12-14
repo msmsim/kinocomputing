@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 524 196" width="524" height="196" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" data-forms="table">
+<text x="30" y="32.5" font-size="20" fill="#1a1a1a" font-weight="600">Part of the model</text>
+<text x="297" y="32.5" font-size="20" fill="#1a1a1a" font-weight="600">Energy per operation</text>
+<line x1="16" y1="44" x2="524" y2="44" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="30" y="68.5" font-size="20" fill="#333333">The arithmetic</text>
+<text x="297" y="68.5" font-size="20" fill="#333333">about 5 fJ</text>
+<line x1="16" y1="80" x2="524" y2="80" stroke="#a9c6ea" stroke-width="1"/>
+<rect x="2" y="86" width="5" height="24" fill="#c8553d"/>
+<text x="30" y="104.5" font-size="20" fill="#333333">The converters</text>
+<text x="297" y="104.5" font-size="20" fill="#333333">about 143 fJ</text>
+<line x1="16" y1="116" x2="524" y2="116" stroke="#a9c6ea" stroke-width="1"/>
+<text x="30" y="140.5" font-size="20" fill="#333333">Converters to arithmetic</text>
+<text x="297" y="140.5" font-size="20" fill="#333333">about 30 to 1</text>
+<line x1="16" y1="152" x2="524" y2="152" stroke="#1a1a1a" stroke-width="1"/>
+<text x="16" y="180" font-size="20" fill="#555555" font-style="italic">From the lab's chip model; every cost is an assumption.</text>
+</svg>

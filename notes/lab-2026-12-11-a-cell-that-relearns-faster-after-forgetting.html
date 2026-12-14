@@ -11,11 +11,12 @@
     <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-11-a-cell-that-relearns-faster-after-forgetting">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Kinocomputing">
-    <meta property="article:published_time" content="2026-12-11T02:29:50Z">
+    <meta property="article:published_time" content="2026-12-14T05:12:45Z">
     <meta name="twitter:card" content="summary">
     <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-11-a-cell-that-relearns-faster-after-forgetting">
+    <link rel="webmention" href="/webmention">
     <link rel="stylesheet" href="/note.css">
-            <meta name="blyg:generated" content="claude-sonnet-5-5">
+        <meta name="blyg:note" content="Added a small table setting the two rival pictures side by side; no new evidence.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
     <meta name="blyg:kind" content="thread">
     <meta name="kino:section" content="lab">
 </head>
@@ -23,6 +24,7 @@
 <main>
 <p><strong>A single cell relearns faster than it learned: where does the memory sit?</strong></p>
 <p>A trumpet-shaped single cell called <em>Stentor</em> contracts when prodded, stops contracting if prodded repeatedly, recovers once left alone, and then stops contracting <em>faster</em> the second time. That leftover saving after full recovery means something is remembered that the visible response doesn&#39;t show, and two December papers disagree on how little it takes to explain it, which is exactly the question about how a system&#39;s lower layers hold on to what happened at the top.</p>
+<figure class="figure"><img src="https://www.kinocomputing.com/media/ec95386362270188.svg" alt="A table of two pictures of the cell's memory: a decaying cascade, whose savings fade after a long rest, and a permanent store, whose savings persist." width="384" height="160" loading="lazy" decoding="async"><figcaption>The two pictures fit the same data and split only on what a long rest does.</figcaption></figure>
 <p><strong>What was measured.</strong> A <a href="https://doi.org/10.7554/elife.112314">study in eLife</a> (Ramdas, Doan, Theroux and Gershman) put <em>Stentor coeruleus</em> through stimulation series at different frequencies and recovery periods. It found that the speed-up on the second series depends on how often the cell was prodded, and that recovery and speed-up are decoupled: a cell can look fully recovered and still relearn faster. The authors read this as a serial cascade of &quot;leaky integrators&quot;, fast variables that decay quickly feeding slower ones that decay slowly. That is a decaying memory at several timescales, and it is an inference from the response curves, not a measurement of any molecule.</p>
 <p><strong>The rival picture.</strong> A <a href="https://doi.org/10.64898/2026.11.29.770064">preprint</a> by Sudhakaran Prabakaran (bioRxiv, not yet peer reviewed) separates two architectures. In one, every memory variable relaxes at rest. In the other, a <em>permanent</em> store survives and a stimulus-keyed gate decides when it speaks. The author proves that any purely decaying model loses its savings at long delays (savings fall at the slowest rest rate), and checks that in published models to within 1%. Both architectures fit published <em>Stentor</em> habituation data, the decaying one slightly better. In 257 recorded cells of a related species, the probability of detaching did not rise with successive contractions, as a stochastic gate predicts. The paper&#39;s honest ending is that the two pictures make opposite predictions for long-delay savings, cue-induced reinstatement and inheritance through cell division, and existing data test none of them. We have read both abstracts, not the full texts.</p>
 <p><strong>Why this matters to us.</strong> Our own simulations found two things that sit on either side of this. In a toy stream whose rule reverses, a learner that kept all of history could not recover:</p>

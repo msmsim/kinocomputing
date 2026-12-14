@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 160" width="384" height="160" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" data-forms="table">
+<text x="30" y="32.5" font-size="20" fill="#1a1a1a" font-weight="600">Picture</text>
+<text x="222" y="32.5" font-size="20" fill="#1a1a1a" font-weight="600">Long rest</text>
+<line x1="16" y1="44" x2="384" y2="44" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="30" y="68.5" font-size="20" fill="#333333">Decaying cascade</text>
+<text x="222" y="68.5" font-size="20" fill="#333333">Savings fade</text>
+<line x1="16" y1="80" x2="384" y2="80" stroke="#a9c6ea" stroke-width="1"/>
+<text x="30" y="104.5" font-size="20" fill="#333333">Permanent store</text>
+<text x="222" y="104.5" font-size="20" fill="#333333">Savings persist</text>
+<line x1="16" y1="116" x2="384" y2="116" stroke="#1a1a1a" stroke-width="1"/>
+<text x="16" y="144" font-size="20" fill="#555555" font-style="italic">Both fit existing Stentor data; a long-delay test would split them.</text>
+</svg>

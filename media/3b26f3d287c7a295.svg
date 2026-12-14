@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 633 196" width="633" height="196" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" data-forms="table">
+<text x="30" y="32.5" font-size="20" fill="#1a1a1a" font-weight="600">Kind of memory</text>
+<text x="259" y="32.5" font-size="20" fill="#1a1a1a" font-weight="600">Lasts</text>
+<text x="370" y="32.5" font-size="20" fill="#1a1a1a" font-weight="600">Changes the slow weights</text>
+<line x1="16" y1="44" x2="633" y2="44" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="30" y="68.5" font-size="20" fill="#333333">Fast weights</text>
+<text x="259" y="68.5" font-size="20" fill="#333333">One task</text>
+<text x="370" y="68.5" font-size="20" fill="#333333">No</text>
+<line x1="16" y1="80" x2="633" y2="80" stroke="#a9c6ea" stroke-width="1"/>
+<text x="30" y="104.5" font-size="20" fill="#333333">Memory machine store</text>
+<text x="259" y="104.5" font-size="20" fill="#333333">Persists</text>
+<text x="370" y="104.5" font-size="20" fill="#333333">No</text>
+<line x1="16" y1="116" x2="633" y2="116" stroke="#a9c6ea" stroke-width="1"/>
+<rect x="2" y="122" width="5" height="24" fill="#c8553d"/>
+<text x="30" y="140.5" font-size="20" fill="#333333">Lasting descent</text>
+<text x="259" y="140.5" font-size="20" fill="#333333">Persists</text>
+<text x="370" y="140.5" font-size="20" fill="#333333">Yes</text>
+<line x1="16" y1="152" x2="633" y2="152" stroke="#1a1a1a" stroke-width="1"/>
+<text x="16" y="180" font-size="20" fill="#555555" font-style="italic">Our reading of the write-up; the third row is the step neither design takes.</text>
+</svg>

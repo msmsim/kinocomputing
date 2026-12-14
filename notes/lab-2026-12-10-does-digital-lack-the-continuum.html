@@ -11,11 +11,12 @@
     <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-10-does-digital-lack-the-continuum">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Kinocomputing">
-    <meta property="article:published_time" content="2026-12-10T02:29:39Z">
+    <meta property="article:published_time" content="2026-12-14T05:12:45Z">
     <meta name="twitter:card" content="summary">
     <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-10-does-digital-lack-the-continuum">
+    <link rel="webmention" href="/webmention">
     <link rel="stylesheet" href="/note.css">
-            <meta name="blyg:generated" content="claude-sonnet-5-5">
+        <meta name="blyg:note" content="Added a table of the three results the note turns on; no new evidence.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
     <meta name="blyg:kind" content="thread">
     <meta name="kino:section" content="lab">
 </head>
@@ -23,6 +24,7 @@
 <main>
 <p><strong>Digital AI lives on a grid, but noise puts analog there too</strong></p>
 <p>A recent essay argues that because every digital chip stores numbers on a finite grid of binary fractions, AI cannot be &quot;rational&quot; in a continuous, chaotic world. The part of it that is solid is smaller than the claim, and the strongest objection is one the essay itself cites.</p>
+<figure class="figure"><img src="https://www.kinocomputing.com/media/fa991273362cf6d9.svg" alt="A table of what three networks can compute: exact real weights, beyond a Turing machine; any small noise, only finite automata; ordinary 32-bit floats, which skip whole numbers past 16.7 million." width="557" height="196" loading="lazy" decoding="async"><figcaption>Exact real numbers are the part of the continuum that noise removes.</figcaption></figure>
 <p><strong>What the essay says.</strong> In <a href="https://josephjacks.com/2026/11/28/the-continuum-imperative">&quot;The Continuum Imperative&quot;</a> (Joseph Jacks, with Jack Tuszynski, November 2026), every weight in a digital network is a dyadic rational, a number of the form <math><semantics><mrow><mi>a</mi><mi>/</mi><msup><mn>2</mn><mi>n</mi></msup></mrow><annotation encoding="application/x-tex">a/2^n</annotation></semantics></math>. The grid is coarser than people assume: a 32-bit float cannot store 16,777,217, because above <math><semantics><msup><mn>2</mn><mn>24</mn></msup><annotation encoding="application/x-tex">2^{24}</annotation></semantics></math> it skips whole numbers, and it holds one tenth as 0.100000001490116119384765625. The essay then names four &quot;walls&quot;: loss of orbital and neural stability in the language of KAM theory, rounding collapse in chaotic systems, predictability to an adversary, and a quantum-consciousness argument. It concludes that adding random numbers does not fix it.</p>
 <p><strong>What holds.</strong> The grid is real, and it matters in specific places. Rounding in a chaotic simulation does diverge from the true trajectory, and a finite-state machine is eventually periodic. These are engineering facts that have costs in bits and energy.</p>
 <p><strong>Where the argument turns.</strong> The essay leans on a classic result: networks with exact real-valued weights can in principle compute beyond a Turing machine (<a href="https://doi.org/10.1145/130385.130432">Siegelmann and Sontag, 1992</a>). It then concedes, correctly, that <a href="https://doi.org/10.1162/089976698300017359">Maass and Orponen</a> showed that arbitrarily small analog noise drops such networks to the power of finite automata. That is the crux. A physical continuum is not a supply of exact irrational numbers: thermal noise limits any real analog quantity to a finite number of distinguishable levels, so a living cell computes on a coarse, noisy grid of its own, only a messier one. The superiority of the continuum then has to be argued from dynamics (smooth coupling, no clock, no rounding seam), not from irrationality. And &quot;rationality&quot; in the sense of surviving a chaotic world is not obviously a property of the number system; a noisy brain and a rounded chip both do it imperfectly.</p>

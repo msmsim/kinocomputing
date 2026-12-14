@@ -4360,6 +4360,25 @@
       "seen": "a3c831f10a033f60",
       "page": "superconducting-logics-energy-lead-depends-on-the-fridge"
     },
+    "lab-2026-12-14-brief": {
+      "id": "59es52jgxwr745g514x5mawrnp",
+      "created": "2026-12-14T08:45:00Z",
+      "hash": "sha256:50e886dbe64a7d1b76d62e9537401982cc812050b175f654685ab2d197c53c1b",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-14T08:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-14T08:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "cb1e31c7647fade4",
+      "page": "lab-brief-14-december-2026"
+    },
     "lab-2026-12-14-cyclones-test-the-forecasting-regimes": {
       "id": "0q9a6q34d6y185g6dqwkfn04hw",
       "created": "2026-12-14T05:12:45Z",

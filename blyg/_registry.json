@@ -2826,20 +2826,28 @@
     "lab-2026-12-01-paradigm-mortal-computation": {
       "id": "1hfp8m5j089zw32y5b9h5rw5xr",
       "created": "2026-12-01T02:27:16Z",
-      "hash": "sha256:42591a161f00a8eeb9758301a16864748be34d35802cb3fbb8ddf3a3361d7850",
+      "hash": "sha256:1d0ac1c1fcf15a3375f1cca75cadbdc62d5241fe367d71cc1023fdd4aeed83f4",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-01T02:27:16Z"
+        "at": "2026-12-14T05:12:45Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-12-01T02:27:16Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-14T05:12:45Z",
+          "note": "Added two results the entry missed (a replay of 2,457 measured devices and a tungsten-diselenide array), stated plainly what remains untested, and shortened the entry and its title; the GPU energy numbers are unchanged."
         }
       ],
-      "seen": "059e2d6a5826d048",
-      "page": "mortal-computation-learning-that-lives-and-dies-with-its-har"
+      "seen": "abd25aec2e30a393",
+      "page": "mortal-computation-learning-that-dies-with-its-hardware",
+      "moved_from": [
+        "mortal-computation-learning-that-lives-and-dies-with-its-har"
+      ]
     },
     "lab-2026-12-01-uk-ai-compute-demand-latency": {
       "id": "2yaxtdb1v721sgxh4g2fd3m8dp",
@@ -3874,20 +3882,25 @@
     "lab-2026-12-10-does-digital-lack-the-continuum": {
       "id": "49zyvgym6j9277j870nfebjwcs",
       "created": "2026-12-10T02:29:39Z",
-      "hash": "sha256:345d11daec06123c0d64179174663076b0b9aed9732271ba9ffc9f2934c52bc2",
+      "hash": "sha256:f80cd5b00c445ab77a20b090d344ef4f8a67c1b20417700afcb2690dd10540a4",
       "kind": "thread",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-10T02:29:39Z"
+        "at": "2026-12-14T05:12:45Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-12-10T02:29:39Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-14T05:12:45Z",
+          "note": "Added a table of the three results the note turns on; no new evidence."
         }
       ],
-      "seen": "7135782f0d535fb5",
+      "seen": "2d7a35167358dda9",
       "page": "digital-ai-lives-on-a-grid-but-noise-puts-analog-there-too"
     },
     "lab-2026-12-10-ecmwf-compute-split-claim": {
@@ -3911,20 +3924,25 @@
     "lab-2026-12-10-fast-weights-are-the-shallow-descent": {
       "id": "6cfsbwdbnmxs0n1revyaq6s3jj",
       "created": "2026-12-10T02:29:39Z",
-      "hash": "sha256:e02e11ee656f9acb4048dfd63d2ff0321b59dc8b6123fd8d92d295147d2ea2d1",
+      "hash": "sha256:fc8d474eb3fbf24c1697b57ea15e79736221667122271271b05819584e9d48b4",
       "kind": "thread",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-10T02:29:39Z"
+        "at": "2026-12-14T05:12:45Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-12-10T02:29:39Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-14T05:12:45Z",
+          "note": "Added a table of the three rungs the note describes; no new evidence."
         }
       ],
-      "seen": "79229127b17512c5",
+      "seen": "d62b91520a7a7c44",
       "page": "fast-weights-let-a-network-learn-in-context-but-not-for-good"
     },
     "lab-2026-12-10-learned-weather-91-percent-claim": {
@@ -4010,7 +4028,7 @@
     "lab-2026-12-11-a-cell-that-relearns-faster-after-forgetting": {
       "id": "23rnwzenbf40bw1547w8cff4e7",
       "created": "2026-12-11T02:29:50Z",
-      "hash": "sha256:3211fda6e0d69511642e84c18343afd8a4e80115f98e8192cca1014b25510036",
+      "hash": "sha256:94cd0098fb25b2971d490cc530ca3b546fadf08e0e416bb3e05f4b8279908125",
       "kind": "thread",
       "quotes": [
         {
@@ -4028,16 +4046,21 @@
       ],
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-11T02:29:50Z"
+        "at": "2026-12-14T05:12:45Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-12-11T02:29:50Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-14T05:12:45Z",
+          "note": "Added a small table setting the two rival pictures side by side; no new evidence."
         }
       ],
-      "seen": "f9ac66c2ee76401f",
+      "seen": "d7df94ae48ef3568",
       "page": "a-single-cell-relearns-faster-than-it-learned-where-does-the"
     },
     "lab-2026-12-11-ai-training-may-teach-habits-as-well-as-facts": {
@@ -4191,20 +4214,25 @@
     "lab-2026-12-12-the-converter-is-the-monster-at-the-threshold": {
       "id": "4y0q3m9tbdtg1qeff21e4352pb",
       "created": "2026-12-12T02:38:07Z",
-      "hash": "sha256:b39f944d94d0740ae36c18c9919c2f4a883d70869ceb31a6343c44186475d4e4",
+      "hash": "sha256:552b3941bebae2f45bae51c6d2721fa6d82dcc4d85dc6bd30e50dfb85f53a543",
       "kind": "thread",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-12T02:38:07Z"
+        "at": "2026-12-14T05:12:45Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-12-12T02:38:07Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-14T05:12:45Z",
+          "note": "Added a table of the energy figures the note already cites (about 5 femtojoules of arithmetic against about 143 for the converters)."
         }
       ],
-      "seen": "c468d68121d4b1cb",
+      "seen": "3ba1734033bd39f3",
       "page": "at-the-discrete-continuous-border-the-cost-lives-in-the-conv"
     },
     "lab-2026-12-13-a-week-of-what-systems-keep": {
@@ -4331,6 +4359,25 @@
       ],
       "seen": "a3c831f10a033f60",
       "page": "superconducting-logics-energy-lead-depends-on-the-fridge"
+    },
+    "lab-2026-12-14-cyclones-test-the-forecasting-regimes": {
+      "id": "0q9a6q34d6y185g6dqwkfn04hw",
+      "created": "2026-12-14T05:12:45Z",
+      "hash": "sha256:f47b9fdf2c4ea3c95f753d987c8db6a60ff4d1377934952dd639b948a20d4912",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-14T05:12:45Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-14T05:12:45Z",
+          "note": null
+        }
+      ],
+      "seen": "23511538e1baed94",
+      "page": "ai-weather-models-find-the-storm-but-misjudge-its-strength"
     }
   }
 }

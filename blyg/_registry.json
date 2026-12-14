@@ -2780,19 +2780,24 @@
     "lab-2026-12-01-paradigm-embodied-cognition": {
       "id": "71jajh9gpn8wqtpxedfp1pp01c",
       "created": "2026-12-01T02:27:16Z",
-      "hash": "sha256:d4f9ce8da4490537c6fe5db40d5e6cccf6483a86a100267e4b244d6395787125",
+      "hash": "sha256:846434d2740118923d42564e5f8e14be1ecb3e2a958364d087f7df12f583d82b",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-01T02:27:16Z"
+        "at": "2026-12-14T02:31:10Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-12-01T02:27:16Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-14T02:31:10Z",
+          "note": "Added two conference results from 9 December (a soft panel sensing an obstacle through its own dynamics; a simulated hopper) and more open code; the pneumatic-arm and origami numbers are unchanged."
         }
       ],
-      "seen": "712e0c53f9088126",
+      "seen": "5776c056c2b1e371",
       "page": "morphological-computation-letting-a-soft-body-do-part-of-the"
     },
     "lab-2026-12-01-paradigm-liquid-networks": {
@@ -3066,19 +3071,24 @@
     "lab-2026-12-02-paradigm-superconducting-logic": {
       "id": "7yc661wte26vpebsr36bnzc326",
       "created": "2026-12-02T02:27:10Z",
-      "hash": "sha256:5bade7ab5dd719db0baac2657cf29e409ff7b348ff4993cc47f9eb70d10c721f",
+      "hash": "sha256:dad52693cdeccde1dc47536d7a1f9bb66b4846c819f557619a1dd50e35faa0b6",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-02T02:27:10Z"
+        "at": "2026-12-14T02:31:10Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-12-02T02:27:10Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-14T02:31:10Z",
+          "note": "Added measured circuits (a 16-bit memory, AQFP at 5 GHz, SFQ cells at 16 millikelvin, a Josephson neuron) and a link to the lab's refrigerator-inclusive energy comparison."
         }
       ],
-      "seen": "0f6e8011aede8176",
+      "seen": "ec6ae4935ba1df17",
       "page": "superconducting-logic-denser-chips-still-no-cryogenic-comput"
     },
     "lab-2026-12-02-superconducting-density-is-a-design-number": {
@@ -4301,20 +4311,25 @@
     "lab-2026-12-13-superconducting-logic-and-the-fridge": {
       "id": "2rex9nxpfpbd9t53gac6f7wdy6",
       "created": "2026-12-13T05:16:21Z",
-      "hash": "sha256:9662d40850b0e5ccc1ff4eb0752d362a675bb994d273fea579273dc01f8473c4",
+      "hash": "sha256:1b759a5e3f119c184b2516531c7f810d094bfe00cbd7451756992ad3251e38d8",
       "kind": "thread",
       "generated": {
-        "model": "claude-opus-5-5",
-        "at": "2026-12-13T05:16:21Z"
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-14T02:31:10Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-12-13T05:16:21Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-14T02:31:10Z",
+          "note": "Added a table of the median energy advantage at each refrigerator efficiency; no numbers changed."
         }
       ],
-      "seen": "5a71f87169fbdce0",
+      "seen": "a3c831f10a033f60",
       "page": "superconducting-logics-energy-lead-depends-on-the-fridge"
     }
   }

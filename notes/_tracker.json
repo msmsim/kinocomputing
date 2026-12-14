@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "source": "https://www.kinocomputing.com/alternative-paradigms",
   "groups": [
     {
@@ -166,7 +166,7 @@
         {
           "id": "embodied-cognition",
           "name": "Embodied cognition / morphological computation",
-          "last_checked": "2026-12-01",
+          "last_checked": "2026-12-14",
           "entry": "lab-2026-12-01-paradigm-embodied-cognition"
         },
         {
@@ -189,7 +189,7 @@
         {
           "id": "superconducting-logic",
           "name": "Superconducting / cryogenic logic",
-          "last_checked": "2026-12-02",
+          "last_checked": "2026-12-14",
           "entry": "lab-2026-12-02-paradigm-superconducting-logic"
         },
         {

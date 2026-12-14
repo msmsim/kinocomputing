@@ -1,6 +1,81 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "items": [
+    {
+      "id": "r-2b367dce77",
+      "url": "https://arxiv.org/abs/2610.27910",
+      "title": "Device-calibrated local learning on measured memristor trajectories",
+      "site": "arxiv.org",
+      "added": "2026-12-14",
+      "from": "lab",
+      "paradigms": [
+        "mortal-computation"
+      ],
+      "why": "Replays recorded trajectories from 1,189 phase-change and 1,268 memristor devices: a local rule matches backpropagation on one type and beats it on the other. Replay, not a closed-loop chip.",
+      "used_in": [
+        "lab-2026-12-01-paradigm-mortal-computation"
+      ]
+    },
+    {
+      "id": "r-2e7de4673c",
+      "url": "https://arxiv.org/abs/2612.09609",
+      "title": "Josephson interferometer sigma neuron",
+      "site": "arxiv.org",
+      "added": "2026-12-14",
+      "from": "lab",
+      "paradigms": [
+        "superconducting-logic"
+      ],
+      "why": "A superconducting neuron whose measured response at 4.2 K follows a logistic curve to within 5%.",
+      "used_in": [
+        "lab-2026-12-02-paradigm-superconducting-logic"
+      ]
+    },
+    {
+      "id": "r-3416cf12d5",
+      "url": "https://github.com/INTEGNANO/LL-CwSG",
+      "title": "LL-CwSG",
+      "site": "github.com",
+      "added": "2026-12-14",
+      "from": "lab",
+      "paradigms": [
+        "mortal-computation"
+      ],
+      "why": "Open code reproducing local-learning studies on measured phase-change and memristor device trajectories.",
+      "used_in": [
+        "lab-2026-12-01-paradigm-mortal-computation"
+      ]
+    },
+    {
+      "id": "r-aced0e4679",
+      "url": "https://doi.org/10.1587/transele.2025sep0002",
+      "title": "Low-power single-flux-quantum circuits evaluated at 16 mK",
+      "site": "doi.org",
+      "added": "2026-12-14",
+      "from": "lab",
+      "paradigms": [
+        "superconducting-logic"
+      ],
+      "why": "Flux-pulse cells measured at 16 millikelvin on under 0.5 microwatts: the circuit-to-qubit interface case.",
+      "used_in": [
+        "lab-2026-12-02-paradigm-superconducting-logic"
+      ]
+    },
+    {
+      "id": "r-fedc4658fc",
+      "url": "https://github.com/GazzolaLab/SoftArmRC",
+      "title": "SoftArmRC",
+      "site": "github.com",
+      "added": "2026-12-14",
+      "from": "lab",
+      "paradigms": [
+        "embodied-cognition"
+      ],
+      "why": "Open simulation and evaluation code for reservoir-style control of a soft arm.",
+      "used_in": [
+        "lab-2026-12-01-paradigm-embodied-cognition"
+      ]
+    },
     {
       "id": "968-indigo-newts",
       "url": "https://blyg.bricolage.io/t/1bapb1t91hbdq4e94zj6qkme4e",

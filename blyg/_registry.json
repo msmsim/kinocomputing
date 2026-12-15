@@ -4442,6 +4442,25 @@
       "seen": "5341d6ff04a9fcd3",
       "page": "averaging-64-noisy-reservoirs-recovers-only-half-the-loss"
     },
+    "lab-2026-12-15-brief": {
+      "id": "6kse4s1kab1kfs9668a6p67p7j",
+      "created": "2026-12-15T08:45:00Z",
+      "hash": "sha256:a75b60804b663f11293bfe44b023ecc7eb1a1d113017ef519572b129e0afed4e",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-15T08:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-15T08:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "e7a5455396c2a9a5",
+      "page": "lab-brief-15-december-2026"
+    },
     "lab-2026-12-15-descend-fast-or-pay-for-it": {
       "id": "4h135zg22taa1m8r007knps0q0",
       "created": "2026-12-15T05:11:50Z",

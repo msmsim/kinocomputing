@@ -1,6 +1,97 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "items": [
+    {
+      "id": "r-3c163115ec",
+      "url": "https://doi.org/10.1016/j.neunet.2026.108765",
+      "title": "Advancing the forward-forward algorithm towards high-performance deep local learning",
+      "site": "doi.org",
+      "added": "2026-12-15",
+      "from": "lab",
+      "paradigms": [
+        "mortal-computation"
+      ],
+      "why": "Chinese group work on making Hinton's Forward-Forward rule competitive, the learning rule behind mortal-computation proposals.",
+      "used_in": [
+        "lab-2026-12-01-paradigm-mortal-computation"
+      ]
+    },
+    {
+      "id": "r-cd65452f38",
+      "url": "https://doi.org/10.1162/isal.a.992",
+      "title": "Architectural Relationship between Neural Cellular Automata and ConvLSTM",
+      "site": "doi.org",
+      "added": "2026-12-15",
+      "from": "lab",
+      "paradigms": [
+        "neural-cellular-automata"
+      ],
+      "why": "Japanese study of how neural cellular automata relate to ConvLSTM networks.",
+      "used_in": [
+        "lab-2026-12-02-paradigm-neural-cellular-automata"
+      ]
+    },
+    {
+      "id": "r-70ffba4517",
+      "url": "https://arxiv.org/abs/2612.04236",
+      "title": "Efficient ground-state search of fully connected spin glasses with memcomputing",
+      "site": "arxiv.org",
+      "added": "2026-12-15",
+      "from": "lab",
+      "paradigms": [
+        "memcomputing"
+      ],
+      "why": "Memcomputing group reports polynomial scaling in integration steps on planted spin glasses where parallel tempering and Ising machines scale exponentially; own benchmark, simulated.",
+      "used_in": [
+        "lab-2026-12-03-paradigm-memcomputing"
+      ]
+    },
+    {
+      "id": "r-a2a4329b50",
+      "url": "https://doi.org/10.48550/arxiv.2601.21807",
+      "title": "Ensemble Reservoir Computing for Physical Systems",
+      "site": "doi.org",
+      "added": "2026-12-15",
+      "from": "lab",
+      "paradigms": [
+        "spintronic-magnonic",
+        "physical-reservoir"
+      ],
+      "why": "Averages many noisy spatially multiplexed oscillators so noise cancels; reports 99% accuracy on spin-torque oscillators where a single reservoir was at chance (authors' own task).",
+      "used_in": [
+        "lab-2026-12-02-paradigm-spintronic-magnonic"
+      ]
+    },
+    {
+      "id": "r-883bd1f38b",
+      "url": "https://arxiv.org/abs/2612.09387v1",
+      "title": "Interpreting Learned Self-Organization in Neural Particle Automata",
+      "site": "arxiv.org",
+      "added": "2026-12-15",
+      "from": "lab",
+      "paradigms": [
+        "neural-cellular-automata"
+      ],
+      "why": "Korean group analyses the internal dynamics of trained particle-based neural automata.",
+      "used_in": [
+        "lab-2026-12-02-paradigm-neural-cellular-automata"
+      ]
+    },
+    {
+      "id": "r-4ca8178404",
+      "url": "https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e021-ensemble-averaging-noisy-reservoir/RESULTS.md",
+      "title": "Lab experiment: averaging noisy reservoir copies",
+      "site": "github.com",
+      "added": "2026-12-15",
+      "from": "lab",
+      "paradigms": [
+        "physical-reservoir"
+      ],
+      "why": "Simulation: 64 noisy reservoir copies close 55% of the noise gap on NARMA-10, never reaching the noise-free score.",
+      "used_in": [
+        "lab-2026-12-15-averaging-noisy-reservoirs-helps-slowly"
+      ]
+    },
     {
       "id": "r-93081ab161",
       "url": "https://arxiv.org/abs/2610.22077",

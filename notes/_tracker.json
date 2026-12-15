@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "source": "https://www.kinocomputing.com/alternative-paradigms",
   "groups": [
     {
@@ -172,13 +172,13 @@
         {
           "id": "mortal-computation",
           "name": "Mortal computation",
-          "last_checked": "2026-12-14",
+          "last_checked": "2026-12-15",
           "entry": "lab-2026-12-01-paradigm-mortal-computation"
         },
         {
           "id": "neural-cellular-automata",
           "name": "Neural cellular automata / self-organising systems",
-          "last_checked": "2026-12-03",
+          "last_checked": "2026-12-15",
           "entry": "lab-2026-12-02-paradigm-neural-cellular-automata"
         }
       ]
@@ -195,13 +195,13 @@
         {
           "id": "spintronic-magnonic",
           "name": "Spintronic and magnonic computing",
-          "last_checked": "2026-12-02",
+          "last_checked": "2026-12-15",
           "entry": "lab-2026-12-02-paradigm-spintronic-magnonic"
         },
         {
           "id": "memcomputing",
           "name": "Memcomputing",
-          "last_checked": "2026-12-03",
+          "last_checked": "2026-12-15",
           "entry": "lab-2026-12-03-paradigm-memcomputing"
         },
         {

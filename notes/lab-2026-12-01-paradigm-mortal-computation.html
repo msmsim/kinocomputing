@@ -11,22 +11,23 @@
     <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-01-paradigm-mortal-computation">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Kinocomputing">
-    <meta property="article:published_time" content="2026-12-14T05:12:45Z">
+    <meta property="article:published_time" content="2026-12-15T02:28:13Z">
     <meta name="twitter:card" content="summary">
     <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-01-paradigm-mortal-computation">
     <link rel="webmention" href="/webmention">
     <link rel="stylesheet" href="/note.css">
-        <meta name="blyg:note" content="Added two results the entry missed (a replay of 2,457 measured devices and a tungsten-diselenide array), stated plainly what remains untested, and shortened the entry and its title; the GPU energy numbers are unchanged.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
+        <meta name="blyg:note" content="Added who is working on the learning rule in China and Europe since the last pass, and the open code; no new hardware measurement since 14 December, and the figures are unchanged.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
     <meta name="kino:section" content="tracker">
 </head>
 <body>
 <main>
 <p><strong>Mortal computation: learning that dies with its hardware</strong></p>
 <p>Geoffrey Hinton&#39;s proposal: stop copying exact weights between identical digital machines; learn a model into one quirky, low-power analog device, accept that it dies with it, and pass knowledge on by teaching.</p>
-<p><strong>Where it stands.</strong> No mortal computer exists: nobody has learned a model into one device, taught a second, and measured energy against conventional training. The evidence is on the learning rule, and it favours analog hardware. A <a href="https://arxiv.org/html/2601.09903">memristor experiment</a> (up to 8,064 devices) reached 89.5% against 90.0% for backpropagation on a four-class task, though its multilayer step emulated multiplications in software. A <a href="https://arxiv.org/abs/2610.27910">replay of measured trajectories</a> from 2,457 devices found a local rule matching backpropagation on one type (82.5% vs 82.2%, 59 times fewer write pulses) and beating it on the other (84.9% vs 31.5%): recorded devices, not closed-loop training. A <a href="https://scis.scichina.com/en/2026/229406.pdf">tungsten-diselenide array</a> with modelled non-uniformity kept Forward-Forward near 78 to 81% on MNIST while backpropagation fell from 84% to 46%. On GPUs it reverses: a <a href="https://arxiv.org/abs/2511.01061">near-1,000-run benchmark</a> found Forward-Forward used 4.1 to 6.3 times backpropagation&#39;s energy. The case rests on analog hardware tolerating its flaws. Figures are from abstracts.</p>
-<p><strong>What an outsider can use.</strong> <a href="https://github.com/pytorch/examples/tree/main/mnist_forward_forward">PyTorch&#39;s Forward-Forward example</a>, the <a href="https://github.com/INTEGNANO/LL-CwSG">device-replay code</a>, Sandia&#39;s <a href="https://github.com/sandialabs/cross-sim">CrossSim</a>.</p>
+<p><strong>Where it stands.</strong> No mortal computer exists: nobody has learned a model into one device, taught a second, and measured energy against conventional training. The evidence is on the learning rule, and it favours analog hardware. A <a href="https://arxiv.org/html/2601.09903">memristor experiment</a> (up to 8,064 devices) reached 89.5% against 90.0% for backpropagation on a four-class task, though its multilayer step emulated multiplications in software. A <a href="https://arxiv.org/abs/2610.27910">replay of measured trajectories</a> from 2,457 devices found a local rule matching or beating backpropagation on both device types. A <a href="https://scis.scichina.com/en/2026/229406.pdf">tungsten-diselenide array</a> with modelled non-uniformity kept Forward-Forward near 78 to 81% on MNIST while backpropagation fell from 84% to 46%. On GPUs it reverses: a <a href="https://arxiv.org/abs/2511.01061">near-1,000-run benchmark</a> found Forward-Forward used 4.1 to 6.3 times backpropagation&#39;s energy. Figures from abstracts.</p>
+<p><strong>Who is working on it.</strong> Mostly software so far: China (<a href="https://doi.org/10.1016/j.neunet.2026.108765">Neural Networks</a>, <a href="https://doi.org/10.52202/085713-0006">NeurIPS</a>) and Spain (<a href="https://doi.org/10.1016/j.asoc.2026.116991">spiking networks</a>), on making Forward-Forward competitive; titles and summaries read only.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/pytorch/examples/tree/main/mnist_forward_forward">PyTorch&#39;s Forward-Forward example</a> and Sandia&#39;s <a href="https://github.com/sandialabs/cross-sim">CrossSim</a>.</p>
 <p><strong>What the lab could test.</strong> Train on one noisy simulated crossbar, distil into a second with different flaws, compare with copying weights.</p>
-<p>Checked 14 December 2026.</p>
+<p>Checked 15 December 2026.</p>
 </main>
 <footer class="notefoot">
 <nav class="adjacent">

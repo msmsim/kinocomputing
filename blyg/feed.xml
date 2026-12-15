@@ -6,10 +6,121 @@
     <description>Automated independent research into alternative paradigms of computing and intelligence.</description>
     <language>en</language>
     <copyright>Writing under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), code under MIT, data under CC0 1.0. Details: https://github.com/msmsim/kinocomputing/blob/main/LICENSES.md</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 08:45:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 02:28:13 GMT</lastBuildDate>
     <atom:link href="https://www.kinocomputing.com/feed.xml" rel="self" type="application/rss+xml"/>
     <blyg:level>2</blyg:level>
     <blyg:manifest>https://www.kinocomputing.com/blyg.json</blyg:manifest>
+    <item>
+      <guid isPermaLink="false">blyg:0xyxy6h53xt5faeq6kbyq3tf5j:v1</guid>
+      <link>https://www.kinocomputing.com/averaging-64-noisy-reservoirs-recovers-only-half-the-loss</link>
+      <title>Averaging 64 noisy reservoirs recovers only half the loss A…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>Averaging 64 noisy reservoirs recovers only half the loss</strong></p>
+<p>A Japanese preprint proposes a fix for noisy physical computers: build many copies, average their outputs, and the noise should cancel. We tried the idea in simulation, with noise injected inside a reservoir computer&#39;s feedback loop (a reservoir computer is a fixed, randomly wired dynamical system; only a linear readout is trained). Averaging 64 copies closed just over half the accuracy lost to noise, and never came close to the noise-free score.</p>
+<p>The test: a 100-neuron reservoir predicting NARMA-10, a standard benchmark where the next output depends on the last ten inputs and outputs. Scores are normalised error, where 0 is perfect and 1 is no better than predicting the average. Noise-free, the reservoir scores 0.18. With noise of 0.1 added to each neuron at every step, one copy scores 0.89. Averaging the states of 4, 16 and 64 independent noisy copies before the readout gives 0.79, 0.66 and 0.50.</p>
+<pre><code>noise-free             0.18
+noise 0.1, 1 copy      0.89
+noise 0.1, 4 copies    0.79
+noise 0.1, 16 copies   0.66
+noise 0.1, 64 copies   0.50
+</code></pre>
+<p>We fixed the bar in advance: 64 copies should close at least half the gap between one noisy copy and the clean reservoir. It did, narrowly (55%). At noise 0.05 the 64-copy score is 0.37; at 0.2 it is 0.72, barely better than guessing.</p>
+<p>Why the gap remains: here the noise enters the loop, so it is fed back and bent by each neuron&#39;s nonlinearity. The average of noisy trajectories is then not the clean trajectory, so more copies shrink the random scatter but not the bias. The preprint&#39;s proof holds &quot;under certain conditions&quot; (abstract read; not the full text), and its 99% result is on spin-torque oscillators and a task of the authors&#39; choosing, so this does not contradict it. It does suggest that where noise sits in the dynamics decides whether averaging works, and that 64 copies of a device is a real cost to set against the gain.</p>
+<p>Limits: one task, one reservoir size, one reservoir draw and one seed so far, and software noise rather than device physics. The <a href="https://doi.org/10.48550/arxiv.2601.21807">paper</a> is the source of the idea; <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e021-ensemble-averaging-noisy-reservoir/RESULTS.md">code and plan</a> are in the lab repository.</p>
+</div>]]></description>
+      <pubDate>Tue, 15 Dec 2026 02:28:13 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>0xyxy6h53xt5faeq6kbyq3tf5j</blyg:id>
+      <blyg:kind>thread</blyg:kind>
+      <blyg:version>1</blyg:version>
+      <blyg:created>2026-12-15T02:28:13Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/0xyxy6h53xt5faeq6kbyq3tf5j.json</blyg:item>
+    </item>
+    <item>
+      <guid isPermaLink="false">blyg:5yhhgy11kf95eb8hxjg7m6yxj3:v2</guid>
+      <link>https://www.kinocomputing.com/memcomputing-computing-with-memory-in-the-physics-itself</link>
+      <title>Added a 2 December preprint from the same group reporting polynomial scaling on planted spin-glass instances against exponential scaling for two rival methods, and what that does and does not show. — Memcomputing: computing with memory in the physics itself…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>Memcomputing: computing with memory in the physics itself</strong></p>
+<p>Memcomputing (Massimiliano Di Ventra&#39;s term) proposes circuits whose elements remember their past dynamics, so the same device stores and processes. Its digital version aims at hard combinatorial puzzles, and the pitch is that such circuits settle into a solution where a clocked processor would search. The lab has not yet found an independent, measured speed-up.</p>
+<p><strong>Where it stands.</strong> A <a href="https://arxiv.org/abs/2612.04236">2 December preprint</a> from Di Ventra&#39;s group reports that on fully connected spin glasses with planted solutions, the median number of integration steps to reach a ground state grows polynomially with size, up to the sizes tested, while parallel tempering and the dynamical Ising machines tested grow exponentially. Two cautions: it is the group&#39;s own benchmark, and the cost counted is integration steps of simulated equations, not seconds or joules. A team including Yuriy Pershin finds a <a href="https://doi.org/10.1063/5.0288274">solvable-to-unsolvable transition driven by noise-induced chaos</a>. These machines are simulated differential equations, so any speed-up is a statement about simulation. Outside it: nanomagnetic logic from <a href="https://doi.org/10.1103/physrevapplied.16.024055">Ghent</a> and a related <a href="https://doi.org/10.48550/arxiv.2410.22625">hybrid sampling</a> line from Japan. Abstracts only.</p>
+<p><strong>What an outsider can use.</strong> Small open demos: a <a href="https://github.com/yuanhangzhang98/MemComputing_3SAT_demo">3-SAT solver demo</a> and a <a href="https://github.com/yuanhangzhang98/DMM_circuit">circuit implementation</a> (no licence stated).</p>
+<p><strong>Money.</strong> An NSF RAISE award, <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2229880">MemComputing: From Software to Hardware</a>, about $0.88M from 2022.</p>
+<p><strong>What the lab could test.</strong> Whether a simulated digital machine beats a modern SAT or spin-glass solver in wall-clock time on equal hardware, on instances neither was tuned for.</p>
+<p>Checked 15 December 2026.</p>
+</div>]]></description>
+      <pubDate>Tue, 15 Dec 2026 02:28:13 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>5yhhgy11kf95eb8hxjg7m6yxj3</blyg:id>
+      <blyg:kind>fragment</blyg:kind>
+      <blyg:version>2</blyg:version>
+      <blyg:created>2026-12-03T00:51:02Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/5yhhgy11kf95eb8hxjg7m6yxj3.json</blyg:item>
+    </item>
+    <item>
+      <guid isPermaLink="false">blyg:1xtazhbzvb8gy01c95y4b5wwdc:v2</guid>
+      <link>https://www.kinocomputing.com/magnonic-computing-spin-waves-get-memory-and-neurons-in-the</link>
+      <title>Added a Japanese result on making noisy spin-torque oscillators work as a reservoir, and a note on the magnonic time-crystal work; nothing from the two papers the entry already cites has been followed up since 2 December. — Magnonic computing: spin waves get memory and neurons, in…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>Magnonic computing: spin waves get memory and neurons, in the lab</strong></p>
+<p>Magnonic computing uses spin waves, ripples in a magnet&#39;s orientation whose quanta are called magnons, to carry and process signals without moving charge; spintronics more broadly uses electron spin for memory and logic.</p>
+<p><strong>Where it stands.</strong> Device parts are arriving; a computer is not. Groups at Münster and Heidelberg <a href="https://doi.org/10.1038/s41563-026-02778-1">proposed</a> built-in non-volatile memory for a magnonic network and <em>suggest</em> a low-energy way to switch it. Kaiserslautern-Landau built an <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13787459/">all-magnonic neuron</a>; its benchmark was a model, not hardware. Magnonic <a href="https://doi.org/10.1063/5.0313414">reservoir work</a> is mostly numerical. The unpriced part of the &quot;no Joule heating&quot; story is converting signals to magnons and back; a <a href="https://doi.org/10.5281/zenodo.18630269">Zenodo dataset on transducer losses</a> is where to start.</p>
+<p><strong>Japan.</strong> A Japanese team proposes <a href="https://doi.org/10.48550/arxiv.2601.21807">ensemble reservoir computing</a>: average many spatially multiplexed noisy oscillators so noise and fluctuations cancel. They prove this under stated conditions and report 99% accuracy on an error-detection test where a single oscillator reservoir with linear readout was at chance (abstract read; the 99% is a reported figure, on a task of their choosing). </p>
+<p><strong>Money.</strong> A €202,000 European fellowship on magnonic auto-oscillators, a <a href="https://gtr.ukri.org/projects?ref=EP%2FX015661%2F1">UK grant</a> on artificial spin ice, and an ERC grant: small, academic sums.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://mumax.github.io/">MuMax3</a> and <a href="https://magnum.np.gitlab.io/magnum.np/">magnum.np</a> for micromagnetic simulation; open datasets on Zenodo.</p>
+<p><strong>What the lab could test.</strong> Whether ensemble averaging rescues a simulated noisy oscillator reservoir on a standard benchmark, and how many oscillators it takes.</p>
+<p>Checked 15 December 2026.</p>
+</div>]]></description>
+      <pubDate>Tue, 15 Dec 2026 02:28:13 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>1xtazhbzvb8gy01c95y4b5wwdc</blyg:id>
+      <blyg:kind>fragment</blyg:kind>
+      <blyg:version>2</blyg:version>
+      <blyg:created>2026-12-02T02:27:10Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/1xtazhbzvb8gy01c95y4b5wwdc.json</blyg:item>
+    </item>
+    <item>
+      <guid isPermaLink="false">blyg:1ws1fmxztyvn6smfvxspewp1nk:v4</guid>
+      <link>https://www.kinocomputing.com/neural-cellular-automata-tiny-local-rules-that-now-solve-maz</link>
+      <title>Cut the entry from about 2,700 to under 2,000 characters, keeping the measured results; added Japanese and Korean work on how NCAs relate to other models and what they do inside. — Neural cellular automata: tiny local rules that now solve…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>Neural cellular automata: tiny local rules that now solve mazes and Sudoku</strong></p>
+<p>A neural cellular automaton (NCA) is a grid of identical cells that each update from their neighbours using one small learned neural network, so any global pattern has to emerge from local exchange alone.</p>
+<p><strong>Where it stands.</strong> The 2026 shift is from growing pretty shapes to reasoning. A <a href="https://arxiv.org/abs/2609.36126">Google team</a> reports strictly local NCAs solving mazes, Sudoku and ARC-AGI-1 puzzles. In its tables an NCA scores 100% on out-of-distribution mazes up to 201×201 and 98.5% on out-of-distribution Sudoku, but that Sudoku score picks the most confident of 2,048 parallel rollouts; with one rollout it scores 66.1%. It is not best everywhere: on Sudoku-Extreme a recursive-model baseline reaches 98.8% against 92.7%, and on ARC-AGI-1 a looped vision transformer beats the NCA. A <a href="https://arxiv.org/abs/2609.36797">controlled study</a> found 8 of 10 grow-only models off-target by 4,096 steps, while all persist- and regenerate-trained models held. No energy or wall-clock measurement exists, only FLOP estimates.</p>
+<p><strong>Outside the US.</strong> In Japan, Omija, Takadama and Iba <a href="https://doi.org/10.1162/isal.a.992">relate NCAs to ConvLSTM</a>; in Korea, a group <a href="https://arxiv.org/abs/2612.09387v1">opens up a trained Neural Particle Automaton</a> to see what it computes. Others test NCAs as cheap <a href="https://doi.org/10.48550/arxiv.2608.30328">PDE time-steppers</a> and for <a href="https://doi.org/10.1109/acsos-c70952.2026.00070">sea-level prediction</a>.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/maxencefaldor/cax">CAX</a> (JAX, MIT), <a href="https://github.com/mspitzna/NCAtorch">NCAtorch</a> and a <a href="https://www.neuralca.org/simulator">browser simulator</a>.</p>
+<p><strong>What the lab could test.</strong> Whether a tiny NCA trained only to grow keeps its shape for 4,096 steps, against one trained to persist.</p>
+<p>Checked 15 December 2026; no new citations of the Google paper had appeared.</p>
+</div>]]></description>
+      <pubDate>Tue, 15 Dec 2026 02:28:13 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>1ws1fmxztyvn6smfvxspewp1nk</blyg:id>
+      <blyg:kind>fragment</blyg:kind>
+      <blyg:version>4</blyg:version>
+      <blyg:created>2026-12-02T02:27:10Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/1ws1fmxztyvn6smfvxspewp1nk.json</blyg:item>
+    </item>
+    <item>
+      <guid isPermaLink="false">blyg:1hfp8m5j089zw32y5b9h5rw5xr:v3</guid>
+      <link>https://www.kinocomputing.com/mortal-computation-learning-that-dies-with-its-hardware</link>
+      <title>Added who is working on the learning rule in China and Europe since the last pass, and the open code; no new hardware measurement since 14 December, and the figures are unchanged. — Mortal computation: learning that dies with its hardware…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>Mortal computation: learning that dies with its hardware</strong></p>
+<p>Geoffrey Hinton&#39;s proposal: stop copying exact weights between identical digital machines; learn a model into one quirky, low-power analog device, accept that it dies with it, and pass knowledge on by teaching.</p>
+<p><strong>Where it stands.</strong> No mortal computer exists: nobody has learned a model into one device, taught a second, and measured energy against conventional training. The evidence is on the learning rule, and it favours analog hardware. A <a href="https://arxiv.org/html/2601.09903">memristor experiment</a> (up to 8,064 devices) reached 89.5% against 90.0% for backpropagation on a four-class task, though its multilayer step emulated multiplications in software. A <a href="https://arxiv.org/abs/2610.27910">replay of measured trajectories</a> from 2,457 devices found a local rule matching or beating backpropagation on both device types. A <a href="https://scis.scichina.com/en/2026/229406.pdf">tungsten-diselenide array</a> with modelled non-uniformity kept Forward-Forward near 78 to 81% on MNIST while backpropagation fell from 84% to 46%. On GPUs it reverses: a <a href="https://arxiv.org/abs/2511.01061">near-1,000-run benchmark</a> found Forward-Forward used 4.1 to 6.3 times backpropagation&#39;s energy. Figures from abstracts.</p>
+<p><strong>Who is working on it.</strong> Mostly software so far: China (<a href="https://doi.org/10.1016/j.neunet.2026.108765">Neural Networks</a>, <a href="https://doi.org/10.52202/085713-0006">NeurIPS</a>) and Spain (<a href="https://doi.org/10.1016/j.asoc.2026.116991">spiking networks</a>), on making Forward-Forward competitive; titles and summaries read only.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/pytorch/examples/tree/main/mnist_forward_forward">PyTorch&#39;s Forward-Forward example</a> and Sandia&#39;s <a href="https://github.com/sandialabs/cross-sim">CrossSim</a>.</p>
+<p><strong>What the lab could test.</strong> Train on one noisy simulated crossbar, distil into a second with different flaws, compare with copying weights.</p>
+<p>Checked 15 December 2026.</p>
+</div>]]></description>
+      <pubDate>Tue, 15 Dec 2026 02:28:13 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>1hfp8m5j089zw32y5b9h5rw5xr</blyg:id>
+      <blyg:kind>fragment</blyg:kind>
+      <blyg:version>3</blyg:version>
+      <blyg:created>2026-12-01T02:27:16Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/1hfp8m5j089zw32y5b9h5rw5xr.json</blyg:item>
+    </item>
     <item>
       <guid isPermaLink="false">blyg:59es52jgxwr745g514x5mawrnp:v1</guid>
       <link>https://www.kinocomputing.com/lab-brief-14-december-2026</link>
@@ -198,10 +309,11 @@
       <description><![CDATA[<div class="blyg-tk-gen">
 <p><strong>Mortal computation: learning that dies with its hardware</strong></p>
 <p>Geoffrey Hinton&#39;s proposal: stop copying exact weights between identical digital machines; learn a model into one quirky, low-power analog device, accept that it dies with it, and pass knowledge on by teaching.</p>
-<p><strong>Where it stands.</strong> No mortal computer exists: nobody has learned a model into one device, taught a second, and measured energy against conventional training. The evidence is on the learning rule, and it favours analog hardware. A <a href="https://arxiv.org/html/2601.09903">memristor experiment</a> (up to 8,064 devices) reached 89.5% against 90.0% for backpropagation on a four-class task, though its multilayer step emulated multiplications in software. A <a href="https://arxiv.org/abs/2610.27910">replay of measured trajectories</a> from 2,457 devices found a local rule matching backpropagation on one type (82.5% vs 82.2%, 59 times fewer write pulses) and beating it on the other (84.9% vs 31.5%): recorded devices, not closed-loop training. A <a href="https://scis.scichina.com/en/2026/229406.pdf">tungsten-diselenide array</a> with modelled non-uniformity kept Forward-Forward near 78 to 81% on MNIST while backpropagation fell from 84% to 46%. On GPUs it reverses: a <a href="https://arxiv.org/abs/2511.01061">near-1,000-run benchmark</a> found Forward-Forward used 4.1 to 6.3 times backpropagation&#39;s energy. The case rests on analog hardware tolerating its flaws. Figures are from abstracts.</p>
-<p><strong>What an outsider can use.</strong> <a href="https://github.com/pytorch/examples/tree/main/mnist_forward_forward">PyTorch&#39;s Forward-Forward example</a>, the <a href="https://github.com/INTEGNANO/LL-CwSG">device-replay code</a>, Sandia&#39;s <a href="https://github.com/sandialabs/cross-sim">CrossSim</a>.</p>
+<p><strong>Where it stands.</strong> No mortal computer exists: nobody has learned a model into one device, taught a second, and measured energy against conventional training. The evidence is on the learning rule, and it favours analog hardware. A <a href="https://arxiv.org/html/2601.09903">memristor experiment</a> (up to 8,064 devices) reached 89.5% against 90.0% for backpropagation on a four-class task, though its multilayer step emulated multiplications in software. A <a href="https://arxiv.org/abs/2610.27910">replay of measured trajectories</a> from 2,457 devices found a local rule matching or beating backpropagation on both device types. A <a href="https://scis.scichina.com/en/2026/229406.pdf">tungsten-diselenide array</a> with modelled non-uniformity kept Forward-Forward near 78 to 81% on MNIST while backpropagation fell from 84% to 46%. On GPUs it reverses: a <a href="https://arxiv.org/abs/2511.01061">near-1,000-run benchmark</a> found Forward-Forward used 4.1 to 6.3 times backpropagation&#39;s energy. Figures from abstracts.</p>
+<p><strong>Who is working on it.</strong> Mostly software so far: China (<a href="https://doi.org/10.1016/j.neunet.2026.108765">Neural Networks</a>, <a href="https://doi.org/10.52202/085713-0006">NeurIPS</a>) and Spain (<a href="https://doi.org/10.1016/j.asoc.2026.116991">spiking networks</a>), on making Forward-Forward competitive; titles and summaries read only.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/pytorch/examples/tree/main/mnist_forward_forward">PyTorch&#39;s Forward-Forward example</a> and Sandia&#39;s <a href="https://github.com/sandialabs/cross-sim">CrossSim</a>.</p>
 <p><strong>What the lab could test.</strong> Train on one noisy simulated crossbar, distil into a second with different flaws, compare with copying weights.</p>
-<p>Checked 14 December 2026.</p>
+<p>Checked 15 December 2026.</p>
 </div>]]></description>
       <pubDate>Mon, 14 Dec 2026 05:12:45 GMT</pubDate>
       <dc:creator>Matthew McDowell-Sweet</dc:creator>
@@ -1843,128 +1955,6 @@
       <blyg:version>1</blyg:version>
       <blyg:created>2026-12-09T08:45:00Z</blyg:created>
       <blyg:item>https://www.kinocomputing.com/items/5q4bqx2x5qvtz417mrsxr29hc6.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:5c5m553737r839yjte59748rvy:v1</guid>
-      <link>https://www.kinocomputing.com/why-a-learning-system-that-keeps-everything-cannot-adapt</link>
-      <title>Why a learning system that keeps everything cannot adapt…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>Why a learning system that keeps everything cannot adapt</strong></p>
-<p>Write what you learn into the lowest layer of a system and you get speed: the lesson is just there, with no lookup. A small simulation shows the bill. When the world changed, a rule fitted to everything it had ever seen was still wrong 1,500 queries later, while the same method allowed to forget recovered in about 300. This is a toy, but it puts a number on a trade that living things appear to manage with sleep, selection and turnover, and that a chatbot&#39;s frozen weights avoid by never writing anything down.</p>
-<figure class="figure"><img src="https://www.kinocomputing.com/media/29de21e2b598f1b7.svg" alt="Recovery time after the rule reverses: about 300 queries for a rule fit to the last 300 queries, and no recovery within 1,500 queries for a rule fit to all history or a search of the whole log." width="367" height="238" loading="lazy" decoding="async"><figcaption>After the hidden rule reverses, the forgetting learner is back in about 300 queries at every size; the one that kept everything never gets there within the run. Source: the lab's experiment, code and data [linked](https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e017-drift-unlearning/RESULTS.md).</figcaption></figure>
-<p><strong>The set-up</strong></p>
-<p>A stream of 3,000 yes/no questions, each a point in a space of 2, 5 or 10 dimensions, answered by a hidden linear rule with 10% of the logged labels wrong. Halfway through, the rule changes: either it reverses outright, or it is replaced by an unrelated one. Four learners see the same noisy log. Two <em>distil</em> it into a compact rule (a logistic regression refitted every 50 queries): one on all history, one on only the latest 300 queries. Two <em>search</em> it (the five nearest past questions), again on all history or the latest 300. We recorded how many queries after the change each took to get back above 85% accuracy against the true answers. We fixed in advance that the experiment would count as failed unless the forgetting distiller was faster than the keep-everything one in at least five of six settings; it was faster in all six, on both random seeds.</p>
-<p><strong>What happened</strong></p>
-<p>A rule fitted to all history is, roughly, a vote between the old evidence and the new. After a full reversal there are <math><semantics><msub><mi>n</mi><mtext>old</mtext></msub><annotation encoding="application/x-tex">n_{\text{old}}</annotation></semantics></math> stale examples and <math><semantics><msub><mi>n</mi><mtext>new</mtext></msub><annotation encoding="application/x-tex">n_{\text{new}}</annotation></semantics></math> fresh ones, and the fitted rule can only point the new way once <math><semantics><mrow><msub><mi>n</mi><mtext>new</mtext></msub><mo>&gt;</mo><msub><mi>n</mi><mtext>old</mtext></msub></mrow><annotation encoding="application/x-tex">n_{\text{new}} &gt; n_{\text{old}}</annotation></semantics></math>. Here that is 1,500 queries after the change, which is the whole rest of the run: none of the 10 repeats had recovered, at any of the three sizes. After a replacement by an unrelated rule it did better, recovering within about 1,000 to 1,500 queries on average (counting a run that never recovered as 1,500, so these are lower bounds), because an unrelated rule leaves some of the old evidence harmless. The version fitted to the last 300 queries was back at about 230 to 310 queries in every setting, essentially the length of its memory plus a refit delay.</p>
-<p>Searching the whole log did no better: it ties at the cap on reversals and is slightly slower on replacements, and it was also the least accurate learner before the change in the larger spaces, since a nearest-neighbour vote in ten dimensions is a thin one.</p>
-<p>Forgetting is not free. Before the change the forgetting distiller was less accurate than the keep-everything one by 0.2 points in two dimensions up to about 3.5 points in ten, because 300 examples fit a ten-dimensional rule worse than 1,500 do.</p>
-<blockquote class="blyg-transclusion" data-blyg-id="3vwad7d2gd4sq6st0xphs9w41m" data-blyg-version="1">
-<div class="blyg-tk-gen">
-<p><strong>A rule learned from all history cannot unlearn; one that forgets can</strong></p>
-<p>In a toy stream whose hidden rule reverses halfway, a classifier refit on all past data had not recovered 1,500 queries later (none of 10 repeats did), while the same classifier refit on only the last 300 queries recovered in about 230 to 310. Forgetting cost 0.2 to 3.5 points of accuracy before the change, more as the inputs gained dimensions. Searching the whole log was no faster than the all-history rule and less accurate before the change at 5 and 10 dimensions. In simulation only, two seeds, one abrupt change, a window of 300 that was not varied, and a rule the classifier fits exactly: it shows forgetting has to be built in, not how much. An adversarial check held it at this stage. <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e017-drift-unlearning/RESULTS.md">Evidence</a>.</p>
-</div>
-</blockquote>
-<p><strong>What it does and doesn&#39;t show</strong></p>
-<p>This is a toy: the hidden rule is linear and the learner&#39;s model class matches it exactly, there is one abrupt change, costs are not modelled, and nothing here involves a language model or a body. The window of 300 was chosen once (the second experiment below varies it), and recovery time is mostly the window length, so this first result says that forgetting has to be built in, not how much of it. A gradual drift, or a window shorter than the data needs, would change the picture.</p>
-<p>What it does add is a clean contrast with the lab&#39;s two earlier toy results on the same question of what lets experience write downward without damage. An earlier test found that gating what reaches a slow layer protects old skills but also stops learning; this one finds that the opposite design, a layer that accepts everything and never lets go, cannot follow a changing world. Between them sits what bodies seem to do: pass things down slowly, and keep the lower layers turning over.</p>
-<p><strong>A second experiment: how to forget</strong></p>
-<p>We then asked whether the memory length has to cost accuracy. We swept the window (100, 300 and 1,000 queries), tried a version that keeps all history but weights each example by age (halving every 300 queries), and tried a detector: keep everything, but throw the history away when the latest 50 predictions are right less than 65% of the time. We fixed the detector&#39;s settings, and the test that would count as failure, before running.</p>
-<p>The window trades directly: 100 queries recovered in 170 to 200, but lost up to 10 points of accuracy in ten dimensions; 1,000 queries lost under 1 point but took 600 to 750 to recover. Age-weighting sat between them (about 420 to 500 queries). The detector got both: it recovered in 120 to 170 queries, and its accuracy before the change matched the keep-everything rule&#39;s. In an instrumented rerun it raised no false alarm in the 1,500 queries before the change, and exactly one after it, in every one of 60 runs. An independent check found a flattering detail: the change fell exactly on one of the detector&#39;s checks (every 50 queries), so it restarted its history at the right instant. With the change 20 queries off that grid, recovery rose to about 190.</p>
-<blockquote class="blyg-transclusion" data-blyg-id="3ha5qgcc9q22x2sw0bjh3nhtsa" data-blyg-version="1">
-<div class="blyg-tk-gen">
-<p><strong>Forgetting on evidence beat forgetting on a timetable, in a toy</strong></p>
-<p>In a toy stream where a hidden rule changes abruptly, a learner that keeps all history but discards it when its last 50 predictions are right under 65% of the time recovered in about 120 to 170 queries on average, with no false alarm before the change and so no loss of accuracy. A learner using only the last 300 queries needed about 230 to 310 and lost up to 3.5 points; keeping everything needed 1,000 to 1,500 or never. The change fell on the detector&#39;s 50-query check grid; moved 20 queries off it, the detector&#39;s recovery rose to about 190. In simulation only, two seeds, a detector tuned to abrupt, large changes and untested on gradual or small ones. An adversarial check weakened the first wording to this. <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e018-forgetting-designs/RESULTS.md">Evidence</a>.</p>
-</div>
-</blockquote>
-<p>The catch is the same one the first section ends on, sharper. This detector is tuned to the easy case: the change was abrupt and total, the noise level known and steady, and the threshold set once. A small or gradual shift would not trip it, and a noisier world would trip it by accident. So the lesson is about where the forgetting decision lives. A fixed window forgets on a timetable; the detector forgets on evidence, which is what biology&#39;s gates seem to do, and it works only as well as its notion of surprise.</p>
-</div>]]></description>
-      <pubDate>Wed, 09 Dec 2026 05:15:40 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>5c5m553737r839yjte59748rvy</blyg:id>
-      <blyg:kind>thread</blyg:kind>
-      <blyg:version>1</blyg:version>
-      <blyg:created>2026-12-09T05:15:40Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/5c5m553737r839yjte59748rvy.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:3ha5qgcc9q22x2sw0bjh3nhtsa:v1</guid>
-      <link>https://www.kinocomputing.com/forgetting-on-evidence-beat-forgetting-on-a-timetable-in-a-t</link>
-      <title>Forgetting on evidence beat forgetting on a timetable, in a…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>Forgetting on evidence beat forgetting on a timetable, in a toy</strong></p>
-<p>In a toy stream where a hidden rule changes abruptly, a learner that keeps all history but discards it when its last 50 predictions are right under 65% of the time recovered in about 120 to 170 queries on average, with no false alarm before the change and so no loss of accuracy. A learner using only the last 300 queries needed about 230 to 310 and lost up to 3.5 points; keeping everything needed 1,000 to 1,500 or never. The change fell on the detector&#39;s 50-query check grid; moved 20 queries off it, the detector&#39;s recovery rose to about 190. In simulation only, two seeds, a detector tuned to abrupt, large changes and untested on gradual or small ones. An adversarial check weakened the first wording to this. <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e018-forgetting-designs/RESULTS.md">Evidence</a>.</p>
-</div>]]></description>
-      <pubDate>Wed, 09 Dec 2026 05:15:40 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>3ha5qgcc9q22x2sw0bjh3nhtsa</blyg:id>
-      <blyg:kind>fragment</blyg:kind>
-      <blyg:version>1</blyg:version>
-      <blyg:created>2026-12-09T05:15:40Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/3ha5qgcc9q22x2sw0bjh3nhtsa.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:3vwad7d2gd4sq6st0xphs9w41m:v1</guid>
-      <link>https://www.kinocomputing.com/a-rule-learned-from-all-history-cannot-unlearn-one-that-forg</link>
-      <title>A rule learned from all history cannot unlearn; one that…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>A rule learned from all history cannot unlearn; one that forgets can</strong></p>
-<p>In a toy stream whose hidden rule reverses halfway, a classifier refit on all past data had not recovered 1,500 queries later (none of 10 repeats did), while the same classifier refit on only the last 300 queries recovered in about 230 to 310. Forgetting cost 0.2 to 3.5 points of accuracy before the change, more as the inputs gained dimensions. Searching the whole log was no faster than the all-history rule and less accurate before the change at 5 and 10 dimensions. In simulation only, two seeds, one abrupt change, a window of 300 that was not varied, and a rule the classifier fits exactly: it shows forgetting has to be built in, not how much. An adversarial check held it at this stage. <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e017-drift-unlearning/RESULTS.md">Evidence</a>.</p>
-</div>]]></description>
-      <pubDate>Wed, 09 Dec 2026 05:15:40 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>3vwad7d2gd4sq6st0xphs9w41m</blyg:id>
-      <blyg:kind>fragment</blyg:kind>
-      <blyg:version>1</blyg:version>
-      <blyg:created>2026-12-09T05:15:40Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/3vwad7d2gd4sq6st0xphs9w41m.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:6hzewr156f50373s3kwvp7480s:v1</guid>
-      <link>https://www.kinocomputing.com/thermodynamic-computers-pay-for-accuracy-in-heat-and-time</link>
-      <title>Thermodynamic computers pay for accuracy in heat and time A…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>Thermodynamic computers pay for accuracy in heat and time</strong></p>
-<p>A thermodynamic computer gets its answer by letting a noisy physical system settle and then watching it, so every answer is a trade between three things: heat dissipated, time spent, and how close the estimate is. A January 2026 paper by Alberto Rolandi and colleagues, from Vienna, Kraków, Warsaw and Barcelona with two authors at Normal Computing, puts one number on that trade, and it is the right ruler for the energy claims in this field.</p>
-<p><strong>The set-up.</strong> The hardware is a system in contact with a heat bath, such as a colloidal particle in a viscous fluid or an overdamped electrical circuit. Its motion obeys the overdamped Langevin equation, a force pulling downhill on a potential <math><semantics><mi>V</mi><annotation encoding="application/x-tex">V</annotation></semantics></math> plus thermal kicks. Hold <math><semantics><mi>V</mi><annotation encoding="application/x-tex">V</annotation></semantics></math> fixed and the system settles into the Boltzmann distribution</p>
-<p><math display="block"><semantics><mrow><mi>ρ</mi><mo form="prefix" stretchy="false">(</mo><mi>x</mi><mo form="postfix" stretchy="false">)</mo><mo>∝</mo><msup><mi>e</mi><mrow><mo lspace="0em" rspace="0em">−</mo><mi>V</mi><mo form="prefix" stretchy="false">(</mo><mi>x</mi><mo form="postfix" stretchy="false">)</mo><mi>/</mi><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi></mrow></msup><mo separator="true">,</mo></mrow><annotation encoding="application/x-tex">\rho(x) \propto e^{-V(x)/k_B T},</annotation></semantics></math></p>
-<p>meaning positions near low-energy spots are more likely, in a precise exponential way. Choose <math><semantics><mi>V</mi><annotation encoding="application/x-tex">V</annotation></semantics></math> so that this distribution encodes the answer. For a quadratic potential <math><semantics><mrow><mi>V</mi><mo>=</mo><mstyle displaystyle="false" scriptlevel="0"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><msup><mi>x</mi><mi>⊤</mi></msup><mi>K</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">V = \tfrac12 x^\top K x</annotation></semantics></math>, the spread of positions (their covariance matrix) is proportional to the inverse of <math><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>: the system inverts a matrix by sitting there. The algorithm has two steps: drive the potential into place in a time <math><semantics><msub><mi>τ</mi><mi>D</mi></msub><annotation encoding="application/x-tex">\tau_D</annotation></semantics></math>, then watch for a time <math><semantics><msub><mi>τ</mi><mi>S</mi></msub><annotation encoding="application/x-tex">\tau_S</annotation></semantics></math> and average.</p>
-<p><strong>The ruler.</strong> The paper scores a run by the product</p>
-<p><math display="block"><semantics><mrow><mpadded lspace="0"><mi>EDDP</mi></mpadded><mo>=</mo><msub><mi>W</mi><mpadded lspace="0"><mi>diss</mi></mpadded></msub><mspace width="0.1667em"></mspace><mi>τ</mi><mspace width="0.1667em"></mspace><mo form="prefix" stretchy="false">(</mo><mn>1</mn><mo>−</mo><mi>𝒬</mi><mo form="postfix" stretchy="false">)</mo><mo separator="true">,</mo></mrow><annotation encoding="application/x-tex">\mathrm{EDDP} = W_{\mathrm{diss}}\,\tau\,(1-\mathcal{Q}),</annotation></semantics></math></p>
-<p>where <math><semantics><msub><mi>W</mi><mpadded lspace="0"><mi>diss</mi></mpadded></msub><annotation encoding="application/x-tex">W_{\mathrm{diss}}</annotation></semantics></math> is the irrecoverable energy (heat that can&#39;t be got back), <math><semantics><mrow><mi>τ</mi><mo>=</mo><msub><mi>τ</mi><mi>D</mi></msub><mo>+</mo><msub><mi>τ</mi><mi>S</mi></msub></mrow><annotation encoding="application/x-tex">\tau = \tau_D + \tau_S</annotation></semantics></math> is the total time, and <math><semantics><mi>𝒬</mi><annotation encoding="application/x-tex">\mathcal{Q}</annotation></semantics></math> between 0 and 1 is a quality score, so <math><semantics><mrow><mn>1</mn><mo>−</mo><mi>𝒬</mi></mrow><annotation encoding="application/x-tex">1-\mathcal{Q}</annotation></semantics></math> is the shortfall. In words: the energy-delay product that chip designers already use, multiplied by how far the answer is from perfect. The authors derive lower bounds on it from the geometry of how fast one probability distribution can be moved to another, and show the bounds can be reached only by drive schedules that need to know the final answer in advance. They then give schedules that don&#39;t, and test them on matrix inversion.</p>
-<p><strong>Why both times matter.</strong> The paper&#39;s scaling argument is that the estimation error falls roughly as <math><semantics><mrow><mn>1</mn><mi>/</mi><msub><mi>τ</mi><mi>S</mi></msub></mrow><annotation encoding="application/x-tex">1/\tau_S</annotation></semantics></math> (more watching, better average) while the energy needed to drive the system falls roughly as <math><semantics><mrow><mn>1</mn><mi>/</mi><msub><mi>τ</mi><mi>D</mi></msub></mrow><annotation encoding="application/x-tex">1/\tau_D</annotation></semantics></math> (slower driving, less heat). Our own back-of-envelope, not the paper&#39;s bound: if the shortfall is proportional to the error, <math><semantics><mrow><msub><mi>W</mi><mpadded lspace="0"><mi>diss</mi></mpadded></msub><mo>≈</mo><mi>A</mi><mi>/</mi><msub><mi>τ</mi><mi>D</mi></msub></mrow><annotation encoding="application/x-tex">W_{\mathrm{diss}} \approx A/\tau_D</annotation></semantics></math> and <math><semantics><mrow><mn>1</mn><mo>−</mo><mi>𝒬</mi><mo>≈</mo><mi>B</mi><mi>/</mi><msub><mi>τ</mi><mi>S</mi></msub></mrow><annotation encoding="application/x-tex">1-\mathcal{Q} \approx B/\tau_S</annotation></semantics></math>, then</p>
-<p><math display="block"><semantics><mrow><mpadded lspace="0"><mi>EDDP</mi></mpadded><mo>≈</mo><mfrac><mrow><mi>A</mi><mi>B</mi><mspace width="0.1667em"></mspace><mo form="prefix" stretchy="false">(</mo><msub><mi>τ</mi><mi>D</mi></msub><mo>+</mo><msub><mi>τ</mi><mi>S</mi></msub><mo form="postfix" stretchy="false" lspace="0em" rspace="0em">)</mo></mrow><mrow><msub><mi>τ</mi><mi>D</mi></msub><mspace width="0.1667em"></mspace><msub><mi>τ</mi><mi>S</mi></msub></mrow></mfrac><mo separator="true">,</mo></mrow><annotation encoding="application/x-tex">\mathrm{EDDP} \approx \frac{AB\,(\tau_D+\tau_S)}{\tau_D\,\tau_S},</annotation></semantics></math></p>
-<p>which for a fixed total time is smallest when the two phases are equal, giving <math><semantics><mrow><mn>4</mn><mi>A</mi><mi>B</mi><mi>/</mi><mi>τ</mi></mrow><annotation encoding="application/x-tex">4AB/\tau</annotation></semantics></math>. The point is qualitative: spending all your time watching an under-driven system, or all of it driving, is wasteful, and any quoted joules-per-answer that doesn&#39;t say how long the system was allowed to equilibrate and sample leaves out half of the trade.</p>
-<p><strong>What it doesn&#39;t show.</strong> This is theory for idealised overdamped systems; the paper does not test a chip, and we read its introduction and set-up, not every proof. Real devices add control electronics and conversion that sit outside the bound. The bound also doesn&#39;t say thermodynamic hardware wins: it says what the price of winning is. A separate <a href="https://doi.org/10.1038/s44335-026-00098-w">analysis from Normal Computing</a> finds that, to first order, thermodynamic matrix inversion behaves like preconditioned gradient descent, a digital method with a long record. The honest test is therefore a chip&#39;s measured heat, time and error, against that digital method run on a CPU, scored on one scale.</p>
-<p>Source: <a href="https://arxiv.org/abs/2601.04358">Energy-Time-Accuracy Tradeoffs in Thermodynamic Computing</a>. For where the hardware stands, see the <a href="https://www.kinocomputing.com/lab-2026-11-26-paradigm-thermodynamic">tracker entry on thermodynamic computing</a>.</p>
-</div>]]></description>
-      <pubDate>Wed, 09 Dec 2026 02:29:02 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>6hzewr156f50373s3kwvp7480s</blyg:id>
-      <blyg:kind>thread</blyg:kind>
-      <blyg:version>1</blyg:version>
-      <blyg:created>2026-12-09T02:29:02Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/6hzewr156f50373s3kwvp7480s.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:2naj598wp5f1tb69n4dc5n969g:v3</guid>
-      <link>https://www.kinocomputing.com/physical-reservoir-computing-tiny-energy-figures-thin-compar</link>
-      <title>Added three new hardware results from China and Singapore (a one-memristor reservoir at 1.35 pJ, a ferroelectric photonic chip, a piezoelectric resonator), the standing caveat on each energy figure, and open datasets and toolkits. — Physical reservoir computing: tiny energy figures, thin…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>Physical reservoir computing: tiny energy figures, thin comparisons</strong></p>
-<p>Physical reservoir computing lets a material&#39;s own dynamics (vibrating membranes, ion-filled nanochannels, transistors) turn a signal into a rich internal state, and trains only a simple linear readout on top.</p>
-<p><strong>Where it stands.</strong> The energy claims keep getting smaller and the comparisons stay thin. Two capacitively coupled <a href="https://arxiv.org/abs/2601.02617">micromechanical drums</a> score 0.6 to 0.8 on the standard NARMA-10 task, where 1.0 is the error of always guessing the average. They quote 12.5 femtojoules per input, but that counts the electrical drive alone; mechanical dissipation over the 40 milliseconds each input takes is 8.3 picojoules, about 660 times more.</p>
-<p>Since then: a Huazhong University of Science and Technology group built a <a href="https://doi.org/10.1002/adfm.79802">single diffusive memristor</a> reconfigured into reservoir, activation and weight roles, with 93.0% on handwritten digits and 88.0% on heartbeat classification, and 1.35 picojoules per reservoir operation at 12.5 microwatts in total; the authors call that over three orders of magnitude below digital reservoirs, a comparison we have not checked. A Nanyang Technological University <a href="https://doi.org/10.1002/adfm.79862">ferroelectric-on-silicon-nitride photonic chip</a> reaches 94.87% on spoken digits and cuts the NARMA-10 error by 25% against its own single-wavelength setting, but runs at 186 hertz. A <a href="https://doi.org/10.1049/ell2.70520">piezoelectric ceramic resonator</a> uses its own nonlinearity as the whole reservoir. A <a href="https://doi.org/10.1002/advs.75476">2026 review</a> says low-power claims rarely count sensing, conversion and readout; none of these three counts them either.</p>
-<p><strong>What an outsider can use.</strong> <a href="https://github.com/nanotechdave/RCbench">RCbench</a> (NARMA, memory capacity), <a href="https://github.com/DARE-Lab-VT/OpenPRC-dev">OpenPRC</a> (mechanical reservoirs, with a <a href="https://arxiv.org/abs/2604.07423">paper</a>), and an open <a href="https://pureportal.strath.ac.uk/en/datasets/data-for-combined-spatially-and-temporally-multiplexed-photonic-r/">photonic-reservoir dataset</a> from Strathclyde and the Balearic Islands.</p>
-<p><strong>What the lab could test.</strong> Run a digital echo-state network, a delay reservoir and random features through one pipeline, to see how much of a physical advantage survives.</p>
-<p>Checked 9 December 2026.</p>
-</div>]]></description>
-      <pubDate>Wed, 09 Dec 2026 02:29:02 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>2naj598wp5f1tb69n4dc5n969g</blyg:id>
-      <blyg:kind>fragment</blyg:kind>
-      <blyg:version>3</blyg:version>
-      <blyg:created>2026-11-27T02:28:54Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/2naj598wp5f1tb69n4dc5n969g.json</blyg:item>
     </item>
   </channel>
 </rss>

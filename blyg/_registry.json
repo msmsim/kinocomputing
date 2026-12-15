@@ -2826,10 +2826,10 @@
     "lab-2026-12-01-paradigm-mortal-computation": {
       "id": "1hfp8m5j089zw32y5b9h5rw5xr",
       "created": "2026-12-01T02:27:16Z",
-      "hash": "sha256:1d0ac1c1fcf15a3375f1cca75cadbdc62d5241fe367d71cc1023fdd4aeed83f4",
+      "hash": "sha256:b050f66c14389b97ecc642974fddfafa3ee4185d5f9d26ad66117806d529c76e",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-14T05:12:45Z"
+        "at": "2026-12-15T02:28:13Z"
       },
       "changelog": [
         {
@@ -2841,9 +2841,14 @@
           "version": 2,
           "at": "2026-12-14T05:12:45Z",
           "note": "Added two results the entry missed (a replay of 2,457 measured devices and a tungsten-diselenide array), stated plainly what remains untested, and shortened the entry and its title; the GPU energy numbers are unchanged."
+        },
+        {
+          "version": 3,
+          "at": "2026-12-15T02:28:13Z",
+          "note": "Added who is working on the learning rule in China and Europe since the last pass, and the open code; no new hardware measurement since 14 December, and the figures are unchanged."
         }
       ],
-      "seen": "abd25aec2e30a393",
+      "seen": "d2b2a0c5f24f1d83",
       "page": "mortal-computation-learning-that-dies-with-its-hardware",
       "moved_from": [
         "mortal-computation-learning-that-lives-and-dies-with-its-har"
@@ -3033,10 +3038,10 @@
     "lab-2026-12-02-paradigm-neural-cellular-automata": {
       "id": "1ws1fmxztyvn6smfvxspewp1nk",
       "created": "2026-12-02T02:27:10Z",
-      "hash": "sha256:c63f724f5360bf9762b666d145c9f6f8575aafd4fbf7a5a554eb4826cf19aeea",
+      "hash": "sha256:6fd0b41920f3e6ecee997d419568598027190d6ca446d6a694b32b53e9d8f518",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-03T00:51:02Z"
+        "at": "2026-12-15T02:28:13Z"
       },
       "changelog": [
         {
@@ -3053,27 +3058,37 @@
           "version": 3,
           "at": "2026-12-03T00:51:02Z",
           "note": "Added where else NCAs are being tried (PDE time-stepping, coastal forecasting, compression) and a funding note; checked for money and found no dedicated programme."
+        },
+        {
+          "version": 4,
+          "at": "2026-12-15T02:28:13Z",
+          "note": "Cut the entry from about 2,700 to under 2,000 characters, keeping the measured results; added Japanese and Korean work on how NCAs relate to other models and what they do inside."
         }
       ],
-      "seen": "3955d5cd6c419507",
+      "seen": "3254af19ca0a0395",
       "page": "neural-cellular-automata-tiny-local-rules-that-now-solve-maz"
     },
     "lab-2026-12-02-paradigm-spintronic-magnonic": {
       "id": "1xtazhbzvb8gy01c95y4b5wwdc",
       "created": "2026-12-02T02:27:10Z",
-      "hash": "sha256:4d61c3711b330a41a021a565b0b58ed77b98c6664b1dad527143026261ff94c5",
+      "hash": "sha256:9c376e91151b460d04409ca58093a218a27871f1b3b5a7ac6c1ee9c0461856c1",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-02T02:27:10Z"
+        "at": "2026-12-15T02:28:13Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-12-02T02:27:10Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-15T02:28:13Z",
+          "note": "Added a Japanese result on making noisy spin-torque oscillators work as a reservoir, and a note on the magnonic time-crystal work; nothing from the two papers the entry already cites has been followed up since 2 December."
         }
       ],
-      "seen": "8585fe1941efe8d0",
+      "seen": "60dace2161ab40b3",
       "page": "magnonic-computing-spin-waves-get-memory-and-neurons-in-the"
     },
     "lab-2026-12-02-paradigm-superconducting-logic": {
@@ -3178,19 +3193,24 @@
     "lab-2026-12-03-paradigm-memcomputing": {
       "id": "5yhhgy11kf95eb8hxjg7m6yxj3",
       "created": "2026-12-03T00:51:02Z",
-      "hash": "sha256:d59f960bdf010476fade3113699cde0ac3d1336eea6999055034f0ec289d74e3",
+      "hash": "sha256:aced89ac96ce6e536c016aa46f48de2fe290212bef089ef489423cdef1a14faa",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-03T00:51:02Z"
+        "at": "2026-12-15T02:28:13Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-12-03T00:51:02Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-15T02:28:13Z",
+          "note": "Added a 2 December preprint from the same group reporting polynomial scaling on planted spin-glass instances against exponential scaling for two rival methods, and what that does and does not show."
         }
       ],
-      "seen": "f1f535b2f830a83d",
+      "seen": "22eb1cfaa628e311",
       "page": "memcomputing-computing-with-memory-in-the-physics-itself"
     },
     "lab-2026-12-03-paradigm-quantum-theories-of-mind": {
@@ -4397,6 +4417,25 @@
       ],
       "seen": "23511538e1baed94",
       "page": "ai-weather-models-find-the-storm-but-misjudge-its-strength"
+    },
+    "lab-2026-12-15-averaging-noisy-reservoirs-helps-slowly": {
+      "id": "0xyxy6h53xt5faeq6kbyq3tf5j",
+      "created": "2026-12-15T02:28:13Z",
+      "hash": "sha256:cb4f5113f3379c64eefb5cc2f8e8a1ca5cb3a30548d27081dfd63c782faaa95a",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-15T02:28:13Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-15T02:28:13Z",
+          "note": null
+        }
+      ],
+      "seen": "0449a86ab28b10e5",
+      "page": "averaging-64-noisy-reservoirs-recovers-only-half-the-loss"
     }
   }
 }

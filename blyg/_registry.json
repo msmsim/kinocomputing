@@ -4421,21 +4421,45 @@
     "lab-2026-12-15-averaging-noisy-reservoirs-helps-slowly": {
       "id": "0xyxy6h53xt5faeq6kbyq3tf5j",
       "created": "2026-12-15T02:28:13Z",
-      "hash": "sha256:cb4f5113f3379c64eefb5cc2f8e8a1ca5cb3a30548d27081dfd63c782faaa95a",
+      "hash": "sha256:054df97a50dbef38c06d4338a7228d17d43480c454c8521561249ac01e3c461b",
       "kind": "thread",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-15T02:28:13Z"
+        "at": "2026-12-15T05:11:50Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-12-15T02:28:13Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-15T05:11:50Z",
+          "note": "a second run on another random seed closed 49% of the gap, just under the half-way bar we set, so the result is about half, not reliably over it"
         }
       ],
-      "seen": "0449a86ab28b10e5",
+      "seen": "5341d6ff04a9fcd3",
       "page": "averaging-64-noisy-reservoirs-recovers-only-half-the-loss"
+    },
+    "lab-2026-12-15-descend-fast-or-pay-for-it": {
+      "id": "4h135zg22taa1m8r007knps0q0",
+      "created": "2026-12-15T05:11:50Z",
+      "hash": "sha256:b0e960aadf125684f161cb714e6e9daf548d79c85b7837d47b9f20f8e85fa4a6",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-15T05:11:50Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-15T05:11:50Z",
+          "note": null
+        }
+      ],
+      "seen": "3c5dcee17b285c80",
+      "page": "failing-to-pass-a-lesson-down-costs-24-times-more-than-passi"
     }
   }
 }

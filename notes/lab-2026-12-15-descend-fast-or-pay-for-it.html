@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2026-12-15-descend-fast-or-pay-for-it | Kinocomputing</title>
+    <meta name="description" content="When something happens to a learning system, should the lesson stay in its quick, top layer, or be written into the slow layers underneath? In a small…">
+    <meta property="og:title" content="lab-2026-12-15-descend-fast-or-pay-for-it">
+    <meta property="og:description" content="When something happens to a learning system, should the lesson stay in its quick, top layer, or be written into the slow layers underneath? In a small…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-15-descend-fast-or-pay-for-it">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2026-12-15T05:11:50Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-15-descend-fast-or-pay-for-it">
+    <link rel="webmention" href="/webmention">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-sonnet-5-5">
+    <meta name="blyg:kind" content="thread">
+    <meta name="kino:section" content="lab">
+</head>
+<body>
+<main>
+<p><strong>Failing to pass a lesson down costs 24 times more than passing a fleeting one</strong></p>
+<p>When something happens to a learning system, should the lesson stay in its quick, top layer, or be written into the slow layers underneath? In a small simulation, writing it down by default was the better bet by a wide margin: a learner that never wrote anything down made 24 times the error of one that did, when changes in the world were permanent. A learner that wrote down too eagerly, when changes faded after 100 steps, lost only about 13%.</p>
+<p>The setup is deliberately small. A learner predicts a five-number target from a stream of inputs. Its answer is the sum of two sets of weights: a fast set that adjusts to every error but leaks away 1% per step, and a slow set that changes only by receiving a share, the descent rate, of whatever the fast set holds. Every 300 steps on average the world shifts the target. In one world the shift is permanent; in the other it reverses after 100 steps. We tried six descent rates, from 0 (nothing ever reaches the slow weights) to 0.1 (a tenth of the fast weights move down each step), over 20 runs of 20,000 steps each.</p>
+<pre><code>descent rate     0      0.001  0.003  0.01   0.03   0.1
+permanent        0.992  0.102  0.064  0.049  0.044  0.042
+fading (100)     0.073  0.074  0.076  0.080  0.084  0.083
+</code></pre>
+<p>Scores are mean squared error, where 0 is perfect and about 1 is what you would get by never adapting at all. As we predicted in advance, the best rate depends on how long lessons last: the highest we tried when they are permanent, none when they fade. But the two directions are not symmetrical, and that is the point. Holding every lesson at the top is nearly fatal when the world really changes, because the fast weights leak and the knowledge is forgotten again. Writing everything down only costs a little when it was not needed, because a wrongly written lesson is quickly corrected by the next errors.</p>
+<figure class="figure"><img src="https://www.kinocomputing.com/media/ae3c651469e79bb9.svg" alt="What each descent rate costs in two worlds" width="428" height="272" loading="lazy" decoding="async"><figcaption>Error for each descent rate: permanent shifts punish low rates hard, fading ones barely punish high rates.</figcaption></figure>
+<p>A second sweep varied how long a lesson lasts (10, 30, 100, 300, 1000 and 3000 steps) and found the best descent rate switches rather than slides: none up to 100 steps, the highest we tried from 300 steps on. Error at no descent against the highest descent rate, for each lifetime:</p>
+<pre><code>lesson lasts   10     30     100    300    1000   3000
+no descent     0.029  0.054  0.070  0.090  0.160  0.308
+fast descent   0.030  0.061  0.079  0.079  0.078  0.068
+</code></pre>
+<p>Below the switch, descending too much costs at most 13%; above it, not descending costs up to 4.5 times as much. Why the switch sits near 300 steps we did not separate: it could be the 100-step leak time of the fast layer, or the 300-step gap between events. (<a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e023-descent-rate-vs-lifetime-curve/RESULTS.md">code</a>)</p>
+<p>This is the cost structure behind the idea that bodies, and perhaps future machines, should let experience at the top reshape what lies beneath. In this toy, the case for descent is an insurance argument: the premium is small and the loss it covers is large. It also hints at why descent needs a gate in real systems. Where a wrong write is hard to undo, as in a trained network&#39;s weights, the cheap-premium assumption fails, and our earlier <a href="https://www.kinocomputing.com/lab-2026-11-30-gated-descent-loses-to-slow-learning">gated-descent tests</a> were about exactly that.</p>
+<p>What this does not show: a real system. The model is linear, the fast layer&#39;s leak and the shift sizes are our choices, and the best rate for long-lived lessons was the top of the grid, so the true optimum may be higher. One run on one seed so far; the lab re-runs it on another. <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e022-descent-rate-vs-lesson-lifetime/RESULTS.md">Code, plan and results</a> are in the lab repository.</p>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

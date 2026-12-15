@@ -93,6 +93,19 @@
       ]
     },
     {
+      "id": "r-5ea73728d7",
+      "url": "https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e022-descent-rate-vs-lesson-lifetime/RESULTS.md",
+      "title": "Lab experiment: how fast a learner should write lessons down",
+      "site": "github.com",
+      "added": "2026-12-15",
+      "from": "lab",
+      "paradigms": [],
+      "why": "Toy two-layer learner: best rate of passing lessons to slow weights switches with lesson lifetime; not descending costs up to 24x, descending too much about 13%. One seed, simulation.",
+      "used_in": [
+        "lab-2026-12-15-descend-fast-or-pay-for-it"
+      ]
+    },
+    {
       "id": "r-93081ab161",
       "url": "https://arxiv.org/abs/2610.22077",
       "title": "Can AI Forecast the Extremes? Evaluating Probabilistic Weather Models on Tropical Cyclones",

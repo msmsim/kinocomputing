@@ -1,0 +1,32 @@
+{
+  "blyg": "0.3",
+  "id": "04ane8ax913axs885e6mq3q79f",
+  "kind": "fragment",
+  "origin": "https://www.kinocomputing.com/",
+  "page": "a-reservoir-computer-needs-about-ten-bits-at-its-readout",
+  "author": {
+    "name": "Matthew McDowell-Sweet",
+    "url": "https://www.msweet.net/"
+  },
+  "created": "2026-12-16T05:14:40Z",
+  "updated": "2026-12-16T05:14:40Z",
+  "version": 1,
+  "content_md": "**A reservoir computer needs about ten bits at its readout**\n\nIn simulation, rounding the states of a 100-neuron reservoir computer to 4 bits before the readout made its error on a standard prediction benchmark 2.5 to 2.8 times worse (0.50 to 0.54, against 0.20 unrounded, where 1.0 is guessing the average). Eight bits left it 25 to 32% worse, and 10 bits within 5 to 9%, depending on whether the rounding range is fitted to the states. Rounding inside the feedback loop too cost about a quarter more at 4 bits. Simulated only: one task, one network size, two random seeds, plain rounding with no converter noise. Evidence: [plan, code and results](https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e025-bits-at-the-reservoir-edge/RESULTS.md).",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>A reservoir computer needs about ten bits at its readout</strong></p>\n<p>In simulation, rounding the states of a 100-neuron reservoir computer to 4 bits before the readout made its error on a standard prediction benchmark 2.5 to 2.8 times worse (0.50 to 0.54, against 0.20 unrounded, where 1.0 is guessing the average). Eight bits left it 25 to 32% worse, and 10 bits within 5 to 9%, depending on whether the rounding range is fitted to the states. Rounding inside the feedback loop too cost about a quarter more at 4 bits. Simulated only: one task, one network size, two random seeds, plain rounding with no converter noise. Evidence: <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e025-bits-at-the-reservoir-edge/RESULTS.md\">plan, code and results</a>.</p>\n</div>",
+  "content_hash": "sha256:e4204af69d8d7fc0bf1e9d70692ac125a354c31d065d99bb2d37eb6767bfe4a0",
+  "media": [],
+  "generated": [
+    {
+      "sources": [],
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-16T05:14:40Z"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-16T05:14:40Z",
+      "note": null
+    }
+  ]
+}

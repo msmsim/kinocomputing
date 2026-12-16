@@ -3252,20 +3252,28 @@
     "lab-2026-12-03-paradigm-whole-brain-emulation": {
       "id": "3m0pj5yn43ajp0fsmndcb49qr2",
       "created": "2026-12-03T00:51:02Z",
-      "hash": "sha256:27b5fc5c5341c48d28cc7fa485d8308f25dd02b88ff18b4f5e550d7743bfbdcc",
+      "hash": "sha256:f961d576b4ac6ded182c21b30c83659ab338f66aa863d3a0c77f85ddd2002b12",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-03T00:51:02Z"
+        "at": "2026-12-16T05:14:40Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-12-03T00:51:02Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-16T05:14:40Z",
+          "note": "Added a neuroscientist's 14 December argument that a connectome alone may not be enough to simulate a brain, and a new connectome-based fly escape-circuit model. Entry cut to the length limit. Earlier results unchanged."
         }
       ],
-      "seen": "d711423d9983bd41",
-      "page": "whole-brain-emulation-simulating-a-fly-brain-not-yet-a-mind"
+      "seen": "f116f2cf62d1ab25",
+      "page": "whole-brain-emulation-a-flys-wiring-is-not-yet-its-behaviour",
+      "moved_from": [
+        "whole-brain-emulation-simulating-a-fly-brain-not-yet-a-mind"
+      ]
     },
     "lab-2026-12-03-rollback-gate-claim": {
       "id": "74j35yzd5x2zyhbraf4eshpqsb",
@@ -4516,6 +4524,78 @@
       ],
       "seen": "e7224f46475173a8",
       "page": "a-cloud-cpu-multiplied-matrices-2-to-3-times-faster-than-the"
+    },
+    "lab-2026-12-16-how-many-bits-a-reservoir-needs": {
+      "id": "75srfrc1xcxfkjy0kxvd3b7nxx",
+      "created": "2026-12-16T05:14:40Z",
+      "hash": "sha256:df559ac8411e12e06985a5c08665d98a2ebcd89ee7be5ab3d9182e75cf4fd345",
+      "kind": "thread",
+      "quotes": [
+        {
+          "slug": "lab-2026-12-16-reservoir-readout-bits-claim",
+          "id": "04ane8ax913axs885e6mq3q79f",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>A reservoir computer needs about ten bits at its readout</strong></p>\n<p>In simulation, rounding the states of a 100-neuron reservoir computer to 4 bits before the readout made its error on a standard prediction benchmark 2.5 to 2.8 times worse (0.50 to 0.54, against 0.20 unrounded, where 1.0 is guessing the average). Eight bits left it 25 to 32% worse, and 10 bits within 5 to 9%, depending on whether the rounding range is fitted to the states. Rounding inside the feedback loop too cost about a quarter more at 4 bits. Simulated only: one task, one network size, two random seeds, plain rounding with no converter noise. Evidence: <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e025-bits-at-the-reservoir-edge/RESULTS.md\">plan, code and results</a>.</p>\n</div>"
+        }
+      ],
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-16T05:14:40Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-16T05:14:40Z",
+          "note": null
+        }
+      ],
+      "seen": "3cb180b4d3c77e17",
+      "page": "reading-a-reservoir-out-in-four-bits-triples-its-error"
+    },
+    "lab-2026-12-16-reservoir-readout-bits-claim": {
+      "id": "04ane8ax913axs885e6mq3q79f",
+      "created": "2026-12-16T05:14:40Z",
+      "hash": "sha256:e4204af69d8d7fc0bf1e9d70692ac125a354c31d065d99bb2d37eb6767bfe4a0",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-16T05:14:40Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-16T05:14:40Z",
+          "note": null
+        }
+      ],
+      "seen": "4328cc7fb5964391",
+      "page": "a-reservoir-computer-needs-about-ten-bits-at-its-readout"
+    },
+    "lab-2026-12-16-spend-readout-bits-on-precision": {
+      "id": "4mkj3c2fbs990xg8njy0ppzb5f",
+      "created": "2026-12-16T05:14:40Z",
+      "hash": "sha256:e6529221911ce2b8e1984328d670536223f79279d20f207a109295308efc88eb",
+      "kind": "thread",
+      "quotes": [
+        {
+          "slug": "lab-2026-12-16-reservoir-readout-bits-claim",
+          "id": "04ane8ax913axs885e6mq3q79f",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>A reservoir computer needs about ten bits at its readout</strong></p>\n<p>In simulation, rounding the states of a 100-neuron reservoir computer to 4 bits before the readout made its error on a standard prediction benchmark 2.5 to 2.8 times worse (0.50 to 0.54, against 0.20 unrounded, where 1.0 is guessing the average). Eight bits left it 25 to 32% worse, and 10 bits within 5 to 9%, depending on whether the rounding range is fitted to the states. Rounding inside the feedback loop too cost about a quarter more at 4 bits. Simulated only: one task, one network size, two random seeds, plain rounding with no converter noise. Evidence: <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e025-bits-at-the-reservoir-edge/RESULTS.md\">plan, code and results</a>.</p>\n</div>"
+        }
+      ],
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-16T05:14:40Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-16T05:14:40Z",
+          "note": null
+        }
+      ],
+      "seen": "d97b28ece3343fa7",
+      "page": "four-hundred-one-bit-neurons-lose-to-fifty-eight-bit-ones"
     }
   }
 }

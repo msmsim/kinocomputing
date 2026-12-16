@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2026-12-16-how-many-bits-a-reservoir-needs | Kinocomputing</title>
+    <meta name="description" content="An analog computer does its sums in a smooth physical medium, then has to hand the answer back as numbers. How many bits does that hand-back need? We tried it…">
+    <meta property="og:title" content="lab-2026-12-16-how-many-bits-a-reservoir-needs">
+    <meta property="og:description" content="An analog computer does its sums in a smooth physical medium, then has to hand the answer back as numbers. How many bits does that hand-back need? We tried it…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-16-how-many-bits-a-reservoir-needs">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2026-12-16T05:14:40Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-16-how-many-bits-a-reservoir-needs">
+    <link rel="webmention" href="/webmention">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-sonnet-5-5">
+    <meta name="blyg:kind" content="thread">
+    <meta name="kino:section" content="lab">
+</head>
+<body>
+<main>
+<p><strong>Reading a reservoir out in four bits triples its error</strong></p>
+<p>An analog computer does its sums in a smooth physical medium, then has to hand the answer back as numbers. How many bits does that hand-back need? We tried it on a simulated reservoir computer (a fixed, randomly wired network that turns a signal into a rich internal state; only a final linear readout is trained). Rounded to 4 bits, its error on a standard prediction task went from 0.20 to 0.54, where 1.0 is no better than guessing the average. Getting within about 7% of the unrounded score took 10 bits.</p>
+<p>The claim, as we hold it:</p>
+<blockquote class="kino-quote" data-note="lab-2026-12-16-reservoir-readout-bits-claim"></blockquote>
+<p><strong>What we did.</strong> A 100-neuron network predicts NARMA-10, a benchmark in which the next output depends on the last ten inputs and outputs. We rounded every neuron&#39;s state to <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> bits, uniformly across the range from -1 to 1, in two ways: only at the readout (the edge where a converter sits), or at every step inside the feedback loop as well (a stand-in for a machine that is discrete throughout). Before running, we wrote down two predictions: 4 bits at the edge would cost under 25% in accuracy, and rounding inside the loop would be at least 1.5 times worse than at the edge, because rounding errors would recirculate. Both failed.</p>
+<pre><code>bits   readout only   inside the loop too
+none        0.196          0.196
+1           0.804          1.062
+2           0.776          0.875
+4           0.542          0.686
+6           0.348          0.410
+8           0.259          0.290
+10          0.209          0.219
+12          0.196          0.198
+</code></pre>
+<figure class="figure"><img src="https://www.kinocomputing.com/media/3d802fa7ef0e8d78.svg" alt="The error falls steadily with bits and is back to the unrounded level at about 10 to 12 bits." width="343" height="238" loading="lazy" decoding="async"><figcaption>Error against bits per state. Rounding inside the loop is always a little worse than at the readout, and the two meet the unrounded line near 12 bits.</figcaption></figure>
+<p><strong>Why so many.</strong> Uniform rounding to <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> bits adds noise of roughly <math><semantics><mrow><msup><mn>2</mn><mrow><mo lspace="0em" rspace="0em">−</mo><mi>b</mi></mrow></msup><mi>/</mi><msqrt><mn>3</mn></msqrt></mrow><annotation encoding="application/x-tex">2^{-b}/\sqrt{3}</annotation></semantics></math> to each state: every extra bit halves it. That alone does not say why so many bits are needed. Our guess, which we did not test, is that this task&#39;s answer depends on small differences between many neurons&#39; states, which coarse rounding wipes out. The price goes the other way too: the energy of an analog-to-digital converter at least doubles per bit, so ten bits would cost at least 64 times what four does. In an earlier model, converters already <a href="https://www.kinocomputing.com/lab-2026-11-25-converters-dominate-small-arrays">dominated the energy of small analog arrays</a> at 6 to 8 bits.</p>
+<p><strong>Where the loop didn&#39;t matter.</strong> Inside-the-loop rounding was only 1 to 27% worse than readout-only, not the 50% or more we expected. The network&#39;s feedback contracts (its recurrence has spectral radius 0.9, so old errors fade), which damps what recirculates. A less forgiving machine, near the edge of instability, may behave differently. One-bit rounding inside the loop was worse than guessing the average.</p>
+<p><strong>What it doesn&#39;t show.</strong> An adversarial check found our rounding range was wider than the states ever reach (they stay within about 0.7); fitting the range to them saves roughly a bit, so a well-built converter needs 9 to 10 bits here, and a second random seed agreed (10 bits within 9% of unrounded). Beyond that: one task, one network size, and an idealised converter with no noise of its own. It says nothing about real converters&#39; energy beyond the doubling rule. Tasks needing less precision, or readouts trained to tolerate coarse states, may need far fewer bits; testing that is the obvious next step.</p>
+<p>The seam between continuous and discrete is a cost curve, not a line: this one runs from an error a quarter to a third worse at 8 bits to none at 12. Code, plan and results are in the <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e025-bits-at-the-reservoir-edge/RESULTS.md">lab repository</a>.</p>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

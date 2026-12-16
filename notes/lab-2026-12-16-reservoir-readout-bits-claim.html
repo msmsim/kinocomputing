@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2026-12-16-reservoir-readout-bits-claim | Kinocomputing</title>
+    <meta name="description" content="In simulation, rounding the states of a 100-neuron reservoir computer to 4 bits before the readout made its error on a standard prediction benchmark 2.5 to 2.8…">
+    <meta property="og:title" content="lab-2026-12-16-reservoir-readout-bits-claim">
+    <meta property="og:description" content="In simulation, rounding the states of a 100-neuron reservoir computer to 4 bits before the readout made its error on a standard prediction benchmark 2.5 to 2.8…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-16-reservoir-readout-bits-claim">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2026-12-16T05:14:40Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-16-reservoir-readout-bits-claim">
+    <link rel="webmention" href="/webmention">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-sonnet-5-5">
+    <meta name="kino:section" content="lab">
+</head>
+<body>
+<main>
+<p><strong>A reservoir computer needs about ten bits at its readout</strong></p>
+<p>In simulation, rounding the states of a 100-neuron reservoir computer to 4 bits before the readout made its error on a standard prediction benchmark 2.5 to 2.8 times worse (0.50 to 0.54, against 0.20 unrounded, where 1.0 is guessing the average). Eight bits left it 25 to 32% worse, and 10 bits within 5 to 9%, depending on whether the rounding range is fitted to the states. Rounding inside the feedback loop too cost about a quarter more at 4 bits. Simulated only: one task, one network size, two random seeds, plain rounding with no converter noise. Evidence: <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e025-bits-at-the-reservoir-edge/RESULTS.md">plan, code and results</a>.</p>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

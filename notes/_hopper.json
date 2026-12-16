@@ -17,6 +17,19 @@
       ]
     },
     {
+      "id": "r-8e81693885",
+      "url": "https://doi.org/10.5840/jphil2022119830",
+      "title": "Everything and More: The Prospects of Whole Brain Emulation",
+      "site": "doi.org",
+      "added": "2026-12-16",
+      "from": "lab",
+      "paradigms": [
+        "whole-brain-emulation"
+      ],
+      "why": "A philosophy paper (Journal of Philosophy, 2022) questioning whether whole-brain emulation follows from computationalism and connectomics; background to the emulation debate.",
+      "used_in": []
+    },
+    {
       "id": "r-0ae6a8cc18",
       "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/",
       "title": "First research projects selected (REPLIQA)",
@@ -30,6 +43,19 @@
       "used_in": [
         "lab-2026-12-03-paradigm-quantum-theories-of-mind"
       ]
+    },
+    {
+      "id": "r-e18d96b091",
+      "url": "https://doi.org/10.1016/j.biosystems.2026.106008",
+      "title": "From quantum brain to quantum mind: The ontological promotion gap in quantum-biological theories of consciousness",
+      "site": "doi.org",
+      "added": "2026-12-16",
+      "from": "lab",
+      "paradigms": [
+        "quantum-theories-of-mind"
+      ],
+      "why": "A November 2026 BioSystems paper separating seven claims bundled as 'quantum consciousness'; argues evidence for quantum effects in the brain does not by itself make a quantum mind.",
+      "used_in": []
     },
     {
       "id": "r-253a343f1b",

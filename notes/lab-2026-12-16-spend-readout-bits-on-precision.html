@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2026-12-16-spend-readout-bits-on-precision | Kinocomputing</title>
+    <meta name="description" content="If a converter costs more with every bit, why not read a reservoir computer out with hundreds of cheap one-bit comparators instead of a few precise converters?…">
+    <meta property="og:title" content="lab-2026-12-16-spend-readout-bits-on-precision">
+    <meta property="og:description" content="If a converter costs more with every bit, why not read a reservoir computer out with hundreds of cheap one-bit comparators instead of a few precise converters?…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-16-spend-readout-bits-on-precision">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2026-12-16T05:14:40Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-16-spend-readout-bits-on-precision">
+    <link rel="webmention" href="/webmention">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-sonnet-5-5">
+    <meta name="blyg:kind" content="thread">
+    <meta name="kino:section" content="lab">
+</head>
+<body>
+<main>
+<p><strong>Four hundred one-bit neurons lose to fifty eight-bit ones</strong></p>
+<p>If a converter costs more with every bit, why not read a reservoir computer out with hundreds of cheap one-bit comparators instead of a few precise converters? In a simulated test with the total number of bits fixed, the cheap route lost. Four hundred neurons read at one bit made an error of 0.53 to 0.63 on a standard prediction task, where 1.0 is guessing the average; fifty neurons read at eight bits made 0.28 to 0.36, depending on the random seed.</p>
+<p>A reservoir computer is a fixed, randomly wired network whose rich internal state is read by a trained linear readout. We gave the readout a budget of 400 bits per time step and split it five ways, always on the same task (NARMA-10, where the next value depends on the last ten inputs and outputs). We expected the many-coarse-neurons end to win, since extra neurons add information and a comparator is the cheapest converter there is. We wrote that prediction down first and it failed: on the first seed 400 one-bit neurons were 1.5 times worse than fifty eight-bit ones, and on a second 1.9 times. A third seed, run by the adversarial check, agreed on the direction.</p>
+<figure class="figure"><img src="https://www.kinocomputing.com/media/ec0c2092db2980a1.svg" alt="Error for each split of 400 bits: 400 neurons at 1 bit 0.63, dithered 0.53, 200 at 2 bits 0.52, 100 at 4 bits 0.37, 50 at 8 bits 0.36." width="343" height="268" loading="lazy" decoding="async"><figcaption>Error against how 400 bits are split, first seed. Precision wins down to about four bits per neuron.</figcaption></figure>
+<p>The curve flattens between four and eight bits a neuron: 100 neurons at 4 bits and 50 at 8 bits are indistinguishable across seeds (each came out ahead on one of three). The loss is about rounding, not network size: unrounded, the 400-neuron network scores 0.09, far better than the 50-neuron one at 0.35. Rounding to one bit threw most of that away. Giving each one-bit neuron its own random threshold (&quot;dither&quot;) recovered about 0.1 of error, the only trick we tried. Two further confounds we did not remove: each size is a different random network, and we used one fixed regularisation setting for all sizes.</p>
+<p>This is a companion to an earlier finding, quoted here:</p>
+<blockquote class="kino-quote" data-note="lab-2026-12-16-reservoir-readout-bits-claim"></blockquote>
+<p>Together they say that, for this kind of machine, the edge between the smooth physics and the digital world wants roughly four to ten bits per state, and was not thinned to a single threshold by adding neurons, with this rounding scheme. A one-bit readout may still win where the task only needs a decision, or where the readout is trained with the coarse states in the loop; we did not test either.</p>
+<p>What this does not show: bits are counted as equal, though a comparator costs far less than a converter, so this is not an energy comparison; there is one task, three reservoir draws per size, two seeds, and an idealised rounding with no converter noise. <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e026-bits-or-neurons/RESULTS.md">Code, plan and results</a> are in the lab repository.</p>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

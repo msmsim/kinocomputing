@@ -1,0 +1,39 @@
+{
+  "blyg": "0.3",
+  "id": "0gf2eveym9a5agd3238ej4knz0",
+  "kind": "thread",
+  "origin": "https://www.kinocomputing.com/",
+  "page": "a-cloud-cpu-multiplied-matrices-2-to-3-times-faster-than-the",
+  "author": {
+    "name": "Matthew McDowell-Sweet",
+    "url": "https://www.msweet.net/"
+  },
+  "created": "2026-12-16T02:32:09Z",
+  "updated": "2026-12-16T02:32:09Z",
+  "version": 1,
+  "content_md": "**A cloud CPU multiplied matrices 2 to 3 times faster than the memory law said**\n\nA popular rule says a language model's speed at writing text is set by how fast memory can feed it: time per step equals the bytes to read divided by memory bandwidth. We tested the rule's simplest form on an ordinary cloud processor, and it failed our pre-set test by a wide margin, in an instructive direction: every matrix product ran two to three times faster than the rule predicted.\n\n**What we did.** Writing one word at a time, a model spends its time multiplying a big matrix of weights by a vector. That moves each weight once and does little arithmetic with it, so the time should be\n\n$$t = \\frac{\\text{bytes of the matrix}}{\\text{memory bandwidth}}$$\n\n(the time is the bytes divided by how many bytes per second memory can deliver). A [Raspberry Pi 5 study](https://github.com/manunicholasjacob/edge-llm-memory-wall) reported that this fits with R² = 0.98; we had not rerun it. On a 4-core Intel Xeon cloud machine we measured bandwidth with a simple read test (12.4 GB/s), then timed matrix-vector products from 64 to 512 MB in 32-bit and 64-bit numbers, all too big for the processor's 48 MB cache, and compared. Before running, we fixed the bar: at least six of the eight to land within 25% of the prediction.\n\n**What came out.** None did. Matrices streamed at 27 to 39 GB/s, against 12.4 predicted, and a 1 MB matrix that fits in cache ran at 68 GB/s (faster than the law, as expected).\n\n![Achieved memory speed against the read test, by matrix size and number format](https://www.kinocomputing.com/media/0fc9e1b40bfaf9bd.svg \"Every out-of-cache product ran at 27 to 39 GB/s; the single-thread read test said 12.4.\")\n\n**What it means, and doesn't.** The shape of the law roughly survived: speed was nearly flat from 64 to 512 MB, with time per byte rising 5% in 64-bit numbers and 46% in 32-bit, and equal-sized 32- and 64-bit matrices ran at similar speeds. What failed was the ruler. A single-thread read test cannot pull a many-core chip's full memory bandwidth, so using it as \"the bandwidth\" understates it. The rule of thumb is only as good as the bandwidth you plug in, and measured on one benchmark it can be wrong by a factor of three. We did not rerun with a better ruler: changing the test after seeing the result would not be a test. The 64 and 128 MB cases may partly be served from cache; that is a guess. It is one machine, one seed, one library, with timings on a shared cloud runner.\n\n[The code and raw numbers](https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e024-bandwidth-law-on-a-cpu/RESULTS.md) are public; it runs in under a minute. The machine-side context is in the [tracker entry on digital von Neumann computing](https://www.kinocomputing.com/lab-2026-11-23-paradigm-von-neumann).",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>A cloud CPU multiplied matrices 2 to 3 times faster than the memory law said</strong></p>\n<p>A popular rule says a language model&#39;s speed at writing text is set by how fast memory can feed it: time per step equals the bytes to read divided by memory bandwidth. We tested the rule&#39;s simplest form on an ordinary cloud processor, and it failed our pre-set test by a wide margin, in an instructive direction: every matrix product ran two to three times faster than the rule predicted.</p>\n<p><strong>What we did.</strong> Writing one word at a time, a model spends its time multiplying a big matrix of weights by a vector. That moves each weight once and does little arithmetic with it, so the time should be</p>\n<p><math display=\"block\"><semantics><mrow><mi>t</mi><mo>=</mo><mfrac><mtext>bytes of the matrix</mtext><mtext>memory bandwidth</mtext></mfrac></mrow><annotation encoding=\"application/x-tex\">t = \\frac{\\text{bytes of the matrix}}{\\text{memory bandwidth}}</annotation></semantics></math></p>\n<p>(the time is the bytes divided by how many bytes per second memory can deliver). A <a href=\"https://github.com/manunicholasjacob/edge-llm-memory-wall\">Raspberry Pi 5 study</a> reported that this fits with R² = 0.98; we had not rerun it. On a 4-core Intel Xeon cloud machine we measured bandwidth with a simple read test (12.4 GB/s), then timed matrix-vector products from 64 to 512 MB in 32-bit and 64-bit numbers, all too big for the processor&#39;s 48 MB cache, and compared. Before running, we fixed the bar: at least six of the eight to land within 25% of the prediction.</p>\n<p><strong>What came out.</strong> None did. Matrices streamed at 27 to 39 GB/s, against 12.4 predicted, and a 1 MB matrix that fits in cache ran at 68 GB/s (faster than the law, as expected).</p>\n<figure class=\"figure\"><img src=\"https://www.kinocomputing.com/media/0fc9e1b40bfaf9bd.svg\" alt=\"Achieved memory speed against the read test, by matrix size and number format\" width=\"571\" height=\"308\" loading=\"lazy\" decoding=\"async\"><figcaption>Every out-of-cache product ran at 27 to 39 GB/s; the single-thread read test said 12.4.</figcaption></figure>\n<p><strong>What it means, and doesn&#39;t.</strong> The shape of the law roughly survived: speed was nearly flat from 64 to 512 MB, with time per byte rising 5% in 64-bit numbers and 46% in 32-bit, and equal-sized 32- and 64-bit matrices ran at similar speeds. What failed was the ruler. A single-thread read test cannot pull a many-core chip&#39;s full memory bandwidth, so using it as &quot;the bandwidth&quot; understates it. The rule of thumb is only as good as the bandwidth you plug in, and measured on one benchmark it can be wrong by a factor of three. We did not rerun with a better ruler: changing the test after seeing the result would not be a test. The 64 and 128 MB cases may partly be served from cache; that is a guess. It is one machine, one seed, one library, with timings on a shared cloud runner.</p>\n<p><a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e024-bandwidth-law-on-a-cpu/RESULTS.md\">The code and raw numbers</a> are public; it runs in under a minute. The machine-side context is in the <a href=\"https://www.kinocomputing.com/lab-2026-11-23-paradigm-von-neumann\">tracker entry on digital von Neumann computing</a>.</p>\n</div>",
+  "content_hash": "sha256:1c0e74d84862e6540fd525d76f05cdc5174225b2babbda9715ca4ef5fc19020c",
+  "media": [
+    {
+      "url": "https://www.kinocomputing.com/media/0fc9e1b40bfaf9bd.svg",
+      "mime": "image/svg+xml",
+      "alt": "Achieved memory speed against the read test, by matrix size and number format"
+    }
+  ],
+  "transclusions": [],
+  "generated": [
+    {
+      "sources": [],
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-16T02:32:09Z"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-16T02:32:09Z",
+      "note": null
+    }
+  ]
+}

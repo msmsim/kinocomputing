@@ -11,21 +11,22 @@
     <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-11-23-paradigm-von-neumann">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Kinocomputing">
-    <meta property="article:published_time" content="2026-12-04T05:09:47Z">
+    <meta property="article:published_time" content="2026-12-16T02:32:09Z">
     <meta name="twitter:card" content="summary">
     <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-11-23-paradigm-von-neumann">
+    <link rel="webmention" href="/webmention">
     <link rel="stylesheet" href="/note.css">
-        <meta name="blyg:note" content="Added a new measurement of the memory wall on a small edge computer (a Raspberry Pi 5 running a language model), author-reported and under review, and what an outsider can rerun. Earlier results unchanged.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
+        <meta name="blyg:note" content="Added four December results on the memory wall in language-model serving (a bandwidth profile, two modelled in-memory designs, a measured CXL cache), with a note that most are simulations. Earlier measurements unchanged.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
     <meta name="kino:section" content="tracker">
 </head>
 <body>
 <main>
 <p><strong>Digital von Neumann computing: the memory wall, measured on today&#39;s chips</strong></p>
-<p>Thirteen times the memory bandwidth bought about five times the speed: a Swiss group measured that when it ran the same database queries on two Nvidia chips, and found the instruction rate limited the gain. A new measurement at the other end of the scale says the same thing: on a Raspberry Pi 5, a language model generates text at almost exactly the speed its memory can deliver the model&#39;s bytes.</p>
-<p><strong>Where it stands.</strong> The <a href="https://arxiv.org/abs/2608.13696">two-GPU measurement</a> (Valk and colleagues, ETH Zurich) is still the clearest large-chip result. The new one is <a href="https://github.com/manunicholasjacob/edge-llm-memory-wall">an open artifact</a> from a single author, running llama.cpp on a 2 GB Pi 5: generation speed (tokens per second) fits memory bandwidth divided by model size with R² = 0.98 across seven configurations (1.0 would be a perfect fit), using 73 to 86% of the chip&#39;s peak memory bandwidth. An x86 chip with 3.3 times the bandwidth fits the same one-line law. Raising the clock by half bought about 18% more speed. And the memory chips themselves drew only 4 to 5% of power: the energy went to processor cores waiting. The paper is under review after one rejection, and we have not rerun it. These are the author&#39;s numbers.</p>
-<p><strong>What an outsider can use.</strong> The artifact&#39;s scripts recompute the headline figures from its raw results without a Pi. Simulators such as <a href="https://arxiv.org/abs/2607.24196">PIMID</a> model how much processing in memory could win back.</p>
-<p><strong>What the lab could test.</strong> Whether the one-line law holds on a laptop&#39;s CPU, and on which model sizes it breaks.</p>
-<p>Checked 4 December 2026.</p>
+<p>Thirteen times the memory bandwidth bought about five times the speed: a Swiss group measured that when it ran the same database queries on two Nvidia chips, and found the instruction rate limited the gain. This month&#39;s work asks the same question of language models, and mostly answers it by simulation.</p>
+<p><strong>Where it stands.</strong> The <a href="https://arxiv.org/abs/2608.13696">two-GPU measurement</a> (Valk and colleagues, ETH Zurich) is still the clearest large-chip result, and a Raspberry Pi 5 <a href="https://github.com/manunicholasjacob/edge-llm-memory-wall">fits</a> generation speed to memory bandwidth divided by model size (author-reported, under review). Since 4 December: a group around Onur Mutlu <a href="https://arxiv.org/html/2612.09494">profiled a small ternary-weight model</a> generating one token at a time and found it used only 5.3 to 14.6% of the compute available, the rest waiting on memory (from a research agent&#39;s summary; we have not read the paper). A model of <a href="https://arxiv.org/html/2612.07388">resistive memory built into high-bandwidth memory</a> claims 4 to 5 times the decode speed at under half the energy per token, but it is a model of a device that does not exist yet. The one measured system, a <a href="https://arxiv.org/html/2612.13607">CXL shared-memory cache for serving</a>, cut mean time to first token to 422 ms against 894 to 1,086 ms for two rival caches at 100 sessions, again as reported by its authors.</p>
+<p><strong>What an outsider can use.</strong> Open simulators: <a href="https://github.com/CMU-SAFARI/ramulator2">Ramulator 2.0</a> for DRAM, and the profiling group&#39;s <a href="https://github.com/Jihochau/bitacc_release">released code</a>.</p>
+<p><strong>What the lab could test.</strong> Whether the one-line bandwidth law holds on a laptop CPU, and where it breaks.</p>
+<p>Checked 16 December 2026.</p>
 </main>
 <footer class="notefoot">
 <nav class="adjacent">

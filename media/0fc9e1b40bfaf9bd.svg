@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 571 308" width="571" height="308" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" data-forms="table">
+<text x="30" y="32.5" font-size="20" fill="#1a1a1a" font-weight="600">Matrix</text>
+<text x="127" y="32.5" font-size="20" fill="#1a1a1a" font-weight="600">Format</text>
+<text x="228" y="32.5" font-size="20" fill="#1a1a1a" font-weight="600">Achieved GB/s</text>
+<text x="401" y="32.5" font-size="20" fill="#1a1a1a" font-weight="600">Read test GB/s</text>
+<line x1="16" y1="44" x2="571" y2="44" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="99" y="68.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">64 MB</text>
+<text x="127" y="68.5" font-size="20" fill="#333333">float32</text>
+<text x="373" y="68.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">39.4</text>
+<text x="557" y="68.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">12.4</text>
+<line x1="16" y1="80" x2="571" y2="80" stroke="#a9c6ea" stroke-width="1"/>
+<text x="99" y="104.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">128 MB</text>
+<text x="127" y="104.5" font-size="20" fill="#333333">float32</text>
+<text x="373" y="104.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">33.0</text>
+<text x="557" y="104.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">12.4</text>
+<line x1="16" y1="116" x2="571" y2="116" stroke="#a9c6ea" stroke-width="1"/>
+<text x="99" y="140.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">256 MB</text>
+<text x="127" y="140.5" font-size="20" fill="#333333">float32</text>
+<text x="373" y="140.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">30.5</text>
+<text x="557" y="140.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">12.4</text>
+<line x1="16" y1="152" x2="571" y2="152" stroke="#a9c6ea" stroke-width="1"/>
+<text x="99" y="176.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">512 MB</text>
+<text x="127" y="176.5" font-size="20" fill="#333333">float32</text>
+<text x="373" y="176.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">27.0</text>
+<text x="557" y="176.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">12.4</text>
+<line x1="16" y1="188" x2="571" y2="188" stroke="#a9c6ea" stroke-width="1"/>
+<text x="99" y="212.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">64 MB</text>
+<text x="127" y="212.5" font-size="20" fill="#333333">float64</text>
+<text x="373" y="212.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">37.3</text>
+<text x="557" y="212.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">12.4</text>
+<line x1="16" y1="224" x2="571" y2="224" stroke="#a9c6ea" stroke-width="1"/>
+<text x="99" y="248.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">512 MB</text>
+<text x="127" y="248.5" font-size="20" fill="#333333">float64</text>
+<text x="373" y="248.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">35.7</text>
+<text x="557" y="248.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">12.4</text>
+<line x1="16" y1="260" x2="571" y2="260" stroke="#a9c6ea" stroke-width="1"/>
+<text x="99" y="284.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">1 MB</text>
+<text x="127" y="284.5" font-size="20" fill="#333333">float32</text>
+<text x="373" y="284.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">68.0</text>
+<text x="557" y="284.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">12.4</text>
+<line x1="16" y1="296" x2="571" y2="296" stroke="#1a1a1a" stroke-width="1"/>
+</svg>

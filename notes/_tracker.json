@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "source": "https://www.kinocomputing.com/alternative-paradigms",
   "groups": [
     {
@@ -8,7 +8,7 @@
         {
           "id": "von-neumann",
           "name": "Digital von Neumann computing",
-          "last_checked": "2026-12-04",
+          "last_checked": "2026-12-16",
           "entry": "lab-2026-11-23-paradigm-von-neumann"
         },
         {
@@ -213,7 +213,7 @@
         {
           "id": "quantum-theories-of-mind",
           "name": "Quantum theories of mind",
-          "last_checked": "2026-12-03",
+          "last_checked": "2026-12-16",
           "entry": "lab-2026-12-03-paradigm-quantum-theories-of-mind"
         },
         {

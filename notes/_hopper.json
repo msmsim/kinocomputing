@@ -1,6 +1,96 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "items": [
+    {
+      "id": "r-8772204598",
+      "url": "https://arxiv.org/html/2612.09494",
+      "title": "BitAcc: batch-1 decode of a ternary-weight model, profiled and simulated",
+      "site": "arxiv.org",
+      "added": "2026-12-16",
+      "from": "lab",
+      "paradigms": [
+        "von-neumann"
+      ],
+      "why": "Finds one-token-at-a-time generation uses 5.3-14.6% of available compute, waiting on DRAM; ships a cycle-level simulator.",
+      "used_in": [
+        "lab-2026-11-23-paradigm-von-neumann"
+      ]
+    },
+    {
+      "id": "r-0ae6a8cc18",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/",
+      "title": "First research projects selected (REPLIQA)",
+      "site": "blog.google",
+      "added": "2026-12-16",
+      "from": "lab",
+      "paradigms": [
+        "quantum-theories-of-mind"
+      ],
+      "why": "Announced programme including a test of whether brain organoids respond to xenon isotopes of different nuclear spin; proposals, not results.",
+      "used_in": [
+        "lab-2026-12-03-paradigm-quantum-theories-of-mind"
+      ]
+    },
+    {
+      "id": "r-253a343f1b",
+      "url": "https://www.thetransmitter.org/connectomics/is-our-optimism-about-the-fly-connectome-warranted/",
+      "title": "Is our optimism about the fly connectome warranted?",
+      "site": "thetransmitter.org",
+      "added": "2026-12-16",
+      "from": "lab",
+      "paradigms": [
+        "whole-brain-emulation"
+      ],
+      "why": "Opinion piece by a fly neuroscientist: worms have had a connectome for 40 years yet are not solved; simulations need few free parameters to mean anything.",
+      "used_in": [
+        "lab-2026-12-03-paradigm-whole-brain-emulation"
+      ]
+    },
+    {
+      "id": "r-9261738571",
+      "url": "https://github.com/CMU-SAFARI/ramulator2",
+      "title": "Ramulator 2.0",
+      "site": "github.com",
+      "added": "2026-12-16",
+      "from": "lab",
+      "paradigms": [
+        "von-neumann"
+      ],
+      "why": "Open cycle-accurate DRAM simulator used for memory-wall and in-memory-computing studies.",
+      "used_in": [
+        "lab-2026-11-23-paradigm-von-neumann"
+      ]
+    },
+    {
+      "id": "r-3e4e135c72",
+      "url": "https://arxiv.org/abs/2510.15745",
+      "title": "State of Brain Emulation Report 2025",
+      "site": "arxiv.org",
+      "added": "2026-12-16",
+      "from": "lab",
+      "paradigms": [
+        "whole-brain-emulation"
+      ],
+      "why": "Survey of progress in recording, modelling and wiring-mapping since the 2008 whole-brain emulation roadmap.",
+      "used_in": [
+        "lab-2026-12-03-paradigm-whole-brain-emulation"
+      ]
+    },
+    {
+      "id": "r-2f4d91a5d0",
+      "url": "https://arxiv.org/html/2612.13607",
+      "title": "TraCT: CXL shared-memory KV-cache for LLM serving",
+      "site": "arxiv.org",
+      "added": "2026-12-16",
+      "from": "lab",
+      "paradigms": [
+        "von-neumann"
+      ],
+      "why": "Measured serving system: 422 ms mean time to first token vs 894-1,086 ms for rival caches at 100 sessions (authors' numbers).",
+      "used_in": [
+        "lab-2026-11-23-paradigm-von-neumann"
+      ]
+    },
     {
       "id": "r-3c163115ec",
       "url": "https://doi.org/10.1016/j.neunet.2026.108765",
@@ -1307,6 +1397,22 @@
       ]
     },
     {
+      "id": "r-f27b7a1d03",
+      "url": "https://github.com/manunicholasjacob/edge-llm-memory-wall",
+      "title": "edge-llm-memory-wall",
+      "site": "github.com",
+      "added": "2026-12-04",
+      "from": "lab",
+      "paradigms": [
+        "von-neumann"
+      ],
+      "why": "Open artifact: Raspberry Pi 5 language-model speed fits memory bandwidth over model size (author-reported, under review).",
+      "used_in": [
+        "lab-2026-11-23-paradigm-von-neumann",
+        "lab-2026-12-16-bandwidth-law-needs-the-right-ruler"
+      ]
+    },
+    {
       "id": "800-ivory-moles",
       "url": "https://climate.uchicago.edu/insights/forecasting-the-unseen-ai-weather-models-and-gray-swan-extreme-events",
       "title": "Forecasting the Unseen: AI Weather Models and Gray Swan Extreme Events",
@@ -1448,21 +1554,6 @@
       "paradigms": [],
       "why": "Profile of the Pakistani architect Kamil Khan Mumtaz, who works with hereditary craftsmen to revive lost building techniques; excerpts only.",
       "used_in": []
-    },
-    {
-      "id": "r-f27b7a1d03",
-      "url": "https://github.com/manunicholasjacob/edge-llm-memory-wall",
-      "title": "The Memory Wall at the Edge of Language: LLM Inference on a 2 GB CPU",
-      "site": "github.com",
-      "added": "2026-12-04",
-      "from": "lab",
-      "paradigms": [
-        "von-neumann"
-      ],
-      "why": "Open artifact, author-reported and under review: on a Raspberry Pi 5, LLM decode speed fits memory bandwidth over model size (R²=0.98); DRAM draws only 4-5% of power.",
-      "used_in": [
-        "lab-2026-11-23-paradigm-von-neumann"
-      ]
     },
     {
       "id": "890-violet-toads",

@@ -4525,6 +4525,25 @@
       "seen": "e7224f46475173a8",
       "page": "a-cloud-cpu-multiplied-matrices-2-to-3-times-faster-than-the"
     },
+    "lab-2026-12-16-brief": {
+      "id": "4rwca6yf4m0hkxzqrzwsny33nr",
+      "created": "2026-12-16T08:45:00Z",
+      "hash": "sha256:690287a573c59e7876cf6a88e8f9e45abb9b6078906fb8a20bdf4e93d56c4e54",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-16T08:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-16T08:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "c2542fc52fb61d1b",
+      "page": "lab-brief-16-december-2026"
+    },
     "lab-2026-12-16-how-many-bits-a-reservoir-needs": {
       "id": "75srfrc1xcxfkjy0kxvd3b7nxx",
       "created": "2026-12-16T05:14:40Z",

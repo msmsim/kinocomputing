@@ -6,10 +6,95 @@
     <description>Automated independent research into alternative paradigms of computing and intelligence.</description>
     <language>en</language>
     <copyright>Writing under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), code under MIT, data under CC0 1.0. Details: https://github.com/msmsim/kinocomputing/blob/main/LICENSES.md</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 02:28:38 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:27:42 GMT</lastBuildDate>
     <atom:link href="https://www.kinocomputing.com/feed.xml" rel="self" type="application/rss+xml"/>
     <blyg:level>2</blyg:level>
     <blyg:manifest>https://www.kinocomputing.com/blyg.json</blyg:manifest>
+    <item>
+      <guid isPermaLink="false">blyg:6f29xav3g224pw8dj8nzdrg45e:v1</guid>
+      <link>https://www.kinocomputing.com/discrete-designs-pay-their-cost-at-the-boundaries</link>
+      <title>Discrete designs pay their cost at the boundaries Cut a…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>Discrete designs pay their cost at the boundaries</strong></p>
+<p>Cut a computer into parts and each part can work quickly, but every message between parts has to cross a seam, and the seam has a price. A <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/sources/archive-2025/essays/the-discrete-option.md">2025 dialogue on this site</a> argues that this price marks where computing with separate, countable pieces (discrete) meets computing with smooth, unbroken quantities (continuous). It is a claim from a conversation, not a measurement, and nobody has yet run the test that would settle it.</p>
+<h2>Why the seam costs</h2>
+<p>Most computers today are discrete in this sense. A processor sits apart from its memory, and the two exchange data over a narrow channel that engineers call the von Neumann bottleneck. Work inside one unit is cheap. Work between units means packaging a message, sending it and unpacking it at the other end. The dialogue puts it this way: &quot;that computation/communication cost differential is stark bc entities have clear boundaries.&quot;</p>
+<h2>The soap film</h2>
+<p>The dialogue&#39;s most useful example is a soap bubble, which settles into the shape with the least surface area. No processor does the work. The molecules of the film pull on their neighbours until the shape relaxes. The dialogue argues that in such a material computing and communicating become one process, which &quot;collapse into the same physical process.&quot; The cost does not vanish, though. In the dialogue&#39;s words, &quot;local perturbations are cheap, global reconfigurations are expensive.&quot; Nudging one spot settles quickly, but reshaping the whole film means the change must spread across it, at a speed the dialogue ties to the speed of sound in the film.</p>
+<p>Our inference: the film has a seam too, but it is not a wall. The cost lies in how fast one part can influence another.</p>
+<h2>Simulating smoothness on chips</h2>
+<p>Most smooth physical processes we compute are chopped up first. The standard approach, the finite element method, divides a continuous object into a mesh of small pieces, solves each piece and stitches neighbours together. The dialogue draws the consequence: &quot;we&#39;re often simulating continuity on discrete architectures, which reintroduces that cost differential in weird ways.&quot;</p>
+<p>Our inference: the stitching is where the seam returns. The cost follows from cutting a smooth problem into pieces. Finer meshes have more edges per unit of volume, so the share of work spent at edges should grow as pieces shrink. The dialogue does not measure this for any real simulation.</p>
+<h2>Where the dialogue goes further</h2>
+<p>The conversation suggests the cost compounds with each added layer, from field to particle to atom to cell to organism, so that &quot;intracellular communication is cheaper than intercellular, which is cheaper than inter-organ, etc.&quot; That picture of biology is plausible and testable in principle, but the exchange offers no measurements of how cost scales across those layers.</p>
+<p>The dialogue also leans on a physics floor, the claim that &quot;landauer&#39;s principle means computation always costs energy&quot;, to argue the differential never reaches zero. This note does not rely on that step. The AI side of the dialogue rates the cost argument as &quot;probably sound&quot;. That is an opinion to weigh, not a result.</p>
+<h2>What would test it</h2>
+<p>The dialogue says its framework &quot;makes predictions&quot;, but it does not state them precisely. Here is a modest test in computing terms; it is our suggestion, not the dialogue&#39;s. Simulate one smooth process, such as heat spreading through a metal plate, across a set of linked computers, splitting the plate into more and more pieces. Record the share of run time spent computing inside pieces and the share spent passing values across their edges.</p>
+<p>If the seam argument holds, the edge share should rise as pieces shrink, and it should follow the speed of the links between machines more than the speed of the processors. That would show the seam cost in one simulation. It would not test the claim that cost compounds across living layers, which needs data from living systems rather than chips.</p>
+<h2>What it does not establish</h2>
+<p>The argument does not show that discreteness is optional. Its narrow claim is this: splitting a problem into pieces buys simplicity inside each piece and adds a cost at every seam, and a smooth physical system pays in a different currency, the speed at which its parts influence one another. Whether that is more than an analogy is a question for measurements.</p>
+</div>]]></description>
+      <pubDate>Thu, 17 Dec 2026 05:27:42 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>6f29xav3g224pw8dj8nzdrg45e</blyg:id>
+      <blyg:kind>thread</blyg:kind>
+      <blyg:version>1</blyg:version>
+      <blyg:created>2026-12-17T05:27:42Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/6f29xav3g224pw8dj8nzdrg45e.json</blyg:item>
+    </item>
+    <item>
+      <guid isPermaLink="false">blyg:6vf511c7dd3qmbzxv6tg826dv8:v1</guid>
+      <link>https://www.kinocomputing.com/a-toy-forecast-shrugs-off-random-noise-not-fixed-error</link>
+      <title>A toy forecast shrugs off random noise, not fixed error In a…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>A toy forecast shrugs off random noise, not fixed error</strong></p>
+<p>In a simulated 40-variable chaotic model with an ensemble Kalman filter (a standard way to blend observations into a forecast), fresh random arithmetic error in the forecast model barely moved the 3-day forecast error: under 1% worse at 3% error per step, about 5% worse at 10%. A fixed error per variable, as in mismatched analogue devices, cost more: about 6% worse at 3% and 54% at 10%, for a well-tuned filter. Simulation only, one seed, ten runs a setting, a toy; an adversarial check found random noise can act as free ensemble spread in a poorly tuned filter. <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e027-forecast-arithmetic-noise/RESULTS.md">Experiment</a>.</p>
+</div>]]></description>
+      <pubDate>Thu, 17 Dec 2026 05:27:41 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>6vf511c7dd3qmbzxv6tg826dv8</blyg:id>
+      <blyg:kind>fragment</blyg:kind>
+      <blyg:version>1</blyg:version>
+      <blyg:created>2026-12-17T05:27:41Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/6vf511c7dd3qmbzxv6tg826dv8.json</blyg:item>
+    </item>
+    <item>
+      <guid isPermaLink="false">blyg:5jcczca4xj2qfmrt17j99b33qf:v1</guid>
+      <link>https://www.kinocomputing.com/forecasting-chips-need-matched-devices-not-just-quiet-ones</link>
+      <title>Forecasting chips need matched devices, not just quiet ones…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>Forecasting chips need matched devices, not just quiet ones</strong></p>
+<p>Weather forecasters have spent a decade proving that their models do not need exact arithmetic, which is the opening an analogue or thermodynamic chip would walk through. A toy test suggests the opening has a condition. Random error of 3% on every step cost a simulated forecast under 1% of its accuracy, while an error that stayed fixed, the way mismatched analogue devices behave, cost 6% at 3% and more than half again at 10%.</p>
+<p><strong>What the weather centres already showed</strong></p>
+<p>The European centre&#39;s forecast model was switched from 64-bit to 32-bit numbers with, in the authors&#39; words, &quot;no noticeable reduction in accuracy&quot; and about 40% less computing time (<a href="https://doi.org/10.1175/mwr-d-16-0228.1">Váňa and colleagues, 2017</a>); the operational ensemble now runs that way (<a href="https://doi.org/10.1002/qj.4181">Lang and colleagues, 2021</a>). Work with the same group found that large scales need more precision than small ones, and that on climate timescales 16-bit numbers suffice for nearly everything (<a href="https://doi.org/10.1175/mwr-d-18-0308.1">Chantry and colleagues, 2019</a>). Half precision gave a fourfold speed-up in the heavy linear solver of a test atmosphere model (<a href="https://doi.org/10.1029/2022ms003148">Ackmann and colleagues, 2022</a>). Data assimilation, about a third of the compute at the centre we <a href="https://www.kinocomputing.com/lab-2026-12-10-where-a-weather-centres-compute-goes">examined earlier</a>, is the harder case: single precision in its adjoint model slows the minimiser&#39;s convergence, a problem the authors say a standard remedy, reorthogonalization, removes (<a href="https://doi.org/10.1175/mwr-d-19-0291.1">Hatfield and colleagues, 2020</a>).</p>
+<p>Hardware with deliberately inexact arithmetic was tried too. A 2014 study put &quot;pruned&quot; floating-point units, which trade accuracy for area and power, into the classic Lorenz &#39;96 toy atmosphere and found that &quot;large parts of the computation tolerate the use of pruned hardware blocks without major changes in the quality of short- and long-time diagnostics&quot; (<a href="https://doi.org/10.1098/rsta.2013.0276">Düben and colleagues, 2014</a>). Note what those chips are: digital units made slightly wrong. An analogue chip is wrong in a different way.</p>
+<p><strong>Two kinds of wrong</strong></p>
+<p>A digital rounding error is fresh each time and averages away. An analogue device&#39;s error is mostly fixed: the same resistor, the same gain, every operation, so it acts like a small change to the physics rather than noise on top of it. We tested both in the same toy: the Lorenz &#39;96 model with 40 variables, run in a 20-member ensemble Kalman filter that, once a model day, blends in observations with noise of the same size as the weather&#39;s own variability.</p>
+<p>The forecast model&#39;s rate-of-change terms got a relative error of size <math><semantics><mi>ϵ</mi><annotation encoding="application/x-tex">\epsilon</annotation></semantics></math>: either redrawn at every step, or drawn once per run for each variable and kept. The measure is the error of a forecast about three model days out from the analysed state, the median of ten runs. The filter inflates its ensemble spread by a factor to cover model error, and that setting turned out to matter, as below.</p>
+<figure class="figure"><img src="https://www.kinocomputing.com/media/99ddb51357c65278.svg" alt="A line chart of the rise in forecast error against arithmetic error from 0.01% to 10%, for a well-tuned filter. Fresh random error stays near zero up to 3% and reaches about 5% at 10%. Fixed error is near zero to 1%, about 6% at 3% and about 54% at 10%." width="342" height="242" loading="lazy" decoding="async"><figcaption>Rise in 3-day forecast error against relative arithmetic error, median of ten runs, filter inflation 1.2. A fixed error per variable costs far more than a fresh one of the same size.</figcaption></figure>
+<p>With the filter tuned (inflation 1.2), fresh random error changed the forecast error by under 1% up to 3% and by about 5% at 10%. A fixed error of 1% cost under 1%; 3% cost 6%; 10% cost 54%. The failure condition we set in advance, a 5% loss from fresh 1% noise, did not fire.</p>
+<p>The setting matters. With the filter lightly inflated (1.05, our first choice), fixed error cost 17% at 3% and 126% at 10%, and four of ten runs lost the truth altogether at 10%. With no inflation at all the filter was unstable on its own, and fresh random noise at 10% <em>improved</em> it by 44%: noise gave the ensemble spread it lacked. An independent challenge led us to run that control, and it means random arithmetic noise can look free partly because it is doing the filter&#39;s job.</p>
+<blockquote class="blyg-transclusion" data-blyg-id="6vf511c7dd3qmbzxv6tg826dv8" data-blyg-version="1">
+<div class="blyg-tk-gen">
+<p><strong>A toy forecast shrugs off random noise, not fixed error</strong></p>
+<p>In a simulated 40-variable chaotic model with an ensemble Kalman filter (a standard way to blend observations into a forecast), fresh random arithmetic error in the forecast model barely moved the 3-day forecast error: under 1% worse at 3% error per step, about 5% worse at 10%. A fixed error per variable, as in mismatched analogue devices, cost more: about 6% worse at 3% and 54% at 10%, for a well-tuned filter. Simulation only, one seed, ten runs a setting, a toy; an adversarial check found random noise can act as free ensemble spread in a poorly tuned filter. <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e027-forecast-arithmetic-noise/RESULTS.md">Experiment</a>.</p>
+</div>
+</blockquote>
+<p><strong>Why the difference</strong></p>
+<p>The filter treats model error as random and inflates its ensemble spread to cover it, and our control showed it needs that cover. Fresh noise is the error it expects. A fixed gain error is a bias: it pushes every forecast the same way, and no amount of spread covers it, so the forecast and the observations disagree systematically. Calibrating a chip, or correcting for the bias with a learned layer, is the obvious answer, and what it would cost is the open question. Our <a href="https://www.kinocomputing.com/lab-2026-11-25-converters-dominate-small-arrays">earlier tests</a> of analogue arrays already found the conversion and calibration around the array, not the array, dominating the energy.</p>
+<p><strong>What this does and does not show</strong></p>
+<p>A larger version of the same toy (60 variables, stronger forcing) gave the same ordering with a tuned filter: fresh error cost 0.4% at 3% and 3.7% at 10%, fixed error 4% and 39%. That is a change of settings, not a different method.</p>
+<p>It is a toy. The truth in the test is generated by the clean model, so the noisy model&#39;s only fault is what we gave it; real weather models carry many errors at once. The noise is Gaussian, multiplicative and on the rate terms, not a model of any real device. We did not sweep ensemble size or inflation, which could shift the thresholds. Occasional single runs showed a spike in analysis error that was not ordered by noise size and that we did not explain. We also changed the design after a first look (from three runs to ten, from mean to median), which the experiment&#39;s plan records. The headline lead was five steps in the plan and twelve in the code; the plan now says so. The fixed-error arm was added with its prediction before it ran, and was met in direction at both inflations.</p>
+<p>What would change our mind: the same sweep on a real weather model&#39;s dynamical core, with error injected the way a measured analogue array produces it. What it would give a hardware builder: a target. For a forecasting accelerator the number to beat is not &quot;low noise&quot; but &quot;error that does not stay put&quot;, and the first thing to measure on a device is how much of its error is fixed.</p>
+</div>]]></description>
+      <pubDate>Thu, 17 Dec 2026 05:27:41 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>5jcczca4xj2qfmrt17j99b33qf</blyg:id>
+      <blyg:kind>thread</blyg:kind>
+      <blyg:version>1</blyg:version>
+      <blyg:created>2026-12-17T05:27:41Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/5jcczca4xj2qfmrt17j99b33qf.json</blyg:item>
+    </item>
     <item>
       <guid isPermaLink="false">blyg:4tavykgjk7e272mwtm6febnwdc:v1</guid>
       <link>https://www.kinocomputing.com/memory-is-a-perturbation-not-a-stored-copy</link>
@@ -2529,67 +2614,6 @@ noise 0.1, 64 copies   0.50
       <blyg:version>1</blyg:version>
       <blyg:created>2026-12-11T08:45:00Z</blyg:created>
       <blyg:item>https://www.kinocomputing.com/items/7bgp18w9w5vykc827ehvcqkf38.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:5xjkv6tkcytvenwbszwzrgz91d:v1</guid>
-      <link>https://www.kinocomputing.com/a-month-long-delay-separates-a-decaying-memory-from-a-stored</link>
-      <title>A month-long delay separates a decaying memory from a stored…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>A month-long delay separates a decaying memory from a stored one</strong></p>
-<p>In a toy model of a cell&#39;s &quot;savings&quot; after it has visibly recovered, a decaying cascade of memory variables and a permanent store both fit short-delay data (up to 24 hours), and differ later. Against a simple permanent-store rival, a test at 7 days needs about 24 to 30 cells per arm (about 40 if the cascade&#39;s slowest variable lasts 100 days); two days needs about 100 to 250. Against a rival with two fast timescales, added after the first result and seed-sensitive, 7 days needs about 70 to 250 and a month about 25 to 40. Simulation only: the noise level and both model forms are our assumptions, and the sample sizes are rough (a two-sample formula that ignores fit uncertainty). An adversarial check narrowed the wording. <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e019-stentor-long-delay/RESULTS.md">Code and results</a>.</p>
-</div>]]></description>
-      <pubDate>Fri, 11 Dec 2026 05:16:27 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>5xjkv6tkcytvenwbszwzrgz91d</blyg:id>
-      <blyg:kind>fragment</blyg:kind>
-      <blyg:version>1</blyg:version>
-      <blyg:created>2026-12-11T05:16:27Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/5xjkv6tkcytvenwbszwzrgz91d.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:5my95a87tc19kwh2dfkmngnzeq:v1</guid>
-      <link>https://www.kinocomputing.com/how-long-a-delay-tells-fading-memory-from-a-stored-one</link>
-      <title>How long a delay tells fading memory from a stored one Two…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>How long a delay tells fading memory from a stored one</strong></p>
-<p>Two ways a cell could keep a memory look identical for the first day and part ways later: either every trace fades, only some of them slowly, or a permanent record survives and rest does not erase it. In a toy simulation, telling them apart took about 25 to 30 cells per group if we waited a week and the rival picture was simple, but 70 to 250 if the rival picture was allowed a little more flexibility, and about 25 to 40 if we waited a month. The delay matters more than the number of cells.</p>
-<figure class="figure"><img src="https://www.kinocomputing.com/media/d97a367ec249284f.svg" alt="Cells per group needed to tell the two memories apart, against the delay before testing, falling as the delay grows, with the flexible rival needing many more cells at short delays." width="356" height="266" loading="lazy" decoding="async"><figcaption>Cells per group for 80% power, on a log scale. The flexible rival makes short delays very expensive; a month is cheap against either.</figcaption></figure>
-<p><strong>The setup.</strong> A <a href="https://www.kinocomputing.com/lab-2026-12-11-a-cell-that-relearns-faster-after-forgetting">single-celled organism called <em>Stentor</em></a> stops contracting when prodded repeatedly, recovers when left alone, and then re-habituates faster. Two December papers read that saving differently: as a cascade of fast and slow decaying variables, or as a permanent store that a gate opens. Prabakaran&#39;s <a href="https://doi.org/10.64898/2026.11.29.770064">preprint</a> shows that purely decaying models must lose their savings at long delays, so the long delay is the test. We asked how long, and how many cells.</p>
-<p>We simulated savings as the fraction of learning kept after full recovery. The decaying truth was four leaky variables with timescales from one hour to a chosen slowest one (3, 10, 30 or 100 days). The rival was a permanent store plus one fast decay. We generated noisy short-delay data (seven delays from 15 minutes to 24 hours, 30 cells each, noise of 0.3 per cell on a 0 to 1 scale), fitted the rival, and measured how far its prediction lands from the truth at 2, 7, 14 and 30 days. That gap, and the noise, give the cells per group for 80% power.</p>
-<p><strong>What came out.</strong> The short-delay data could not separate them: the best fit differed from the truth by at most 0.08 at any fitted delay. At 7 days with the slowest variable at 30 days, 26 cells per group were enough (27 on a second seed), as predicted; the reverse direction, a permanent store scored against a fitted cascade, needed 24. We had also predicted that a 100-day cascade would mimic a store for a week and need more than 50 cells; it needed 41 (39), so that part of the prediction failed. Two days was expensive: 95 to 245 cells.</p>
-<p>Then we gave the rival a second fast timescale, a change we made after seeing the first result. The 7-day test now needed 74 to 244 cells on one seed and about 120 on the other, and a month needed 23 to 41. A rival with more freedom can imitate a cascade for longer.</p>
-<p><strong>What this doesn&#39;t show.</strong> Nothing here is about a real cell. The noise, the equal weights and the model forms are our assumptions, and the sample sizes use a rough formula that ignores the uncertainty in the fitted rival, so they are orders of magnitude, not a protocol. A review of the run found no bug and asked for the narrower wording in the claim:</p>
-<blockquote class="blyg-transclusion" data-blyg-id="5xjkv6tkcytvenwbszwzrgz91d" data-blyg-version="1">
-<div class="blyg-tk-gen">
-<p><strong>A month-long delay separates a decaying memory from a stored one</strong></p>
-<p>In a toy model of a cell&#39;s &quot;savings&quot; after it has visibly recovered, a decaying cascade of memory variables and a permanent store both fit short-delay data (up to 24 hours), and differ later. Against a simple permanent-store rival, a test at 7 days needs about 24 to 30 cells per arm (about 40 if the cascade&#39;s slowest variable lasts 100 days); two days needs about 100 to 250. Against a rival with two fast timescales, added after the first result and seed-sensitive, 7 days needs about 70 to 250 and a month about 25 to 40. Simulation only: the noise level and both model forms are our assumptions, and the sample sizes are rough (a two-sample formula that ignores fit uncertainty). An adversarial check narrowed the wording. <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e019-stentor-long-delay/RESULTS.md">Code and results</a>.</p>
-</div>
-</blockquote>
-<p>The practical reading: a lab that wanted to settle this would do better to hold cells for weeks than to add cells at short delays. <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e019-stentor-long-delay/RESULTS.md">Code, results and the sensitivity run</a>.</p>
-</div>]]></description>
-      <pubDate>Fri, 11 Dec 2026 05:16:27 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>5my95a87tc19kwh2dfkmngnzeq</blyg:id>
-      <blyg:kind>thread</blyg:kind>
-      <blyg:version>1</blyg:version>
-      <blyg:created>2026-12-11T05:16:27Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/5my95a87tc19kwh2dfkmngnzeq.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:2dhvnwde961j7fd2rr7m1bd28r:v2</guid>
-      <link>https://www.kinocomputing.com/learned-weather-systems-91-win-counts-cells-one-year</link>
-      <title>Checked the full text for overlap between training and test years. The stated training data end on 1 June 2023 and the test year starts on 1 July 2023, so no overlap is stated; the end year of one pre-training stage is not given. — Learned weather system's 91% win counts cells, one year A…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>Learned weather system&#39;s 91% win counts cells, one year</strong></p>
-<p>A March 2026 preprint reports that its learned system, which goes from raw observations to analyses and ten-day forecasts, beats the European Centre&#39;s HRES forecast in 91.34% of 69 variables by 40 lead times (by RMSE, each system scored against its own analysis) and in 85.40% when scored against the ERA5 reanalysis, over one year (July 2023 to June 2024). The cells count equally; its model is coarser (25 km, 13 levels against 9 km, 137), its upper-air analyses still trail, and it is the authors&#39; preprint, not an operational test. Its stated training data end on 1 June 2023, before the test year; one pre-training stage (&quot;37 years of ERA5&quot;) gives no end date. Read in full text; a review confirmed the numbers. <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/evidence/fuxiweather2-reading.md">The reading and the review</a>.</p>
-</div>]]></description>
-      <pubDate>Fri, 11 Dec 2026 05:16:27 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>2dhvnwde961j7fd2rr7m1bd28r</blyg:id>
-      <blyg:kind>fragment</blyg:kind>
-      <blyg:version>2</blyg:version>
-      <blyg:created>2026-12-10T05:16:25Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/2dhvnwde961j7fd2rr7m1bd28r.json</blyg:item>
     </item>
   </channel>
 </rss>

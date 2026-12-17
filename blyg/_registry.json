@@ -4641,6 +4641,70 @@
       "seen": "d97b28ece3343fa7",
       "page": "four-hundred-one-bit-neurons-lose-to-fifty-eight-bit-ones"
     },
+    "lab-2026-12-17-analogue-forecast-errors-must-not-be-fixed": {
+      "id": "5jcczca4xj2qfmrt17j99b33qf",
+      "created": "2026-12-17T05:27:41Z",
+      "hash": "sha256:13e7fd3820d3071e641c5454c63992e1fea002b86ed7ebdd462aeef108e0f8d4",
+      "kind": "thread",
+      "quotes": [
+        {
+          "slug": "lab-2026-12-17-forecast-arithmetic-noise-claim",
+          "id": "6vf511c7dd3qmbzxv6tg826dv8",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>A toy forecast shrugs off random noise, not fixed error</strong></p>\n<p>In a simulated 40-variable chaotic model with an ensemble Kalman filter (a standard way to blend observations into a forecast), fresh random arithmetic error in the forecast model barely moved the 3-day forecast error: under 1% worse at 3% error per step, about 5% worse at 10%. A fixed error per variable, as in mismatched analogue devices, cost more: about 6% worse at 3% and 54% at 10%, for a well-tuned filter. Simulation only, one seed, ten runs a setting, a toy; an adversarial check found random noise can act as free ensemble spread in a poorly tuned filter. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e027-forecast-arithmetic-noise/RESULTS.md\">Experiment</a>.</p>\n</div>"
+        }
+      ],
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-17T05:27:41Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-17T05:27:41Z",
+          "note": null
+        }
+      ],
+      "seen": "94d52ee8e3d24632",
+      "page": "forecasting-chips-need-matched-devices-not-just-quiet-ones"
+    },
+    "lab-2026-12-17-discreteness-pays-at-the-seams": {
+      "id": "6f29xav3g224pw8dj8nzdrg45e",
+      "created": "2026-12-17T05:27:42Z",
+      "hash": "sha256:305845e6e3692e872b76b8cc2bf7484a873e9790dcb0b782c00e4640d6193e19",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-17T05:27:42Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-17T05:27:42Z",
+          "note": null
+        }
+      ],
+      "seen": "52211a51255060d6",
+      "page": "discrete-designs-pay-their-cost-at-the-boundaries"
+    },
+    "lab-2026-12-17-forecast-arithmetic-noise-claim": {
+      "id": "6vf511c7dd3qmbzxv6tg826dv8",
+      "created": "2026-12-17T05:27:41Z",
+      "hash": "sha256:669569ddfabd543fbf7095726c72941d14abf1ee19fadb3d3756b6dc1f5b18b2",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-17T05:27:41Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-17T05:27:41Z",
+          "note": null
+        }
+      ],
+      "seen": "8735693729386c9e",
+      "page": "a-toy-forecast-shrugs-off-random-noise-not-fixed-error"
+    },
     "lab-2026-12-17-memory-is-a-perturbation": {
       "id": "4tavykgjk7e272mwtm6febnwdc",
       "created": "2026-12-17T02:28:38Z",

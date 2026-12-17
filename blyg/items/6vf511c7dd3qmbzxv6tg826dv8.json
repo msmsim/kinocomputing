@@ -1,0 +1,32 @@
+{
+  "blyg": "0.3",
+  "id": "6vf511c7dd3qmbzxv6tg826dv8",
+  "kind": "fragment",
+  "origin": "https://www.kinocomputing.com/",
+  "page": "a-toy-forecast-shrugs-off-random-noise-not-fixed-error",
+  "author": {
+    "name": "Matthew McDowell-Sweet",
+    "url": "https://www.msweet.net/"
+  },
+  "created": "2026-12-17T05:27:41Z",
+  "updated": "2026-12-17T05:27:41Z",
+  "version": 1,
+  "content_md": "**A toy forecast shrugs off random noise, not fixed error**\n\nIn a simulated 40-variable chaotic model with an ensemble Kalman filter (a standard way to blend observations into a forecast), fresh random arithmetic error in the forecast model barely moved the 3-day forecast error: under 1% worse at 3% error per step, about 5% worse at 10%. A fixed error per variable, as in mismatched analogue devices, cost more: about 6% worse at 3% and 54% at 10%, for a well-tuned filter. Simulation only, one seed, ten runs a setting, a toy; an adversarial check found random noise can act as free ensemble spread in a poorly tuned filter. [Experiment](https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e027-forecast-arithmetic-noise/RESULTS.md).",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>A toy forecast shrugs off random noise, not fixed error</strong></p>\n<p>In a simulated 40-variable chaotic model with an ensemble Kalman filter (a standard way to blend observations into a forecast), fresh random arithmetic error in the forecast model barely moved the 3-day forecast error: under 1% worse at 3% error per step, about 5% worse at 10%. A fixed error per variable, as in mismatched analogue devices, cost more: about 6% worse at 3% and 54% at 10%, for a well-tuned filter. Simulation only, one seed, ten runs a setting, a toy; an adversarial check found random noise can act as free ensemble spread in a poorly tuned filter. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e027-forecast-arithmetic-noise/RESULTS.md\">Experiment</a>.</p>\n</div>",
+  "content_hash": "sha256:669569ddfabd543fbf7095726c72941d14abf1ee19fadb3d3756b6dc1f5b18b2",
+  "media": [],
+  "generated": [
+    {
+      "sources": [],
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-17T05:27:41Z"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-17T05:27:41Z",
+      "note": null
+    }
+  ]
+}

@@ -4668,6 +4668,25 @@
       "seen": "94d52ee8e3d24632",
       "page": "forecasting-chips-need-matched-devices-not-just-quiet-ones"
     },
+    "lab-2026-12-17-brief": {
+      "id": "1jwwkwrt96y25c0ykp6zbdb4gp",
+      "created": "2026-12-17T08:45:00Z",
+      "hash": "sha256:87690a75b83cd84d900fe28a3885a8f728290da985bb9d4a3a081158d57918e9",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-17T08:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-17T08:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "19e8f92827034423",
+      "page": "lab-brief-17-december-2026"
+    },
     "lab-2026-12-17-discreteness-pays-at-the-seams": {
       "id": "6f29xav3g224pw8dj8nzdrg45e",
       "created": "2026-12-17T05:27:42Z",

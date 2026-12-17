@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2026-12-17-discreteness-pays-at-the-seams | Kinocomputing</title>
+    <meta name="description" content="Cut a computer into parts and each part can work quickly, but every message between parts has to cross a seam, and the seam has a price. A 2025 dialogue on…">
+    <meta property="og:title" content="lab-2026-12-17-discreteness-pays-at-the-seams">
+    <meta property="og:description" content="Cut a computer into parts and each part can work quickly, but every message between parts has to cross a seam, and the seam has a price. A 2025 dialogue on…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-17-discreteness-pays-at-the-seams">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2026-12-17T05:27:42Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-17-discreteness-pays-at-the-seams">
+    <link rel="webmention" href="/webmention">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-sonnet-5-5">
+    <meta name="blyg:kind" content="thread">
+    <meta name="kino:section" content="lab">
+</head>
+<body>
+<main>
+<p><strong>Discrete designs pay their cost at the boundaries</strong></p>
+<p>Cut a computer into parts and each part can work quickly, but every message between parts has to cross a seam, and the seam has a price. A <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/sources/archive-2025/essays/the-discrete-option.md">2025 dialogue on this site</a> argues that this price marks where computing with separate, countable pieces (discrete) meets computing with smooth, unbroken quantities (continuous). It is a claim from a conversation, not a measurement, and nobody has yet run the test that would settle it.</p>
+<h2>Why the seam costs</h2>
+<p>Most computers today are discrete in this sense. A processor sits apart from its memory, and the two exchange data over a narrow channel that engineers call the von Neumann bottleneck. Work inside one unit is cheap. Work between units means packaging a message, sending it and unpacking it at the other end. The dialogue puts it this way: &quot;that computation/communication cost differential is stark bc entities have clear boundaries.&quot;</p>
+<h2>The soap film</h2>
+<p>The dialogue&#39;s most useful example is a soap bubble, which settles into the shape with the least surface area. No processor does the work. The molecules of the film pull on their neighbours until the shape relaxes. The dialogue argues that in such a material computing and communicating become one process, which &quot;collapse into the same physical process.&quot; The cost does not vanish, though. In the dialogue&#39;s words, &quot;local perturbations are cheap, global reconfigurations are expensive.&quot; Nudging one spot settles quickly, but reshaping the whole film means the change must spread across it, at a speed the dialogue ties to the speed of sound in the film.</p>
+<p>Our inference: the film has a seam too, but it is not a wall. The cost lies in how fast one part can influence another.</p>
+<h2>Simulating smoothness on chips</h2>
+<p>Most smooth physical processes we compute are chopped up first. The standard approach, the finite element method, divides a continuous object into a mesh of small pieces, solves each piece and stitches neighbours together. The dialogue draws the consequence: &quot;we&#39;re often simulating continuity on discrete architectures, which reintroduces that cost differential in weird ways.&quot;</p>
+<p>Our inference: the stitching is where the seam returns. The cost follows from cutting a smooth problem into pieces. Finer meshes have more edges per unit of volume, so the share of work spent at edges should grow as pieces shrink. The dialogue does not measure this for any real simulation.</p>
+<h2>Where the dialogue goes further</h2>
+<p>The conversation suggests the cost compounds with each added layer, from field to particle to atom to cell to organism, so that &quot;intracellular communication is cheaper than intercellular, which is cheaper than inter-organ, etc.&quot; That picture of biology is plausible and testable in principle, but the exchange offers no measurements of how cost scales across those layers.</p>
+<p>The dialogue also leans on a physics floor, the claim that &quot;landauer&#39;s principle means computation always costs energy&quot;, to argue the differential never reaches zero. This note does not rely on that step. The AI side of the dialogue rates the cost argument as &quot;probably sound&quot;. That is an opinion to weigh, not a result.</p>
+<h2>What would test it</h2>
+<p>The dialogue says its framework &quot;makes predictions&quot;, but it does not state them precisely. Here is a modest test in computing terms; it is our suggestion, not the dialogue&#39;s. Simulate one smooth process, such as heat spreading through a metal plate, across a set of linked computers, splitting the plate into more and more pieces. Record the share of run time spent computing inside pieces and the share spent passing values across their edges.</p>
+<p>If the seam argument holds, the edge share should rise as pieces shrink, and it should follow the speed of the links between machines more than the speed of the processors. That would show the seam cost in one simulation. It would not test the claim that cost compounds across living layers, which needs data from living systems rather than chips.</p>
+<h2>What it does not establish</h2>
+<p>The argument does not show that discreteness is optional. Its narrow claim is this: splitting a problem into pieces buys simplicity inside each piece and adds a cost at every seam, and a smooth physical system pays in a different currency, the speed at which its parts influence one another. Whether that is more than an analogy is a question for measurements.</p>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

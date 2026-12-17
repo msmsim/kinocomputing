@@ -75,6 +75,84 @@
       ]
     },
     {
+      "id": "r-1c2da96aca",
+      "url": "https://doi.org/10.1029/2022ms003148",
+      "title": "Mixed-Precision for Linear Solvers in Global Geophysical Flows",
+      "site": "doi.org",
+      "added": "2026-12-17",
+      "from": "lab",
+      "paradigms": [],
+      "why": "Half precision in the key components of a weather model's elliptic solver gave a fourfold speed-up on reduced-precision hardware in a shallow-water test.",
+      "used_in": [
+        "lab-2026-12-17-analogue-forecast-errors-must-not-be-fixed"
+      ]
+    },
+    {
+      "id": "r-3f6933e743",
+      "url": "https://doi.org/10.1002/qj.4181",
+      "title": "More accuracy with less precision",
+      "site": "doi.org",
+      "added": "2026-12-17",
+      "from": "lab",
+      "paradigms": [],
+      "why": "How single precision let ECMWF raise the ensemble's vertical resolution from 91 to 137 levels earlier than planned, with no loss of forecast accuracy.",
+      "used_in": [
+        "lab-2026-12-17-analogue-forecast-errors-must-not-be-fixed"
+      ]
+    },
+    {
+      "id": "r-6fa8a91a52",
+      "url": "https://doi.org/10.1098/rsta.2013.0276",
+      "title": "On the use of inexact, pruned hardware in atmospheric modelling",
+      "site": "doi.org",
+      "added": "2026-12-17",
+      "from": "lab",
+      "paradigms": [],
+      "why": "Software emulation of pruned floating-point hardware in the Lorenz '96 toy atmosphere: large parts of the computation tolerate it without major loss of forecast quality.",
+      "used_in": [
+        "lab-2026-12-17-analogue-forecast-errors-must-not-be-fixed"
+      ]
+    },
+    {
+      "id": "r-0d9c713cd2",
+      "url": "https://doi.org/10.1175/mwr-d-18-0308.1",
+      "title": "Scale-Selective Precision for Weather and Climate Forecasting",
+      "site": "doi.org",
+      "added": "2026-12-17",
+      "from": "lab",
+      "paradigms": [],
+      "why": "Large length scales need more numerical precision than small ones; on climate timescales half precision suffices for everything but global means.",
+      "used_in": [
+        "lab-2026-12-17-analogue-forecast-errors-must-not-be-fixed"
+      ]
+    },
+    {
+      "id": "r-1894e1fe97",
+      "url": "https://doi.org/10.1175/mwr-d-16-0228.1",
+      "title": "Single Precision in Weather Forecasting Models: An Evaluation with the IFS",
+      "site": "doi.org",
+      "added": "2026-12-17",
+      "from": "lab",
+      "paradigms": [],
+      "why": "ECMWF's forecast model run in 32-bit instead of 64-bit: no noticeable loss of accuracy and about 40% less computing time, the basis for single-precision operations.",
+      "used_in": [
+        "lab-2026-12-17-analogue-forecast-errors-must-not-be-fixed"
+      ]
+    },
+    {
+      "id": "r-5d9267cbd6",
+      "url": "https://doi.org/10.1175/mwr-d-19-0291.1",
+      "title": "Single-Precision in the Tangent-Linear and Adjoint Models of Incremental 4D-Var",
+      "site": "doi.org",
+      "added": "2026-12-17",
+      "from": "lab",
+      "paradigms": [],
+      "why": "Single precision in 4D-Var data assimilation slows the minimiser; reorthogonalization is shown to remove the problem, in a two-layer toy model.",
+      "used_in": [
+        "lab-2026-12-17-analogue-forecast-errors-must-not-be-fixed"
+      ]
+    },
+    {
       "id": "r-42f4b6c3bf",
       "url": "https://arxiv.org/abs/2610.33193",
       "title": "The Thermodynamic Complexity of Circuits",

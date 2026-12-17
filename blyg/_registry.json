@@ -502,7 +502,7 @@
     "lab-2026-11-21-paradigm-tracker": {
       "id": "05k1r8wa7abkyh5vpm5n3d5ehv",
       "created": "2026-11-23T11:06:21Z",
-      "hash": "sha256:cb69959df30645e0bfa64ce600841ee9ba9a58e2a48a775903301366851abcb6",
+      "hash": "sha256:1ce77dd0b68eaa2fb45d375218748bd1ffe71100732b5b69da8a73885ecc9dc2",
       "kind": "thread",
       "quotes": [
         {
@@ -514,14 +514,14 @@
         {
           "slug": "lab-2026-11-23-paradigm-gpus",
           "id": "0p0h1w1qy0mvg576tk10hc1p8z",
-          "version": 2,
-          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>GPUs: the leaderboard is public, the energy numbers aren&#39;t</strong></p>\n<p>Thousands of simple cores doing the same operation on big arrays, which happens to be what neural-network maths needs.</p>\n<p><strong>Where it stands.</strong> The one independent yardstick is MLPerf, the industry&#39;s shared benchmark. Its <a href=\"https://mlcommons.org/2026/06/mlperf-training-v6-0-results/\">June 2026 training round</a> drew 95 systems on 13 kinds of accelerator. Nvidia&#39;s blog reports its GB300 systems <a href=\"https://developer.nvidia.com/blog/nvidia-blackwell-tops-mlperf-training-6-0-with-industry-leading-scale-and-performance/\">training a 671-billion-parameter DeepSeek model in about two minutes on 8,192 GPUs</a>. Those are submitted results, and the MLPerf announcement we read reports no power or energy figures. Memory is now as much a headline as speed: Nvidia lists <a href=\"https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72/\">288 GB per Rubin GPU</a>, a vendor specification, not an independent measurement.</p>\n<p><strong>New, from China.</strong> A cross-layer study of language-model inference on phones, <a href=\"https://doi.org/10.1145/3857370\"><em>Is your NPU ready for LLMs?</em></a>, measured five software frameworks on CPU, GPU and neural-processing-unit backends, with a purpose-built power profiler, to find where energy and speed go. We read the abstract only; it reports that mobile inference is constrained by hardware inefficiencies.</p>\n<p><strong>What an outsider can use.</strong> MLPerf results and code are <a href=\"https://github.com/mlcommons/training_results_v6.0\">public on GitHub</a>; the <a href=\"https://github.com/ml-energy/zeus\">Zeus toolkit</a> measures a GPU&#39;s energy per job.</p>\n<p><strong>What the lab could test.</strong> Energy per token against batch size and numeric precision on any rentable GPU.</p>\n<p>Checked 4 December 2026.</p>\n</div>"
+          "version": 3,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>GPUs: the leaderboard is public, the energy numbers aren&#39;t</strong></p>\n<p>Thousands of simple cores doing the same operation on big arrays, which happens to be what neural-network maths needs.</p>\n<p><strong>Where it stands.</strong> The one independent yardstick is MLPerf, the industry&#39;s shared benchmark. Its <a href=\"https://mlcommons.org/2026/06/mlperf-training-v6-0-results/\">June 2026 training round</a> drew 95 systems on 13 kinds of accelerator. Nvidia&#39;s blog reports its GB300 systems <a href=\"https://developer.nvidia.com/blog/nvidia-blackwell-tops-mlperf-training-6-0-with-industry-leading-scale-and-performance/\">training a 671-billion-parameter DeepSeek model in about two minutes on 8,192 GPUs</a>. Those are submitted results; the announcement reports no energy figures.</p>\n<p><strong>New in December.</strong> Work now targets idle silicon in language-model serving. <a href=\"https://arxiv.org/abs/2612.16178\">Edro</a> lets a background job borrow a GPU&#39;s memory bandwidth at microsecond scale while a latency-critical one keeps its deadlines; <a href=\"https://arxiv.org/abs/2612.10291\">a token cost model</a>, built from DeepSeek&#39;s published data, derives cost per token from capital, operating cost and utilisation; <a href=\"https://arxiv.org/abs/2612.12957\">QScientist</a> has an agent search for quantisation recipes. Abstracts only; none is peer reviewed. From Türkiye, a Koç University-led <a href=\"https://doi.org/10.1145/3813799\">survey of GPU-to-GPU communication</a> (June) argues the CPU is being cut out of that path.</p>\n<p><strong>What an outsider can use.</strong> MLPerf&#39;s <a href=\"https://github.com/mlcommons/training_results_v6.0\">public results</a>; the <a href=\"https://github.com/ml-energy/zeus\">Zeus toolkit</a>; and a new MIT-licensed <a href=\"https://github.com/moshesipper/gpu-energy-bench\">GPU energy-per-token benchmark</a> that sweeps batch size, power limit and clock lock using the GPU&#39;s own energy counters (unreviewed by us).</p>\n<p><strong>What the lab could test.</strong> Energy per token against batch size and numeric precision on a rentable GPU, using that benchmark.</p>\n<p>Checked 17 December 2026.</p>\n</div>"
         },
         {
           "slug": "lab-2026-11-23-paradigm-ai-accelerators",
           "id": "7n6wjmzjnnv5ytgy7j4hr2zvz8",
-          "version": 2,
-          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>AI accelerators: who wins depends on the model and precision</strong></p>\n<p>Chips stripped to what neural networks need (TPUs, Cerebras, Groq): less general, still digital at heart.</p>\n<p><strong>Where it stands.</strong> The cleanest comparison is still a benchmark run by SemiAnalysis, <a href=\"https://inferencex.semianalysis.com/hardware/tpu-v7-ironwood-vs-gb300-nvl72-agentx-results\">InferenceX</a>: Google&#39;s TPU v7 beats Nvidia&#39;s GB300 rack by 1.85 times per dollar on one model at 8-bit precision, but loses (0.54 times) when the Nvidia system runs at 4-bit. Its per-megawatt figures use assumed power ratings, not measured power. New since 23 November: Cerebras says its <a href=\"https://www.cerebras.ai/blog/cerebras-launches-disaggregated-inference\">disaggregated inference</a>, GPUs for prompt processing and its wafer-scale chips for output generation, is in production and gives five times more tokens per megawatt at the same speed. That is a vendor claim on its own traffic, with no baseline or method published. A <a href=\"https://doi.org/10.5281/zenodo.24559922\">review of 92 energy-measurement studies</a> (a preprint, 26 November) argues that reported inference efficiency depends on operating conditions and on how energy is measured, which is why vendor numbers don&#39;t compare. In Korea, a team&#39;s <a href=\"https://arxiv.org/abs/2612.04439\">EMLUT</a> (arXiv, 2 December) targets the activation and softmax steps that become the bottleneck once matrix multiplies are cheap; we have read the abstract only.</p>\n<p><strong>What an outsider can use.</strong> MLPerf&#39;s public results; <a href=\"https://docs.jax.dev/en/latest/pallas/tpu/\">JAX&#39;s Pallas for TPUs</a>; an open <a href=\"https://doi.org/10.5281/zenodo.24014979\">measured-energy corpus</a> on rented H100, H200 and B200 GPUs.</p>\n<p><strong>What the lab could test.</strong> Joules per token on one laptop across batch sizes and 8-bit versus 4-bit, with idle power subtracted: how much of an &quot;efficiency&quot; claim is precision, not silicon?</p>\n<p>Checked 5 December 2026.</p>\n</div>"
+          "version": 3,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>AI accelerators: who wins depends on the model and precision</strong></p>\n<p>Chips stripped to what neural networks need (TPUs, Cerebras, Groq): less general, still digital at heart.</p>\n<p><strong>Where it stands.</strong> The cleanest comparison is still a benchmark run by SemiAnalysis, <a href=\"https://inferencex.semianalysis.com/hardware/tpu-v7-ironwood-vs-gb300-nvl72-agentx-results\">InferenceX</a>: Google&#39;s TPU v7 beats Nvidia&#39;s GB300 rack by 1.85 times per dollar on one model at 8-bit precision, but loses (0.54 times) when the Nvidia system runs at 4-bit. Its per-megawatt figures use assumed power ratings. This month&#39;s trend is decoding without expensive high-bandwidth memory: AWS&#39;s <a href=\"https://www.microprocessorreport.com/p/aws-trainium3-sr-accelerates-inference\">Trainium3 SR</a> keeps weights in on-chip SRAM, fast memory on the chip, because HBM is scarce and dear. Axelera&#39;s <a href=\"https://www.astutegroup.com/news/general/axelera-ai-unveils-two-chiplet-titania-design-for-data-centre-inference/\">Titania</a> (two chiplets, digital in-memory computing) and MemryX&#39;s <a href=\"https://www.electronicsforu.com/special/ai-accelerator-scales-inference-beyond-1-pops\">MX3+</a> (claimed up to ten times its predecessor&#39;s peak compute) are the same bet from smaller firms. We read press excerpts; all are vendor claims with no independent energy figure. Google&#39;s <a href=\"https://wisevoter.com/world/2026/12/08/google-tpu-8tx-8i-max-chips\">TPU 8tx and 8i Max</a> were reported on 8 December, though that report&#39;s own dates disagree.</p>\n<p><strong>What an outsider can use.</strong> MLPerf&#39;s public results; <a href=\"https://docs.jax.dev/en/latest/pallas/tpu/\">JAX&#39;s Pallas for TPUs</a>; an open <a href=\"https://doi.org/10.5281/zenodo.24014979\">measured-energy corpus</a> on rented H100, H200 and B200 GPUs.</p>\n<p><strong>What the lab could test.</strong> Joules per token on one laptop across batch sizes and 8-bit versus 4-bit, with idle power subtracted: how much of an &quot;efficiency&quot; claim is precision, not silicon?</p>\n<p>Checked 17 December 2026.</p>\n</div>"
         },
         {
           "slug": "lab-2026-11-24-paradigm-symbolic-ai",
@@ -682,8 +682,8 @@
         {
           "slug": "lab-2026-12-03-paradigm-whole-brain-emulation",
           "id": "3m0pj5yn43ajp0fsmndcb49qr2",
-          "version": 1,
-          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>Whole-brain emulation: simulating a fly brain, not yet a mind</strong></p>\n<p>Whole-brain emulation means copying a brain&#39;s wiring into a simulation and running it. The only whole brain with a complete wiring diagram that is simulated end to end is an adult fruit fly&#39;s, 127,400 neurons and 52.8 million synapses, and the live question has shifted from &quot;can we?&quot; to &quot;how accurate must the copy be?&quot;</p>\n<p><strong>Where it stands.</strong> A preprint (not peer reviewed) takes the published fly model, <a href=\"https://doi.org/10.5281/zenodo.24117928\">reproduces its firing rates, and corrupts the wiring with ten kinds of copying error</a>: predictions survived losing 30% of synapses after one rescaling, but a wrong transmitter sign in 5% of neurons broke most copies, consistent with about 24 individually critical neurons. In March 2026 Eon Systems posted an <a href=\"https://eon.systems/updates/weve-uploaded-a-fruit-fly\">embodied virtual fly</a>; fly neuroscientists told <a href=\"https://www.theverge.com/ai-artificial-intelligence/894587/fly-brain-computer-upload\">The Verge</a> the claim was under-documented, the behaviour was not scored against real data, and &quot;the fly does not fly&quot;.</p>\n<p><strong>Who and what.</strong> UK funding includes <a href=\"https://gtr.ukri.org/projects?ref=BB%2FZ514317%2F1\">a C. elegans whole-brain digital twin</a> (BBSRC). Open code exists for <a href=\"https://github.com/michaela10c/connectome-fidelity\">connectome-fidelity metrics</a>.</p>\n<p><strong>What the lab could test.</strong> The error-tolerance sweep is runnable on a laptop: the first thing to repeat is whether its transmitter-sign result holds with an independent implementation.</p>\n</div>"
+          "version": 3,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>Whole-brain emulation: a fly&#39;s wiring is not yet its behaviour</strong></p>\n<p>Whole-brain emulation means copying a brain&#39;s wiring into a simulation. The only whole brain simulated end to end is an adult fruit fly&#39;s, 127,400 neurons and 52.8 million synapses, and the live argument is now over whether a wiring diagram is enough at all.</p>\n<p><strong>Where it stands.</strong> A preprint (not peer reviewed) <a href=\"https://doi.org/10.5281/zenodo.24117928\">corrupted the published fly model with ten kinds of copying error</a>: predictions survived losing 30% of synapses after rescaling, but a wrong transmitter sign in 5% of neurons broke most copies. On 14 December neuroscientist Ben de Bivort <a href=\"https://www.thetransmitter.org/connectomics/is-our-optimism-about-the-fly-connectome-warranted/\">asked whether the optimism is warranted</a>: worms have had a connectome for 40 years without being &quot;solved&quot;, and a simulation counts only if few parameters are fitted freely. An opinion, not an experiment. A <a href=\"https://scienmag.com/fruit-fly-circuit-model-distinguishes-looming-hits-from-near-misses/\">connectome-based fly escape-circuit model</a> tells a collision course from a near miss (press report; study unread).</p>\n<p><strong>Who and what.</strong> The reference is the <a href=\"https://arxiv.org/abs/2510.15745\">State of Brain Emulation Report 2025</a>. A search of institutions in India and South-East Asia found no measured emulation work beyond a speculative <a href=\"https://doi.org/10.5281/zenodo.22853122\">essay</a>. UK funding includes <a href=\"https://gtr.ukri.org/projects?ref=BB%2FZ514317%2F1\">a C. elegans digital twin</a>. <strong>Outsiders</strong> can run the <a href=\"https://github.com/snedea/flybrain\">FlyWire-based simulation</a> (139,000 neurons) and browse a <a href=\"https://github.com/cobanov/awesome-fly\">list of fly-connectome projects</a>.</p>\n<p><strong>What the lab could test.</strong> Whether the transmitter-sign result holds in an independent implementation.</p>\n<p>Checked 17 December 2026.</p>\n</div>"
         },
         {
           "slug": "lab-2026-12-03-paradigm-quantum-theories-of-mind",
@@ -694,13 +694,13 @@
         {
           "slug": "lab-2026-12-04-paradigm-physical-limits",
           "id": "4kcp0w33k0qfmz7h58fdz86eb0",
-          "version": 1,
-          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>Physical limits of computation: no one has yet erased a bit for less than the floor</strong></p>\n<p>Erasing one bit of information must, on the standard account, release at least <math><semantics><mrow><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi><mrow><mspace width=\"0.1667em\"></mspace><mi>ln</mi><mo>⁡</mo><mspace width=\"0.1667em\"></mspace></mrow><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">k_B T \\ln 2</annotation></semantics></math> of heat: about 2.9 zeptojoules (a zeptojoule is <math><semantics><msup><mn>10</mn><mrow><mo lspace=\"0em\" rspace=\"0em\">−</mo><mn>21</mn></mrow></msup><annotation encoding=\"application/x-tex\">10^{-21}</annotation></semantics></math> J) at room temperature, hundreds of thousands of times less than the roughly femtojoule (<math><semantics><msup><mn>10</mn><mrow><mo lspace=\"0em\" rspace=\"0em\">−</mo><mn>15</mn></mrow></msup><annotation encoding=\"application/x-tex\">10^{-15}</annotation></semantics></math> J) a modern chip spends switching one gate. This is the Landauer limit, and it is the floor under every other paradigm on this tracker.</p>\n<p><strong>Where it stands.</strong> The limit is a bound for erasure at equilibrium, and experiments have so far approached it rather than gone through it. A Chinese group (Hubei University of Technology) reports <a href=\"https://doi.org/10.1039/d5na01057h\">quantum-consistent Landauer erasure in spin-transfer-torque magnetic tunnel junctions</a>, the memory cells inside spintronic memory chips, which they present as a direct realisation in a practical nanodevice, combining micromagnetic simulation with optical measurement. We read only the abstract; the paywalled paper&#39;s per-bit figure is unchecked here. Claims of going below the floor depend on how the controller&#39;s own cost is counted, a question still open in the literature; we haven&#39;t verified any such claim. Meanwhile a theory preprint, <a href=\"https://doi.org/10.5281/zenodo.18922171\">on the rate of convergence to the Landauer limit</a>, is on Zenodo and not peer reviewed.</p>\n<p><strong>What an outsider can use.</strong> Open code simulates <a href=\"https://github.com/argou/limits_of_landauer_and_second_law\">one-bit memories at the Landauer limit</a> and <a href=\"https://github.com/swhitelam/thermo_gd\">thermodynamic computers</a> in Python and C++.</p>\n<p><strong>What the lab could test.</strong> Whether a simulated erasure protocol&#39;s total cost, controller included, ever drops below <math><semantics><mrow><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi><mrow><mspace width=\"0.1667em\"></mspace><mi>ln</mi><mo>⁡</mo><mspace width=\"0.1667em\"></mspace></mrow><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">k_B T \\ln 2</annotation></semantics></math>.</p>\n<p>Checked 4 December 2026; first pass.</p>\n</div>"
+          "version": 2,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>Physical limits of computation: no one has yet erased a bit for less than the floor</strong></p>\n<p>Erasing one bit of information must, on the standard account, release at least <math><semantics><mrow><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi><mrow><mspace width=\"0.1667em\"></mspace><mi>ln</mi><mo>⁡</mo><mspace width=\"0.1667em\"></mspace></mrow><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">k_B T \\ln 2</annotation></semantics></math> of heat: about 2.9 zeptojoules (a zeptojoule is <math><semantics><msup><mn>10</mn><mrow><mo lspace=\"0em\" rspace=\"0em\">−</mo><mn>21</mn></mrow></msup><annotation encoding=\"application/x-tex\">10^{-21}</annotation></semantics></math> J) at room temperature, hundreds of thousands of times less than the roughly femtojoule (<math><semantics><msup><mn>10</mn><mrow><mo lspace=\"0em\" rspace=\"0em\">−</mo><mn>15</mn></mrow></msup><annotation encoding=\"application/x-tex\">10^{-15}</annotation></semantics></math> J) a modern chip spends switching one gate. This is the Landauer limit, and it is the floor under every other paradigm on this tracker.</p>\n<p><strong>Where it stands.</strong> The limit is a bound for erasure at equilibrium, and experiments have so far approached it rather than gone through it. A Chinese group (Hubei University of Technology) reports <a href=\"https://doi.org/10.1039/d5na01057h\">quantum-consistent Landauer erasure in spin-transfer-torque magnetic tunnel junctions</a>, the memory cells inside spintronic memory chips; we read only the abstract, and nothing has cited it since 4 December. Claims of going below the floor depend on how the controller&#39;s own cost is counted, a question still open. The newer theory is about the gap above the floor: <a href=\"https://arxiv.org/abs/2610.33193\"><em>The Thermodynamic Complexity of Circuits</em></a> (Condon, Doty, Kornerup, Soloveichik and co-authors, October) notes that real computers waste vastly more than the Landauer cost, and derives lower bounds on the heat that irreversible circuits must shed beyond it (abstract read). A <a href=\"https://arxiv.org/abs/2607.16183\">blueprint for equilibrium-based thermodynamic computing</a> (July) is a design proposal, not a device.</p>\n<p><strong>What an outsider can use.</strong> Open code simulates <a href=\"https://github.com/argou/limits_of_landauer_and_second_law\">one-bit memories at the Landauer limit</a> and <a href=\"https://github.com/swhitelam/thermo_gd\">thermodynamic computers</a> in Python and C++.</p>\n<p><strong>What the lab could test.</strong> Whether a simulated erasure protocol&#39;s total cost, controller included, ever drops below <math><semantics><mrow><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi><mrow><mspace width=\"0.1667em\"></mspace><mi>ln</mi><mo>⁡</mo><mspace width=\"0.1667em\"></mspace></mrow><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">k_B T \\ln 2</annotation></semantics></math>.</p>\n<p>Checked 17 December 2026.</p>\n</div>"
         }
       ],
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-16T02:32:09Z"
+        "at": "2026-12-17T02:28:38Z"
       },
       "changelog": [
         {
@@ -732,9 +732,14 @@
           "version": 6,
           "at": "2026-12-16T02:32:09Z",
           "note": "Republished so six entries quoted here are their current versions: mortal computation, neural cellular automata, superconducting logic, magnonic computing, memcomputing and morphological computation each moved since the last publication; whole-brain emulation, quantum theories of mind and digital von Neumann computing were also updated."
+        },
+        {
+          "version": 7,
+          "at": "2026-12-17T02:28:38Z",
+          "note": "Republished so the entries quoted here are their current versions: GPUs, AI accelerators and the physical limits of computation each moved (new December chip announcements, serving-cost preprints, circuit-heat theory), and whole-brain emulation was checked in more regions."
         }
       ],
-      "seen": "c2fb31ea0cc35d93",
+      "seen": "d4f1e126b2f87445",
       "page": "the-alternative-paradigms-tracker"
     },
     "lab-2026-11-21-physical-reservoir-wider": {
@@ -1058,10 +1063,10 @@
     "lab-2026-11-23-paradigm-ai-accelerators": {
       "id": "7n6wjmzjnnv5ytgy7j4hr2zvz8",
       "created": "2026-11-23T11:06:21Z",
-      "hash": "sha256:d11aa874c7fdab93369744d4a6c8934405834eb4bc37082b78aa2b3a0aef35fe",
+      "hash": "sha256:a29f6617fabc439915b16c670d3d5c33059008c90cbc3f8f555154d3aa881b9d",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-05T02:29:11Z"
+        "at": "2026-12-17T02:28:38Z"
       },
       "changelog": [
         {
@@ -1073,18 +1078,23 @@
           "version": 2,
           "at": "2026-12-05T02:29:11Z",
           "note": "Added Cerebras's production claim for splitting prompt processing from output generation, a review of 92 energy-measurement studies, and a Korean nonlinear-function accelerator; the earlier numbers are unchanged."
+        },
+        {
+          "version": 3,
+          "at": "2026-12-17T02:28:38Z",
+          "note": "Added four December chip announcements (AWS Trainium3 SR, Axelera Titania, Google's eighth-generation TPUs, MemryX MX3+), all vendor claims without measured energy, and an FPGA decode design; earlier numbers unchanged."
         }
       ],
-      "seen": "f661372416e6a8fd",
+      "seen": "c8e01570ddd849e9",
       "page": "ai-accelerators-who-wins-depends-on-the-model-and-precision"
     },
     "lab-2026-11-23-paradigm-gpus": {
       "id": "0p0h1w1qy0mvg576tk10hc1p8z",
       "created": "2026-11-23T11:06:21Z",
-      "hash": "sha256:dee694e3486d66c4c1515e8a1f50e36436ca4a7b171226612715b54956971178",
+      "hash": "sha256:a016c43460f3a62fe2ade8ec0789fcedd740835e122f94e1f9da381cc74a565a",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-04T02:27:23Z"
+        "at": "2026-12-17T02:28:38Z"
       },
       "changelog": [
         {
@@ -1096,9 +1106,14 @@
           "version": 2,
           "at": "2026-12-04T02:27:23Z",
           "note": "Added a measurement study of phone-class accelerators (CPU, GPU, NPU) from Chinese groups; the data-centre picture is unchanged since 23 November."
+        },
+        {
+          "version": 3,
+          "at": "2026-12-17T02:28:38Z",
+          "note": "Added three December preprints (sharing a GPU's memory bandwidth, an LLM serving cost model, automated quantisation), a Turkish-led survey of GPU-to-GPU communication, and an open GPU energy-per-token benchmark that matches the test we propose; the leaderboard picture is unchanged."
         }
       ],
-      "seen": "f02ab58a5ab71138",
+      "seen": "1c6fcd7b7288e788",
       "page": "gpus-the-leaderboard-is-public-the-energy-numbers-arent"
     },
     "lab-2026-11-23-paradigm-von-neumann": {
@@ -3252,10 +3267,10 @@
     "lab-2026-12-03-paradigm-whole-brain-emulation": {
       "id": "3m0pj5yn43ajp0fsmndcb49qr2",
       "created": "2026-12-03T00:51:02Z",
-      "hash": "sha256:f961d576b4ac6ded182c21b30c83659ab338f66aa863d3a0c77f85ddd2002b12",
+      "hash": "sha256:dfda81157499a83bcf0743cb2bfa37e02ea76933fbd5f5c5a898bc59f95ccf4a",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-16T05:14:40Z"
+        "at": "2026-12-17T02:28:38Z"
       },
       "changelog": [
         {
@@ -3267,9 +3282,14 @@
           "version": 2,
           "at": "2026-12-16T05:14:40Z",
           "note": "Added a neuroscientist's 14 December argument that a connectome alone may not be enough to simulate a brain, and a new connectome-based fly escape-circuit model. Entry cut to the length limit. Earlier results unchanged."
+        },
+        {
+          "version": 3,
+          "at": "2026-12-17T02:28:38Z",
+          "note": "Checked the regions and open code owed from the last pass; no measured emulation work found in India or South-East Asia, and added two open fly-simulation resources. Results unchanged."
         }
       ],
-      "seen": "f116f2cf62d1ab25",
+      "seen": "0c5a99b9b563c2ef",
       "page": "whole-brain-emulation-a-flys-wiring-is-not-yet-its-behaviour",
       "moved_from": [
         "whole-brain-emulation-simulating-a-fly-brain-not-yet-a-mind"
@@ -3377,19 +3397,24 @@
     "lab-2026-12-04-paradigm-physical-limits": {
       "id": "4kcp0w33k0qfmz7h58fdz86eb0",
       "created": "2026-12-04T02:27:23Z",
-      "hash": "sha256:c25cb8b61333348fc45c48d26fa82bf9a342aee44166b4ce44690b8b15c8f710",
+      "hash": "sha256:399ac2df45881af3a887e47cc8956972d845a0c73e7411f0720b28b4a73eadae",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-04T02:27:23Z"
+        "at": "2026-12-17T02:28:38Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-12-04T02:27:23Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-17T02:28:38Z",
+          "note": "Added a theory preprint that models the heat dissipated by logic circuits above the Landauer floor, and a blueprint for equilibrium-based thermodynamic computing; no new experiment crossing the floor, and nothing yet cites the Hubei result."
         }
       ],
-      "seen": "59fb89b1e15e582c",
+      "seen": "bed263936878cfdc",
       "page": "physical-limits-of-computation-no-one-has-yet-erased-a-bit-f"
     },
     "lab-2026-12-05-ai-forecast-energy-bill-moves-to-training": {
@@ -4615,6 +4640,25 @@
       ],
       "seen": "d97b28ece3343fa7",
       "page": "four-hundred-one-bit-neurons-lose-to-fifty-eight-bit-ones"
+    },
+    "lab-2026-12-17-memory-is-a-perturbation": {
+      "id": "4tavykgjk7e272mwtm6febnwdc",
+      "created": "2026-12-17T02:28:38Z",
+      "hash": "sha256:9c54fd65f35c6cfb405563c66e8b9a203d7788437d390e71b65dbb3b524c86a1",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-17T02:28:38Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-17T02:28:38Z",
+          "note": null
+        }
+      ],
+      "seen": "cebd8466cf2c1301",
+      "page": "memory-is-a-perturbation-not-a-stored-copy"
     }
   }
 }

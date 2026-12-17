@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "source": "https://www.kinocomputing.com/alternative-paradigms",
   "groups": [
     {
@@ -14,13 +14,13 @@
         {
           "id": "gpus",
           "name": "GPUs and massively parallel acceleration",
-          "last_checked": "2026-12-04",
+          "last_checked": "2026-12-17",
           "entry": "lab-2026-11-23-paradigm-gpus"
         },
         {
           "id": "ai-accelerators",
           "name": "Domain-specific AI accelerators",
-          "last_checked": "2026-12-05",
+          "last_checked": "2026-12-17",
           "entry": "lab-2026-11-23-paradigm-ai-accelerators"
         },
         {
@@ -207,7 +207,7 @@
         {
           "id": "whole-brain-emulation",
           "name": "Whole-brain emulation",
-          "last_checked": "2026-12-16",
+          "last_checked": "2026-12-17",
           "entry": "lab-2026-12-03-paradigm-whole-brain-emulation"
         },
         {
@@ -219,7 +219,7 @@
         {
           "id": "physical-limits",
           "name": "The physical limits of computation",
-          "last_checked": "2026-12-04",
+          "last_checked": "2026-12-17",
           "entry": "lab-2026-12-04-paradigm-physical-limits"
         }
       ]

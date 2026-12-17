@@ -1,6 +1,94 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "items": [
+    {
+      "id": "r-916413c91f",
+      "url": "https://www.microprocessorreport.com/p/aws-trainium3-sr-accelerates-inference",
+      "title": "AWS Trainium3 SR Accelerates Inference Decode Using SRAM Instead of HBM",
+      "site": "microprocessorreport.com",
+      "added": "2026-12-17",
+      "from": "lab",
+      "paradigms": [
+        "ai-accelerators"
+      ],
+      "why": "Trade-press report on AWS's SRAM-heavy inference chip, built because high-bandwidth memory is scarce and costly. A vendor design; no independent energy figure.",
+      "used_in": [
+        "lab-2026-11-23-paradigm-ai-accelerators"
+      ]
+    },
+    {
+      "id": "r-12c692bd63",
+      "url": "https://arxiv.org/abs/2612.16178",
+      "title": "Edro: Microsecond-Scale Memory Bandwidth Control on Shared GPUs",
+      "site": "arxiv.org",
+      "added": "2026-12-17",
+      "from": "lab",
+      "paradigms": [
+        "gpus"
+      ],
+      "why": "Preprint on sharing a GPU's memory bandwidth between a latency-critical and a background language-model workload, controlled at microsecond scale. Abstract read.",
+      "used_in": [
+        "lab-2026-11-23-paradigm-gpus"
+      ]
+    },
+    {
+      "id": "r-2a09c1ab17",
+      "url": "https://github.com/snedea/flybrain",
+      "title": "flybrain",
+      "site": "github.com",
+      "added": "2026-12-17",
+      "from": "lab",
+      "paradigms": [
+        "whole-brain-emulation"
+      ],
+      "why": "Open (MIT) interactive simulation of the fruit fly brain, 139,000 leaky integrate-and-fire neurons wired from the FlyWire connectome.",
+      "used_in": [
+        "lab-2026-12-03-paradigm-whole-brain-emulation"
+      ]
+    },
+    {
+      "id": "r-08f6defb78",
+      "url": "https://github.com/moshesipper/gpu-energy-bench",
+      "title": "gpu-energy-bench",
+      "site": "github.com",
+      "added": "2026-12-17",
+      "from": "lab",
+      "paradigms": [
+        "gpus"
+      ],
+      "why": "Open benchmark measuring GPU energy per generated token for LLM inference across batch sizes, power limits and clock locks, using the GPU's own energy counters.",
+      "used_in": [
+        "lab-2026-11-23-paradigm-gpus"
+      ]
+    },
+    {
+      "id": "r-3aec5fad2f",
+      "url": "https://github.com/msmsim/kinocomputing-lab/blob/main/sources/archive-2025/essays/memory-as-pertubation.md",
+      "title": "Memory as pertubation (2025 dialogue)",
+      "site": "github.com",
+      "added": "2026-12-17",
+      "from": "lab",
+      "paradigms": [],
+      "why": "A 2025 dialogue between kinocomputing's author and an AI arguing memory is a perturbation of the experiencing system, not a stored copy.",
+      "used_in": [
+        "lab-2026-12-17-memory-is-a-perturbation"
+      ]
+    },
+    {
+      "id": "r-42f4b6c3bf",
+      "url": "https://arxiv.org/abs/2610.33193",
+      "title": "The Thermodynamic Complexity of Circuits",
+      "site": "arxiv.org",
+      "added": "2026-12-17",
+      "from": "lab",
+      "paradigms": [
+        "physical-limits"
+      ],
+      "why": "Theory preprint modelling the heat logic circuits must shed above the Landauer limit, with lower bounds on entropy production for irreversible circuits.",
+      "used_in": [
+        "lab-2026-12-04-paradigm-physical-limits"
+      ]
+    },
     {
       "id": "r-8772204598",
       "url": "https://arxiv.org/html/2612.09494",

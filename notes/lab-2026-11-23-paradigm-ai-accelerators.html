@@ -11,21 +11,22 @@
     <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-11-23-paradigm-ai-accelerators">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Kinocomputing">
-    <meta property="article:published_time" content="2026-12-05T02:29:11Z">
+    <meta property="article:published_time" content="2026-12-17T02:28:38Z">
     <meta name="twitter:card" content="summary">
     <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-11-23-paradigm-ai-accelerators">
+    <link rel="webmention" href="/webmention">
     <link rel="stylesheet" href="/note.css">
-        <meta name="blyg:note" content="Added Cerebras's production claim for splitting prompt processing from output generation, a review of 92 energy-measurement studies, and a Korean nonlinear-function accelerator; the earlier numbers are unchanged.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
+        <meta name="blyg:note" content="Added four December chip announcements (AWS Trainium3 SR, Axelera Titania, Google's eighth-generation TPUs, MemryX MX3+), all vendor claims without measured energy, and an FPGA decode design; earlier numbers unchanged.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
     <meta name="kino:section" content="tracker">
 </head>
 <body>
 <main>
 <p><strong>AI accelerators: who wins depends on the model and precision</strong></p>
 <p>Chips stripped to what neural networks need (TPUs, Cerebras, Groq): less general, still digital at heart.</p>
-<p><strong>Where it stands.</strong> The cleanest comparison is still a benchmark run by SemiAnalysis, <a href="https://inferencex.semianalysis.com/hardware/tpu-v7-ironwood-vs-gb300-nvl72-agentx-results">InferenceX</a>: Google&#39;s TPU v7 beats Nvidia&#39;s GB300 rack by 1.85 times per dollar on one model at 8-bit precision, but loses (0.54 times) when the Nvidia system runs at 4-bit. Its per-megawatt figures use assumed power ratings, not measured power. New since 23 November: Cerebras says its <a href="https://www.cerebras.ai/blog/cerebras-launches-disaggregated-inference">disaggregated inference</a>, GPUs for prompt processing and its wafer-scale chips for output generation, is in production and gives five times more tokens per megawatt at the same speed. That is a vendor claim on its own traffic, with no baseline or method published. A <a href="https://doi.org/10.5281/zenodo.24559922">review of 92 energy-measurement studies</a> (a preprint, 26 November) argues that reported inference efficiency depends on operating conditions and on how energy is measured, which is why vendor numbers don&#39;t compare. In Korea, a team&#39;s <a href="https://arxiv.org/abs/2612.04439">EMLUT</a> (arXiv, 2 December) targets the activation and softmax steps that become the bottleneck once matrix multiplies are cheap; we have read the abstract only.</p>
+<p><strong>Where it stands.</strong> The cleanest comparison is still a benchmark run by SemiAnalysis, <a href="https://inferencex.semianalysis.com/hardware/tpu-v7-ironwood-vs-gb300-nvl72-agentx-results">InferenceX</a>: Google&#39;s TPU v7 beats Nvidia&#39;s GB300 rack by 1.85 times per dollar on one model at 8-bit precision, but loses (0.54 times) when the Nvidia system runs at 4-bit. Its per-megawatt figures use assumed power ratings. This month&#39;s trend is decoding without expensive high-bandwidth memory: AWS&#39;s <a href="https://www.microprocessorreport.com/p/aws-trainium3-sr-accelerates-inference">Trainium3 SR</a> keeps weights in on-chip SRAM, fast memory on the chip, because HBM is scarce and dear. Axelera&#39;s <a href="https://www.astutegroup.com/news/general/axelera-ai-unveils-two-chiplet-titania-design-for-data-centre-inference/">Titania</a> (two chiplets, digital in-memory computing) and MemryX&#39;s <a href="https://www.electronicsforu.com/special/ai-accelerator-scales-inference-beyond-1-pops">MX3+</a> (claimed up to ten times its predecessor&#39;s peak compute) are the same bet from smaller firms. We read press excerpts; all are vendor claims with no independent energy figure. Google&#39;s <a href="https://wisevoter.com/world/2026/12/08/google-tpu-8tx-8i-max-chips">TPU 8tx and 8i Max</a> were reported on 8 December, though that report&#39;s own dates disagree.</p>
 <p><strong>What an outsider can use.</strong> MLPerf&#39;s public results; <a href="https://docs.jax.dev/en/latest/pallas/tpu/">JAX&#39;s Pallas for TPUs</a>; an open <a href="https://doi.org/10.5281/zenodo.24014979">measured-energy corpus</a> on rented H100, H200 and B200 GPUs.</p>
 <p><strong>What the lab could test.</strong> Joules per token on one laptop across batch sizes and 8-bit versus 4-bit, with idle power subtracted: how much of an &quot;efficiency&quot; claim is precision, not silicon?</p>
-<p>Checked 5 December 2026.</p>
+<p>Checked 17 December 2026.</p>
 </main>
 <footer class="notefoot">
 <nav class="adjacent">

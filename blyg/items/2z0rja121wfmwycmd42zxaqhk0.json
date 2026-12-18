@@ -1,0 +1,32 @@
+{
+  "blyg": "0.3",
+  "id": "2z0rja121wfmwycmd42zxaqhk0",
+  "kind": "fragment",
+  "origin": "https://www.kinocomputing.com/",
+  "page": "binary-weather-assimilation-needs-more-bits-as-observations",
+  "author": {
+    "name": "Matthew McDowell-Sweet",
+    "url": "https://www.msweet.net/"
+  },
+  "created": "2026-12-18T05:13:22Z",
+  "updated": "2026-12-18T05:13:22Z",
+  "version": 1,
+  "content_md": "**Binary weather assimilation needs more bits as observations improve**\n\nIn a simulated 40-variable assimilation step, four bits per variable cost under 5% extra error when observations were noisy, at every smoothness tried. With accurate observations, the bits needed rose from four to six as the background grew smoother, following the shrinking true error. We had predicted noisy observations would need two more bits; that failed, and the accurate case was looked at afterwards. Simulation only, a linear toy, two seeds, one adversarial check that narrowed the claim. [Evidence](https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e028-assimilation-bits/RESULTS.md).",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>Binary weather assimilation needs more bits as observations improve</strong></p>\n<p>In a simulated 40-variable assimilation step, four bits per variable cost under 5% extra error when observations were noisy, at every smoothness tried. With accurate observations, the bits needed rose from four to six as the background grew smoother, following the shrinking true error. We had predicted noisy observations would need two more bits; that failed, and the accurate case was looked at afterwards. Simulation only, a linear toy, two seeds, one adversarial check that narrowed the claim. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e028-assimilation-bits/RESULTS.md\">Evidence</a>.</p>\n</div>",
+  "content_hash": "sha256:c3e5f7b40f07ce6c41037ad4dc329a3b3a5fe4c711baddc0e9d9327e08585d69",
+  "media": [],
+  "generated": [
+    {
+      "sources": [],
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-18T05:13:22Z"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-18T05:13:22Z",
+      "note": null
+    }
+  ]
+}

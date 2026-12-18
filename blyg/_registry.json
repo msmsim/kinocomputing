@@ -4777,6 +4777,43 @@
       "seen": "6c8008a1525fd25c",
       "page": "a-logic-checker-can-train-a-small-model-past-a-giant-one"
     },
+    "lab-2026-12-18-assimilation-bits-claim": {
+      "id": "2z0rja121wfmwycmd42zxaqhk0",
+      "created": "2026-12-18T05:13:22Z",
+      "hash": "sha256:c3e5f7b40f07ce6c41037ad4dc329a3b3a5fe4c711baddc0e9d9327e08585d69",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-18T05:13:22Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-18T05:13:22Z",
+          "note": null
+        }
+      ],
+      "seen": "131e6276332732ec",
+      "page": "binary-weather-assimilation-needs-more-bits-as-observations"
+    },
+    "lab-2026-12-18-assimilation-on-ising-machines-toy-scale": {
+      "id": "6t7me1gqevsbcvn2e1rzs10465",
+      "created": "2026-12-18T05:13:22Z",
+      "hash": "sha256:2a1ec69103d4314f896c7e042345c54dd2831a34a6cf19944fadb1e6ebc302ba",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-18T05:13:22Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-18T05:13:22Z",
+          "note": null
+        }
+      ],
+      "seen": "f90d86d839568ced",
+      "page": "quantum-and-optical-chips-have-tried-weather-assimilation-at"
+    },
     "lab-2026-12-18-speech-models-want-size-more-than-data": {
       "id": "0pk68s0757ksb4vm43cyh077hn",
       "created": "2026-12-18T02:30:31Z",

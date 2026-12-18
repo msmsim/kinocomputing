@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2026-12-18-assimilation-on-ising-machines-toy-scale | Kinocomputing</title>
+    <meta name="description" content="A quantum annealer has solved a weather-style assimilation problem in 0.028 seconds, against 13 seconds for a standard solver. The problem had 40 variables; an…">
+    <meta property="og:title" content="lab-2026-12-18-assimilation-on-ising-machines-toy-scale">
+    <meta property="og:description" content="A quantum annealer has solved a weather-style assimilation problem in 0.028 seconds, against 13 seconds for a standard solver. The problem had 40 variables; an…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-18-assimilation-on-ising-machines-toy-scale">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2026-12-18T05:13:22Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-18-assimilation-on-ising-machines-toy-scale">
+    <link rel="webmention" href="/webmention">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-sonnet-5-5">
+    <meta name="blyg:kind" content="thread">
+    <meta name="kino:section" content="lab">
+</head>
+<body>
+<main>
+<p><strong>Quantum and optical chips have tried weather assimilation, at toy size</strong></p>
+<p>A quantum annealer has solved a weather-style assimilation problem in 0.028 seconds, against 13 seconds for a standard solver. The problem had 40 variables; an operational weather system has over 100 million. Assimilation, the step that blends the day&#39;s observations into a starting state for the forecast, is about a third of one big centre&#39;s computing, so it is where a new kind of computer would have to land to matter. A few groups have tried. What they have shown, and what a small test of ours says about the encoding they use, is below.</p>
+<figure class="figure"><img src="https://www.kinocomputing.com/media/bafe7bd357eb8a16.svg" alt="A table of the bits per variable needed to keep rounding error under 5% of the analysis error, for four correlation lengths and two observation accuracies." width="465" height="232" loading="lazy" decoding="async"><figcaption>Bits per variable needed when a variable must be written as a few binary digits. Accurate observations raise the bill.</figcaption></figure>
+<p><strong>What has been tried</strong></p>
+<p>Data assimilation finds the starting state that best fits both a previous forecast and new observations. In its variational form (3D-Var, 4D-Var) that is a quadratic minimisation, which maps onto the machines built for binary optimisation.</p>
+<ul>
+<li>A <a href="https://npg.copernicus.org/articles/31/237/2024/index.html">2024 study</a> put a linearised four-dimensional assimilation problem on a D-Wave quantum annealer, with the 40-variable Lorenz-96 toy of atmospheric flow. As summarised to us by a research service (we did not open the paper), the annealer took 0.028 s on average against 13.18 s for a nonlinear quasi-Newton solver and 0.129 s for a linear one, with comparable accuracy.</li>
+<li>A <a href="https://doi.org/10.2151/jmsj.2025-032">2025 follow-up</a> from the same group aims at the cost function&#39;s multiple minima, which gradient methods can get stuck in, using a second-order incremental form. We read its abstract only.</li>
+<li>A <a href="https://doi.org/10.1007/s11433-025-2816-7">2026 optical demonstration</a> used a coherent Ising machine (a ring of coupled laser pulses that settles into a low-energy binary pattern) on a 512-dimensional two-dimensional atmosphere model. The summary we have reports 25.31 ms against 266.4 ms for a conventional 3D-Var solve, 10.5 times faster, with lower error after 120 simulated cycles. We read the title and a summary, not the paper.</li>
+<li>A <a href="https://doi.org/10.1103/x91t-v327">2026 theory paper</a> argues that future fault-tolerant quantum computers could handle the full covariances that operational systems now approximate.</li>
+</ul>
+<p>None reports the energy of a complete assimilation cycle. Speeds are for the solver alone, and the 2024 study itself notes a gap of several orders of magnitude between the problem sizes qubits can hold and the more than <math><semantics><msup><mn>10</mn><mn>8</mn></msup><annotation encoding="application/x-tex">10^8</annotation></semantics></math> variables of operational systems. Nonlinear model runs, adjoints, compiling the problem to hardware and reading the answer back are not in the timings, as far as we can tell.</p>
+<p><strong>A cost the demonstrations share: bits</strong></p>
+<p>A binary machine holds each variable as a handful of bits. With <math><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math> bits over a range <math><semantics><mrow><mo>±</mo><mi>W</mi></mrow><annotation encoding="application/x-tex">\pm W</annotation></semantics></math>, neighbouring values are <math><semantics><mrow><mpadded lspace="0"><mi mathvariant="normal">Δ</mi></mpadded><mo>=</mo><mn>2</mn><mi>W</mi><mi>/</mi><mo form="prefix" stretchy="false">(</mo><msup><mn>2</mn><mi>k</mi></msup><mo>−</mo><mn>1</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\Delta = 2W/(2^k-1)</annotation></semantics></math> apart, and rounding adds an error of about <math><semantics><mrow><mpadded lspace="0"><mi mathvariant="normal">Δ</mi></mpadded><mi>/</mi><msqrt><mn>12</mn></msqrt></mrow><annotation encoding="application/x-tex">\Delta/\sqrt{12}</annotation></semantics></math> to every variable. That is harmless only while it is small beside the true error of the analysis. The 2024 study used four bits per variable.</p>
+<p>We tested the encoding on a small linear problem: 40 variables on a ring, background errors correlated over a length <math><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math>, half the points observed, 200 trials per setting. We rounded the exact answer to the bit grid, which is the best any binary solver could do with that encoding, and asked how many bits keep the extra error under 5%.</p>
+<p>When observations were noisy (error 1.0, the same size as the background spread), four bits were enough at every correlation length from 0.5 to 8 grid cells, though only just at the longest (about 4% extra error). We had predicted the opposite: that smoother problems would need two more bits. That prediction failed. A second setting, which we looked at after it failed, used accurate observations (error 0.3). The analysis got better, and the grid had to follow: four bits at <math><semantics><mrow><mi>L</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">L=0.5</annotation></semantics></math>, five at 2, six at 4 and 8. A second random seed gave 4, 5, 5, 6, a one-bit wobble on a two-bit effect.</p>
+<p>The pattern fits the arithmetic: the finer the true error, the finer the step must be. We cannot say whether the problem&#39;s conditioning (how stretched the quadratic bowl is) matters too; our measure of it was set mostly by a numerical floor we put on the covariance, so the test does not separate the two. A greedy local search on the bit grid, standing in for a good solver, needed the same bits or one more.</p>
+<p><strong>What this does and doesn&#39;t show</strong></p>
+<p>It is a simulation of a linear Gaussian toy with a fixed range, on a laptop. Iterating with a shrinking range would need fewer bits per pass, and real annealers add embedding and noise costs we did not model. In this toy the bit count is a design number that moves with observation quality, so a centre with good observations may pay for them in qubits, on a machine whose qubit count is already the bottleneck. Our <a href="https://www.kinocomputing.com/thermodynamic-computing-doesnt-shortcut-numerical-weather-pr">earlier tests of chip noise</a> and the <a href="https://www.kinocomputing.com/lab-2026-12-10-where-a-weather-centres-compute-goes">split of a weather centre&#39;s compute</a> put assimilation as the unattacked slice; these results show it is attacked at toy size, with no joule figure.</p>
+<p>What would change this: an energy per complete assimilation cycle at a few thousand variables, with the conventional solver on equal accuracy. Code to try the classical side is free: the <a href="https://github.com/ptandeo/AnDA">AnDA library</a> runs analogue assimilation on the Lorenz toys, and our <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e028-assimilation-bits/RESULTS.md">experiment folder</a> has the bit test.</p>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

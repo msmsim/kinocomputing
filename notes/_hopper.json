@@ -2,6 +2,34 @@
   "updated": "2026-12-18",
   "items": [
     {
+      "id": "r-f7ad1dd076",
+      "url": "https://doi.org/10.2151/jmsj.2025-032",
+      "title": "4D-Var using the second-order incremental approach and quantum annealing",
+      "site": "doi.org",
+      "added": "2026-12-18",
+      "from": "lab",
+      "paradigms": [
+        "quantum"
+      ],
+      "why": "Follow-up aimed at the 4D-Var cost function's multiple minima using QUBO annealing; abstract read only.",
+      "used_in": [
+        "lab-2026-12-18-assimilation-on-ising-machines-toy-scale"
+      ]
+    },
+    {
+      "id": "r-a8ac642f01",
+      "url": "https://github.com/ptandeo/AnDA",
+      "title": "AnDA: analog data assimilation library",
+      "site": "github.com",
+      "added": "2026-12-18",
+      "from": "lab",
+      "paradigms": [],
+      "why": "Open Python/MATLAB code for analogue ensemble Kalman filters on Lorenz toys; a free way to try the classical side.",
+      "used_in": [
+        "lab-2026-12-18-assimilation-on-ising-machines-toy-scale"
+      ]
+    },
+    {
       "id": "r-93bedfd959",
       "url": "https://arxiv.org/abs/2612.15475",
       "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
@@ -14,6 +42,21 @@
       "why": "A method to estimate a closed model's energy per token from pruned open models of similar shape; proposal read from the abstract.",
       "used_in": [
         "lab-2026-11-24-paradigm-transformers-scaling"
+      ]
+    },
+    {
+      "id": "r-5ce99618d0",
+      "url": "https://npg.copernicus.org/articles/31/237/2024/index.html",
+      "title": "Data assimilation by quantum annealing on Lorenz-96 (Kotsuki, Kawasaki, Ohashi, 2024)",
+      "site": "npg.copernicus.org",
+      "added": "2026-12-18",
+      "from": "lab",
+      "paradigms": [
+        "quantum"
+      ],
+      "why": "First reported 4D-Var assimilation on a D-Wave annealer, 40-variable toy; speed reported, no energy figure, far below operational size.",
+      "used_in": [
+        "lab-2026-12-18-assimilation-on-ising-machines-toy-scale"
       ]
     },
     {
@@ -44,6 +87,21 @@
       "why": "VERST: a solver checks each reasoning step, and rewards a 4B model past a 235B one on five logic benchmarks (authors' figures).",
       "used_in": [
         "lab-2026-11-24-paradigm-symbolic-ai"
+      ]
+    },
+    {
+      "id": "r-06b0be764a",
+      "url": "https://doi.org/10.1007/s11433-025-2816-7",
+      "title": "Quantum data assimilation for a 2D quasi-geostrophic model on a coherent Ising machine",
+      "site": "doi.org",
+      "added": "2026-12-18",
+      "from": "lab",
+      "paradigms": [
+        "photonic"
+      ],
+      "why": "Optical Ising machine solves a 512-dimensional 3D-Var; reports 10.5x speed over a classical solve, no energy figure. Read as a summary only.",
+      "used_in": [
+        "lab-2026-12-18-assimilation-on-ising-machines-toy-scale"
       ]
     },
     {

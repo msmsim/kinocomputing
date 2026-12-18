@@ -4814,6 +4814,25 @@
       "seen": "f90d86d839568ced",
       "page": "quantum-and-optical-chips-have-tried-weather-assimilation-at"
     },
+    "lab-2026-12-18-brief": {
+      "id": "7wfqn81j3kth94yjytqz434ns2",
+      "created": "2026-12-18T08:45:00Z",
+      "hash": "sha256:dee31596ab8ea0db0c90eeabb0d73a831e2488b8c94832857ba354d9b0908dd1",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-18T08:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-18T08:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "b8e37c323a233eff",
+      "page": "lab-brief-18-december-2026"
+    },
     "lab-2026-12-18-speech-models-want-size-more-than-data": {
       "id": "0pk68s0757ksb4vm43cyh077hn",
       "created": "2026-12-18T02:30:31Z",

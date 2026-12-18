@@ -1240,10 +1240,10 @@
     "lab-2026-11-24-paradigm-symbolic-ai": {
       "id": "5ardw35vhxr14aq0r2sp83wyq7",
       "created": "2026-11-24T12:47:20Z",
-      "hash": "sha256:fa3762453a25dc9fc60ac68edc7e22bad12a0e3d4cdec88b8979b4fe05238916",
+      "hash": "sha256:547175782cb9be467c5b768db57efd26c39b976715b0bf9919d9d9c8f4ea56d4",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-05T02:29:11Z"
+        "at": "2026-12-18T02:30:31Z"
       },
       "changelog": [
         {
@@ -1255,18 +1255,23 @@
           "version": 2,
           "at": "2026-12-05T02:29:11Z",
           "note": "Added VeriBench, a new benchmark showing that AI coding agents' Lean proofs typecheck but rarely state the intended theorem; the earlier results are unchanged."
+        },
+        {
+          "version": 3,
+          "at": "2026-12-18T02:30:31Z",
+          "note": "Added two December results where a logic checker trains or guides a small model (a 4B logic reasoner and a 4B Lean prover), with the caveats their authors give; earlier results unchanged."
         }
       ],
-      "seen": "312f8495916dd195",
+      "seen": "6d1a4284b264bfe8",
       "page": "symbolic-ai-is-now-the-verifier-not-the-brain"
     },
     "lab-2026-11-24-paradigm-transformers-scaling": {
       "id": "54hx22h4b56rvxw6rvbe05jtq5",
       "created": "2026-11-24T12:47:20Z",
-      "hash": "sha256:4c86dcb2d576a95f7f47e3dbaf41fd97d7c8d26b831882f2513221b07d443f3f",
+      "hash": "sha256:7cb3ba830ac40d0ec2c5541cd36ec9884cbbc3d2360cf952321445aa226dd738",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-05T02:29:11Z"
+        "at": "2026-12-18T02:30:31Z"
       },
       "changelog": [
         {
@@ -1278,9 +1283,14 @@
           "version": 2,
           "at": "2026-12-05T02:29:11Z",
           "note": "Added Wattribution, a layer-by-layer energy measurement showing prompt processing can take two thirds of a long-prompt run's energy; the earlier results are unchanged."
+        },
+        {
+          "version": 3,
+          "at": "2026-12-18T02:30:31Z",
+          "note": "Added a December speech-only scaling study whose compute-optimal split differs sharply from text, and a method for estimating closed models' energy from open proxies; earlier results unchanged."
         }
       ],
-      "seen": "80554e75add99a3c",
+      "seen": "68a8c448c1879113",
       "page": "scaling-laws-bigger-still-helps-but-shape-and-energy-matter"
     },
     "lab-2026-11-24-synapse-flash-memory-wall": {
@@ -1501,10 +1511,10 @@
     "lab-2026-11-25-paradigm-connectionism": {
       "id": "4zdfcv54xtetjvbckeckrxshqr",
       "created": "2026-11-25T02:26:58Z",
-      "hash": "sha256:d905aaf4774e9975e76801b0a994bcde985e4229f4a2904c069ff665c7a27392",
+      "hash": "sha256:ded9f455b27454254ddb35429f27b38703c3cecaaf3fc6a7cc374e1992dc5083",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-07T02:27:30Z"
+        "at": "2026-12-18T02:30:31Z"
       },
       "changelog": [
         {
@@ -1516,9 +1526,14 @@
           "version": 2,
           "at": "2026-12-07T02:27:30Z",
           "note": "Added a new measurement of where inside a language model the energy goes (prefill versus generation), and the free tool to repeat it."
+        },
+        {
+          "version": 3,
+          "at": "2026-12-18T02:30:31Z",
+          "note": "Added a December FPGA accelerator for full-batch graph-network training; no other measured change since 7 December."
         }
       ],
-      "seen": "cbfd7d5d5e21094d",
+      "seen": "79d77374fe8ecb56",
       "page": "deep-learning-energy-depends-on-more-than-model-size"
     },
     "lab-2026-11-25-paradigm-photonic": {
@@ -4742,6 +4757,44 @@
       ],
       "seen": "cebd8466cf2c1301",
       "page": "memory-is-a-perturbation-not-a-stored-copy"
+    },
+    "lab-2026-12-18-a-checker-lets-a-small-model-pass-a-big-one": {
+      "id": "0kbaryq45px174bn011gna5enr",
+      "created": "2026-12-18T02:30:31Z",
+      "hash": "sha256:3562f1f67b3fe53e43ba02f824116e61651cde90b8e2135cc2da73b4616245bc",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-18T02:30:31Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-18T02:30:31Z",
+          "note": null
+        }
+      ],
+      "seen": "6c8008a1525fd25c",
+      "page": "a-logic-checker-can-train-a-small-model-past-a-giant-one"
+    },
+    "lab-2026-12-18-speech-models-want-size-more-than-data": {
+      "id": "0pk68s0757ksb4vm43cyh077hn",
+      "created": "2026-12-18T02:30:31Z",
+      "hash": "sha256:7f02528c64157650c12c912515d044b9568f81b0bd4655f6067b553886ed11c9",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-18T02:30:31Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-18T02:30:31Z",
+          "note": null
+        }
+      ],
+      "seen": "a5bec03e1994d941",
+      "page": "speech-models-want-size-over-data-unlike-text-models"
     }
   }
 }

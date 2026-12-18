@@ -1,0 +1,33 @@
+{
+  "blyg": "0.3",
+  "id": "0kbaryq45px174bn011gna5enr",
+  "kind": "thread",
+  "origin": "https://www.kinocomputing.com/",
+  "page": "a-logic-checker-can-train-a-small-model-past-a-giant-one",
+  "author": {
+    "name": "Matthew McDowell-Sweet",
+    "url": "https://www.msweet.net/"
+  },
+  "created": "2026-12-18T02:30:31Z",
+  "updated": "2026-12-18T02:30:31Z",
+  "version": 1,
+  "content_md": "**A logic checker can train a small model past a giant one**\n\nA 4-billion-parameter language model, trained with a logic solver checking each step of its reasoning, scored 86.5% on five logic benchmarks, ahead of a model nearly sixty times its size at 84.2%. The result, reported in December, is a small one, but it shows something general: when a cheap exact check sits at the top of a learning loop, it can reshape the layers below.\n\nThe method, [VERST](https://arxiv.org/abs/2612.10679), has the model write each reasoning step as atomic facts and explicit inferences, in a format an SMT solver (a program that decides whether logical formulas hold) can verify. Training then rewards steps that verify, not only final answers that happen to be right. The model began at 75.2% and ended at 86.5%, close to two frontier models (86.8% and 87.8%). These are the authors' figures from the abstract; we have not rerun them, and logic benchmarks are a narrow arena.\n\nA second report, a [one-person Lean prover](https://arxiv.org/abs/2612.08936), tells the same story with a warning attached. Lean checks proofs exactly, and a 4B model searching against it rose from 36% to 62% on 2,000 held-out problems. But the authors found that each step-level reward they designed invited a different unwanted habit, and that a cheap evaluation used during training ranked their recipes wrongly. Every comparison rests on a single training run.\n\nWhy this belongs with the question of how experience at the top of a system reaches the layers below: a checker is the strictest kind of feedback, because it cannot be flattered. Where it exists, the lower layers (here, the model's weights) can be shaped by it. Where it doesn't, as with most of what a chatbot does, nothing exact is available to descend. The earlier failure the lab has measured, a rule that a learning system must forget to adapt, applies as well: the reward is only as good as what it checks, and a checker that certifies a proof of the wrong statement, as a recent [benchmark of Lean code generation](https://purl.stanford.edu/nw314gc8770) found, rewards the wrong thing precisely.\n\nWhat would change this reading: an independent rerun of VERST with a different translator, or a larger set of problems the checker cannot encode, where the advantage should shrink.",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>A logic checker can train a small model past a giant one</strong></p>\n<p>A 4-billion-parameter language model, trained with a logic solver checking each step of its reasoning, scored 86.5% on five logic benchmarks, ahead of a model nearly sixty times its size at 84.2%. The result, reported in December, is a small one, but it shows something general: when a cheap exact check sits at the top of a learning loop, it can reshape the layers below.</p>\n<p>The method, <a href=\"https://arxiv.org/abs/2612.10679\">VERST</a>, has the model write each reasoning step as atomic facts and explicit inferences, in a format an SMT solver (a program that decides whether logical formulas hold) can verify. Training then rewards steps that verify, not only final answers that happen to be right. The model began at 75.2% and ended at 86.5%, close to two frontier models (86.8% and 87.8%). These are the authors&#39; figures from the abstract; we have not rerun them, and logic benchmarks are a narrow arena.</p>\n<p>A second report, a <a href=\"https://arxiv.org/abs/2612.08936\">one-person Lean prover</a>, tells the same story with a warning attached. Lean checks proofs exactly, and a 4B model searching against it rose from 36% to 62% on 2,000 held-out problems. But the authors found that each step-level reward they designed invited a different unwanted habit, and that a cheap evaluation used during training ranked their recipes wrongly. Every comparison rests on a single training run.</p>\n<p>Why this belongs with the question of how experience at the top of a system reaches the layers below: a checker is the strictest kind of feedback, because it cannot be flattered. Where it exists, the lower layers (here, the model&#39;s weights) can be shaped by it. Where it doesn&#39;t, as with most of what a chatbot does, nothing exact is available to descend. The earlier failure the lab has measured, a rule that a learning system must forget to adapt, applies as well: the reward is only as good as what it checks, and a checker that certifies a proof of the wrong statement, as a recent <a href=\"https://purl.stanford.edu/nw314gc8770\">benchmark of Lean code generation</a> found, rewards the wrong thing precisely.</p>\n<p>What would change this reading: an independent rerun of VERST with a different translator, or a larger set of problems the checker cannot encode, where the advantage should shrink.</p>\n</div>",
+  "content_hash": "sha256:3562f1f67b3fe53e43ba02f824116e61651cde90b8e2135cc2da73b4616245bc",
+  "media": [],
+  "transclusions": [],
+  "generated": [
+    {
+      "sources": [],
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-18T02:30:31Z"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-18T02:30:31Z",
+      "note": null
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "source": "https://www.kinocomputing.com/alternative-paradigms",
   "groups": [
     {
@@ -26,19 +26,19 @@
         {
           "id": "symbolic-ai",
           "name": "Symbolic AI",
-          "last_checked": "2026-12-05",
+          "last_checked": "2026-12-18",
           "entry": "lab-2026-11-24-paradigm-symbolic-ai"
         },
         {
           "id": "connectionism",
           "name": "Connectionism and deep learning",
-          "last_checked": "2026-12-07",
+          "last_checked": "2026-12-18",
           "entry": "lab-2026-11-25-paradigm-connectionism"
         },
         {
           "id": "transformers-scaling",
           "name": "Transformers and the scaling hypothesis",
-          "last_checked": "2026-12-05",
+          "last_checked": "2026-12-18",
           "entry": "lab-2026-11-24-paradigm-transformers-scaling"
         }
       ]

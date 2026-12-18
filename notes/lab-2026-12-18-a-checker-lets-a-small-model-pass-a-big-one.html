@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2026-12-18-a-checker-lets-a-small-model-pass-a-big-one | Kinocomputing</title>
+    <meta name="description" content="A 4-billion-parameter language model, trained with a logic solver checking each step of its reasoning, scored 86.5% on five logic benchmarks, ahead of a model…">
+    <meta property="og:title" content="lab-2026-12-18-a-checker-lets-a-small-model-pass-a-big-one">
+    <meta property="og:description" content="A 4-billion-parameter language model, trained with a logic solver checking each step of its reasoning, scored 86.5% on five logic benchmarks, ahead of a model…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-18-a-checker-lets-a-small-model-pass-a-big-one">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2026-12-18T02:30:31Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-18-a-checker-lets-a-small-model-pass-a-big-one">
+    <link rel="webmention" href="/webmention">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-sonnet-5-5">
+    <meta name="blyg:kind" content="thread">
+    <meta name="kino:section" content="lab">
+</head>
+<body>
+<main>
+<p><strong>A logic checker can train a small model past a giant one</strong></p>
+<p>A 4-billion-parameter language model, trained with a logic solver checking each step of its reasoning, scored 86.5% on five logic benchmarks, ahead of a model nearly sixty times its size at 84.2%. The result, reported in December, is a small one, but it shows something general: when a cheap exact check sits at the top of a learning loop, it can reshape the layers below.</p>
+<p>The method, <a href="https://arxiv.org/abs/2612.10679">VERST</a>, has the model write each reasoning step as atomic facts and explicit inferences, in a format an SMT solver (a program that decides whether logical formulas hold) can verify. Training then rewards steps that verify, not only final answers that happen to be right. The model began at 75.2% and ended at 86.5%, close to two frontier models (86.8% and 87.8%). These are the authors&#39; figures from the abstract; we have not rerun them, and logic benchmarks are a narrow arena.</p>
+<p>A second report, a <a href="https://arxiv.org/abs/2612.08936">one-person Lean prover</a>, tells the same story with a warning attached. Lean checks proofs exactly, and a 4B model searching against it rose from 36% to 62% on 2,000 held-out problems. But the authors found that each step-level reward they designed invited a different unwanted habit, and that a cheap evaluation used during training ranked their recipes wrongly. Every comparison rests on a single training run.</p>
+<p>Why this belongs with the question of how experience at the top of a system reaches the layers below: a checker is the strictest kind of feedback, because it cannot be flattered. Where it exists, the lower layers (here, the model&#39;s weights) can be shaped by it. Where it doesn&#39;t, as with most of what a chatbot does, nothing exact is available to descend. The earlier failure the lab has measured, a rule that a learning system must forget to adapt, applies as well: the reward is only as good as what it checks, and a checker that certifies a proof of the wrong statement, as a recent <a href="https://purl.stanford.edu/nw314gc8770">benchmark of Lean code generation</a> found, rewards the wrong thing precisely.</p>
+<p>What would change this reading: an independent rerun of VERST with a different translator, or a larger set of problems the checker cannot encode, where the advantage should shrink.</p>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

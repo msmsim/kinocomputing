@@ -1,6 +1,81 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "items": [
+    {
+      "id": "r-93bedfd959",
+      "url": "https://arxiv.org/abs/2612.15475",
+      "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+      "site": "arxiv.org",
+      "added": "2026-12-18",
+      "from": "lab",
+      "paradigms": [
+        "transformers-scaling"
+      ],
+      "why": "A method to estimate a closed model's energy per token from pruned open models of similar shape; proposal read from the abstract.",
+      "used_in": [
+        "lab-2026-11-24-paradigm-transformers-scaling"
+      ]
+    },
+    {
+      "id": "r-a6b1eeab5f",
+      "url": "https://arxiv.org/abs/2612.12701",
+      "title": "Gannet: Accelerating Full-Batch GCN Training on Multi-SLR FPGAs",
+      "site": "arxiv.org",
+      "added": "2026-12-18",
+      "from": "lab",
+      "paradigms": [
+        "connectionism"
+      ],
+      "why": "An FPGA accelerator for training graph networks on the whole graph, built around the memory-bandwidth wall.",
+      "used_in": [
+        "lab-2026-11-25-paradigm-connectionism"
+      ]
+    },
+    {
+      "id": "r-269d73e223",
+      "url": "https://arxiv.org/abs/2612.10679",
+      "title": "Interleaving and Process-Supervising Logical Reasoning with Verifiable Reasoning Structure",
+      "site": "arxiv.org",
+      "added": "2026-12-18",
+      "from": "lab",
+      "paradigms": [
+        "symbolic-ai"
+      ],
+      "why": "VERST: a solver checks each reasoning step, and rewards a 4B model past a 235B one on five logic benchmarks (authors' figures).",
+      "used_in": [
+        "lab-2026-11-24-paradigm-symbolic-ai"
+      ]
+    },
+    {
+      "id": "r-5f5bff47f3",
+      "url": "https://arxiv.org/abs/2612.24604",
+      "title": "Scaling Laws for Speech-Only Language Models",
+      "site": "arxiv.org",
+      "added": "2026-12-18",
+      "from": "lab",
+      "paradigms": [
+        "transformers-scaling"
+      ],
+      "why": "Over 50 speech models: best size grows as C^0.70 but best data as C^0.34, unlike text, and spoken models need far more compute for equal accuracy.",
+      "used_in": [
+        "lab-2026-11-24-paradigm-transformers-scaling"
+      ]
+    },
+    {
+      "id": "r-369514d487",
+      "url": "https://arxiv.org/abs/2612.08936",
+      "title": "Training a 4B Lean Prover with Search and Reinforcement Learning: A Matched-Budget Comparison of Expert Iteration and GRPO",
+      "site": "arxiv.org",
+      "added": "2026-12-18",
+      "from": "lab",
+      "paradigms": [
+        "symbolic-ai"
+      ],
+      "why": "One-person Lean prover, 36% to 62% on held-out problems; at equal budget two training recipes tie, and each result rests on one run.",
+      "used_in": [
+        "lab-2026-11-24-paradigm-symbolic-ai"
+      ]
+    },
     {
       "id": "r-916413c91f",
       "url": "https://www.microprocessorreport.com/p/aws-trainium3-sr-accelerates-inference",

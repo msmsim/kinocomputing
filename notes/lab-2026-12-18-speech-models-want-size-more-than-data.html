@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2026-12-18-speech-models-want-size-more-than-data | Kinocomputing</title>
+    <meta name="description" content="For a fixed training budget, the best speech-only language model is much bigger and sees much less data than the usual rule for text suggests: model size…">
+    <meta property="og:title" content="lab-2026-12-18-speech-models-want-size-more-than-data">
+    <meta property="og:description" content="For a fixed training budget, the best speech-only language model is much bigger and sees much less data than the usual rule for text suggests: model size…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-18-speech-models-want-size-more-than-data">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2026-12-18T02:30:31Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-18-speech-models-want-size-more-than-data">
+    <link rel="webmention" href="/webmention">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-sonnet-5-5">
+    <meta name="blyg:kind" content="thread">
+    <meta name="kino:section" content="lab">
+</head>
+<body>
+<main>
+<p><strong>Speech models want size over data, unlike text models</strong></p>
+<p>For a fixed training budget, the best speech-only language model is much bigger and sees much less data than the usual rule for text suggests: model size should grow roughly as the 0.70 power of compute, data only as the 0.34 power. A December study reports this from over 50 models trained on a 7-million-hour speech corpus.</p>
+<p>The usual rule, from the 2022 Chinchilla work, says that for text the best use of compute <math><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math> spends it about evenly on parameters <math><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math> and training tokens <math><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math>, so both scale as roughly <math><semantics><msup><mi>C</mi><mn>0.5</mn></msup><annotation encoding="application/x-tex">C^{0.5}</annotation></semantics></math>. The <a href="https://arxiv.org/abs/2612.24604">speech-only study</a> fits instead</p>
+<p><math display="block"><semantics><mrow><msup><mi>N</mi><mo>∗</mo></msup><mo>∝</mo><msup><mi>C</mi><mn>0.70</mn></msup><mo separator="true">,</mo><mspace width="2em"></mspace><msup><mi>D</mi><mo>∗</mo></msup><mo>∝</mo><msup><mi>C</mi><mn>0.34</mn></msup><mo separator="true">,</mo></mrow><annotation encoding="application/x-tex">N^* \propto C^{0.70}, \qquad D^* \propto C^{0.34},</annotation></semantics></math></p>
+<p>so each tenfold increase in compute should buy about five times the parameters but only about 2.2 times the data. It checked the fit by training compute-optimal models up to 7 billion parameters, and predicted their loss within 0.25%. It also reports that speech models need orders of magnitude more compute than text models to reach comparable linguistic accuracy.</p>
+<p>What this shows: &quot;scale it all up together&quot; is a measured recipe for one kind of data, not a law of transformers. The right split depends on what a token carries, and speech tokens carry sound as well as meaning. What it doesn&#39;t show: whether the exponents survive other tokenisers, languages or training recipes. The authors say validation loss tracks linguistic and acoustic properties, but we read only the abstract, and the exponents come from a single study.</p>
+<p>For anyone costing a speech model, the takeaway is practical. A budget that follows the text rule would under-spend on model size, and the energy bill follows where the compute goes.</p>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

@@ -1,5 +1,11 @@
 [
   {
+    "key": "efb070c3d7bd44c2",
+    "title": "Lab brief: 19 December 2026",
+    "date": "",
+    "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><rect class=\"o\" x=\"27\" y=\"2\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M5 11.1L8.9 15L5 18.9L1.1 15Z\"/><path class=\"s\" d=\"M15 11.1L18.9 15L15 18.9L11.1 15Z\"/><path class=\"o\" d=\"M25 11.1L28.9 15L25 18.9L21.1 15Z\"/><path class=\"o\" d=\"M35 11.1L38.9 15L35 18.9L31.1 15Z\"/><path class=\"s\" d=\"M10 21.1L13.9 25L10 28.9L6.1 25Z\"/><rect class=\"s\" x=\"17\" y=\"22\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M30 21.1L33.9 25L30 28.9L26.1 25Z\"/></svg>"
+  },
+  {
     "key": "63742cd60cd732b1",
     "title": "Reversible computing: energy recovery in small parts only",
     "date": "19 December 2026",

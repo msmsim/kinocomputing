@@ -4904,6 +4904,25 @@
       ],
       "seen": "a4278a2db0ec0c90",
       "page": "ai-models-might-be-better-raised-in-company"
+    },
+    "lab-2026-12-19-brief": {
+      "id": "63mxdfdn597hqxssz9xmk3pyvv",
+      "created": "2026-12-19T08:45:00Z",
+      "hash": "sha256:fefb6dfc04a91767d223e371a95d22af9c6bba92fc8a43dd07c8c2d15e7af3a8",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-19T08:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-19T08:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "125d095a63bbe8a8",
+      "page": "lab-brief-19-december-2026"
     }
   }
 }

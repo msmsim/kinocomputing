@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "source": "https://www.kinocomputing.com/alternative-paradigms",
   "groups": [
     {
@@ -49,13 +49,13 @@
         {
           "id": "analog-in-memory",
           "name": "Analog in-memory computing",
-          "last_checked": "2026-12-07",
+          "last_checked": "2026-12-19",
           "entry": "lab-2026-11-25-paradigm-analog-in-memory"
         },
         {
           "id": "photonic",
           "name": "Photonic / optical computing",
-          "last_checked": "2026-12-07",
+          "last_checked": "2026-12-19",
           "entry": "lab-2026-11-25-paradigm-photonic"
         },
         {
@@ -67,7 +67,7 @@
         {
           "id": "reversible",
           "name": "Reversible / adiabatic computing",
-          "last_checked": "2026-12-08",
+          "last_checked": "2026-12-19",
           "entry": "lab-2026-11-26-paradigm-reversible"
         },
         {

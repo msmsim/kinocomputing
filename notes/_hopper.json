@@ -1,6 +1,103 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "items": [
+    {
+      "id": "r-b910ed0787",
+      "url": "https://github.com/rpelke/analog-cim-sim",
+      "title": "analog-cim-sim",
+      "site": "github.com",
+      "added": "2026-12-19",
+      "from": "lab",
+      "paradigms": [
+        "analog-in-memory"
+      ],
+      "why": "Apache-licensed C++ simulator for matrix-vector multiplies on analog compute-in-memory crossbars, updated in December 2026; a free way to run noise sweeps.",
+      "used_in": [
+        "lab-2026-11-25-paradigm-analog-in-memory"
+      ]
+    },
+    {
+      "id": "559-olive-stoats",
+      "url": "https://blyg.worldmachines.org/t/0e8n5wgh2rf1g5e5e9szvqpp1n",
+      "title": "Book companions, 2026-12-17",
+      "site": "blyg.worldmachines.org",
+      "added": "2026-12-19",
+      "from": "pi",
+      "paradigms": [],
+      "why": "A book-companion digest on Charles C. Mann's use in notes on Braudel and Landes: state supervision producing the flows it tries to stop, and joint-stock risk. Read via excerpts only.",
+      "used_in": []
+    },
+    {
+      "id": "r-51f51ca283",
+      "url": "https://doi.org/10.1109/tcad.2025.3546884",
+      "title": "Cartesian Genetic Programming-Based Synthesis for Reversible QFP Logic Circuits",
+      "site": "doi.org",
+      "added": "2026-12-19",
+      "from": "lab",
+      "paradigms": [
+        "reversible"
+      ],
+      "why": "Design-automation framework for reversible quantum-flux-parametron circuits, adiabatic superconducting logic that recovers energy; software result, not a measurement. Abstract read only.",
+      "used_in": [
+        "lab-2026-11-26-paradigm-reversible"
+      ]
+    },
+    {
+      "id": "r-40e96af36a",
+      "url": "https://github.com/msmsim/kinocomputing-lab/blob/main/sources/archive-2025/essays/communal-bring-up.md",
+      "title": "Communal bring-up (2025 dialogue)",
+      "site": "github.com",
+      "added": "2026-12-19",
+      "from": "lab",
+      "paradigms": [],
+      "why": "A 2025 dialogue proposing that AI models be trained together on shared live sensor feeds, with Banks's Culture minds as the model; an untested conjecture.",
+      "used_in": [
+        "lab-2026-12-19-ai-models-raised-in-company"
+      ]
+    },
+    {
+      "id": "r-609470d76e",
+      "url": "https://doi.org/10.1109/ipat72217.2026.11749198",
+      "title": "Deployment and Training of Complex Neural Network Models on Photonic Computing Chip",
+      "site": "doi.org",
+      "added": "2026-12-19",
+      "from": "lab",
+      "paradigms": [
+        "photonic"
+      ],
+      "why": "Simulation of splitting large weight matrices into chip-sized blocks to run big networks on a programmable photonic chip; China-based authors. Abstract read only.",
+      "used_in": [
+        "lab-2026-11-25-paradigm-photonic"
+      ]
+    },
+    {
+      "id": "r-9cc017f530",
+      "url": "https://doi.org/10.1109/tc.2026.3662915",
+      "title": "FeFET-Based Analog In-Memory Computing With Inherent Shift-and-Add Capability",
+      "site": "doi.org",
+      "added": "2026-12-19",
+      "from": "lab",
+      "paradigms": [
+        "analog-in-memory"
+      ],
+      "why": "A 2026 design folding shift-and-add into a ferroelectric-transistor array for higher-precision multiplies; from a China-based group. Abstract read only.",
+      "used_in": [
+        "lab-2026-11-25-paradigm-analog-in-memory"
+      ]
+    },
+    {
+      "id": "936-olive-doves",
+      "url": "https://venkateshrao.com/blyg/t/3arp5taxtcbfdsqxdkmn74n6jt",
+      "title": "One to Two, One to Zero",
+      "site": "venkateshrao.com",
+      "added": "2026-12-19",
+      "from": "pi",
+      "paradigms": [],
+      "why": "An essay on solipsistic versus coordinated AI products: personalised software makes coordination the hard part, and a live sensorium is a second escape from n=1. Read via excerpts only.",
+      "used_in": [
+        "lab-2026-12-19-a-mind-needs-a-world-that-pushes-back"
+      ]
+    },
     {
       "id": "r-f7ad1dd076",
       "url": "https://doi.org/10.2151/jmsj.2025-032",

@@ -1480,10 +1480,10 @@
     "lab-2026-11-25-paradigm-analog-in-memory": {
       "id": "46t9sb1adz494ec8knwh8ebz3d",
       "created": "2026-11-25T02:26:58Z",
-      "hash": "sha256:90671ef7b2af9848350d9402588d91b151b0618f469d1b990768dcf314d0fe26",
+      "hash": "sha256:ab27cbdd531467622936570f267a82ddec640c929590b9ed34e5569c869a47f7",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-07T05:16:42Z"
+        "at": "2026-12-19T02:28:25Z"
       },
       "changelog": [
         {
@@ -1500,9 +1500,14 @@
           "version": 3,
           "at": "2026-12-07T05:16:42Z",
           "note": "Added a regional search (outside the US and Europe) and a look at open code and data; no change to the measured results."
+        },
+        {
+          "version": 4,
+          "at": "2026-12-19T02:28:25Z",
+          "note": "Cut to the essentials (it was over the length limit). Added a China-limited search and a new open simulator; no new measured hardware since 7 December."
         }
       ],
-      "seen": "8c894d1155f49547",
+      "seen": "f89e703ac0c5f374",
       "page": "analog-in-memory-chips-diffusion-models-tolerate-noise",
       "moved_from": [
         "analog-in-memory-computing-real-chips-hard-to-compare-number"
@@ -1539,10 +1544,10 @@
     "lab-2026-11-25-paradigm-photonic": {
       "id": "0bz0270vemqqxkh18fxz2qzcr2",
       "created": "2026-11-25T02:26:58Z",
-      "hash": "sha256:7572f6cb36aaea96937c8cc785f8bee6fef673be501847669c1704d17d806fdb",
+      "hash": "sha256:fd4c2c681915d00a5f25e4d8b9a051f8c3ea5317c88518a1fdeb6b2abcf9a43d",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-07T05:16:42Z"
+        "at": "2026-12-19T02:28:25Z"
       },
       "changelog": [
         {
@@ -1559,9 +1564,14 @@
           "version": 3,
           "at": "2026-12-07T05:16:42Z",
           "note": "Added a regional search (outside the US and Europe) and open-data leads; no change to the measured results."
+        },
+        {
+          "version": 4,
+          "at": "2026-12-19T02:28:25Z",
+          "note": "Cut to the essentials (it was over the length limit). Added a China-limited search; no new measured hardware since 7 December."
         }
       ],
-      "seen": "cc8d52e49fa3392a",
+      "seen": "fb00bc271b975ebf",
       "page": "photonic-computing-an-outside-lab-tested-a-real-card",
       "moved_from": [
         "photonic-computing-tiny-optical-energy-bigger-system-bill"
@@ -1719,10 +1729,10 @@
     "lab-2026-11-26-paradigm-reversible": {
       "id": "1pxytyw16w8m8tv25sjjpdk1x2",
       "created": "2026-11-26T02:27:33Z",
-      "hash": "sha256:5590d7c2e5a359f3ddd84221311f5e2dfb06fb8c626b454958b77a1fe7acd9ab",
+      "hash": "sha256:5a049a3e74af7c53bf556deaa18d177ae038ed26d161e8e6e1ae24280a402164",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-08T02:26:38Z"
+        "at": "2026-12-19T02:28:25Z"
       },
       "changelog": [
         {
@@ -1734,9 +1744,14 @@
           "version": 2,
           "at": "2026-12-08T02:26:38Z",
           "note": "Checked; no new measured hardware since 26 November. Added a July 2026 theory proposal for reversible logic by quantum coherence and the regional check."
+        },
+        {
+          "version": 3,
+          "at": "2026-12-19T02:28:25Z",
+          "note": "Checked; no new measured hardware since 8 December. Added a China-limited search and a funding and open-code check."
         }
       ],
-      "seen": "62c5681fe8f20bf4",
+      "seen": "77fddcb48f7ea73e",
       "page": "reversible-computing-energy-recovery-in-small-parts-only"
     },
     "lab-2026-11-26-paradigm-thermodynamic": {
@@ -4851,6 +4866,44 @@
       ],
       "seen": "a5bec03e1994d941",
       "page": "speech-models-want-size-over-data-unlike-text-models"
+    },
+    "lab-2026-12-19-a-mind-needs-a-world-that-pushes-back": {
+      "id": "1w96xnwz66ztzc88j6tpe4mr5e",
+      "created": "2026-12-19T02:28:25Z",
+      "hash": "sha256:3e92168ad51bdc6646b38583c9db81f47ed7751d911168600af9008da6d4ec9c",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-19T02:28:25Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-19T02:28:25Z",
+          "note": null
+        }
+      ],
+      "seen": "4f56d05981bf7d2f",
+      "page": "a-learner-needs-a-world-that-pushes-back"
+    },
+    "lab-2026-12-19-ai-models-raised-in-company": {
+      "id": "3vbtssxxzxwk1pxz6y6sh24pjn",
+      "created": "2026-12-19T02:28:25Z",
+      "hash": "sha256:b66be509c9adf37d259753d558e12d95541c581298e5b1904e8811fa4bdabbb5",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-19T02:28:25Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-19T02:28:25Z",
+          "note": null
+        }
+      ],
+      "seen": "a4278a2db0ec0c90",
+      "page": "ai-models-might-be-better-raised-in-company"
     }
   }
 }

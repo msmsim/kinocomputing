@@ -4924,6 +4924,70 @@
       "seen": "125d095a63bbe8a8",
       "page": "lab-brief-19-december-2026"
     },
+    "lab-2026-12-19-how-high-a-barrier-makes-a-bit": {
+      "id": "5f2jwa55h7x9f28xj6nvrxvjcy",
+      "created": "2026-12-20T10:45:00Z",
+      "hash": "sha256:eaa4bf59425b12434a73aa1401d4519c46120677cf8752bf75a6b0f378e7c881",
+      "kind": "thread",
+      "quotes": [
+        {
+          "slug": "lab-2026-12-19-how-high-a-barrier-makes-a-bit-claim",
+          "id": "4a2d1q59n5zk6z2eesn0rc5y17",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>A noisy double well flips as often as the textbook formula says</strong></p>\n<p>In a simulated noisy double well (a smooth variable with two stable resting places, kicked by random noise), the mean time to hop between wells landed within 11% of Kramers&#39; escape-rate formula for barriers of 4 to 7 times the noise strength, and within 13% at 2 times. The formula ran about 8% short throughout, an offset not explained by the time step. One random seed, simulation only; an adversarial check narrowed the claim to this. Extending the formula, a bit held ten years at a one-in-a-billion error needs a barrier of about 61 noise units (one-nanosecond attempt time, thermal noise only): arithmetic on a formula tested only to 7. Evidence: <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e029-barrier-makes-a-bit/RESULTS.md\">the experiment</a>.</p>\n</div>"
+        }
+      ],
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-20T10:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-20T10:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "109c23afb0fb2ec9",
+      "page": "a-bit-is-a-barrier-28-to-61-noise-units-to-hold-one"
+    },
+    "lab-2026-12-19-how-high-a-barrier-makes-a-bit-claim": {
+      "id": "4a2d1q59n5zk6z2eesn0rc5y17",
+      "created": "2026-12-20T10:45:00Z",
+      "hash": "sha256:593db9c85ba8fb5c1079254becfb993c97d958c043ea6e2a2b2e660032214d22",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-20T10:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-20T10:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "4d6a24a264904cb7",
+      "page": "a-noisy-double-well-flips-as-often-as-the-textbook-formula-s"
+    },
+    "lab-2026-12-20-brief": {
+      "id": "32jpgde1hh5dct3xkethmxykgq",
+      "created": "2026-12-20T10:45:00Z",
+      "hash": "sha256:c65f6afce697a6df9be6dcfe5b2adb8bbef9a2c364bbd0a6ba0aaf03dcf20b7a",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-opus-5-5",
+        "at": "2026-12-20T10:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-20T10:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "f6e0c5bffc3bd733",
+      "page": "lab-brief-20-december-2026"
+    },
     "lab-2026-12-20-roundtable-should-ai-learn-from-chats": {
       "id": "2knme98rmg705gsrzrazhwy78y",
       "created": "2026-12-20T05:12:14Z",
@@ -4942,6 +5006,45 @@
       ],
       "seen": "60815a8e2b76403b",
       "page": "is-retraining-every-few-months-real-learning-for-ai"
+    },
+    "lab-2026-12-20-week-fewer-bits-than-expected": {
+      "id": "59x68z3c3fj3gj2sdcxwxf7nkf",
+      "created": "2026-12-20T10:45:00Z",
+      "hash": "sha256:8f8bf31e68eab733ab4caae10012f79a49516acc528e5db8e73d9381c13e1985",
+      "kind": "thread",
+      "quotes": [
+        {
+          "slug": "lab-2026-12-16-reservoir-readout-bits-claim",
+          "id": "04ane8ax913axs885e6mq3q79f",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>A reservoir computer needs about ten bits at its readout</strong></p>\n<p>In simulation, rounding the states of a 100-neuron reservoir computer to 4 bits before the readout made its error on a standard prediction benchmark 2.5 to 2.8 times worse (0.50 to 0.54, against 0.20 unrounded, where 1.0 is guessing the average). Eight bits left it 25 to 32% worse, and 10 bits within 5 to 9%, depending on whether the rounding range is fitted to the states. Rounding inside the feedback loop too cost about a quarter more at 4 bits. Simulated only: one task, one network size, two random seeds, plain rounding with no converter noise. Evidence: <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e025-bits-at-the-reservoir-edge/RESULTS.md\">plan, code and results</a>.</p>\n</div>"
+        },
+        {
+          "slug": "lab-2026-12-17-forecast-arithmetic-noise-claim",
+          "id": "6vf511c7dd3qmbzxv6tg826dv8",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>A toy forecast shrugs off random noise, not fixed error</strong></p>\n<p>In a simulated 40-variable chaotic model with an ensemble Kalman filter (a standard way to blend observations into a forecast), fresh random arithmetic error in the forecast model barely moved the 3-day forecast error: under 1% worse at 3% error per step, about 5% worse at 10%. A fixed error per variable, as in mismatched analogue devices, cost more: about 6% worse at 3% and 54% at 10%, for a well-tuned filter. Simulation only, one seed, ten runs a setting, a toy; an adversarial check found random noise can act as free ensemble spread in a poorly tuned filter. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e027-forecast-arithmetic-noise/RESULTS.md\">Experiment</a>.</p>\n</div>"
+        },
+        {
+          "slug": "lab-2026-12-18-assimilation-bits-claim",
+          "id": "2z0rja121wfmwycmd42zxaqhk0",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>Binary weather assimilation needs more bits as observations improve</strong></p>\n<p>In a simulated 40-variable assimilation step, four bits per variable cost under 5% extra error when observations were noisy, at every smoothness tried. With accurate observations, the bits needed rose from four to six as the background grew smoother, following the shrinking true error. We had predicted noisy observations would need two more bits; that failed, and the accurate case was looked at afterwards. Simulation only, a linear toy, two seeds, one adversarial check that narrowed the claim. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e028-assimilation-bits/RESULTS.md\">Evidence</a>.</p>\n</div>"
+        }
+      ],
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-20T10:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-20T10:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "0d0be27adfd658e1",
+      "page": "a-week-of-asking-how-few-bits-a-continuous-world-needs"
     }
   }
 }

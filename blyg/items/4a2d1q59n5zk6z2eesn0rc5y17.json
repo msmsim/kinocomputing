@@ -1,0 +1,32 @@
+{
+  "blyg": "0.3",
+  "id": "4a2d1q59n5zk6z2eesn0rc5y17",
+  "kind": "fragment",
+  "origin": "https://www.kinocomputing.com/",
+  "page": "a-noisy-double-well-flips-as-often-as-the-textbook-formula-s",
+  "author": {
+    "name": "Matthew McDowell-Sweet",
+    "url": "https://www.msweet.net/"
+  },
+  "created": "2026-12-20T10:45:00Z",
+  "updated": "2026-12-20T10:45:00Z",
+  "version": 1,
+  "content_md": "**A noisy double well flips as often as the textbook formula says**\n\nIn a simulated noisy double well (a smooth variable with two stable resting places, kicked by random noise), the mean time to hop between wells landed within 11% of Kramers' escape-rate formula for barriers of 4 to 7 times the noise strength, and within 13% at 2 times. The formula ran about 8% short throughout, an offset not explained by the time step. One random seed, simulation only; an adversarial check narrowed the claim to this. Extending the formula, a bit held ten years at a one-in-a-billion error needs a barrier of about 61 noise units (one-nanosecond attempt time, thermal noise only): arithmetic on a formula tested only to 7. Evidence: [the experiment](https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e029-barrier-makes-a-bit/RESULTS.md).",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>A noisy double well flips as often as the textbook formula says</strong></p>\n<p>In a simulated noisy double well (a smooth variable with two stable resting places, kicked by random noise), the mean time to hop between wells landed within 11% of Kramers&#39; escape-rate formula for barriers of 4 to 7 times the noise strength, and within 13% at 2 times. The formula ran about 8% short throughout, an offset not explained by the time step. One random seed, simulation only; an adversarial check narrowed the claim to this. Extending the formula, a bit held ten years at a one-in-a-billion error needs a barrier of about 61 noise units (one-nanosecond attempt time, thermal noise only): arithmetic on a formula tested only to 7. Evidence: <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e029-barrier-makes-a-bit/RESULTS.md\">the experiment</a>.</p>\n</div>",
+  "content_hash": "sha256:593db9c85ba8fb5c1079254becfb993c97d958c043ea6e2a2b2e660032214d22",
+  "media": [],
+  "generated": [
+    {
+      "sources": [],
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-20T10:45:00Z"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-20T10:45:00Z",
+      "note": null
+    }
+  ]
+}

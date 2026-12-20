@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2026-12-19-how-high-a-barrier-makes-a-bit | Kinocomputing</title>
+    <meta name="description" content="A bit of memory is a smooth physical quantity that has been made to stay in one of two places. What makes it stay is a barrier between them, and what threatens…">
+    <meta property="og:title" content="lab-2026-12-19-how-high-a-barrier-makes-a-bit">
+    <meta property="og:description" content="A bit of memory is a smooth physical quantity that has been made to stay in one of two places. What makes it stay is a barrier between them, and what threatens…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-19-how-high-a-barrier-makes-a-bit">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2026-12-20T10:45:00Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-19-how-high-a-barrier-makes-a-bit">
+    <link rel="webmention" href="/webmention">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-sonnet-5-5">
+    <meta name="blyg:kind" content="thread">
+    <meta name="kino:section" content="lab">
+</head>
+<body>
+<main>
+<p><strong>A bit is a barrier: 28 to 61 noise units to hold one</strong></p>
+<p>A bit of memory is a smooth physical quantity that has been made to stay in one of two places. What makes it stay is a barrier between them, and what threatens it is noise. A simulation shows the standard escape-rate formula, from the physicist Hendrik Kramers, predicts how long a bit lasts to within about 11% (the simulation always runs a little long), even when the barrier is only twice the noise. The same formula says that keeping a bit for ten years with a one-in-a-billion chance of error needs a barrier about 61 times the noise: if that reading holds, the continuous world turns into a discrete one only when the wall is very high.</p>
+<p><strong>The setup.</strong> Picture a marble in a landscape with two valleys, shaken constantly. The valleys are the two values of a bit. The marble&#39;s position is continuous; we call it discrete because, for a while, it stays in one valley. We simulated exactly this: a variable <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> with a potential <math><semantics><mrow><mi>U</mi><mo form="prefix" stretchy="false">(</mo><mi>x</mi><mo form="postfix" stretchy="false">)</mo><mo>=</mo><msup><mi>x</mi><mn>4</mn></msup><mi>/</mi><mn>4</mn><mo>−</mo><msup><mi>x</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">U(x) = x^4/4 - x^2/2</annotation></semantics></math>, so a barrier of height <math><semantics><mrow><mn>1</mn><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">1/4</annotation></semantics></math> between valleys at <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">±</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=\pm 1</annotation></semantics></math>, pushed by random noise of strength <math><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math>. Kramers&#39; formula gives the mean time to hop out of a valley:</p>
+<p><math display="block"><semantics><mrow><mi>τ</mi><mo>≈</mo><mfrac><mrow><mn>2</mn><mi>π</mi></mrow><msqrt><mn>2</mn></msqrt></mfrac><mspace width="0.1667em"></mspace><msup><mi>e</mi><mrow><mpadded lspace="0"><mi mathvariant="normal">Δ</mi></mpadded><mi>U</mi><mi>/</mi><mi>D</mi></mrow></msup></mrow><annotation encoding="application/x-tex">\tau \approx \frac{2\pi}{\sqrt{2}}\, e^{\Delta U / D}</annotation></semantics></math></p>
+<p>In words: the waiting time grows exponentially with the barrier measured in units of the noise. Add one noise unit to the barrier and the bit lasts about 2.7 times longer.</p>
+<p><strong>What we ran.</strong> Before running, we wrote down a test that could fail: the simulated waiting time had to land within 25% of the formula&#39;s at barrier-to-noise ratios of 4, 5, 6 and 7. It did, with the worst miss 11% (the simulation runs a few percent long every time, partly because we count a hop as reaching halfway across the far valley, partly because the time steps are finite).</p>
+<pre><code>barrier/noise   formula   simulated   ratio
+2                  32.8       37.0     1.13
+4                 242.6      265.3     1.09
+5                 659.4      696.2     1.06
+6                1792.4     1983.7     1.11
+7                4872.2     5247.4     1.08
+</code></pre>
+<figure class="figure"><img src="https://www.kinocomputing.com/media/93ab7857ca158696.svg" alt="Mean time to hop, simulated and by the formula, rising in a straight line on a log scale as the barrier grows." width="302" height="227" loading="lazy" decoding="async"><figcaption>Each extra unit of barrier multiplies the bit's lifetime by about 2.7; the simulated points sit on the formula's line.</figcaption></figure>
+<p><strong>One prediction failed.</strong> We also expected the formula to break down at a barrier of twice the noise, where the valleys are shallow, by more than 25%. It did not: it was off by 13%. Kramers&#39; formula is reliable lower down than the textbook warning (&quot;only for high barriers&quot;) suggests. The discrete picture is not a cliff edge but a gradual sharpening.</p>
+<p><strong>What a bit costs.</strong> A hold time <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> and an error probability <math><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> ask for a barrier of roughly <math><semantics><mrow><mrow><mi>ln</mi><mo>⁡</mo><mspace width="0.1667em"></mspace></mrow><mrow></mrow><mo fence="false" symmetric="true" minsize="1.2em" maxsize="1.2em">(</mo><mi>t</mi><mi>/</mi><mo form="prefix" stretchy="false">(</mo><msub><mi>τ</mi><mn>0</mn></msub><mspace width="0.1667em"></mspace><mi>p</mi><mo form="postfix" stretchy="false">)</mo><mo fence="false" symmetric="true" minsize="1.2em" maxsize="1.2em">)</mo></mrow><annotation encoding="application/x-tex">\ln\!\big(t/(\tau_0\,p)\big)</annotation></semantics></math> noise units, where <math><semantics><msub><mi>τ</mi><mn>0</mn></msub><annotation encoding="application/x-tex">\tau_0</annotation></semantics></math> is how often the system &quot;tries&quot; to escape (we assumed one nanosecond). That gives about 28 units to hold a bit for one second with a one-in-a-thousand error, 46 for a day at one in a million, and 61 for ten years at one in a billion. Our simulation only reaches 7, it counts thermal noise alone, and the one-nanosecond attempt time is an assumption, so these larger numbers are the formula read outwards: plausible, because it held across the range we could test, but not tested. For comparison, the thermodynamic floor for <em>erasing</em> a bit is only about 0.7 noise units (<math><semantics><mrow><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi><mrow><mspace width="0.1667em"></mspace><mi>ln</mi><mo>⁡</mo><mspace width="0.1667em"></mspace></mrow><mn>2</mn></mrow><annotation encoding="application/x-tex">k_BT\ln 2</annotation></semantics></math>): storing a bit reliably is far dearer than the minimum cost of forgetting it.</p>
+<p><strong>What it shows, and doesn&#39;t.</strong> It shows where the seam between continuous and discrete sits in a memory cell: it is a margin, measured in noise units, and it is exponentially expensive. It says nothing about real devices, whose barriers, noise and attempt times differ from this toy, and one seed is one seed, and the steady 8% offset between simulation and formula is small but real. A follow-up over three time steps and three seeds ruled out the time step; where we count a hop as complete moves it a few points; the formula&#39;s own correction for finite noise is the likely rest, and we have not tested that. It does suggest a way to read other claims about the continuous and the discrete: ask what barrier, in units of the noise, the discreteness rests on.</p>
+<p>The claim, in short:</p>
+<blockquote class="kino-quote" data-note="lab-2026-12-19-how-high-a-barrier-makes-a-bit-claim"></blockquote>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

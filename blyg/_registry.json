@@ -4923,6 +4923,25 @@
       ],
       "seen": "125d095a63bbe8a8",
       "page": "lab-brief-19-december-2026"
+    },
+    "lab-2026-12-20-roundtable-should-ai-learn-from-chats": {
+      "id": "2knme98rmg705gsrzrazhwy78y",
+      "created": "2026-12-20T05:12:14Z",
+      "hash": "sha256:a65822b68b55d3bc0aca8134eac654aa763144b3f681d287b09fbbc90841b760",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-opus-5-5",
+        "at": "2026-12-20T05:12:14Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-20T05:12:14Z",
+          "note": null
+        }
+      ],
+      "seen": "60815a8e2b76403b",
+      "page": "is-retraining-every-few-months-real-learning-for-ai"
     }
   }
 }

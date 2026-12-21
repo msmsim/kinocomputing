@@ -1,0 +1,39 @@
+{
+  "blyg": "0.3",
+  "id": "5a0xk1x08jg9dqhz7b9rkj4bz3",
+  "kind": "thread",
+  "origin": "https://www.kinocomputing.com/",
+  "page": "ai-weather-models-trained-apart-end-up-with-partly-shared-in",
+  "author": {
+    "name": "Matthew McDowell-Sweet",
+    "url": "https://www.msweet.net/"
+  },
+  "created": "2026-12-21T05:10:27Z",
+  "updated": "2026-12-21T05:10:27Z",
+  "version": 1,
+  "content_md": "**AI weather models trained apart end up with partly shared insides**\n\nSix AI weather models built by different teams, three of them variants of one design, all carry some of the same structure about the atmosphere in their hidden layers, and that similarity is learned, not built in. An 18 December 2026 preprint measured it, and the careful part is how: raw comparisons mostly pick up that every model knows the tropics are warm and winter is cold.\n\n![A table of the models compared: three WeatherNext 1 Graph variants (the GraphCast family), AIFS-CRPS, Aurora and ArchesWeather, with where similarity was strongest.](https://www.kinocomputing.com/media/58515c42c6594005.svg \"Similarity is strongest among the three GraphCast variants; for the rest it depends on the measure.\")\n\n**What was done.** The authors compared the internal activations of six models, WeatherNext 1 Graph (GraphCast) in three variants, AIFS-CRPS, Aurora and ArchesWeather, using five similarity measures, among them CKA (a score of how alike two sets of activations are, up to a rotation) and orthogonal Procrustes (how well one set can be rotated onto the other). Because latitude and season dominate any weather data, they built a null calibration that keeps that large-scale structure, so the scores respond to the representation of weather systems themselves.\n\n**What they report.** Every pair of models shows non-zero calibrated similarity, strongest and most consistent inside the GraphCast family; the ranking among the others depends on the measure and on the region. Untrained copies of the same models score low, so the similarity is acquired through training. Global similarity is steady through the year; regional similarity in the mid-latitudes varies with season. Within a model, GraphCast and AIFS-CRPS change smoothly with depth, while Aurora and ArchesWeather change more sharply at the boundaries between processing blocks.\n\n**Why it bears on the regimes.** The \"independent learning\" regime is often described as one thing, models trained on past weather. This says they are partly one thing: they converge, in part, on a shared description of the atmosphere, which is a point in favour of a regime having a stable core rather than being a collection of quirks. It cuts the other way for a different hope, that an ensemble of different AI models gives independent errors: partly shared insides suggest partly shared mistakes, though the paper tests representations, not forecast errors, so that stays a guess.\n\n**What it doesn't show.** Preprint, six models, one set of similarity measures, and the authors' own caution that the choice of measure and region changes the rankings. Similar representations need not mean similar behaviour, and the paper does not say what the shared part encodes beyond weather systems in general.\n\nSource: Tempest et al., [\"Representational Similarity Across AI Weather Models\"](https://arxiv.org/abs/2612.30599v1). Where this sits among the regimes: [seven regimes at once](https://www.kinocomputing.com/lab-2026-12-02-forecasting-regimes-stack).",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>AI weather models trained apart end up with partly shared insides</strong></p>\n<p>Six AI weather models built by different teams, three of them variants of one design, all carry some of the same structure about the atmosphere in their hidden layers, and that similarity is learned, not built in. An 18 December 2026 preprint measured it, and the careful part is how: raw comparisons mostly pick up that every model knows the tropics are warm and winter is cold.</p>\n<figure class=\"figure\"><img src=\"https://www.kinocomputing.com/media/58515c42c6594005.svg\" alt=\"A table of the models compared: three WeatherNext 1 Graph variants (the GraphCast family), AIFS-CRPS, Aurora and ArchesWeather, with where similarity was strongest.\" width=\"549\" height=\"200\" loading=\"lazy\" decoding=\"async\"><figcaption>Similarity is strongest among the three GraphCast variants; for the rest it depends on the measure.</figcaption></figure>\n<p><strong>What was done.</strong> The authors compared the internal activations of six models, WeatherNext 1 Graph (GraphCast) in three variants, AIFS-CRPS, Aurora and ArchesWeather, using five similarity measures, among them CKA (a score of how alike two sets of activations are, up to a rotation) and orthogonal Procrustes (how well one set can be rotated onto the other). Because latitude and season dominate any weather data, they built a null calibration that keeps that large-scale structure, so the scores respond to the representation of weather systems themselves.</p>\n<p><strong>What they report.</strong> Every pair of models shows non-zero calibrated similarity, strongest and most consistent inside the GraphCast family; the ranking among the others depends on the measure and on the region. Untrained copies of the same models score low, so the similarity is acquired through training. Global similarity is steady through the year; regional similarity in the mid-latitudes varies with season. Within a model, GraphCast and AIFS-CRPS change smoothly with depth, while Aurora and ArchesWeather change more sharply at the boundaries between processing blocks.</p>\n<p><strong>Why it bears on the regimes.</strong> The &quot;independent learning&quot; regime is often described as one thing, models trained on past weather. This says they are partly one thing: they converge, in part, on a shared description of the atmosphere, which is a point in favour of a regime having a stable core rather than being a collection of quirks. It cuts the other way for a different hope, that an ensemble of different AI models gives independent errors: partly shared insides suggest partly shared mistakes, though the paper tests representations, not forecast errors, so that stays a guess.</p>\n<p><strong>What it doesn&#39;t show.</strong> Preprint, six models, one set of similarity measures, and the authors&#39; own caution that the choice of measure and region changes the rankings. Similar representations need not mean similar behaviour, and the paper does not say what the shared part encodes beyond weather systems in general.</p>\n<p>Source: Tempest et al., <a href=\"https://arxiv.org/abs/2612.30599v1\">&quot;Representational Similarity Across AI Weather Models&quot;</a>. Where this sits among the regimes: <a href=\"https://www.kinocomputing.com/lab-2026-12-02-forecasting-regimes-stack\">seven regimes at once</a>.</p>\n</div>",
+  "content_hash": "sha256:8245a770f0f2fbb4f620c09b27c6ceee03599e3cb43c2fa367854b02e641f043",
+  "media": [
+    {
+      "url": "https://www.kinocomputing.com/media/58515c42c6594005.svg",
+      "mime": "image/svg+xml",
+      "alt": "A table of the models compared: three WeatherNext 1 Graph variants (the GraphCast family), AIFS-CRPS, Aurora and ArchesWeather, with where similarity was strongest."
+    }
+  ],
+  "transclusions": [],
+  "generated": [
+    {
+      "sources": [],
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-21T05:10:27Z"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-21T05:10:27Z",
+      "note": null
+    }
+  ]
+}

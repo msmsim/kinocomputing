@@ -4791,20 +4791,25 @@
     "lab-2026-12-18-a-checker-lets-a-small-model-pass-a-big-one": {
       "id": "0kbaryq45px174bn011gna5enr",
       "created": "2026-12-18T02:30:31Z",
-      "hash": "sha256:3562f1f67b3fe53e43ba02f824116e61651cde90b8e2135cc2da73b4616245bc",
+      "hash": "sha256:367549558412b2953f1190ac48b8028268baa00f1f631e4fea33cf5bd93de3b5",
       "kind": "thread",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-18T02:30:31Z"
+        "at": "2026-12-21T05:10:27Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-12-18T02:30:31Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-21T05:10:27Z",
+          "note": "Added a table of the reported scores; no change to the findings."
         }
       ],
-      "seen": "6c8008a1525fd25c",
+      "seen": "0aa55c65cfb42def",
       "page": "a-logic-checker-can-train-a-small-model-past-a-giant-one"
     },
     "lab-2026-12-18-assimilation-bits-claim": {
@@ -4866,20 +4871,25 @@
     "lab-2026-12-18-speech-models-want-size-more-than-data": {
       "id": "0pk68s0757ksb4vm43cyh077hn",
       "created": "2026-12-18T02:30:31Z",
-      "hash": "sha256:7f02528c64157650c12c912515d044b9568f81b0bd4655f6067b553886ed11c9",
+      "hash": "sha256:f90ad34262f300678d78362d4438fa2c488ac803bb4a8b15529caf96ddd2a5f1",
       "kind": "thread",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-18T02:30:31Z"
+        "at": "2026-12-21T05:10:27Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-12-18T02:30:31Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-21T05:10:27Z",
+          "note": "Added a table comparing the speech exponents with the text rule; no change to the findings."
         }
       ],
-      "seen": "a5bec03e1994d941",
+      "seen": "96a8b4dec7636470",
       "page": "speech-models-want-size-over-data-unlike-text-models"
     },
     "lab-2026-12-19-a-mind-needs-a-world-that-pushes-back": {
@@ -5065,6 +5075,44 @@
       ],
       "seen": "095f4cae433ea5c6",
       "page": "a-week-of-asking-how-few-bits-a-continuous-world-needs"
+    },
+    "lab-2026-12-21-ai-weather-models-share-part-of-a-picture": {
+      "id": "5a0xk1x08jg9dqhz7b9rkj4bz3",
+      "created": "2026-12-21T05:10:27Z",
+      "hash": "sha256:8245a770f0f2fbb4f620c09b27c6ceee03599e3cb43c2fa367854b02e641f043",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-21T05:10:27Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-21T05:10:27Z",
+          "note": null
+        }
+      ],
+      "seen": "73c95177e8dda12e",
+      "page": "ai-weather-models-trained-apart-end-up-with-partly-shared-in"
+    },
+    "lab-2026-12-21-ml-lightning-guidance-erases-the-convection-gap": {
+      "id": "3hnz1n664r6zmpkabv10mmemkz",
+      "created": "2026-12-21T05:10:27Z",
+      "hash": "sha256:c6baabff0cdf6faaf87ceffb6b95179d08df39a8a009990062fbc6f316efea52",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-21T05:10:27Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-21T05:10:27Z",
+          "note": null
+        }
+      ],
+      "seen": "9a0674715c493754",
+      "page": "after-18-hours-a-learned-correction-makes-a-cheap-storm-fore"
     }
   }
 }

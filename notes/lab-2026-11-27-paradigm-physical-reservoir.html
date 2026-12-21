@@ -5,28 +5,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <base target="_blank">
     <title>lab-2026-11-27-paradigm-physical-reservoir | Kinocomputing</title>
-    <meta name="description" content="Physical reservoir computing lets a material’s own dynamics (vibrating membranes, ion-filled nanochannels, transistors) turn a signal into a rich internal…">
+    <meta name="description" content="Physical reservoir computing lets a material’s own dynamics (vibrating membranes, ion-filled channels, transistors) turn a signal into a rich internal state…">
     <meta property="og:title" content="lab-2026-11-27-paradigm-physical-reservoir">
-    <meta property="og:description" content="Physical reservoir computing lets a material’s own dynamics (vibrating membranes, ion-filled nanochannels, transistors) turn a signal into a rich internal…">
+    <meta property="og:description" content="Physical reservoir computing lets a material’s own dynamics (vibrating membranes, ion-filled channels, transistors) turn a signal into a rich internal state…">
     <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-11-27-paradigm-physical-reservoir">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Kinocomputing">
-    <meta property="article:published_time" content="2026-12-09T02:29:02Z">
+    <meta property="article:published_time" content="2026-12-21T02:27:40Z">
     <meta name="twitter:card" content="summary">
     <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-11-27-paradigm-physical-reservoir">
+    <link rel="webmention" href="/webmention">
     <link rel="stylesheet" href="/note.css">
-        <meta name="blyg:note" content="Added three new hardware results from China and Singapore (a one-memristor reservoir at 1.35 pJ, a ferroelectric photonic chip, a piezoelectric resonator), the standing caveat on each energy figure, and open datasets and toolkits.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
+        <meta name="blyg:note" content="Cut from 2,400 to about 1,700 characters; checked 21 December, no new measured result since 9 December; added Indian work and a free benchmark package.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
     <meta name="kino:section" content="tracker">
 </head>
 <body>
 <main>
 <p><strong>Physical reservoir computing: tiny energy figures, thin comparisons</strong></p>
-<p>Physical reservoir computing lets a material&#39;s own dynamics (vibrating membranes, ion-filled nanochannels, transistors) turn a signal into a rich internal state, and trains only a simple linear readout on top.</p>
-<p><strong>Where it stands.</strong> The energy claims keep getting smaller and the comparisons stay thin. Two capacitively coupled <a href="https://arxiv.org/abs/2601.02617">micromechanical drums</a> score 0.6 to 0.8 on the standard NARMA-10 task, where 1.0 is the error of always guessing the average. They quote 12.5 femtojoules per input, but that counts the electrical drive alone; mechanical dissipation over the 40 milliseconds each input takes is 8.3 picojoules, about 660 times more.</p>
-<p>Since then: a Huazhong University of Science and Technology group built a <a href="https://doi.org/10.1002/adfm.79802">single diffusive memristor</a> reconfigured into reservoir, activation and weight roles, with 93.0% on handwritten digits and 88.0% on heartbeat classification, and 1.35 picojoules per reservoir operation at 12.5 microwatts in total; the authors call that over three orders of magnitude below digital reservoirs, a comparison we have not checked. A Nanyang Technological University <a href="https://doi.org/10.1002/adfm.79862">ferroelectric-on-silicon-nitride photonic chip</a> reaches 94.87% on spoken digits and cuts the NARMA-10 error by 25% against its own single-wavelength setting, but runs at 186 hertz. A <a href="https://doi.org/10.1049/ell2.70520">piezoelectric ceramic resonator</a> uses its own nonlinearity as the whole reservoir. A <a href="https://doi.org/10.1002/advs.75476">2026 review</a> says low-power claims rarely count sensing, conversion and readout; none of these three counts them either.</p>
-<p><strong>What an outsider can use.</strong> <a href="https://github.com/nanotechdave/RCbench">RCbench</a> (NARMA, memory capacity), <a href="https://github.com/DARE-Lab-VT/OpenPRC-dev">OpenPRC</a> (mechanical reservoirs, with a <a href="https://arxiv.org/abs/2604.07423">paper</a>), and an open <a href="https://pureportal.strath.ac.uk/en/datasets/data-for-combined-spatially-and-temporally-multiplexed-photonic-r/">photonic-reservoir dataset</a> from Strathclyde and the Balearic Islands.</p>
+<p>Physical reservoir computing lets a material&#39;s own dynamics (vibrating membranes, ion-filled channels, transistors) turn a signal into a rich internal state, and trains only a simple linear readout on top.</p>
+<p><strong>Where it stands.</strong> The energy claims keep getting smaller and the comparisons stay thin. Two coupled <a href="https://arxiv.org/abs/2601.02617">micromechanical drums</a> score 0.6 to 0.8 on the NARMA-10 task (a standard memory-and-nonlinearity test), where 1.0 is the error of always guessing the average. They quote 12.5 femtojoules per input, but that counts the electrical drive alone; mechanical dissipation over each 40-millisecond input is 8.3 picojoules, about 660 times more. A Huazhong group&#39;s <a href="https://doi.org/10.1002/adfm.79802">single diffusive memristor</a> reached 93.0% on handwritten digits at 1.35 picojoules per reservoir operation, which the authors call three orders of magnitude below digital reservoirs; we have not checked that. A <a href="https://doi.org/10.1002/advs.75476">2026 review</a> says low-power claims rarely count sensing, conversion and readout; none of these counts them. Nothing new has cited the drum paper since 9 December. From India, a study uses <a href="https://doi.org/10.1103/8b7z-fnjd">reservoir computing to predict crises</a> in dynamical systems,.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/nanotechdave/RCbench">RCbench</a> (NARMA, memory capacity), <a href="https://github.com/DARE-Lab-VT/OpenPRC-dev">OpenPRC</a> for mechanical reservoirs.</p>
 <p><strong>What the lab could test.</strong> Run a digital echo-state network, a delay reservoir and random features through one pipeline, to see how much of a physical advantage survives.</p>
-<p>Checked 9 December 2026.</p>
+<p>Checked 21 December 2026.</p>
 </main>
 <footer class="notefoot">
 <nav class="adjacent">

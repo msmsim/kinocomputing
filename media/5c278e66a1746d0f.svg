@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 232" width="468" height="232" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" data-forms="table">
+<text x="30" y="32.5" font-size="20" fill="#1a1a1a" font-weight="600">Test</text>
+<text x="261" y="32.5" font-size="20" fill="#1a1a1a" font-weight="600">Bits</text>
+<text x="332" y="32.5" font-size="20" fill="#1a1a1a" font-weight="600">Extra error</text>
+<line x1="16" y1="44" x2="468" y2="44" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="30" y="68.5" font-size="20" fill="#333333">Reservoir readout</text>
+<text x="304" y="68.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">4</text>
+<text x="332" y="68.5" font-size="20" fill="#333333">2.5-2.8x</text>
+<line x1="16" y1="80" x2="468" y2="80" stroke="#a9c6ea" stroke-width="1"/>
+<text x="30" y="104.5" font-size="20" fill="#333333">Reservoir readout</text>
+<text x="304" y="104.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">10</text>
+<text x="332" y="104.5" font-size="20" fill="#333333">5-9%</text>
+<line x1="16" y1="116" x2="468" y2="116" stroke="#a9c6ea" stroke-width="1"/>
+<text x="30" y="140.5" font-size="20" fill="#333333">Noisy assimilation</text>
+<text x="304" y="140.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">4</text>
+<text x="332" y="140.5" font-size="20" fill="#333333">under 5%</text>
+<line x1="16" y1="152" x2="468" y2="152" stroke="#a9c6ea" stroke-width="1"/>
+<text x="30" y="176.5" font-size="20" fill="#333333">Accurate assimilation</text>
+<text x="304" y="176.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">6</text>
+<text x="332" y="176.5" font-size="20" fill="#333333">needed</text>
+<line x1="16" y1="188" x2="468" y2="188" stroke="#1a1a1a" stroke-width="1"/>
+<text x="16" y="216" font-size="20" fill="#555555" font-style="italic">Toy simulations, few seeds.</text>
+</svg>

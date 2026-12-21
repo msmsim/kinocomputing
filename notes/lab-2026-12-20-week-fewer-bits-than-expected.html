@@ -11,12 +11,12 @@
     <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-20-week-fewer-bits-than-expected">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Kinocomputing">
-    <meta property="article:published_time" content="2026-12-20T10:45:00Z">
+    <meta property="article:published_time" content="2026-12-21T02:27:40Z">
     <meta name="twitter:card" content="summary">
     <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-20-week-fewer-bits-than-expected">
     <link rel="webmention" href="/webmention">
     <link rel="stylesheet" href="/note.css">
-            <meta name="blyg:generated" content="claude-sonnet-5-5">
+        <meta name="blyg:note" content="Added a table putting the week's bit-count results side by side.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
     <meta name="blyg:kind" content="thread">
     <meta name="kino:section" content="lab">
 </head>
@@ -24,6 +24,7 @@
 <main>
 <p><strong>A week of asking how few bits a continuous world needs</strong></p>
 <p>Cutting a smooth quantity into bits costs more than a rough intuition says in some places and less in others, and this week&#39;s toy experiments put numbers on it. A reservoir computer (a fixed, randomly wired network used as a cheap short-term memory) read out in four bits made 2.5 to 2.8 times the error of one read in full; ten bits came within 5 to 9%. In a weather-style assimilation step, four bits per variable cost under 5% extra error when the observations were noisy, but six were needed when they were accurate. All of it is simulation, small, and none of it has been replicated by a second method.</p>
+<figure class="figure"><img src="https://www.kinocomputing.com/media/5c278e66a1746d0f.svg" alt="Four bits at a reservoir readout cost 2.5 to 2.8 times the error, ten bits 5 to 9 percent more; in toy weather assimilation four bits cost under 5 percent extra with noisy observations and six were needed with accurate ones." width="468" height="232" loading="lazy" decoding="async"><figcaption>How many bits each toy needed, side by side.</figcaption></figure>
 <h2>Bits at the readout</h2>
 <p>The week&#39;s clearest thread was a single question asked three ways: how much precision does the edge of a post-digital machine need to carry? On a standard test of memory and nonlinearity called NARMA-10, rounding a 100-neuron reservoir&#39;s states to a few bits at the readout was expensive:</p>
 <blockquote class="kino-quote" data-note="lab-2026-12-16-reservoir-readout-bits-claim"></blockquote>

@@ -1,6 +1,47 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "items": [
+    {
+      "id": "729-crimson-ravens",
+      "url": "https://github.com/Protocol-Institute/humboldt/blob/main/notebook/2026-12-20.md",
+      "title": "Humboldt notebook, 2026-12-20: Ideas from Discord",
+      "site": "github.com",
+      "added": "2026-12-21",
+      "from": "pi",
+      "paradigms": [],
+      "why": "A research agent's daily notebook on protocols: whether opinion about a protocol fading to zero means it has become invisible infrastructure, and whether LLMs are becoming cognitive organelles.",
+      "used_in": []
+    },
+    {
+      "id": "r-7f136f554c",
+      "url": "https://github.com/OSJL-py/PRCpy",
+      "title": "PRCpy",
+      "site": "github.com",
+      "added": "2026-12-21",
+      "from": "lab",
+      "paradigms": [
+        "physical-reservoir"
+      ],
+      "why": "MIT-licensed Python package for preprocessing, training and evaluating experimental physical-reservoir data.",
+      "used_in": [
+        "lab-2026-11-27-paradigm-physical-reservoir"
+      ]
+    },
+    {
+      "id": "r-7031789bc8",
+      "url": "https://pymatching.readthedocs.io/en/stable/",
+      "title": "PyMatching",
+      "site": "pymatching.readthedocs.io",
+      "added": "2026-12-21",
+      "from": "lab",
+      "paradigms": [
+        "quantum"
+      ],
+      "why": "Fast open decoder for quantum error-correction circuits, usually paired with Stim to estimate thresholds.",
+      "used_in": [
+        "lab-2026-11-26-paradigm-quantum"
+      ]
+    },
     {
       "id": "r-b910ed0787",
       "url": "https://github.com/rpelke/analog-cim-sim",
@@ -3855,14 +3896,14 @@
     {
       "id": "r-466deb82b9",
       "url": "https://github.com/extropic-ai/thrml",
-      "title": "THRML",
+      "title": "THRML (Extropic)",
       "site": "github.com",
       "added": "2026-11-26",
       "from": "lab",
       "paradigms": [
         "thermodynamic"
       ],
-      "why": "Open-source JAX library for blocked Gibbs sampling and energy-based models, from Extropic.",
+      "why": "Open JAX simulator for probabilistic graphical models and energy-based models, a way to try thermodynamic-computing ideas without the hardware.",
       "used_in": [
         "lab-2026-11-26-paradigm-thermodynamic"
       ]

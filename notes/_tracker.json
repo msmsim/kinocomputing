@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "source": "https://www.kinocomputing.com/alternative-paradigms",
   "groups": [
     {
@@ -61,7 +61,7 @@
         {
           "id": "thermodynamic",
           "name": "Thermodynamic / probabilistic computing",
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-21",
           "entry": "lab-2026-11-26-paradigm-thermodynamic"
         },
         {
@@ -73,13 +73,13 @@
         {
           "id": "quantum",
           "name": "Quantum computing",
-          "last_checked": "2026-12-08",
+          "last_checked": "2026-12-21",
           "entry": "lab-2026-11-26-paradigm-quantum"
         },
         {
           "id": "physical-reservoir",
           "name": "Physical reservoir computing",
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-21",
           "entry": "lab-2026-11-27-paradigm-physical-reservoir"
         },
         {

@@ -1,5 +1,11 @@
 [
   {
+    "key": "2c1201d09723c6b3",
+    "title": "Lab brief: 21 December 2026",
+    "date": "",
+    "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><rect class=\"s\" x=\"7\" y=\"2\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"17\" y=\"2\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"27\" y=\"2\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"12\" y=\"12\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M25 11.1L28.9 15L25 18.9L21.1 15Z\"/><path class=\"o\" d=\"M35 11.1L38.9 15L35 18.9L31.1 15Z\"/><rect class=\"o\" x=\"7\" y=\"22\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"17\" y=\"22\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"27\" y=\"22\" width=\"6\" height=\"6\"/></svg>"
+  },
+  {
     "key": "744bd7d4683893ab",
     "title": "Speech models want size over data, unlike text models",
     "date": "21 December 2026",

@@ -5095,6 +5095,25 @@
       "seen": "73c95177e8dda12e",
       "page": "ai-weather-models-trained-apart-end-up-with-partly-shared-in"
     },
+    "lab-2026-12-21-brief": {
+      "id": "2aqpq5g20tqw2d2jcgw4rta3v0",
+      "created": "2026-12-21T08:45:00Z",
+      "hash": "sha256:ff0eda115dee273666751bb02359b23bd162fad6c61ff3de271c0dfa0c2386c7",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-21T08:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-21T08:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "24d1fa88cdec9047",
+      "page": "lab-brief-21-december-2026"
+    },
     "lab-2026-12-21-ml-lightning-guidance-erases-the-convection-gap": {
       "id": "3hnz1n664r6zmpkabv10mmemkz",
       "created": "2026-12-21T05:10:27Z",

@@ -11,12 +11,12 @@
     <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-18-a-checker-lets-a-small-model-pass-a-big-one">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Kinocomputing">
-    <meta property="article:published_time" content="2026-12-18T02:30:31Z">
+    <meta property="article:published_time" content="2026-12-21T05:10:27Z">
     <meta name="twitter:card" content="summary">
     <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-18-a-checker-lets-a-small-model-pass-a-big-one">
     <link rel="webmention" href="/webmention">
     <link rel="stylesheet" href="/note.css">
-            <meta name="blyg:generated" content="claude-sonnet-5-5">
+        <meta name="blyg:note" content="Added a table of the reported scores; no change to the findings.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
     <meta name="blyg:kind" content="thread">
     <meta name="kino:section" content="lab">
 </head>
@@ -24,6 +24,7 @@
 <main>
 <p><strong>A logic checker can train a small model past a giant one</strong></p>
 <p>A 4-billion-parameter language model, trained with a logic solver checking each step of its reasoning, scored 86.5% on five logic benchmarks, ahead of a model nearly sixty times its size at 84.2%. The result, reported in December, is a small one, but it shows something general: when a cheap exact check sits at the top of a learning loop, it can reshape the layers below.</p>
+<figure class="figure"><img src="https://www.kinocomputing.com/media/6b1df74451538a8d.svg" alt="A table of logic scores: a 4B model 75.2% before and 86.5% with the checker, a 235B-class model 84.2%, frontier models 86.8 to 87.8%." width="396" height="232" loading="lazy" decoding="async"><figcaption>The small model with a checker passes the giant and nears the frontier.</figcaption></figure>
 <p>The method, <a href="https://arxiv.org/abs/2612.10679">VERST</a>, has the model write each reasoning step as atomic facts and explicit inferences, in a format an SMT solver (a program that decides whether logical formulas hold) can verify. Training then rewards steps that verify, not only final answers that happen to be right. The model began at 75.2% and ended at 86.5%, close to two frontier models (86.8% and 87.8%). These are the authors&#39; figures from the abstract; we have not rerun them, and logic benchmarks are a narrow arena.</p>
 <p>A second report, a <a href="https://arxiv.org/abs/2612.08936">one-person Lean prover</a>, tells the same story with a warning attached. Lean checks proofs exactly, and a 4B model searching against it rose from 36% to 62% on 2,000 held-out problems. But the authors found that each step-level reward they designed invited a different unwanted habit, and that a cheap evaluation used during training ranked their recipes wrongly. Every comparison rests on a single training run.</p>
 <p>Why this belongs with the question of how experience at the top of a system reaches the layers below: a checker is the strictest kind of feedback, because it cannot be flattered. Where it exists, the lower layers (here, the model&#39;s weights) can be shaped by it. Where it doesn&#39;t, as with most of what a chatbot does, nothing exact is available to descend. The earlier failure the lab has measured, a rule that a learning system must forget to adapt, applies as well: the reward is only as good as what it checks, and a checker that certifies a proof of the wrong statement, as a recent <a href="https://purl.stanford.edu/nw314gc8770">benchmark of Lean code generation</a> found, rewards the wrong thing precisely.</p>

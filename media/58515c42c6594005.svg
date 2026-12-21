@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 549 200" width="549" height="200" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" data-forms="table">
+<text x="30" y="32.5" font-size="20" fill="#1a1a1a" font-weight="600">Model</text>
+<text x="288" y="32.5" font-size="20" fill="#1a1a1a" font-weight="600">Similarity to the others</text>
+<line x1="16" y1="44" x2="549" y2="44" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="30" y="68.5" font-size="20" fill="#333333">WeatherNext 1 Graph x3</text>
+<text x="288" y="68.5" font-size="20" fill="#333333">strongest with each other</text>
+<line x1="16" y1="80" x2="549" y2="80" stroke="#a9c6ea" stroke-width="1"/>
+<text x="30" y="104.5" font-size="20" fill="#333333">AIFS-CRPS</text>
+<text x="288" y="104.5" font-size="20" fill="#333333">varies by measure</text>
+<line x1="16" y1="116" x2="549" y2="116" stroke="#a9c6ea" stroke-width="1"/>
+<text x="30" y="140.5" font-size="20" fill="#333333">Aurora</text>
+<text x="288" y="140.5" font-size="20" fill="#333333">varies by measure</text>
+<line x1="16" y1="152" x2="549" y2="152" stroke="#a9c6ea" stroke-width="1"/>
+<text x="30" y="176.5" font-size="20" fill="#333333">ArchesWeather</text>
+<text x="288" y="176.5" font-size="20" fill="#333333">varies by measure</text>
+<line x1="16" y1="188" x2="549" y2="188" stroke="#1a1a1a" stroke-width="1"/>
+</svg>

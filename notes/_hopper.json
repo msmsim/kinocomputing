@@ -13,6 +13,19 @@
       "used_in": []
     },
     {
+      "id": "r-422b52f5c9",
+      "url": "https://arxiv.org/abs/2612.31047v1",
+      "title": "Machine-learning-based thunderstorm guidance from NWP: Quantification of the benefit of convection-permitting simulations",
+      "site": "arxiv.org",
+      "added": "2026-12-21",
+      "from": "lab",
+      "paradigms": [],
+      "why": "A preprint comparing 2 km and 13 km weather ensembles for lightning forecasts: with a neural-network correction the fine model's edge shrinks to the first 18 hours.",
+      "used_in": [
+        "lab-2026-12-21-ml-lightning-guidance-erases-the-convection-gap"
+      ]
+    },
+    {
       "id": "r-7f136f554c",
       "url": "https://github.com/OSJL-py/PRCpy",
       "title": "PRCpy",
@@ -40,6 +53,19 @@
       "why": "Fast open decoder for quantum error-correction circuits, usually paired with Stim to estimate thresholds.",
       "used_in": [
         "lab-2026-11-26-paradigm-quantum"
+      ]
+    },
+    {
+      "id": "r-9d70f550d3",
+      "url": "https://arxiv.org/abs/2612.30599v1",
+      "title": "Representational Similarity Across AI Weather Models",
+      "site": "arxiv.org",
+      "added": "2026-12-21",
+      "from": "lab",
+      "paradigms": [],
+      "why": "A preprint comparing the internal representations of six AI weather models (GraphCast family, AIFS-CRPS, Aurora, ArchesWeather): partly shared, acquired through training, strongest within one family.",
+      "used_in": [
+        "lab-2026-12-21-ai-weather-models-share-part-of-a-picture"
       ]
     },
     {

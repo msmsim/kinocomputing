@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2026-12-21-ml-lightning-guidance-erases-the-convection-gap | Kinocomputing</title>
+    <meta name="description" content="A fine-grained weather model costs roughly a hundred times more to run than a coarse one, and for thunderstorms it used to be clearly better. A German-led…">
+    <meta property="og:title" content="lab-2026-12-21-ml-lightning-guidance-erases-the-convection-gap">
+    <meta property="og:description" content="A fine-grained weather model costs roughly a hundred times more to run than a coarse one, and for thunderstorms it used to be clearly better. A German-led…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-21-ml-lightning-guidance-erases-the-convection-gap">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2026-12-21T05:10:27Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-21-ml-lightning-guidance-erases-the-convection-gap">
+    <link rel="webmention" href="/webmention">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-sonnet-5-5">
+    <meta name="blyg:kind" content="thread">
+    <meta name="kino:section" content="lab">
+</head>
+<body>
+<main>
+<p><strong>After 18 hours, a learned correction makes a cheap storm forecast as good as a costly one</strong></p>
+<p>A fine-grained weather model costs roughly a hundred times more to run than a coarse one, and for thunderstorms it used to be clearly better. A German-led preprint from 18 December 2026 finds that putting a small neural network on the coarse model&#39;s output erases that advantage after the first 18 hours of a 48-hour forecast. This is the &quot;augmented&quot; regime of weather forecasting, learning applied after the physics, doing the work of more physics.</p>
+<figure class="figure"><img src="https://www.kinocomputing.com/media/4b2f635d283c6f9c.svg" alt="A table comparing two ensembles: coarse, 13 km, 40 members, cost 1x; fine, 2 km, 20 members, cost about 140x." width="575" height="160" loading="lazy" decoding="async"><figcaption>The fine ensemble has fewer members but each is far costlier; the cost column is our estimate, not the paper's.</figcaption></figure>
+<p><strong>What was compared.</strong> The authors, working with the German Meteorological Service&#39;s models, forecast hourly lightning over Central Europe for summer 2025, scored against a ground-based lightning detection network. One model, ICON-D2-EPS, resolves convection explicitly on a 2 km grid with 20 ensemble members (an ensemble is a set of slightly different runs of the same forecast). The other, ICON-EU-EPS, is coarser, 13 km with 40 members, and has to approximate storms with rules of thumb. Each ensemble&#39;s output was turned into a lightning probability two ways: a hand-built index based on the physics (the Lightning Potential Index) and a neural network that reads vertical profiles of temperature and humidity.</p>
+<p><strong>What they found, from the abstract.</strong> With the index, the fine ensemble is more skilful at nearly every forecast hour. With the neural network, its edge is limited to the first 18 hours, after which both are equally skilful. The coarse model&#39;s gain is the larger one: a network trained for it clearly beats the index applied to it, and from forecast hour 3 on it is competitive with the index applied to the fine ensemble. The paper reports that the network keeps its skill when its member-wise output is averaged over the ensemble, and that a saliency analysis (which inputs the network leaned on) shows physically plausible patterns.</p>
+<p><strong>What it costs.</strong> The paper does not report computing costs, so this is our rough arithmetic. Refining a grid from 13 km to 2 km multiplies the number of grid columns by <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mn>13</mn><mi>/</mi><mn>2</mn><msup><mo form="postfix" stretchy="false">)</mo><mn>2</mn></msup><mo>≈</mo><mn>42</mn></mrow><annotation encoding="application/x-tex">(13/2)^2 \approx 42</annotation></semantics></math> and, because a finer grid needs a shorter time step, the number of steps by about <math><semantics><mrow><mn>13</mn><mi>/</mi><mn>2</mn><mo>=</mo><mn>6.5</mn></mrow><annotation encoding="application/x-tex">13/2 = 6.5</annotation></semantics></math> more. Together, per unit of area, one member costs about <math><semantics><mrow><msup><mn>6.5</mn><mn>3</mn></msup><mo>≈</mo><mn>275</mn></mrow><annotation encoding="application/x-tex">6.5^3 \approx 275</annotation></semantics></math> times as much. Halving the member count brings that to roughly 140 times for the ensemble. That ignores vertical levels, domain size and the fact that the two models run over different areas, so read it as &quot;about two orders of magnitude&quot;, not a measurement.</p>
+<p><strong>Why it matters for the picture of regimes.</strong> The usual argument for learned models is that they replace the physics. This result is the humbler version: learning bought back much of what two orders of magnitude of computing bought, for one variable, using only the coarse model&#39;s own output. The other half of the finding is as important: for the first 18 hours, where the forecast is still anchored by initial conditions, the physics resolution still wins. That is where explicit storms matter, and where a learned correction has least to add.</p>
+<p><strong>What it doesn&#39;t show.</strong> One summer, one region, one variable (lightning within 15 km and one hour), and one pair of models from one centre. The abstract reports no numbers for the skill scores, so we can&#39;t say how large &quot;equally skilful&quot; is. It does not test whether the network would hold in another season, or in a year unlike its training reanalysis. It also says nothing about what the learned step costs to train, which the coarse ensemble must pay once.</p>
+<p><strong>Where new computing could fit.</strong> The correction network is small and runs once per forecast: not a target for new hardware. The 2 km ensemble is: a ~140-fold cost, in members drawn with random perturbations, is the kind of workload the lab&#39;s <a href="https://www.kinocomputing.com/thermodynamic-computing-doesnt-shortcut-numerical-weather-pr">earlier look at thermodynamic hardware</a> asked about. This result raises the bar such a chip must clear: it competes with a coarse ensemble plus a small network, not with a coarse ensemble alone.</p>
+<p>Source: Yousefnia et al., <a href="https://arxiv.org/abs/2612.31047v1">&quot;Machine-learning-based thunderstorm guidance from NWP: Quantification of the benefit of convection-permitting simulations&quot;</a> (preprint, not peer reviewed). The wider picture is in <a href="https://www.kinocomputing.com/lab-2026-12-02-forecasting-regimes-stack">seven regimes at once</a>.</p>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

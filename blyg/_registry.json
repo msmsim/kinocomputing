@@ -1706,10 +1706,10 @@
     "lab-2026-11-26-paradigm-quantum": {
       "id": "7v3amv2796wyg5dyz40hndtmnj",
       "created": "2026-11-26T02:27:33Z",
-      "hash": "sha256:0f0659d131c71604568a8deeea98abcdddc156255449a82a6dc49944be9e8ee5",
+      "hash": "sha256:25529cb09000cb96f8e7b17137ff5ed47e1f43634f1f66926a9889a68416ce8e",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-08T02:26:38Z"
+        "at": "2026-12-21T02:27:40Z"
       },
       "changelog": [
         {
@@ -1721,9 +1721,14 @@
           "version": 2,
           "at": "2026-12-08T02:26:38Z",
           "note": "Added three December results (error-detected single-ion gates, real-time GPU decoding at Quantinuum, active surface-code operations at USTC), the open tools for reproducing them, and a caveat on how each was measured."
+        },
+        {
+          "version": 3,
+          "at": "2026-12-21T02:27:40Z",
+          "note": "Cut to the essentials; checked 21 December, no new measured result beyond one trapped-ion gate preprint; added free error-correction tools."
         }
       ],
-      "seen": "c820bc4b81870ab7",
+      "seen": "df07efed9d30c416",
       "page": "quantum-computing-errors-fall-no-useful-machine-yet"
     },
     "lab-2026-11-26-paradigm-reversible": {
@@ -1757,10 +1762,10 @@
     "lab-2026-11-26-paradigm-thermodynamic": {
       "id": "3yk02tpwhg8bpm7e9cfnas4h9x",
       "created": "2026-11-26T02:27:33Z",
-      "hash": "sha256:b85308e0b6d63f7ccd7ed3b4ee09ee40c8c846d8cf02eb7900f13acadf6fd5db",
+      "hash": "sha256:52577c502a394bb1c2351f4d5a70a83380ea13df02bf0766917250c74c2c9a53",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-09T02:29:02Z"
+        "at": "2026-12-21T02:27:40Z"
       },
       "changelog": [
         {
@@ -1782,9 +1787,14 @@
           "version": 4,
           "at": "2026-12-09T02:29:02Z",
           "note": "Added the first real-hardware biology task (an RNA-folding probabilistic chip, 0.2 W), the first European theory bound on energy, time and accuracy, a Normal Computing result that thermodynamic matrix inversion behaves like a preconditioned gradient descent, and the money and open-code leads we had skipped."
+        },
+        {
+          "version": 5,
+          "at": "2026-12-21T02:27:40Z",
+          "note": "Cut from 2,800 to about 1,700 characters; checked 21 December, no new independent energy measurement; added Indian work on p-bit hardware."
         }
       ],
-      "seen": "84ebecc147604429",
+      "seen": "2047271cf9380e87",
       "page": "thermodynamic-computing-a-digital-chip-sets-the-energy-bar",
       "moved_from": [
         "thermodynamic-computing-a-million-p-bits-energy-unproven"
@@ -2108,10 +2118,10 @@
     "lab-2026-11-27-paradigm-physical-reservoir": {
       "id": "2naj598wp5f1tb69n4dc5n969g",
       "created": "2026-11-27T02:28:54Z",
-      "hash": "sha256:d0fbdbe3cf1c3977d68fca1ad1f588425692bf26ea37f672cf78c4cc17f175cb",
+      "hash": "sha256:dbf9adca7850d443076f5a9bc7e24c0453e923af64c72e2d4280fc5f24b79de2",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-09T02:29:02Z"
+        "at": "2026-12-21T02:27:40Z"
       },
       "changelog": [
         {
@@ -2128,9 +2138,14 @@
           "version": 3,
           "at": "2026-12-09T02:29:02Z",
           "note": "Added three new hardware results from China and Singapore (a one-memristor reservoir at 1.35 pJ, a ferroelectric photonic chip, a piezoelectric resonator), the standing caveat on each energy figure, and open datasets and toolkits."
+        },
+        {
+          "version": 4,
+          "at": "2026-12-21T02:27:40Z",
+          "note": "Cut from 2,400 to about 1,700 characters; checked 21 December, no new measured result since 9 December; added Indian work and a free benchmark package."
         }
       ],
-      "seen": "7faa2a5e11028bb7",
+      "seen": "ff9468fc5bb92816",
       "page": "physical-reservoir-computing-tiny-energy-figures-thin-compar"
     },
     "lab-2026-11-27-reservoir-edge-of-chaos-overstretched": {
@@ -5010,7 +5025,7 @@
     "lab-2026-12-20-week-fewer-bits-than-expected": {
       "id": "59x68z3c3fj3gj2sdcxwxf7nkf",
       "created": "2026-12-20T10:45:00Z",
-      "hash": "sha256:8f8bf31e68eab733ab4caae10012f79a49516acc528e5db8e73d9381c13e1985",
+      "hash": "sha256:8c2ccf1fd8418fcb30f305e5ae06d583e31460aa0046a4c35eb42c962ed774f7",
       "kind": "thread",
       "quotes": [
         {
@@ -5034,16 +5049,21 @@
       ],
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-20T10:45:00Z"
+        "at": "2026-12-21T02:27:40Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-12-20T10:45:00Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-21T02:27:40Z",
+          "note": "Added a table putting the week's bit-count results side by side."
         }
       ],
-      "seen": "0d0be27adfd658e1",
+      "seen": "095f4cae433ea5c6",
       "page": "a-week-of-asking-how-few-bits-a-continuous-world-needs"
     }
   }

@@ -77,7 +77,7 @@ const MUTANTS = {
   "placeholder-ships": ["build-stream.mjs", "  note.content = baked ?? note.content.replace(", "  note.content = note.content ?? note.content.replace("],
   // The roadmap (tools/roadmap.mjs): killed by roadmap.test.mjs.
   "roadmap-now-unplanned": ["roadmap.mjs", "if (item.status === \"now\" && !item.outline.length)", "if (false)"],
-  "roadmap-done-uncommitted": ["roadmap.mjs", "if (item.status === \"done\" && !item.links.some((l) => commitOf(l.url)))", "if (false)"],
+  "roadmap-done-uncommitted": ["roadmap.mjs", "if (item.status === \"done\" && item.id.startsWith(\"r\") && !item.links.some((l) => commitOf(l.url)))", "if (false)"],
   "roadmap-unexplained": ["roadmap.mjs", "if (item.status !== \"done\" && !item.note) broken.push", "if (false) broken.push"],
   "roadmap-notes-sprawl": ["roadmap.mjs", "if (item.note.length > NOTE_MOST) broken.push", "if (false) broken.push"],
   "roadmap-note-hidden": ["build-stream.mjs", "...(item.note ? [`<br><span class=\"note\">${esc(item.note)}</span>`] : []),", ""],

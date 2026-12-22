@@ -1944,6 +1944,29 @@
       ]
     },
     {
+      "id": "i50",
+      "headline": "A shift that fails on the API key raises an alert, not \"All well\"",
+      "status": "future",
+      "type": "external",
+      "tags": [],
+      "note": "On 22 December both night shifts stopped about a second after starting: the Anthropic API key had been rejected (`terminal_reason: api_error`, \"Invalid API key\", 401). They spent $0.00 and published nothing. `state/spend.jsonl` recorded both shifts with `\"error\": true`, and the brief said \"the researcher's session ended in an error\". The status issue (#3) still said **✅ All well** that day, and n…",
+      "created": "2026-12-22",
+      "moves": [
+        {
+          "to": "future",
+          "on": "2026-12-22"
+        }
+      ],
+      "outline": [],
+      "links": [
+        {
+          "title": "issue #50",
+          "url": "https://github.com/msmsim/kinocomputing-lab/issues/50"
+        }
+      ],
+      "by_matt": true
+    },
+    {
       "id": "i46",
       "headline": "The lab runs further on its own, held to TigerStyle and formal methods",
       "status": "future",

@@ -5132,6 +5132,25 @@
       ],
       "seen": "9a0674715c493754",
       "page": "after-18-hours-a-learned-correction-makes-a-cheap-storm-fore"
+    },
+    "lab-2026-12-22-brief": {
+      "id": "4srnfgat2e4cz606s0jcmqeef0",
+      "created": "2026-12-22T08:45:00Z",
+      "hash": "sha256:8b55df0af69c31f2c5b3239993a0e0c5527a1b0ffefc218fbc8566e5007f8112",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-22T08:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-22T08:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "6fd452928b119e3b",
+      "page": "lab-brief-22-december-2026"
     }
   }
 }

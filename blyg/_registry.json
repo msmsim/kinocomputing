@@ -5282,6 +5282,25 @@
       "seen": "08b7a3d2d3c89125",
       "page": "a-number-in-random-bits-gains-one-bit-per-fourfold-length"
     },
+    "lab-2026-12-23-brief": {
+      "id": "48w1fm8jkqrec6y51hn14f0k2d",
+      "created": "2026-12-23T08:45:00Z",
+      "hash": "sha256:7d33fd7dd25b5ee8b239fd502719760f3943192f82af7c356a82d474fc3508f0",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-23T08:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-23T08:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "a7d3db10483c99ca",
+      "page": "lab-brief-23-december-2026"
+    },
     "lab-2026-12-23-chemical-switch-lifetime-claim": {
       "id": "6wnng3wxphhk6dmsm7q3brp7am",
       "created": "2026-12-23T05:16:31Z",

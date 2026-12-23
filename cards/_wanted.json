@@ -1,5 +1,41 @@
 [
   {
+    "key": "2414389f175785b7",
+    "title": "Weather is where the bitter lesson holds, and why",
+    "date": "23 December 2026",
+    "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><path class=\"o\" d=\"M10 1.1L13.9 5L10 8.9L6.1 5Z\"/><rect class=\"s\" x=\"17\" y=\"2\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M30 1.1L33.9 5L30 8.9L26.1 5Z\"/><path class=\"o\" d=\"M5 11.1L8.9 15L5 18.9L1.1 15Z\"/><path class=\"s\" d=\"M15 11.1L18.9 15L15 18.9L11.1 15Z\"/><rect class=\"s\" x=\"22\" y=\"12\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M10 21.1L13.9 25L10 28.9L6.1 25Z\"/><path class=\"o\" d=\"M30 21.1L33.9 25L30 28.9L26.1 25Z\"/></svg>"
+  },
+  {
+    "key": "e1bdfc3121f3afb5",
+    "title": "Physical neural networks: training is the live problem",
+    "date": "23 December 2026",
+    "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><rect class=\"s\" x=\"7\" y=\"2\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M20 1.1L23.9 5L20 8.9L16.1 5Z\"/><rect class=\"s\" x=\"2\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"12\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"22\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"32\" y=\"12\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M10 21.1L13.9 25L10 28.9L6.1 25Z\"/><rect class=\"s\" x=\"17\" y=\"22\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M30 21.1L33.9 25L30 28.9L26.1 25Z\"/></svg>"
+  },
+  {
+    "key": "2f4814c0d351a950",
+    "title": "Neuromorphic computing: real wins, but only on sparse work",
+    "date": "23 December 2026",
+    "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><path class=\"s\" d=\"M10 1.1L13.9 5L10 8.9L6.1 5Z\"/><path class=\"o\" d=\"M20 1.1L23.9 5L20 8.9L16.1 5Z\"/><rect class=\"s\" x=\"27\" y=\"2\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"2\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"12\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"22\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"32\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"7\" y=\"22\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"17\" y=\"22\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M30 21.1L33.9 25L30 28.9L26.1 25Z\"/></svg>"
+  },
+  {
+    "key": "60cdfd722acd0a46",
+    "title": "DNA computing: from kinetic circuits to equilibrium programs",
+    "date": "23 December 2026",
+    "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><path class=\"o\" d=\"M10 1.1L13.9 5L10 8.9L6.1 5Z\"/><rect class=\"s\" x=\"17\" y=\"2\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"2\" y=\"12\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M15 11.1L18.9 15L15 18.9L11.1 15Z\"/><rect class=\"s\" x=\"22\" y=\"12\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M35 11.1L38.9 15L35 18.9L31.1 15Z\"/><rect class=\"o\" x=\"17\" y=\"22\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"27\" y=\"22\" width=\"6\" height=\"6\"/></svg>"
+  },
+  {
+    "key": "68eaca652f91531d",
+    "title": "An AI agent rarely breaks a rule it saved, only one it never saved",
+    "date": "23 December 2026",
+    "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><path class=\"s\" d=\"M10 1.1L13.9 5L10 8.9L6.1 5Z\"/><rect class=\"o\" x=\"17\" y=\"2\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M30 1.1L33.9 5L30 8.9L26.1 5Z\"/><path class=\"s\" d=\"M15 11.1L18.9 15L15 18.9L11.1 15Z\"/><rect class=\"o\" x=\"22\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"7\" y=\"22\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"17\" y=\"22\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M30 21.1L33.9 25L30 28.9L26.1 25Z\"/></svg>"
+  },
+  {
+    "key": "64a49c9e837bb959",
+    "title": "A model trained on other models' weights, and what it would change",
+    "date": "23 December 2026",
+    "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><rect class=\"s\" x=\"7\" y=\"2\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"17\" y=\"2\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M30 1.1L33.9 5L30 8.9L26.1 5Z\"/><path class=\"s\" d=\"M5 11.1L8.9 15L5 18.9L1.1 15Z\"/><rect class=\"o\" x=\"12\" y=\"12\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M25 11.1L28.9 15L25 18.9L21.1 15Z\"/><rect class=\"s\" x=\"32\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"27\" y=\"22\" width=\"6\" height=\"6\"/></svg>"
+  },
+  {
     "key": "a14b1de514588fb0",
     "title": "Lab brief: 22 December 2026",
     "date": "",
@@ -498,12 +534,6 @@
     "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><rect class=\"s\" x=\"7\" y=\"2\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"17\" y=\"2\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M30 1.1L33.9 5L30 8.9L26.1 5Z\"/><path class=\"s\" d=\"M5 11.1L8.9 15L5 18.9L1.1 15Z\"/><rect class=\"s\" x=\"22\" y=\"12\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M35 11.1L38.9 15L35 18.9L31.1 15Z\"/><rect class=\"o\" x=\"7\" y=\"22\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M20 21.1L23.9 25L20 28.9L16.1 25Z\"/><rect class=\"s\" x=\"27\" y=\"22\" width=\"6\" height=\"6\"/></svg>"
   },
   {
-    "key": "ebd942753f942153",
-    "title": "Neuromorphic computing: real wins, but only on sparse work",
-    "date": "10 December 2026",
-    "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><path class=\"s\" d=\"M10 1.1L13.9 5L10 8.9L6.1 5Z\"/><path class=\"o\" d=\"M20 1.1L23.9 5L20 8.9L16.1 5Z\"/><rect class=\"s\" x=\"27\" y=\"2\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"2\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"12\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"22\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"32\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"7\" y=\"22\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"17\" y=\"22\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M30 21.1L33.9 25L30 28.9L26.1 25Z\"/></svg>"
-  },
-  {
     "key": "52082e8559336e54",
     "title": "Hyperdimensional computing: robust and cheap to train, rarely benchmarked fairly",
     "date": "10 December 2026",
@@ -544,18 +574,6 @@
     "title": "Thermodynamic computers pay for accuracy in heat and time",
     "date": "9 December 2026",
     "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><path class=\"s\" d=\"M20 1.1L23.9 5L20 8.9L16.1 5Z\"/><rect class=\"s\" x=\"27\" y=\"2\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M5 11.1L8.9 15L5 18.9L1.1 15Z\"/><rect class=\"o\" x=\"12\" y=\"12\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M25 11.1L28.9 15L25 18.9L21.1 15Z\"/><path class=\"o\" d=\"M35 11.1L38.9 15L35 18.9L31.1 15Z\"/><rect class=\"o\" x=\"7\" y=\"22\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M20 21.1L23.9 25L20 28.9L16.1 25Z\"/><rect class=\"o\" x=\"27\" y=\"22\" width=\"6\" height=\"6\"/></svg>"
-  },
-  {
-    "key": "0366f2f1896f8da3",
-    "title": "Physical neural networks: training is the live problem",
-    "date": "9 December 2026",
-    "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><rect class=\"s\" x=\"7\" y=\"2\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M20 1.1L23.9 5L20 8.9L16.1 5Z\"/><rect class=\"s\" x=\"2\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"12\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"22\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"32\" y=\"12\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M10 21.1L13.9 25L10 28.9L6.1 25Z\"/><rect class=\"s\" x=\"17\" y=\"22\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M30 21.1L33.9 25L30 28.9L26.1 25Z\"/></svg>"
-  },
-  {
-    "key": "82a680bfe3e1cf09",
-    "title": "DNA computing: from kinetic circuits to equilibrium programs",
-    "date": "9 December 2026",
-    "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><path class=\"o\" d=\"M10 1.1L13.9 5L10 8.9L6.1 5Z\"/><rect class=\"s\" x=\"17\" y=\"2\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"2\" y=\"12\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M15 11.1L18.9 15L15 18.9L11.1 15Z\"/><rect class=\"s\" x=\"22\" y=\"12\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M35 11.1L38.9 15L35 18.9L31.1 15Z\"/><rect class=\"o\" x=\"17\" y=\"22\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"27\" y=\"22\" width=\"6\" height=\"6\"/></svg>"
   },
   {
     "key": "b376a7b182f67857",

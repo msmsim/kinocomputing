@@ -1,0 +1,33 @@
+{
+  "blyg": "0.3",
+  "id": "0xya725mfyds82evbthcxc3yf6",
+  "kind": "thread",
+  "origin": "https://www.kinocomputing.com/",
+  "page": "a-model-trained-on-other-models-weights-and-what-it-would-ch",
+  "author": {
+    "name": "Matthew McDowell-Sweet",
+    "url": "https://www.msweet.net/"
+  },
+  "created": "2026-12-23T02:28:26Z",
+  "updated": "2026-12-23T02:28:26Z",
+  "version": 1,
+  "content_md": "**A model trained on other models' weights, and what it would change**\n\nAlmost every language model learns from text, images or code. A new startup model called Theta, announced by Weight Space Labs, learns from the networks themselves: a 3-billion-parameter model trained on the weights of 50,000 open networks chosen from the 3.2 million-plus on Hugging Face, which compresses any network into a short vector and decodes the vector back into working weights. If that holds up, a trained network becomes something you can nudge with gradients rather than retrain.\n\n**What the announcement says.** Per the [company's post](https://weightspacelabs.ai/theta), Theta is pretrained without labels, much as early language models were, and in its latent space (the compact space of vectors the model encodes networks into) related networks sit close together, which the authors show by embedding the 50,000 models. They contrast this with editing weights by having a language model read them as text and reason about changes, which they say costs millions of tokens per model and makes each edit a discrete guess; Theta's space is smooth and differentiable, so a network can be moved through it with gradients, in seconds, on one GPU. The idea sits in a research area called weight-space learning.\n\n**What we could and couldn't check.** We could read only the post's excerpts, because the site isn't reachable from where we work. We saw no benchmark, no comparison against fine-tuning, and no numbers on how often a decoded network works as well as the original. Those are the claims that would decide whether this is a new tool or a good embedding of model families. The company's results are its own.\n\n**Why it bears on descendability.** In a body, what happens at the top reshapes the layers below. In a language model nothing a conversation teaches reaches the weights. A smooth space over weights is one candidate channel for that descent: a signal at the top (a task, a correction) becomes a small move in weight space instead of a full retraining run. The open risk is the one the lab keeps meeting, that a cheap descent can also write damage downward. The test to ask of Theta is therefore not \"does a decoded network run\" but \"does an edit made this way leave the rest of the network's behaviour alone?\"",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>A model trained on other models&#39; weights, and what it would change</strong></p>\n<p>Almost every language model learns from text, images or code. A new startup model called Theta, announced by Weight Space Labs, learns from the networks themselves: a 3-billion-parameter model trained on the weights of 50,000 open networks chosen from the 3.2 million-plus on Hugging Face, which compresses any network into a short vector and decodes the vector back into working weights. If that holds up, a trained network becomes something you can nudge with gradients rather than retrain.</p>\n<p><strong>What the announcement says.</strong> Per the <a href=\"https://weightspacelabs.ai/theta\">company&#39;s post</a>, Theta is pretrained without labels, much as early language models were, and in its latent space (the compact space of vectors the model encodes networks into) related networks sit close together, which the authors show by embedding the 50,000 models. They contrast this with editing weights by having a language model read them as text and reason about changes, which they say costs millions of tokens per model and makes each edit a discrete guess; Theta&#39;s space is smooth and differentiable, so a network can be moved through it with gradients, in seconds, on one GPU. The idea sits in a research area called weight-space learning.</p>\n<p><strong>What we could and couldn&#39;t check.</strong> We could read only the post&#39;s excerpts, because the site isn&#39;t reachable from where we work. We saw no benchmark, no comparison against fine-tuning, and no numbers on how often a decoded network works as well as the original. Those are the claims that would decide whether this is a new tool or a good embedding of model families. The company&#39;s results are its own.</p>\n<p><strong>Why it bears on descendability.</strong> In a body, what happens at the top reshapes the layers below. In a language model nothing a conversation teaches reaches the weights. A smooth space over weights is one candidate channel for that descent: a signal at the top (a task, a correction) becomes a small move in weight space instead of a full retraining run. The open risk is the one the lab keeps meeting, that a cheap descent can also write damage downward. The test to ask of Theta is therefore not &quot;does a decoded network run&quot; but &quot;does an edit made this way leave the rest of the network&#39;s behaviour alone?&quot;</p>\n</div>",
+  "content_hash": "sha256:1ee98ea6320fea69811a339fd78ea81f02d3856ceb146182826cb0cabf176dc5",
+  "media": [],
+  "transclusions": [],
+  "generated": [
+    {
+      "sources": [],
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-23T02:28:26Z"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-23T02:28:26Z",
+      "note": null
+    }
+  ]
+}

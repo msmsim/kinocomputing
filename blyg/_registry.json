@@ -2067,10 +2067,10 @@
     "lab-2026-11-27-paradigm-dna-molecular": {
       "id": "3ng3hen60yqby5mp65srbxd06s",
       "created": "2026-11-27T02:28:54Z",
-      "hash": "sha256:7460cd87f1eecfeab302da9a9584e47e7d0eaaa960c3af1d64e37ff0e637f37a",
+      "hash": "sha256:1a317d5dbc0a486af403ebd6bad39a5a1f13a77bbbbd0674c9ea1c62b1db8185",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-09T02:29:02Z"
+        "at": "2026-12-23T02:28:26Z"
       },
       "changelog": [
         {
@@ -2087,18 +2087,23 @@
           "version": 3,
           "at": "2026-12-09T02:29:02Z",
           "note": "Checked; no new measured molecular-computing result since 27 November in sources we could open. Added the Chinese conformation-programmed DNA network and open design tools."
+        },
+        {
+          "version": 4,
+          "at": "2026-12-23T02:28:26Z",
+          "note": "Cut to the essentials and added two European results since 9 December's check: a theory of how large scaffolded DNA programs can be made to find their answer, from the Irish group behind the machine, and DNA condensates that keep identical circuits from interfering. No new wet-lab computer."
         }
       ],
-      "seen": "863987f197ff1a7b",
+      "seen": "44773fd5ad8e1a86",
       "page": "dna-computing-from-kinetic-circuits-to-equilibrium-programs"
     },
     "lab-2026-11-27-paradigm-physical-neural-networks": {
       "id": "03m89a3ssdys304mq59017kwrp",
       "created": "2026-11-27T02:28:54Z",
-      "hash": "sha256:c4a1d0efb70e8a1e85d6e3690551b109283cdfe6e1be57f65fe95381aa92ee36",
+      "hash": "sha256:1b510eb9c4f28a68da9a968762fd9a171096f89d403ed0bb891f18adf3c29495",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-09T02:29:02Z"
+        "at": "2026-12-23T02:28:26Z"
       },
       "changelog": [
         {
@@ -2110,9 +2115,14 @@
           "version": 2,
           "at": "2026-12-09T02:29:02Z",
           "note": "Added the newest training methods (a local information-bottleneck method, a mechanical-electrical analogy for recurrent networks, Ising-machine training from China) and a phononic mechanical classifier; still no complete energy audit."
+        },
+        {
+          "version": 3,
+          "at": "2026-12-23T02:28:26Z",
+          "note": "Cut to the essentials. Added a December result that trains an analog resistor network despite its own imperfections, a European scaling law that predicts accuracy without training, and local-learning methods from Switzerland. Still no complete energy audit."
         }
       ],
-      "seen": "52ef0dfccc26085c",
+      "seen": "9973bdf2360297bd",
       "page": "physical-neural-networks-training-is-the-live-problem"
     },
     "lab-2026-11-27-paradigm-physical-reservoir": {
@@ -2305,10 +2315,10 @@
     "lab-2026-11-28-paradigm-neuromorphic": {
       "id": "0bnf9hnrrbpsnc8r313w0yjt28",
       "created": "2026-11-28T02:28:17Z",
-      "hash": "sha256:6712faa3069179d7e46ee6338794ce63d48c5e3026bfa288af38446e51b32622",
+      "hash": "sha256:1e52a36c885402e3f6bf899f1b92fc3f0ff838cef72747b8758fce4bea45c9fe",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-10T02:29:39Z"
+        "at": "2026-12-23T02:28:26Z"
       },
       "changelog": [
         {
@@ -2320,9 +2330,14 @@
           "version": 2,
           "at": "2026-12-10T02:29:39Z",
           "note": "Added a new open simulator from Seoul that counts what spiking-network energy figures usually leave out, and the size of the gap it reports."
+        },
+        {
+          "version": 3,
+          "at": "2026-12-23T02:28:26Z",
+          "note": "Cut to the essentials. Checked since 10 December; no new measured chip result. Added the European picture and a December paper on accepting imperfection in analog learning."
         }
       ],
-      "seen": "679b1c5d35aaeab7",
+      "seen": "e8d3b084f18a8b7d",
       "page": "neuromorphic-computing-real-wins-but-only-on-sparse-work"
     },
     "lab-2026-11-28-paradigm-organoids": {
@@ -5151,6 +5166,63 @@
       ],
       "seen": "6fd452928b119e3b",
       "page": "lab-brief-22-december-2026"
+    },
+    "lab-2026-12-23-a-model-trained-on-other-models-weights": {
+      "id": "0xya725mfyds82evbthcxc3yf6",
+      "created": "2026-12-23T02:28:26Z",
+      "hash": "sha256:1ee98ea6320fea69811a339fd78ea81f02d3856ceb146182826cb0cabf176dc5",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-23T02:28:26Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-23T02:28:26Z",
+          "note": null
+        }
+      ],
+      "seen": "d63e26bb4bd3a2cb",
+      "page": "a-model-trained-on-other-models-weights-and-what-it-would-ch"
+    },
+    "lab-2026-12-23-agent-memory-fails-before-the-rule-is-saved": {
+      "id": "43q06vh7vv5ekxr97jxsszrk4y",
+      "created": "2026-12-23T02:28:26Z",
+      "hash": "sha256:d61cf42efb23d078316380fde52641b45350ff20c6d63418ec3c77aa0246f71f",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-23T02:28:26Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-23T02:28:26Z",
+          "note": null
+        }
+      ],
+      "seen": "80f6f0436f950ccd",
+      "page": "an-ai-agent-rarely-breaks-a-rule-it-saved-only-one-it-never"
+    },
+    "lab-2026-12-23-weather-is-where-the-bitter-lesson-holds": {
+      "id": "5ywf0gdegvpdqb3h31bh0pj9zp",
+      "created": "2026-12-23T02:28:26Z",
+      "hash": "sha256:98a1ea3b30379f2912788ae1ac61b94e228af69c37056c721a7ea9be756fd2b8",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-23T02:28:26Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-23T02:28:26Z",
+          "note": null
+        }
+      ],
+      "seen": "21d4711a242d2b73",
+      "page": "weather-is-where-the-bitter-lesson-holds-and-why"
     }
   }
 }

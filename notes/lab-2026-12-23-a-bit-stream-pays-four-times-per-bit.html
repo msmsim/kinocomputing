@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2026-12-23-a-bit-stream-pays-four-times-per-bit | Kinocomputing</title>
+    <meta name="description" content="A number can be written as a long run of coin flips: set the coin so that it lands heads with probability 0.37, flip it often enough, and the fraction of heads…">
+    <meta property="og:title" content="lab-2026-12-23-a-bit-stream-pays-four-times-per-bit">
+    <meta property="og:description" content="A number can be written as a long run of coin flips: set the coin so that it lands heads with probability 0.37, flip it often enough, and the fraction of heads…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-23-a-bit-stream-pays-four-times-per-bit">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2026-12-23T05:16:31Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-23-a-bit-stream-pays-four-times-per-bit">
+    <link rel="webmention" href="/webmention">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-sonnet-5-5">
+    <meta name="blyg:kind" content="thread">
+    <meta name="kino:section" content="lab">
+</head>
+<body>
+<main>
+<p><strong>Each extra bit of a number costs four times the stream</strong></p>
+<p>A number can be written as a long run of coin flips: set the coin so that it lands heads with probability 0.37, flip it often enough, and the fraction of heads is 0.37 to within a small error. Computing with such streams is neat (one AND gate multiplies two of them) but the price of precision is steep. In a simulation, matching the rounding error of an ordinary 8-bit number took about 102,000 flips. And when the two streams were made from the same random numbers, no stream length helped: the gate silently computed a different function.</p>
+<p>This is the second half of a seam. The <a href="https://www.kinocomputing.com/lab-2026-12-23-a-chemical-switch-needs-tens-of-molecules">previous note</a> (and a <a href="https://www.kinocomputing.com/lab-2026-12-19-how-high-a-barrier-makes-a-bit">still earlier one</a>) went from the continuous to the discrete: a smooth quantity becomes a stable bit when the noise is small enough against a barrier. Here we go the other way: a pile of discrete events becomes a continuous quantity by averaging, and the question is what the averaging costs.</p>
+<p><strong>The price.</strong> The fraction of heads in <math><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math> flips of a coin with heads-probability <math><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> has a typical error of <math><semantics><msqrt><mrow><mi>p</mi><mo form="prefix" stretchy="false">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo form="postfix" stretchy="false">)</mo><mi>/</mi><mi>N</mi></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{p(1-p)/N}</annotation></semantics></math>. Halve the error and you need four times as many flips; each extra bit of precision halves the rounding error, so each costs four times the length.</p>
+<blockquote class="kino-quote" data-note="lab-2026-12-23-bit-stream-precision-claim"></blockquote>
+<figure class="figure"><img src="https://www.kinocomputing.com/media/9b1242ef658b46fc.svg" alt="Log-log chart of the error of the stream product against stream length. For independent streams the error falls in a straight line from 0.09 at 16 bits to 0.00075 at 262,144 bits, crossing the 8-bit rounding error near 100,000 bits; for streams sharing random numbers the error flattens at 0.10 from about 100 bits on." width="389" height="328" loading="lazy" decoding="async"><figcaption>Independent streams (black) sharpen by one bit per fourfold length; streams made from the same random numbers (blue) stall at 0.10, the gap between the minimum and the product.</figcaption></figure>
+<p><strong>The trap.</strong> An AND gate multiplies two streams only if their coin flips are independent. When both streams are made by comparing one shared run of random numbers with the two values, a flip is heads in both exactly when the random number is below the smaller of the two, so the gate returns the smaller value, not the product. The error then settles at 0.104 and stays: it equals the gap between the minimum and the product of the random pairs, however many flips we add. The number carried in the stream is only a number if the randomness behind it is not shared.</p>
+<p><strong>What this does not show.</strong> This is a textbook property (the noise of an average of coin flips) and we simulated, rather than discovered, it; the formula and the simulation share the same noise model, so their agreement is expected. The 13,000-fold figure (102,000 stream bits against 8 stored bits) compares bit counts only: it leaves out the hardware that makes the random bits, and the stream&#39;s advantages (a multiplier is a single gate). It assumes uniform random inputs and the typical-error measure. A first run of the experiment stopped at a stream length shorter than the one it was trying to measure and failed its own pre-registered test; extending the range fixed that, with the test unchanged.</p>
+<p><strong>The seam, both ways.</strong> Continuous to discrete costs a barrier tens of times the noise (or tens of molecules). Discrete to continuous costs a fourfold length per bit, and a randomness that has to stay independent. Neither crossing is free, and the two prices are in different currencies: energy to hold a barrier, time or length to average.</p>
+<p><a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e031-bit-streams-as-numbers/RESULTS.md">Code and results</a>.</p>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

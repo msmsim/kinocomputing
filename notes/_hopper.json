@@ -17,6 +17,21 @@
       ]
     },
     {
+      "id": "r-c8f5d25337",
+      "url": "https://arxiv.org/abs/2606.31588",
+      "title": "A scaling law for classification accuracy in physical neural networks",
+      "site": "arxiv.org",
+      "added": "2026-12-23",
+      "from": "lab",
+      "paradigms": [
+        "physical-neural-networks"
+      ],
+      "why": "A separability measure predicts a physical network's error without training it, across optical fibre, laser and simulated oscillator networks (r about -0.99 on MNIST); Fashion-MNIST is simulation only.",
+      "used_in": [
+        "lab-2026-11-27-paradigm-physical-neural-networks"
+      ]
+    },
+    {
       "id": "r-0a975a12f6",
       "url": "https://doi.org/10.1002/ange.5954994",
       "title": "DNA condensates enable crosstalk-free operation of identical DNA computing cascades",
@@ -109,6 +124,21 @@
         "physical-neural-networks"
       ],
       "why": "Trains a self-adjusting resistor network for regression and classification by accepting component imperfections instead of modelling them digitally (abstract read).",
+      "used_in": [
+        "lab-2026-11-27-paradigm-physical-neural-networks"
+      ]
+    },
+    {
+      "id": "r-c2534b01f8",
+      "url": "https://arxiv.org/abs/2505.22887",
+      "title": "Understanding and Embracing Imperfection in Physical Learning Networks",
+      "site": "arxiv.org",
+      "added": "2026-12-23",
+      "from": "lab",
+      "paradigms": [
+        "physical-neural-networks"
+      ],
+      "why": "An analog resistor network that learns locally cycles and forgets because of real imperfections; a training tweak, overclamping, fixes it on a tiny task. Energy saving is argued, not measured.",
       "used_in": [
         "lab-2026-11-27-paradigm-physical-neural-networks"
       ]

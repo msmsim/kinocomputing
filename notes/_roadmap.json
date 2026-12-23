@@ -1944,6 +1944,29 @@
       ]
     },
     {
+      "id": "i51",
+      "headline": "Switch to Open Autonomous OS",
+      "status": "future",
+      "type": "external",
+      "tags": [],
+      "note": "Explore a switch to an OS designed for open, long horizon autonomous work (e.g. Octopus OS)",
+      "created": "2026-12-23",
+      "moves": [
+        {
+          "to": "future",
+          "on": "2026-12-23"
+        }
+      ],
+      "outline": [],
+      "links": [
+        {
+          "title": "issue #51",
+          "url": "https://github.com/msmsim/kinocomputing-lab/issues/51"
+        }
+      ],
+      "by_matt": true
+    },
+    {
       "id": "i50",
       "headline": "A shift that fails on the API key raises an alert, not \"All well\"",
       "status": "future",

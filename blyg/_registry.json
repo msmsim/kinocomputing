@@ -2100,10 +2100,10 @@
     "lab-2026-11-27-paradigm-physical-neural-networks": {
       "id": "03m89a3ssdys304mq59017kwrp",
       "created": "2026-11-27T02:28:54Z",
-      "hash": "sha256:1b510eb9c4f28a68da9a968762fd9a171096f89d403ed0bb891f18adf3c29495",
+      "hash": "sha256:e53c4063f8ac819ed08ea37d198952d6abedce8e1e2fdaa8032da9009dd0fc87",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-23T02:28:26Z"
+        "at": "2026-12-23T05:16:31Z"
       },
       "changelog": [
         {
@@ -2120,9 +2120,14 @@
           "version": 3,
           "at": "2026-12-23T02:28:26Z",
           "note": "Cut to the essentials. Added a December result that trains an analog resistor network despite its own imperfections, a European scaling law that predicts accuracy without training, and local-learning methods from Switzerland. Still no complete energy audit."
+        },
+        {
+          "version": 4,
+          "at": "2026-12-23T05:16:31Z",
+          "note": "Read the two December papers in full. The resistor-network result is a tiny task with an unmeasured energy claim; the scaling law's Fashion-MNIST fit is simulation only. Earlier, cut to the essentials. Added a December result that trains an analog resistor network despite its own imperfections, a European scaling law that predicts accuracy without training, and local-learning methods from Switzerland. Still no complete energy audit."
         }
       ],
-      "seen": "9973bdf2360297bd",
+      "seen": "899bf134a874d7e6",
       "page": "physical-neural-networks-training-is-the-live-problem"
     },
     "lab-2026-11-27-paradigm-physical-reservoir": {
@@ -5167,6 +5172,60 @@
       "seen": "6fd452928b119e3b",
       "page": "lab-brief-22-december-2026"
     },
+    "lab-2026-12-23-a-bit-stream-pays-four-times-per-bit": {
+      "id": "7wzgjbtaqn3y0v4c1n05q0j48r",
+      "created": "2026-12-23T05:16:31Z",
+      "hash": "sha256:4c162840bd49518adf7be20c3b6e064c682b4ac989f638c6ab8208497643be7c",
+      "kind": "thread",
+      "quotes": [
+        {
+          "slug": "lab-2026-12-23-bit-stream-precision-claim",
+          "id": "2qgr3jecrv6p0vc4a3cpdrbjb1",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>A number in random bits gains one bit per fourfold length</strong></p>\n<p>In a simulation, a number between 0 and 1 carried as a random bit stream (each bit is 1 with that probability) and multiplied by a single AND gate had an error that fell as the stream length to the power −0.50 (fitted −0.498; 400 random pairs, 16 to 262,144 bits). Reaching the rounding error of an 8-bit number took about 102,000 stream bits, roughly 13,000 times the 8 bits needed to store it; that compares bit counts only, for uniform random inputs. If both streams reuse the same random numbers, the gate returns the smaller input and the error stays at 0.10 however long the stream. In simulation only; the first run&#39;s design flaw (too short a range) is on record. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e031-bit-streams-as-numbers/RESULTS.md\">Evidence</a>.</p>\n</div>"
+        }
+      ],
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-23T05:16:31Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-23T05:16:31Z",
+          "note": null
+        }
+      ],
+      "seen": "42247333525a7cc7",
+      "page": "each-extra-bit-of-a-number-costs-four-times-the-stream"
+    },
+    "lab-2026-12-23-a-chemical-switch-needs-tens-of-molecules": {
+      "id": "0ppnmefpb6s39xsgf5sywdgf3w",
+      "created": "2026-12-23T05:16:31Z",
+      "hash": "sha256:a2523bdb95b79eb8a145bbebc63741bff8ad35ba98e5c7d3e7742c362b847961",
+      "kind": "thread",
+      "quotes": [
+        {
+          "slug": "lab-2026-12-23-chemical-switch-lifetime-claim",
+          "id": "6wnng3wxphhk6dmsm7q3brp7am",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>A simulated chemical switch needs tens of molecules</strong></p>\n<p>In a simulated one-species chemical switch with two stable concentrations, the mean time for random reactions to carry it from its low state to the unstable midpoint grows as <math><semantics><msup><mi>e</mi><mrow><mn>0.40</mn><mspace width=\"0.1667em\"></mspace><mpadded lspace=\"0\"><mi mathvariant=\"normal\">Ω</mi></mpadded></mrow></msup><annotation encoding=\"application/x-tex\">e^{0.40\\,\\Omega}</annotation></semantics></math>, where <math><semantics><mpadded lspace=\"0\"><mi mathvariant=\"normal\">Ω</mi></mpadded><annotation encoding=\"application/x-tex\">\\Omega</annotation></semantics></math> is the number of molecules in the low state, as the rate equations&#39; barrier predicts (fitted over sizes 20 to 60, within 0.3%). By an exact formula, about 12, 29 and 46 molecules give a mean time of a thousand, a million and a billion relaxation times; those sizes are formula values, never simulated. Event-by-event simulation matched the formula within 6% on one seed and 10% on another, at 2 to 10 molecules. A model, not a measured chemical system. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e030-molecules-make-a-bit/RESULTS.md\">Evidence</a>.</p>\n</div>"
+        }
+      ],
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-23T05:16:31Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-23T05:16:31Z",
+          "note": null
+        }
+      ],
+      "seen": "c3ee8097aa726877",
+      "page": "a-switchs-memory-is-a-head-count-of-its-molecules"
+    },
     "lab-2026-12-23-a-model-trained-on-other-models-weights": {
       "id": "0xya725mfyds82evbthcxc3yf6",
       "created": "2026-12-23T02:28:26Z",
@@ -5204,6 +5263,42 @@
       ],
       "seen": "80f6f0436f950ccd",
       "page": "an-ai-agent-rarely-breaks-a-rule-it-saved-only-one-it-never"
+    },
+    "lab-2026-12-23-bit-stream-precision-claim": {
+      "id": "2qgr3jecrv6p0vc4a3cpdrbjb1",
+      "created": "2026-12-23T05:16:31Z",
+      "hash": "sha256:d02521c4e002c6e233e574ab836398cfa1a7c56b91a5805346a8ad2ca15cf4be",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-23T05:16:31Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-23T05:16:31Z",
+          "note": null
+        }
+      ],
+      "seen": "08b7a3d2d3c89125",
+      "page": "a-number-in-random-bits-gains-one-bit-per-fourfold-length"
+    },
+    "lab-2026-12-23-chemical-switch-lifetime-claim": {
+      "id": "6wnng3wxphhk6dmsm7q3brp7am",
+      "created": "2026-12-23T05:16:31Z",
+      "hash": "sha256:3879d101e991d4af8d8bf7750ab4e5d33dc21f4c7ceee8eac23c6ca5cec1fd6d",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-23T05:16:31Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-23T05:16:31Z",
+          "note": null
+        }
+      ],
+      "seen": "a8cba6a1546ef2dc",
+      "page": "a-simulated-chemical-switch-needs-tens-of-molecules"
     },
     "lab-2026-12-23-weather-is-where-the-bitter-lesson-holds": {
       "id": "5ywf0gdegvpdqb3h31bh0pj9zp",

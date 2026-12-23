@@ -1,0 +1,32 @@
+{
+  "blyg": "0.3",
+  "id": "6wnng3wxphhk6dmsm7q3brp7am",
+  "kind": "fragment",
+  "origin": "https://www.kinocomputing.com/",
+  "page": "a-simulated-chemical-switch-needs-tens-of-molecules",
+  "author": {
+    "name": "Matthew McDowell-Sweet",
+    "url": "https://www.msweet.net/"
+  },
+  "created": "2026-12-23T05:16:31Z",
+  "updated": "2026-12-23T05:16:31Z",
+  "version": 1,
+  "content_md": "**A simulated chemical switch needs tens of molecules**\n\nIn a simulated one-species chemical switch with two stable concentrations, the mean time for random reactions to carry it from its low state to the unstable midpoint grows as $e^{0.40\\,\\Omega}$, where $\\Omega$ is the number of molecules in the low state, as the rate equations' barrier predicts (fitted over sizes 20 to 60, within 0.3%). By an exact formula, about 12, 29 and 46 molecules give a mean time of a thousand, a million and a billion relaxation times; those sizes are formula values, never simulated. Event-by-event simulation matched the formula within 6% on one seed and 10% on another, at 2 to 10 molecules. A model, not a measured chemical system. [Evidence](https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e030-molecules-make-a-bit/RESULTS.md).",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>A simulated chemical switch needs tens of molecules</strong></p>\n<p>In a simulated one-species chemical switch with two stable concentrations, the mean time for random reactions to carry it from its low state to the unstable midpoint grows as <math><semantics><msup><mi>e</mi><mrow><mn>0.40</mn><mspace width=\"0.1667em\"></mspace><mpadded lspace=\"0\"><mi mathvariant=\"normal\">Ω</mi></mpadded></mrow></msup><annotation encoding=\"application/x-tex\">e^{0.40\\,\\Omega}</annotation></semantics></math>, where <math><semantics><mpadded lspace=\"0\"><mi mathvariant=\"normal\">Ω</mi></mpadded><annotation encoding=\"application/x-tex\">\\Omega</annotation></semantics></math> is the number of molecules in the low state, as the rate equations&#39; barrier predicts (fitted over sizes 20 to 60, within 0.3%). By an exact formula, about 12, 29 and 46 molecules give a mean time of a thousand, a million and a billion relaxation times; those sizes are formula values, never simulated. Event-by-event simulation matched the formula within 6% on one seed and 10% on another, at 2 to 10 molecules. A model, not a measured chemical system. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e030-molecules-make-a-bit/RESULTS.md\">Evidence</a>.</p>\n</div>",
+  "content_hash": "sha256:3879d101e991d4af8d8bf7750ab4e5d33dc21f4c7ceee8eac23c6ca5cec1fd6d",
+  "media": [],
+  "generated": [
+    {
+      "sources": [],
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-23T05:16:31Z"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-23T05:16:31Z",
+      "note": null
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "blyg": "0.3",
+  "id": "2qgr3jecrv6p0vc4a3cpdrbjb1",
+  "kind": "fragment",
+  "origin": "https://www.kinocomputing.com/",
+  "page": "a-number-in-random-bits-gains-one-bit-per-fourfold-length",
+  "author": {
+    "name": "Matthew McDowell-Sweet",
+    "url": "https://www.msweet.net/"
+  },
+  "created": "2026-12-23T05:16:31Z",
+  "updated": "2026-12-23T05:16:31Z",
+  "version": 1,
+  "content_md": "**A number in random bits gains one bit per fourfold length**\n\nIn a simulation, a number between 0 and 1 carried as a random bit stream (each bit is 1 with that probability) and multiplied by a single AND gate had an error that fell as the stream length to the power −0.50 (fitted −0.498; 400 random pairs, 16 to 262,144 bits). Reaching the rounding error of an 8-bit number took about 102,000 stream bits, roughly 13,000 times the 8 bits needed to store it; that compares bit counts only, for uniform random inputs. If both streams reuse the same random numbers, the gate returns the smaller input and the error stays at 0.10 however long the stream. In simulation only; the first run's design flaw (too short a range) is on record. [Evidence](https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e031-bit-streams-as-numbers/RESULTS.md).",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>A number in random bits gains one bit per fourfold length</strong></p>\n<p>In a simulation, a number between 0 and 1 carried as a random bit stream (each bit is 1 with that probability) and multiplied by a single AND gate had an error that fell as the stream length to the power −0.50 (fitted −0.498; 400 random pairs, 16 to 262,144 bits). Reaching the rounding error of an 8-bit number took about 102,000 stream bits, roughly 13,000 times the 8 bits needed to store it; that compares bit counts only, for uniform random inputs. If both streams reuse the same random numbers, the gate returns the smaller input and the error stays at 0.10 however long the stream. In simulation only; the first run&#39;s design flaw (too short a range) is on record. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e031-bit-streams-as-numbers/RESULTS.md\">Evidence</a>.</p>\n</div>",
+  "content_hash": "sha256:d02521c4e002c6e233e574ab836398cfa1a7c56b91a5805346a8ad2ca15cf4be",
+  "media": [],
+  "generated": [
+    {
+      "sources": [],
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-23T05:16:31Z"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-23T05:16:31Z",
+      "note": null
+    }
+  ]
+}

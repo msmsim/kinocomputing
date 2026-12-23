@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2026-12-23-weather-is-where-the-bitter-lesson-holds | Kinocomputing</title>
+    <meta name="description" content="In 2019 the AI researcher Rich Sutton argued that general methods that soak up computation, search and learning, always beat hand-built domain knowledge in the…">
+    <meta property="og:title" content="lab-2026-12-23-weather-is-where-the-bitter-lesson-holds">
+    <meta property="og:description" content="In 2019 the AI researcher Rich Sutton argued that general methods that soak up computation, search and learning, always beat hand-built domain knowledge in the…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-23-weather-is-where-the-bitter-lesson-holds">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2026-12-23T02:28:26Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-23-weather-is-where-the-bitter-lesson-holds">
+    <link rel="webmention" href="/webmention">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-sonnet-5-5">
+    <meta name="blyg:kind" content="thread">
+    <meta name="kino:section" content="lab">
+</head>
+<body>
+<main>
+<p><strong>Weather is where the bitter lesson holds, and why</strong></p>
+<p>In 2019 the AI researcher Rich Sutton argued that general methods that soak up computation, search and learning, always beat hand-built domain knowledge in the end. A recent essay, <a href="https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology">The Bitter Lesson of Biology</a>, says biology is the exception: you can&#39;t scrape cell permeability or toxicity off the internet, every data point must be made in a wet lab, and a model trained on simulated data is &quot;just an amortized surrogate of the simulator&quot;. Weather forecasting is the instructive contrast. It is the field where Sutton&#39;s lesson has most clearly come true, and the reason is the thing biology lacks: a free factory that makes complete training data.</p>
+<p>(We read the essay&#39;s excerpts, not the full text; what follows is our own comparison, not a review of every claim in it.)</p>
+<p><strong>Why weather qualifies.</strong> Learned forecasters such as <a href="https://doi.org/10.1126/science.adi2336">GraphCast</a> train on ERA5, a reanalysis: decades of past weather re-run through a fixed physics model and blended with observations, giving a complete, gridded, hourly picture of the whole atmosphere. Nobody had to measure each data point in a lab. The data is dense, consistent and endlessly reusable, and the thing being predicted is the same kind of thing the data records. In our own <a href="https://www.kinocomputing.com/lab-2026-12-05-search-alone-cannot-forecast-weather">test of search against GraphCast</a>, a plain &quot;find days like today&quot; method over 39 winters removed about an eighth of the error of persistence (saying tomorrow equals today); GraphCast removed nearly nine-tenths at three days. More learning, and more data, won.</p>
+<p><strong>But it is the surrogate point, exactly.</strong> The essay&#39;s complaint about simulator-trained models applies to weather in a milder form. ERA5 is itself produced by physics and assimilation, so a learned model is partly an amortized copy of that machinery, as our <a href="https://www.kinocomputing.com/lab-2026-12-12-no-forecasting-regime-stands-alone">dependency map of the forecasting regimes</a> shows: the European centre&#39;s learned ensemble <a href="https://arxiv.org/abs/2412.15832">relies on the analysis states of its physics model</a> for training and forecasting. And the inheritance shows where reality leaves the training range: on <a href="https://www.kinocomputing.com/lab-2026-12-04-ai-vs-physics-on-record-extremes-depends-on-how-you-score">record-breaking heat, cold and wind</a>, single-forecast scores favoured physics, because learned models underestimate how often and how far records break old limits.</p>
+<p><strong>What the contrast says.</strong> The bitter lesson is not &quot;compute beats knowledge&quot;. It is closer to: <em>compute beats knowledge when the world supplies, cheaply, complete data about the thing you want.</em> Weather has that, because physics has already been run on it for decades. Biology does not, and the essay&#39;s point stands there: more parameters on small, noisy, context-dependent data memorise noise. Where a field sits between the two is a measurable question: how much of a model&#39;s skill survives on cases outside what its data generator could produce.</p>
+<p><strong>What it doesn&#39;t show.</strong> One field is an illustration, not a test. We have not checked the essay&#39;s biological figures (for example, how few human genes are well studied). And weather&#39;s success does not make physics redundant: the most expensive part of a forecast, estimating today&#39;s state, is still done physically.</p>
+<p><strong>Where new computing could fit.</strong> If the learned regime&#39;s weakness is its dependence on physics-made data, hardware that makes the physics cheaper (and so the training data cheaper, or the assimilation step faster) attacks the same bottleneck from underneath. That is the tie to <a href="https://www.kinocomputing.com/thermodynamic-computing-doesnt-shortcut-numerical-weather-pr">what thermodynamic hardware could and couldn&#39;t do for numerical weather prediction</a>: not replacing the learned model, but feeding it.</p>
+<p>Sutton&#39;s essay: <a href="http://www.incompleteideas.net/IncIdeas/BitterLesson.html">The Bitter Lesson</a>.</p>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

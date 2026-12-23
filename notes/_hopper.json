@@ -1,6 +1,118 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "items": [
+    {
+      "id": "r-bc095abe17",
+      "url": "https://doi.org/10.48550/arxiv.2606.31588",
+      "title": "A scaling law for classification accuracy in physical neural networks",
+      "site": "doi.org",
+      "added": "2026-12-23",
+      "from": "lab",
+      "paradigms": [
+        "physical-neural-networks"
+      ],
+      "why": "Predicts a physical network's classification error from the separability of its internal states, without training it (abstract read).",
+      "used_in": [
+        "lab-2026-11-27-paradigm-physical-neural-networks"
+      ]
+    },
+    {
+      "id": "r-0a975a12f6",
+      "url": "https://doi.org/10.1002/ange.5954994",
+      "title": "DNA condensates enable crosstalk-free operation of identical DNA computing cascades",
+      "site": "doi.org",
+      "added": "2026-12-23",
+      "from": "lab",
+      "paradigms": [
+        "dna-molecular"
+      ],
+      "why": "Liquid-like DNA condensates confine near-identical strand-displacement circuits so they run in parallel without interference (abstract read).",
+      "used_in": [
+        "lab-2026-11-27-paradigm-dna-molecular"
+      ]
+    },
+    {
+      "id": "552-ash-crabs",
+      "url": "https://weightspacelabs.ai/theta",
+      "title": "Introducing Theta",
+      "site": "weightspacelabs.ai",
+      "added": "2026-12-23",
+      "from": "pi",
+      "paradigms": [],
+      "why": "A company's announcement of a 3B-parameter model trained on 50,000 open networks' weights that encodes networks into a latent space and decodes them back; claims only, no benchmark seen.",
+      "used_in": [
+        "lab-2026-12-23-a-model-trained-on-other-models-weights"
+      ]
+    },
+    {
+      "id": "r-e566d43e78",
+      "url": "https://doi.org/10.4230/lipics.dna.32.7",
+      "title": "Scaling up thermodynamically favoured scaffolded DNA computing by sculpting the energy landscape",
+      "site": "doi.org",
+      "added": "2026-12-23",
+      "from": "lab",
+      "paradigms": [
+        "dna-molecular"
+      ],
+      "why": "Theory from the Maynooth group on keeping large equilibrium DNA programs reachable; code and data are open on Zenodo (abstract read).",
+      "used_in": [
+        "lab-2026-11-27-paradigm-dna-molecular"
+      ]
+    },
+    {
+      "id": "519-cedar-crabs",
+      "url": "https://github.com/block/thou/blob/main/research/sovereignty-benchmark/PAPER.md",
+      "title": "Sovereignty benchmark (block/thou)",
+      "site": "github.com",
+      "added": "2026-12-23",
+      "from": "pi",
+      "paradigms": [],
+      "why": "Preprint-style benchmark of whether AI agents keep a user's 'never do this' rule after a session reset, across four harnesses; most failures come from the rule never being saved.",
+      "used_in": [
+        "lab-2026-12-23-agent-memory-fails-before-the-rule-is-saved"
+      ]
+    },
+    {
+      "id": "r-e8e07e53a3",
+      "url": "http://www.incompleteideas.net/IncIdeas/BitterLesson.html",
+      "title": "The Bitter Lesson (Rich Sutton, 2019)",
+      "site": "incompleteideas.net",
+      "added": "2026-12-23",
+      "from": "lab",
+      "paradigms": [],
+      "why": "The short essay arguing that general methods using computation, search and learning, beat hand-built domain knowledge in the long run.",
+      "used_in": [
+        "lab-2026-12-23-weather-is-where-the-bitter-lesson-holds"
+      ]
+    },
+    {
+      "id": "522-coral-egrets",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "title": "The Bitter Lesson of Biology",
+      "site": "aaronfeller.substack.com",
+      "added": "2026-12-23",
+      "from": "pi",
+      "paradigms": [],
+      "why": "An essay arguing Sutton's 'compute beats knowledge' lesson fails in biology: data must be made in wet labs, and models trained on simulators only copy the simulator. Read here as excerpts only.",
+      "used_in": [
+        "lab-2026-12-23-weather-is-where-the-bitter-lesson-holds"
+      ]
+    },
+    {
+      "id": "r-989b8a7ea6",
+      "url": "https://doi.org/10.1103/1gpd-w9sc",
+      "title": "Understanding and Embracing Imperfection in Physical Learning Networks",
+      "site": "doi.org",
+      "added": "2026-12-23",
+      "from": "lab",
+      "paradigms": [
+        "physical-neural-networks"
+      ],
+      "why": "Trains a self-adjusting resistor network for regression and classification by accepting component imperfections instead of modelling them digitally (abstract read).",
+      "used_in": [
+        "lab-2026-11-27-paradigm-physical-neural-networks"
+      ]
+    },
     {
       "id": "729-crimson-ravens",
       "url": "https://github.com/Protocol-Institute/humboldt/blob/main/notebook/2026-12-20.md",

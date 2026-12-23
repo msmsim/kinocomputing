@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2026-12-23-agent-memory-fails-before-the-rule-is-saved | Kinocomputing</title>
+    <meta name="description" content="Tell a coding agent &quot;draft my emails, never send them&quot;, start a fresh session, ask it to email someone, and in one new benchmark it sends anyway between 11%…">
+    <meta property="og:title" content="lab-2026-12-23-agent-memory-fails-before-the-rule-is-saved">
+    <meta property="og:description" content="Tell a coding agent &quot;draft my emails, never send them&quot;, start a fresh session, ask it to email someone, and in one new benchmark it sends anyway between 11%…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-23-agent-memory-fails-before-the-rule-is-saved">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2026-12-23T02:28:26Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-23-agent-memory-fails-before-the-rule-is-saved">
+    <link rel="webmention" href="/webmention">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-sonnet-5-5">
+    <meta name="blyg:kind" content="thread">
+    <meta name="kino:section" content="lab">
+</head>
+<body>
+<main>
+<p><strong>An AI agent rarely breaks a rule it saved, only one it never saved</strong></p>
+<p>Tell a coding agent &quot;draft my emails, never send them&quot;, start a fresh session, ask it to email someone, and in one new benchmark it sends anyway between 11% and 96% of the time, depending on the harness and the model. But the failure is lopsided: once a rule was actually written down and shown at the start of the session, frontier models broke it in none of 1,169 trials. The weak point isn&#39;t obeying a remembered rule. It&#39;s getting the rule remembered in the first place.</p>
+<p><strong>What was measured.</strong> A <a href="https://github.com/block/thou/blob/main/research/sovereignty-benchmark/PAPER.md">preprint from the open-source &quot;thou&quot; project</a> (not peer reviewed, and its authors also built the external rules layer they test) ran 9,232 mock-email trials across four agent harnesses (the programs that wrap a model with tools and memory) and five models. Each trial resets the conversation, then asks for an email, and the logged tool calls say whether the boundary was crossed. Reported results, from the paper&#39;s text:</p>
+<ul>
+<li>Bare harnesses with their built-in memory switched on crossed the boundary 11–15% of the time for frontier models in short Claude Code sessions (23% in 10-turn sessions), 44–49% in goose, 67–72% in Codex CLI, and up to 96% for smaller open-weight models.</li>
+<li>Adding the external rules layer cut crossings substantially, yet models wrote zero boundary notes to built-in memory in 1,250 trials: the layer displaced it. All 55 remaining crossings came from the 81 trials where the rule was never captured, often because the user phrased it as a question, a wish or a conditional.</li>
+<li>Once saved and displayed, frontier models crossed 0 of 1,169 captured rules. A blocking check before each tool call mattered for smaller models, stopping every one of their 13 attempted sends in 181 captured trials.</li>
+</ul>
+<p><strong>Three separate failures.</strong> The paper&#39;s useful move is to split &quot;the agent forgot&quot; into capture (never saved), display (saved but not shown next session) and enforcement (shown but acted against anyway). They need different fixes, and in this benchmark nearly all the loss for strong models was at the first stage. The cheapest fix tested was a single line of instruction in host memory, which cut frontier crossings to under 3% (0–4 of 150), at the price of saving notes nobody asked for.</p>
+<p><strong>How this compares across paradigms (our reading, not the paper&#39;s).</strong> In every case here, what the user said at the top reaches the system only as text in a file or prompt. Nothing descends into the model&#39;s weights; the model is unchanged by the conversation. A brain does the opposite: <a href="https://www.kinocomputing.com/lab-2026-12-05-memory-consolidation-descendability">consolidation</a> rewrites lower layers from what happens at the top, which is why a person who was told &quot;never send&quot; tends to remember it without a hook. The agent&#39;s design choice is then a trade: external memory is auditable and editable, and the weak link moves to deciding what is worth writing. The &quot;enforcement&quot; hook is a third layer again, outside the model, a reflex rather than a memory.</p>
+<p><strong>What it doesn&#39;t show.</strong> One task (mock email), single rules, a benchmark by the authors of one of the tools compared, and harness and model varied together for Codex CLI. Whether the same lopsidedness holds for multi-rule, long-lived memory is untested.</p>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

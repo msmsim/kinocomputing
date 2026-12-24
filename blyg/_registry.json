@@ -5363,6 +5363,25 @@
       "seen": "21d4711a242d2b73",
       "page": "weather-is-where-the-bitter-lesson-holds-and-why"
     },
+    "lab-2026-12-24-brief": {
+      "id": "5bma6f4w1mms8f2gmyb5wpnecb",
+      "created": "2026-12-24T08:45:00Z",
+      "hash": "sha256:aec588d47b108559f7a51833cfd7411dfb8929b3e091bac837568a67875fac37",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-24T08:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-24T08:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "af55c1a8a2a67969",
+      "page": "lab-brief-24-december-2026"
+    },
     "lab-2026-12-24-one-picture-of-forecasting-regimes": {
       "id": "3d1520s7z3he9p4w260rsbzzz5",
       "created": "2026-12-24T05:11:34Z",

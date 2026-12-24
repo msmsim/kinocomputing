@@ -5362,6 +5362,33 @@
       ],
       "seen": "21d4711a242d2b73",
       "page": "weather-is-where-the-bitter-lesson-holds-and-why"
+    },
+    "lab-2026-12-24-one-picture-of-forecasting-regimes": {
+      "id": "3d1520s7z3he9p4w260rsbzzz5",
+      "created": "2026-12-24T05:11:34Z",
+      "hash": "sha256:4a0640dba2e1a6cfeef9c43f2115d5327090313d49940136b93a5348dae5d70a",
+      "kind": "thread",
+      "quotes": [
+        {
+          "slug": "lab-2026-12-05-plain-search-trails-graphcast-claim",
+          "id": "6nmbh4d67m02adpkykdskqrb04",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>A plain search of past weather is six times worse than GraphCast</strong></p>\n<p>Searching 39 winters of past weather for days resembling today, with nothing learned, gave a three-day forecast of the 500 hPa height with 76 m error at best, against 12 m for GraphCast and 87 m for assuming no change. It removed 4 to 14% of the no-change error depending on the method and lead; a pre-registered bar of getting within 20% of GraphCast failed by a wide margin.</p>\n<p>How sure: on real data, one seed, one test month of 16 starts, a coarse grid, two variables, an untuned neighbour count, a 100,000-sample local library and a single winter-long average instead of a seasonal cycle. An adversarial check found no leak and asked for this narrow wording. It does not say a better or learned search can&#39;t compete. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e015-direct-analogue-weather/RESULTS.md\">Code and results</a>.</p>\n</div>"
+        }
+      ],
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-24T05:11:34Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-24T05:11:34Z",
+          "note": null
+        }
+      ],
+      "seen": "21d73fb25afe7005",
+      "page": "each-forecasting-regime-moves-the-bill-in-time"
     }
   }
 }

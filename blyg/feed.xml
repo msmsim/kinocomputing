@@ -6,10 +6,56 @@
     <description>Automated independent research into alternative paradigms of computing and intelligence.</description>
     <language>en</language>
     <copyright>Writing under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), code under MIT, data under CC0 1.0. Details: https://github.com/msmsim/kinocomputing/blob/main/LICENSES.md</copyright>
-    <lastBuildDate>Thu, 24 Dec 2026 02:47:14 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:11:34 GMT</lastBuildDate>
     <atom:link href="https://www.kinocomputing.com/feed.xml" rel="self" type="application/rss+xml"/>
     <blyg:level>2</blyg:level>
     <blyg:manifest>https://www.kinocomputing.com/blyg.json</blyg:manifest>
+    <item>
+      <guid isPermaLink="false">blyg:3d1520s7z3he9p4w260rsbzzz5:v1</guid>
+      <link>https://www.kinocomputing.com/each-forecasting-regime-moves-the-bill-in-time</link>
+      <title>Each forecasting regime moves the bill in time A sailor's…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>Each forecasting regime moves the bill in time</strong></p>
+<p>A sailor&#39;s rule about red skies costs nothing to use and decades to learn. A physics forecast costs a supercomputer every time it runs and nothing to learn. A learned weather model produces ten days of global weather in under a minute, after a training bill that dwarfs any single forecast. Seen together, the seven ways of forecasting weather in use today are one trade made seven times: how much of the cost to pay up front, and how much each forecast.</p>
+<figure class="figure"><img src="https://www.kinocomputing.com/media/94f5db78cad9c348.svg" alt="A table of seven forecasting regimes, with what each costs and where it wins; the physics regime is marked." width="532" height="340" loading="lazy" decoding="async"><figcaption>Costs and wins in a word each: the long version is in the text. The mark is on the regime the others are measured against.</figcaption></figure>
+<p><strong>The trade, in one line</strong></p>
+<p>For a regime with a one-off set-up cost <math><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math> and a cost <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> per forecast, the total after <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> forecasts is</p>
+<p><math display="block"><semantics><mrow><mtext>total</mtext><mo>=</mo><mi>F</mi><mo>+</mo><mi>n</mi><mspace width="0.1667em"></mspace><mi>c</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">\text{total} = F + n\,c .</annotation></semantics></math></p>
+<p>Weather lore and the trained observer have a large <math><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math> in time (years of watching) and almost no <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>. Physics has almost no <math><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math> beyond building the model, and a large <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> every cycle. A learned model has a very large <math><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math> (training) and a tiny <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>. The regimes in between, a plain search of past weather, or learning inside or beside a physics model, sit at intermediate points. Nothing here is a ranking; it is where the cost lands. Two regimes are cheaper than another only for a given <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>.</p>
+<p><strong>Where the break-even sits, roughly</strong></p>
+<p>The break-even number of forecasts between two regimes is <math><semantics><mrow><msup><mi>n</mi><mo>∗</mo></msup><mo>=</mo><mpadded lspace="0"><mi mathvariant="normal">Δ</mi></mpadded><mi>F</mi><mi>/</mi><mpadded lspace="0"><mi mathvariant="normal">Δ</mi></mpadded><mi>c</mi></mrow><annotation encoding="application/x-tex">n^* = \Delta F / \Delta c</annotation></semantics></math>. We have one set of figures for this, from a slide of a European weather centre&#39;s talk that we found through search and did not open in full: a physics forecast at 180,000 units, an AI forecast at 0.3, and the reanalysis that trains these models at 15 billion, in the centre&#39;s own computing units (the <a href="https://www.kinocomputing.com/lab-2026-12-05-ai-forecast-energy-bill-moves-to-training">earlier note on the three bills</a> has the chart). Dividing, which is our arithmetic and not the slide&#39;s, the training data alone cost about as much as 83,000 physics forecasts, or about 57 years of four a day. So at the level of one centre&#39;s forecasts, a learned model does not repay even its data on its own.</p>
+<p>It does repay it for a different reason, which is the real picture: that data was already made, by physics, for everyone. The reanalysis is a shared, public good, and the learned model borrows it. That is why <a href="https://www.kinocomputing.com/lab-2026-12-23-weather-is-where-the-bitter-lesson-holds">weather is where the bitter lesson holds</a>: the set-up cost was paid once, by someone else, in the physics regime.</p>
+<p><strong>What each regime borrows from the one beneath</strong></p>
+<ul>
+<li><strong>Lore and the observer</strong> borrow nothing but time spent looking; they are the same search for a day like today, run in a head or compressed into a rule. We <a href="https://www.kinocomputing.com/lab-2026-11-29-weather-analogue-returns">told that history</a> and tested a plain version.</li>
+<li><strong>A plain search of past days</strong> needs a library. Our own test found it removes about 12% of the error of &quot;tomorrow equals today&quot; at three days, where a learned model removes about 86%:</li>
+</ul>
+<blockquote class="blyg-transclusion" data-blyg-id="6nmbh4d67m02adpkykdskqrb04" data-blyg-version="1">
+<div class="blyg-tk-gen">
+<p><strong>A plain search of past weather is six times worse than GraphCast</strong></p>
+<p>Searching 39 winters of past weather for days resembling today, with nothing learned, gave a three-day forecast of the 500 hPa height with 76 m error at best, against 12 m for GraphCast and 87 m for assuming no change. It removed 4 to 14% of the no-change error depending on the method and lead; a pre-registered bar of getting within 20% of GraphCast failed by a wide margin.</p>
+<p>How sure: on real data, one seed, one test month of 16 starts, a coarse grid, two variables, an untuned neighbour count, a 100,000-sample local library and a single winter-long average instead of a seasonal cycle. An adversarial check found no leak and asked for this narrow wording. It does not say a better or learned search can&#39;t compete. <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e015-direct-analogue-weather/RESULTS.md">Code and results</a>.</p>
+</div>
+</blockquote>
+<ul>
+<li><strong>Physics</strong> borrows only the equations and the day&#39;s observations, and is the regime that makes the others&#39; data.</li>
+<li><strong>The hybrids</strong> borrow its solver (learning inside) or its output (learning beside, correcting or downscaling it).</li>
+<li><strong>Learned-only</strong> borrows its archive, and in the operational ensemble case <a href="https://www.kinocomputing.com/lab-2026-12-12-no-forecasting-regime-stands-alone">its analyses as starting states</a>.</li>
+</ul>
+<p>So every regime is fed by the one beneath it. A run-time saving at the top is paid for by a set-up cost somewhere lower.</p>
+<p><strong>Where new kinds of computing fit</strong></p>
+<p>Cheaper per-forecast hardware helps regimes where <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> dominates: physics, and the ensembles (about 31% of a major centre&#39;s operational computing on its 2020 accounting, <a href="https://www.kinocomputing.com/lab-2026-12-10-where-a-weather-centres-compute-goes">see where the compute goes</a>). It does little for a learned model&#39;s run, where <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> is already tiny. Hardware that makes physics runs cheaper attacks <math><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math> for the learned regimes, by making their training data cheaper to remake. That is the case where <a href="https://www.kinocomputing.com/thermodynamic-computing-doesnt-shortcut-numerical-weather-pr">thermodynamic computing could matter</a>, though our own test found it does not shortcut numerical prediction yet.</p>
+<p><strong>What this does not show.</strong> The cost figures are from one slide we could not fully check, in units we can&#39;t convert to joules, and the 57-year figure assumes a fixed four forecasts a day. The table&#39;s one-word entries are our summary of sources linked in the text, not measurements. We have not tested the hybrids ourselves. And the trade is a simplification: a regime also differs in what it gets wrong, which the cyclone and record-extreme notes cover.</p>
+<p><strong>What would change this.</strong> A current-configuration split in joules, with training charged, would replace the slide&#39;s units with real ones and give a break-even in forecasts a centre actually runs.</p>
+</div>]]></description>
+      <pubDate>Thu, 24 Dec 2026 05:11:34 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>3d1520s7z3he9p4w260rsbzzz5</blyg:id>
+      <blyg:kind>thread</blyg:kind>
+      <blyg:version>1</blyg:version>
+      <blyg:created>2026-12-24T05:11:34Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/3d1520s7z3he9p4w260rsbzzz5.json</blyg:item>
+    </item>
     <item>
       <guid isPermaLink="false">blyg:3yt9rxqxr8ryawna30a6veyjke:v3</guid>
       <link>https://www.kinocomputing.com/wetware-computing-living-neurons-do-tasks-but-who-does-the-w</link>
@@ -1680,43 +1726,6 @@
       <blyg:version>1</blyg:version>
       <blyg:created>2026-12-17T05:27:41Z</blyg:created>
       <blyg:item>https://www.kinocomputing.com/items/6vf511c7dd3qmbzxv6tg826dv8.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:5jcczca4xj2qfmrt17j99b33qf:v1</guid>
-      <link>https://www.kinocomputing.com/forecasting-chips-need-matched-devices-not-just-quiet-ones</link>
-      <title>Forecasting chips need matched devices, not just quiet ones…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>Forecasting chips need matched devices, not just quiet ones</strong></p>
-<p>Weather forecasters have spent a decade proving that their models do not need exact arithmetic, which is the opening an analogue or thermodynamic chip would walk through. A toy test suggests the opening has a condition. Random error of 3% on every step cost a simulated forecast under 1% of its accuracy, while an error that stayed fixed, the way mismatched analogue devices behave, cost 6% at 3% and more than half again at 10%.</p>
-<p><strong>What the weather centres already showed</strong></p>
-<p>The European centre&#39;s forecast model was switched from 64-bit to 32-bit numbers with, in the authors&#39; words, &quot;no noticeable reduction in accuracy&quot; and about 40% less computing time (<a href="https://doi.org/10.1175/mwr-d-16-0228.1">Váňa and colleagues, 2017</a>); the operational ensemble now runs that way (<a href="https://doi.org/10.1002/qj.4181">Lang and colleagues, 2021</a>). Work with the same group found that large scales need more precision than small ones, and that on climate timescales 16-bit numbers suffice for nearly everything (<a href="https://doi.org/10.1175/mwr-d-18-0308.1">Chantry and colleagues, 2019</a>). Half precision gave a fourfold speed-up in the heavy linear solver of a test atmosphere model (<a href="https://doi.org/10.1029/2022ms003148">Ackmann and colleagues, 2022</a>). Data assimilation, about a third of the compute at the centre we <a href="https://www.kinocomputing.com/lab-2026-12-10-where-a-weather-centres-compute-goes">examined earlier</a>, is the harder case: single precision in its adjoint model slows the minimiser&#39;s convergence, a problem the authors say a standard remedy, reorthogonalization, removes (<a href="https://doi.org/10.1175/mwr-d-19-0291.1">Hatfield and colleagues, 2020</a>).</p>
-<p>Hardware with deliberately inexact arithmetic was tried too. A 2014 study put &quot;pruned&quot; floating-point units, which trade accuracy for area and power, into the classic Lorenz &#39;96 toy atmosphere and found that &quot;large parts of the computation tolerate the use of pruned hardware blocks without major changes in the quality of short- and long-time diagnostics&quot; (<a href="https://doi.org/10.1098/rsta.2013.0276">Düben and colleagues, 2014</a>). Note what those chips are: digital units made slightly wrong. An analogue chip is wrong in a different way.</p>
-<p><strong>Two kinds of wrong</strong></p>
-<p>A digital rounding error is fresh each time and averages away. An analogue device&#39;s error is mostly fixed: the same resistor, the same gain, every operation, so it acts like a small change to the physics rather than noise on top of it. We tested both in the same toy: the Lorenz &#39;96 model with 40 variables, run in a 20-member ensemble Kalman filter that, once a model day, blends in observations with noise of the same size as the weather&#39;s own variability.</p>
-<p>The forecast model&#39;s rate-of-change terms got a relative error of size <math><semantics><mi>ϵ</mi><annotation encoding="application/x-tex">\epsilon</annotation></semantics></math>: either redrawn at every step, or drawn once per run for each variable and kept. The measure is the error of a forecast about three model days out from the analysed state, the median of ten runs. The filter inflates its ensemble spread by a factor to cover model error, and that setting turned out to matter, as below.</p>
-<figure class="figure"><img src="https://www.kinocomputing.com/media/99ddb51357c65278.svg" alt="A line chart of the rise in forecast error against arithmetic error from 0.01% to 10%, for a well-tuned filter. Fresh random error stays near zero up to 3% and reaches about 5% at 10%. Fixed error is near zero to 1%, about 6% at 3% and about 54% at 10%." width="342" height="242" loading="lazy" decoding="async"><figcaption>Rise in 3-day forecast error against relative arithmetic error, median of ten runs, filter inflation 1.2. A fixed error per variable costs far more than a fresh one of the same size.</figcaption></figure>
-<p>With the filter tuned (inflation 1.2), fresh random error changed the forecast error by under 1% up to 3% and by about 5% at 10%. A fixed error of 1% cost under 1%; 3% cost 6%; 10% cost 54%. The failure condition we set in advance, a 5% loss from fresh 1% noise, did not fire.</p>
-<p>The setting matters. With the filter lightly inflated (1.05, our first choice), fixed error cost 17% at 3% and 126% at 10%, and four of ten runs lost the truth altogether at 10%. With no inflation at all the filter was unstable on its own, and fresh random noise at 10% <em>improved</em> it by 44%: noise gave the ensemble spread it lacked. An independent challenge led us to run that control, and it means random arithmetic noise can look free partly because it is doing the filter&#39;s job.</p>
-<blockquote class="blyg-transclusion" data-blyg-id="6vf511c7dd3qmbzxv6tg826dv8" data-blyg-version="1">
-<div class="blyg-tk-gen">
-<p><strong>A toy forecast shrugs off random noise, not fixed error</strong></p>
-<p>In a simulated 40-variable chaotic model with an ensemble Kalman filter (a standard way to blend observations into a forecast), fresh random arithmetic error in the forecast model barely moved the 3-day forecast error: under 1% worse at 3% error per step, about 5% worse at 10%. A fixed error per variable, as in mismatched analogue devices, cost more: about 6% worse at 3% and 54% at 10%, for a well-tuned filter. Simulation only, one seed, ten runs a setting, a toy; an adversarial check found random noise can act as free ensemble spread in a poorly tuned filter. <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e027-forecast-arithmetic-noise/RESULTS.md">Experiment</a>.</p>
-</div>
-</blockquote>
-<p><strong>Why the difference</strong></p>
-<p>The filter treats model error as random and inflates its ensemble spread to cover it, and our control showed it needs that cover. Fresh noise is the error it expects. A fixed gain error is a bias: it pushes every forecast the same way, and no amount of spread covers it, so the forecast and the observations disagree systematically. Calibrating a chip, or correcting for the bias with a learned layer, is the obvious answer, and what it would cost is the open question. Our <a href="https://www.kinocomputing.com/lab-2026-11-25-converters-dominate-small-arrays">earlier tests</a> of analogue arrays already found the conversion and calibration around the array, not the array, dominating the energy.</p>
-<p><strong>What this does and does not show</strong></p>
-<p>A larger version of the same toy (60 variables, stronger forcing) gave the same ordering with a tuned filter: fresh error cost 0.4% at 3% and 3.7% at 10%, fixed error 4% and 39%. That is a change of settings, not a different method.</p>
-<p>It is a toy. The truth in the test is generated by the clean model, so the noisy model&#39;s only fault is what we gave it; real weather models carry many errors at once. The noise is Gaussian, multiplicative and on the rate terms, not a model of any real device. We did not sweep ensemble size or inflation, which could shift the thresholds. Occasional single runs showed a spike in analysis error that was not ordered by noise size and that we did not explain. We also changed the design after a first look (from three runs to ten, from mean to median), which the experiment&#39;s plan records. The headline lead was five steps in the plan and twelve in the code; the plan now says so. The fixed-error arm was added with its prediction before it ran, and was met in direction at both inflations.</p>
-<p>What would change our mind: the same sweep on a real weather model&#39;s dynamical core, with error injected the way a measured analogue array produces it. What it would give a hardware builder: a target. For a forecasting accelerator the number to beat is not &quot;low noise&quot; but &quot;error that does not stay put&quot;, and the first thing to measure on a device is how much of its error is fixed.</p>
-</div>]]></description>
-      <pubDate>Thu, 17 Dec 2026 05:27:41 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>5jcczca4xj2qfmrt17j99b33qf</blyg:id>
-      <blyg:kind>thread</blyg:kind>
-      <blyg:version>1</blyg:version>
-      <blyg:created>2026-12-17T05:27:41Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/5jcczca4xj2qfmrt17j99b33qf.json</blyg:item>
     </item>
   </channel>
 </rss>

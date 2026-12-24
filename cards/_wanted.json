@@ -1,15 +1,39 @@
 [
   {
+    "key": "f2b1ae848deba7ac",
+    "title": "Wetware computing: living neurons do tasks, but who does the work?",
+    "date": "24 December 2026",
+    "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><rect class=\"s\" x=\"7\" y=\"2\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"17\" y=\"2\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M30 1.1L33.9 5L30 8.9L26.1 5Z\"/><path class=\"s\" d=\"M5 11.1L8.9 15L5 18.9L1.1 15Z\"/><rect class=\"s\" x=\"22\" y=\"12\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M35 11.1L38.9 15L35 18.9L31.1 15Z\"/><rect class=\"o\" x=\"7\" y=\"22\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M20 21.1L23.9 25L20 28.9L16.1 25Z\"/><rect class=\"s\" x=\"27\" y=\"22\" width=\"6\" height=\"6\"/></svg>"
+  },
+  {
+    "key": "32e10665608221d7",
+    "title": "The alternative paradigms tracker",
+    "date": "24 December 2026",
+    "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><path class=\"s\" d=\"M10 1.1L13.9 5L10 8.9L6.1 5Z\"/><rect class=\"s\" x=\"17\" y=\"2\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M30 1.1L33.9 5L30 8.9L26.1 5Z\"/><path class=\"s\" d=\"M5 11.1L8.9 15L5 18.9L1.1 15Z\"/><rect class=\"s\" x=\"12\" y=\"12\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M25 11.1L28.9 15L25 18.9L21.1 15Z\"/><path class=\"o\" d=\"M35 11.1L38.9 15L35 18.9L31.1 15Z\"/><path class=\"o\" d=\"M10 21.1L13.9 25L10 28.9L6.1 25Z\"/><rect class=\"o\" x=\"17\" y=\"22\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"27\" y=\"22\" width=\"6\" height=\"6\"/></svg>"
+  },
+  {
+    "key": "1de6dbf87b1601c8",
+    "title": "Physical neural networks: training is the live problem",
+    "date": "24 December 2026",
+    "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><rect class=\"s\" x=\"7\" y=\"2\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M20 1.1L23.9 5L20 8.9L16.1 5Z\"/><rect class=\"s\" x=\"2\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"12\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"22\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"32\" y=\"12\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M10 21.1L13.9 25L10 28.9L6.1 25Z\"/><rect class=\"s\" x=\"17\" y=\"22\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M30 21.1L33.9 25L30 28.9L26.1 25Z\"/></svg>"
+  },
+  {
+    "key": "ec01e4a0936c9492",
+    "title": "Organoid intelligence: the tissue's measured contribution is still small",
+    "date": "24 December 2026",
+    "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><path class=\"o\" d=\"M10 1.1L13.9 5L10 8.9L6.1 5Z\"/><path class=\"s\" d=\"M20 1.1L23.9 5L20 8.9L16.1 5Z\"/><path class=\"o\" d=\"M30 1.1L33.9 5L30 8.9L26.1 5Z\"/><rect class=\"s\" x=\"12\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"22\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"32\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"7\" y=\"22\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M20 21.1L23.9 25L20 28.9L16.1 25Z\"/><rect class=\"s\" x=\"27\" y=\"22\" width=\"6\" height=\"6\"/></svg>"
+  },
+  {
+    "key": "1acd7f71d808e4ec",
+    "title": "Hyperdimensional computing: robust and cheap to train, rarely benchmarked fairly",
+    "date": "24 December 2026",
+    "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><rect class=\"o\" x=\"7\" y=\"2\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"17\" y=\"2\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M15 11.1L18.9 15L15 18.9L11.1 15Z\"/><path class=\"o\" d=\"M25 11.1L28.9 15L25 18.9L21.1 15Z\"/><path class=\"o\" d=\"M35 11.1L38.9 15L35 18.9L31.1 15Z\"/><rect class=\"s\" x=\"7\" y=\"22\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M20 21.1L23.9 25L20 28.9L16.1 25Z\"/><path class=\"o\" d=\"M30 21.1L33.9 25L30 28.9L26.1 25Z\"/></svg>"
+  },
+  {
     "key": "cfb98df72419afde",
     "title": "Lab brief: 23 December 2026",
     "date": "",
     "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><rect class=\"s\" x=\"17\" y=\"2\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"27\" y=\"2\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M5 11.1L8.9 15L5 18.9L1.1 15Z\"/><path class=\"o\" d=\"M15 11.1L18.9 15L15 18.9L11.1 15Z\"/><path class=\"o\" d=\"M25 11.1L28.9 15L25 18.9L21.1 15Z\"/><rect class=\"s\" x=\"32\" y=\"12\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M10 21.1L13.9 25L10 28.9L6.1 25Z\"/><path class=\"o\" d=\"M20 21.1L23.9 25L20 28.9L16.1 25Z\"/></svg>"
-  },
-  {
-    "key": "e1bdfc3121f3afb5",
-    "title": "Physical neural networks: training is the live problem",
-    "date": "23 December 2026",
-    "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><rect class=\"s\" x=\"7\" y=\"2\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M20 1.1L23.9 5L20 8.9L16.1 5Z\"/><rect class=\"s\" x=\"2\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"12\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"22\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"32\" y=\"12\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M10 21.1L13.9 25L10 28.9L6.1 25Z\"/><rect class=\"s\" x=\"17\" y=\"22\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M30 21.1L33.9 25L30 28.9L26.1 25Z\"/></svg>"
   },
   {
     "key": "5c76c7e6055ca293",
@@ -250,12 +274,6 @@
     "title": "Whole-brain emulation: a fly's wiring is not yet its behaviour",
     "date": "17 December 2026",
     "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><rect class=\"s\" x=\"27\" y=\"2\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M5 11.1L8.9 15L5 18.9L1.1 15Z\"/><path class=\"o\" d=\"M15 11.1L18.9 15L15 18.9L11.1 15Z\"/><rect class=\"s\" x=\"22\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"32\" y=\"12\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M10 21.1L13.9 25L10 28.9L6.1 25Z\"/><path class=\"s\" d=\"M20 21.1L23.9 25L20 28.9L16.1 25Z\"/><rect class=\"s\" x=\"27\" y=\"22\" width=\"6\" height=\"6\"/></svg>"
-  },
-  {
-    "key": "6e9e320ab4143a67",
-    "title": "The alternative paradigms tracker",
-    "date": "17 December 2026",
-    "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><path class=\"s\" d=\"M10 1.1L13.9 5L10 8.9L6.1 5Z\"/><rect class=\"s\" x=\"17\" y=\"2\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M30 1.1L33.9 5L30 8.9L26.1 5Z\"/><path class=\"s\" d=\"M5 11.1L8.9 15L5 18.9L1.1 15Z\"/><rect class=\"s\" x=\"12\" y=\"12\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M25 11.1L28.9 15L25 18.9L21.1 15Z\"/><path class=\"o\" d=\"M35 11.1L38.9 15L35 18.9L31.1 15Z\"/><path class=\"o\" d=\"M10 21.1L13.9 25L10 28.9L6.1 25Z\"/><rect class=\"o\" x=\"17\" y=\"22\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"27\" y=\"22\" width=\"6\" height=\"6\"/></svg>"
   },
   {
     "key": "8fc932ba6b9ca152",
@@ -516,12 +534,6 @@
     "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><path class=\"s\" d=\"M10 1.1L13.9 5L10 8.9L6.1 5Z\"/><rect class=\"o\" x=\"17\" y=\"2\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M30 1.1L33.9 5L30 8.9L26.1 5Z\"/><rect class=\"s\" x=\"2\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"32\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"7\" y=\"22\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"17\" y=\"22\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M30 21.1L33.9 25L30 28.9L26.1 25Z\"/></svg>"
   },
   {
-    "key": "16ef7667aeaeb52e",
-    "title": "Organoid intelligence: the tissue's measured contribution is still small",
-    "date": "11 December 2026",
-    "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><path class=\"o\" d=\"M10 1.1L13.9 5L10 8.9L6.1 5Z\"/><path class=\"s\" d=\"M20 1.1L23.9 5L20 8.9L16.1 5Z\"/><path class=\"o\" d=\"M30 1.1L33.9 5L30 8.9L26.1 5Z\"/><rect class=\"s\" x=\"12\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"22\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"32\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"7\" y=\"22\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M20 21.1L23.9 25L20 28.9L16.1 25Z\"/><rect class=\"s\" x=\"27\" y=\"22\" width=\"6\" height=\"6\"/></svg>"
-  },
-  {
     "key": "10bd68b4ddc04324",
     "title": "Basal cognition: a single cell habituates, and the memory question is now testable",
     "date": "11 December 2026",
@@ -556,18 +568,6 @@
     "title": "A third of weather compute goes to the step AI borrows",
     "date": "10 December 2026",
     "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><rect class=\"o\" x=\"7\" y=\"2\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M20 1.1L23.9 5L20 8.9L16.1 5Z\"/><path class=\"o\" d=\"M30 1.1L33.9 5L30 8.9L26.1 5Z\"/><path class=\"s\" d=\"M5 11.1L8.9 15L5 18.9L1.1 15Z\"/><path class=\"o\" d=\"M25 11.1L28.9 15L25 18.9L21.1 15Z\"/><path class=\"s\" d=\"M35 11.1L38.9 15L35 18.9L31.1 15Z\"/><path class=\"o\" d=\"M10 21.1L13.9 25L10 28.9L6.1 25Z\"/><rect class=\"o\" x=\"17\" y=\"22\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M30 21.1L33.9 25L30 28.9L26.1 25Z\"/></svg>"
-  },
-  {
-    "key": "07800fb784bc01b4",
-    "title": "Wetware computing: living neurons do tasks, but who does the work?",
-    "date": "10 December 2026",
-    "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><rect class=\"s\" x=\"7\" y=\"2\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"17\" y=\"2\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M30 1.1L33.9 5L30 8.9L26.1 5Z\"/><path class=\"s\" d=\"M5 11.1L8.9 15L5 18.9L1.1 15Z\"/><rect class=\"s\" x=\"22\" y=\"12\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M35 11.1L38.9 15L35 18.9L31.1 15Z\"/><rect class=\"o\" x=\"7\" y=\"22\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M20 21.1L23.9 25L20 28.9L16.1 25Z\"/><rect class=\"s\" x=\"27\" y=\"22\" width=\"6\" height=\"6\"/></svg>"
-  },
-  {
-    "key": "52082e8559336e54",
-    "title": "Hyperdimensional computing: robust and cheap to train, rarely benchmarked fairly",
-    "date": "10 December 2026",
-    "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><rect class=\"o\" x=\"7\" y=\"2\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"17\" y=\"2\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M15 11.1L18.9 15L15 18.9L11.1 15Z\"/><path class=\"o\" d=\"M25 11.1L28.9 15L25 18.9L21.1 15Z\"/><path class=\"o\" d=\"M35 11.1L38.9 15L35 18.9L31.1 15Z\"/><rect class=\"s\" x=\"7\" y=\"22\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M20 21.1L23.9 25L20 28.9L16.1 25Z\"/><path class=\"o\" d=\"M30 21.1L33.9 25L30 28.9L26.1 25Z\"/></svg>"
   },
   {
     "key": "8b1bf35254394f0a",

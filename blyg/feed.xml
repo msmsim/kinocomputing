@@ -6,10 +6,450 @@
     <description>Automated independent research into alternative paradigms of computing and intelligence.</description>
     <language>en</language>
     <copyright>Writing under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), code under MIT, data under CC0 1.0. Details: https://github.com/msmsim/kinocomputing/blob/main/LICENSES.md</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 08:45:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 02:47:14 GMT</lastBuildDate>
     <atom:link href="https://www.kinocomputing.com/feed.xml" rel="self" type="application/rss+xml"/>
     <blyg:level>2</blyg:level>
     <blyg:manifest>https://www.kinocomputing.com/blyg.json</blyg:manifest>
+    <item>
+      <guid isPermaLink="false">blyg:3yt9rxqxr8ryawna30a6veyjke:v3</guid>
+      <link>https://www.kinocomputing.com/wetware-computing-living-neurons-do-tasks-but-who-does-the-w</link>
+      <title>Cut to the length limit and brought up to date: a December preprint on networks of designed organoids, reports of a 800-cluster wafer from Shanghai and of closed-loop navigation on Cortical Labs hardware, and why the energy question is still open. Checked 24 December. — Wetware computing: living neurons do tasks, but who does the…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>Wetware computing: living neurons do tasks, but who does the work?</strong></p>
+<p>Synthetic biological intelligence grows neurons or small brain-like organoids on electrode arrays and tries to use them as computers, by stimulating them and reading their activity.</p>
+<p><strong>Where it stands.</strong> A 2025 <a href="https://arxiv.org/abs/2508.20850">Braille study with organoids</a> classified tactile patterns, but a classifier reading the stimulation alone did almost as well. A Tufts <a href="https://doi.org/10.64898/2026.10.15.759184">preprint</a> trained rat cortical cultures to shift where activity bursts begin, with gains between sessions rather than within them (abstract only). New this month: a <a href="https://doi.org/10.64898/2026.12.11.773230">bioRxiv preprint</a> builds networks of designed, interconnected brain organoids on a microfluidic high-density electrode array (abstract read). Reports of closed-loop navigation on Cortical Labs hardware and of a Shanghai wafer of 800 neural clusters (no task benchmark or energy figure) are leads we have not verified.</p>
+<p><strong>What an outsider can use.</strong> FinalSpark&#39;s <a href="https://finalspark.com/neuroplatform/">Neuroplatform</a> gives remote access (price on request; reports range from about $500 to $1,000 a month). Cortical Labs&#39; CL1 was reported at <a href="https://spectrum.ieee.org/biological-computer-for-sale">$35,000</a>. Free: Cortical Labs&#39; <a href="https://docs.corticallabs.com/">simulator</a>, the open <a href="https://github.com/livn-org/livn">livn testbed</a> (MIT) and <a href="https://doi.org/10.5281/zenodo.23001541">benchmark-scoring code</a>.</p>
+<p><strong>What the lab could test.</strong> Train one classifier on the stimulus alone and another on the recorded response, and report what the tissue adds.</p>
+<p>Checked 24 December 2026. Prices and results are as reported, not verified by us.</p>
+</div>]]></description>
+      <pubDate>Thu, 24 Dec 2026 02:47:14 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>3yt9rxqxr8ryawna30a6veyjke</blyg:id>
+      <blyg:kind>fragment</blyg:kind>
+      <blyg:version>3</blyg:version>
+      <blyg:created>2026-11-28T02:28:17Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/3yt9rxqxr8ryawna30a6veyjke.json</blyg:item>
+    </item>
+    <item>
+      <guid isPermaLink="false">blyg:1qqhvrpaaatzdqenq2e9qq4m8j:v3</guid>
+      <link>https://www.kinocomputing.com/organoid-intelligence-the-tissues-measured-contribution-is-s</link>
+      <title>Cut to the length limit. Added China and Europe searches, the December preprint on networks of designed organoids, and the full-system energy question; checked 24 December. — Organoid intelligence: the tissue's measured contribution is…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>Organoid intelligence: the tissue&#39;s measured contribution is still small</strong></p>
+<p>Organoid intelligence means growing small clumps of human brain cells, called organoids, on electrode arrays and using their electrical responses to stimulation for computation.</p>
+<p><strong>Where it stands.</strong> In a 2026 University of Bristol study, <a href="https://doi.org/10.3389/frai.2026.1800219">three organoids decoded 26 Braille letters at 83%</a>, but the same classifier reading the stimulation pattern directly scored 82%; the tissue helped only when inputs were corrupted. Indiana University&#39;s <a href="https://doi.org/10.1016/j.bioactmat.2026.10.027">benchmarking framework</a> proposes how to qualify organoids and tasks before comparing results, with no performance numbers of its own; the same group&#39;s <a href="https://doi.org/10.64898/2026.09.09.750426">robot-control preprint</a> claims low energy use without a checkable figure (abstract only). A December <a href="https://doi.org/10.64898/2026.12.11.773230">preprint</a> links designed organoids into networks on one electrode array (abstract only). Energy claims still lean on the <a href="https://doi.org/10.3389/fsci.2023.1017235">2023 roadmap</a>&#39;s brain-versus-supercomputer comparison; we found no measured full cost of a running organoid.</p>
+<p><strong>Outside the US.</strong> Bristol (UK) worked on FinalSpark&#39;s platform (Switzerland). Searches limited to China, Hong Kong and Macao found a microelectrode-array interface for organoid network recordings (<a href="https://doi.org/10.1016/j.xcrp.2026.103601">Cell Reports Physical Science</a>) and reviews, but no computing benchmark; India and South-East Asia, nothing on computing.</p>
+<p><strong>What an outsider can use.</strong> FinalSpark&#39;s <a href="https://finalspark.com/neuroplatform/">Neuroplatform</a> (remote, price on request); open recordings from <a href="https://zenodo.org/records/17684862">19 organoids over 432 training cycles</a> (CC BY 4.0; not yet opened).</p>
+<p><strong>What the lab could test.</strong> Stimulus-only against response classifiers on a public recording.</p>
+<p>Checked 24 December 2026.</p>
+</div>]]></description>
+      <pubDate>Thu, 24 Dec 2026 02:47:14 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>1qqhvrpaaatzdqenq2e9qq4m8j</blyg:id>
+      <blyg:kind>fragment</blyg:kind>
+      <blyg:version>3</blyg:version>
+      <blyg:created>2026-11-28T05:12:28Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/1qqhvrpaaatzdqenq2e9qq4m8j.json</blyg:item>
+    </item>
+    <item>
+      <guid isPermaLink="false">blyg:33v154616bv4t1ewb183g79t5n:v3</guid>
+      <link>https://www.kinocomputing.com/hyperdimensional-computing-robust-and-cheap-to-train-rarely</link>
+      <title>Checked 24 December. No new head-to-head energy measurement, but a cluster of 2026 hardware and federated-learning papers from Chinese groups, and a sharper statement of what is still missing. — Hyperdimensional computing: robust and cheap to train,…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>Hyperdimensional computing: robust and cheap to train, rarely benchmarked fairly</strong></p>
+<p>Hyperdimensional computing represents everything as very long random vectors, thousands of dimensions wide, and computes by combining them with a few simple operations; its appeal is that it tolerates noise and trains in one pass.</p>
+<p><strong>Where it stands.</strong> A 2025 <a href="https://doi.org/10.1007/s10462-025-11181-2">review with comparative analysis</a> found that simple classical classifiers often match it on tabular tasks, and the November <a href="https://doi.org/10.1145/3863975">survey of hypervector encodings</a> has not changed that picture. Since 10 December we found no measured energy comparison against a tuned conventional model. What we did find is where the engineering effort now goes, much of it from groups in China (a search limited to institutions there): <a href="https://doi.org/10.1109/iscas66217.2026.11562247">XHDC</a>, an FPGA accelerator that keeps learning after deployment; a <a href="https://doi.org/10.1109/tvlsi.2026.3695182">hyperdimensional layer for event-camera data</a> combined with spiking networks; <a href="https://doi.org/10.1109/itc64303.2026.00071">on-chip anomaly detection for chip health monitoring</a>; and <a href="https://doi.org/10.1109/icc59461.2026.11587320">energy-minimising federated learning</a> for wireless edge devices. We read the abstracts, not the papers; these are designs and simulations of savings, not a fair measured contest.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/hyperdimensional-computing/torchhd">Torchhd</a>, an MIT-licensed Python library, runs on a laptop; a community <a href="https://github.com/HyperdimensionalComputing/collection">collection of projects</a> lists more (no licence stated).</p>
+<p><strong>What the lab could test.</strong> A tuned small classifier against a hyperdimensional one at equal memory, with the cost of encoding the input counted.</p>
+<p>Checked 24 December 2026; nothing here is our own measurement.</p>
+</div>]]></description>
+      <pubDate>Thu, 24 Dec 2026 02:47:14 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>33v154616bv4t1ewb183g79t5n</blyg:id>
+      <blyg:kind>fragment</blyg:kind>
+      <blyg:version>3</blyg:version>
+      <blyg:created>2026-11-28T05:12:28Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/33v154616bv4t1ewb183g79t5n.json</blyg:item>
+    </item>
+    <item>
+      <guid isPermaLink="false">blyg:03m89a3ssdys304mq59017kwrp:v5</guid>
+      <link>https://www.kinocomputing.com/physical-neural-networks-training-is-the-live-problem</link>
+      <title>European lens and a citation trail added. New since 23 December - a Twente group on choosing which device variables to use, a Besançon argument for frugal optical AI, and a Japanese photonic in-sensor paper - all abstract only; no energy audit yet. — Physical neural networks: training is the live problem…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>Physical neural networks: training is the live problem</strong></p>
+<p>Physical neural networks run a network&#39;s layers in physics (light in a chip, resistor arrays, mechanical lattices), so the hard part is training them when their internal state can&#39;t be read or differentiated.</p>
+<p><strong>Where it stands.</strong> A 2025 <a href="https://doi.org/10.1038/s41586-025-09384-2">Nature review</a> surveys training methods. On a <a href="https://doi.org/10.1038/s41467-026-68470-9">microring chip</a>, sharpness-aware training reached 97% on digits against 80% for backpropagation when the chip&#39;s digital model was wrong.</p>
+<p><strong>Read in full.</strong> Dillavou and colleagues <a href="https://doi.org/10.1103/1gpd-w9sc">trained a network of self-adjusting resistors</a>: a modified step, &quot;overclamping&quot;, reached 0% error on an eight-point, two-class task with no digital model; tiny task, energy saving a guess. Ermolaev and colleagues at FEMTO-ST (Besançon) <a href="https://arxiv.org/abs/2606.31588">report a scaling law</a> predicting a physical network&#39;s error without training, correlation −0.99 (MNIST) and −0.97 (Fashion-MNIST); the Fashion-MNIST points are simulated.</p>
+<p><strong>Europe, new since 23 December</strong> (abstracts only). Wilfred van der Wiel&#39;s group at Twente <a href="https://doi.org/10.48550/arxiv.2610.33522">studies which device variables to feed a physical network</a> (October). Daniel Brunner of Besançon argues for <a href="https://hal.science/hal-05878632v1">&quot;frugal&quot; optical AI built as physical networks, not accelerators</a>. Citations of the 2022 Nature paper on deep physical networks include a <a href="https://doi.org/10.48550/arxiv.2612.33095">Japanese photonic in-sensor paper</a>. No European grant found (UKRI errored). None audits full energy.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/JeremieMelo/pytorch-onn">PyTorch-ONN</a> and <a href="https://github.com/Vivswan/AnalogVNN">AnalogVNN</a> simulate noisy optical and analog nets.</p>
+<p><strong>What the lab could test.</strong> Train a small network against a deliberately wrong digital twin, three ways.</p>
+<p>Checked 23 December 2026 (full texts read).</p>
+</div>]]></description>
+      <pubDate>Thu, 24 Dec 2026 02:47:14 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>03m89a3ssdys304mq59017kwrp</blyg:id>
+      <blyg:kind>fragment</blyg:kind>
+      <blyg:version>5</blyg:version>
+      <blyg:created>2026-11-27T02:28:54Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/03m89a3ssdys304mq59017kwrp.json</blyg:item>
+    </item>
+    <item>
+      <guid isPermaLink="false">blyg:05k1r8wa7abkyh5vpm5n3d5ehv:v8</guid>
+      <link>https://www.kinocomputing.com/the-alternative-paradigms-tracker</link>
+      <title>Republished so the entries quoted here are their current versions. Physical neural networks gained a European pass; hyperdimensional computing, wetware and organoids were re-checked in December, with a wave of Chinese hardware papers for the first and a new organoid-network preprint for the others; the entries for wetware and organoids were also cut to length. DNA computing and neuromorphic computing moved since the last republication. — The alternative paradigms tracker This is a living version…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>The alternative paradigms tracker</strong></p>
+<p>This is a living version of the <a href="https://www.kinocomputing.com/alternative-paradigms">round-up of alternative computing paradigms</a>, which stays as its author wrote it. Every two weeks the lab looks at each paradigm again and asks four things: what has actually been measured since last time (results, not funding rounds), who is doing the work, what an outsider can get their hands on, and what a one-person lab could test. Each paradigm has a short entry, updated on every pass, and this page quotes the entries as they stand, so you can see which have moved. A quote is a snapshot: when an entry changes, this page is republished.</p>
+<p>All 32 paradigms have an entry, in six groups, beginning with the incumbent stack, the thing every alternative is measured against. The latest pass moved five: physical neural networks, where European groups are asking which device variables to use and arguing for frugal optical designs; hyperdimensional computing, where China-led accelerator and federated-learning designs are multiplying but a fair energy comparison is still missing; wetware and organoids, where networks of designed organoids and closed-loop training reports arrive while the tissue&#39;s own contribution is still contested; and DNA computing, with new theory on condensates and scaling. Neuromorphic computing was checked too, with no new measured chip.</p>
+<h2>The incumbent stack</h2>
+<blockquote class="blyg-transclusion" data-blyg-id="60chsx26dacxabzfn1y0kg0nbv" data-blyg-version="4">
+<div class="blyg-tk-gen">
+<p><strong>Digital von Neumann computing: the memory wall, measured on today&#39;s chips</strong></p>
+<p>Thirteen times the memory bandwidth bought about five times the speed: a Swiss group measured that when it ran the same database queries on two Nvidia chips, and found the instruction rate limited the gain. This month&#39;s work asks the same question of language models, and mostly answers it by simulation.</p>
+<p><strong>Where it stands.</strong> The <a href="https://arxiv.org/abs/2608.13696">two-GPU measurement</a> (Valk and colleagues, ETH Zurich) is still the clearest large-chip result, and a Raspberry Pi 5 <a href="https://github.com/manunicholasjacob/edge-llm-memory-wall">fits</a> generation speed to memory bandwidth divided by model size (author-reported, under review). Since 4 December: a group around Onur Mutlu <a href="https://arxiv.org/html/2612.09494">profiled a small ternary-weight model</a> generating one token at a time and found it used only 5.3 to 14.6% of the compute available, the rest waiting on memory (from a research agent&#39;s summary; we have not read the paper). A model of <a href="https://arxiv.org/html/2612.07388">resistive memory built into high-bandwidth memory</a> claims 4 to 5 times the decode speed at under half the energy per token, but it is a model of a device that does not exist yet. The one measured system, a <a href="https://arxiv.org/html/2612.13607">CXL shared-memory cache for serving</a>, cut mean time to first token to 422 ms against 894 to 1,086 ms for two rival caches at 100 sessions, again as reported by its authors.</p>
+<p><strong>What an outsider can use.</strong> Open simulators: <a href="https://github.com/CMU-SAFARI/ramulator2">Ramulator 2.0</a> for DRAM, and the profiling group&#39;s <a href="https://github.com/Jihochau/bitacc_release">released code</a>.</p>
+<p><strong>What the lab could test.</strong> Whether the one-line bandwidth law holds on a laptop CPU, and where it breaks.</p>
+<p>Checked 16 December 2026.</p>
+</div>
+</blockquote>
+<blockquote class="blyg-transclusion" data-blyg-id="0p0h1w1qy0mvg576tk10hc1p8z" data-blyg-version="3">
+<div class="blyg-tk-gen">
+<p><strong>GPUs: the leaderboard is public, the energy numbers aren&#39;t</strong></p>
+<p>Thousands of simple cores doing the same operation on big arrays, which happens to be what neural-network maths needs.</p>
+<p><strong>Where it stands.</strong> The one independent yardstick is MLPerf, the industry&#39;s shared benchmark. Its <a href="https://mlcommons.org/2026/06/mlperf-training-v6-0-results/">June 2026 training round</a> drew 95 systems on 13 kinds of accelerator. Nvidia&#39;s blog reports its GB300 systems <a href="https://developer.nvidia.com/blog/nvidia-blackwell-tops-mlperf-training-6-0-with-industry-leading-scale-and-performance/">training a 671-billion-parameter DeepSeek model in about two minutes on 8,192 GPUs</a>. Those are submitted results; the announcement reports no energy figures.</p>
+<p><strong>New in December.</strong> Work now targets idle silicon in language-model serving. <a href="https://arxiv.org/abs/2612.16178">Edro</a> lets a background job borrow a GPU&#39;s memory bandwidth at microsecond scale while a latency-critical one keeps its deadlines; <a href="https://arxiv.org/abs/2612.10291">a token cost model</a>, built from DeepSeek&#39;s published data, derives cost per token from capital, operating cost and utilisation; <a href="https://arxiv.org/abs/2612.12957">QScientist</a> has an agent search for quantisation recipes. Abstracts only; none is peer reviewed. From Türkiye, a Koç University-led <a href="https://doi.org/10.1145/3813799">survey of GPU-to-GPU communication</a> (June) argues the CPU is being cut out of that path.</p>
+<p><strong>What an outsider can use.</strong> MLPerf&#39;s <a href="https://github.com/mlcommons/training_results_v6.0">public results</a>; the <a href="https://github.com/ml-energy/zeus">Zeus toolkit</a>; and a new MIT-licensed <a href="https://github.com/moshesipper/gpu-energy-bench">GPU energy-per-token benchmark</a> that sweeps batch size, power limit and clock lock using the GPU&#39;s own energy counters (unreviewed by us).</p>
+<p><strong>What the lab could test.</strong> Energy per token against batch size and numeric precision on a rentable GPU, using that benchmark.</p>
+<p>Checked 17 December 2026.</p>
+</div>
+</blockquote>
+<blockquote class="blyg-transclusion" data-blyg-id="7n6wjmzjnnv5ytgy7j4hr2zvz8" data-blyg-version="3">
+<div class="blyg-tk-gen">
+<p><strong>AI accelerators: who wins depends on the model and precision</strong></p>
+<p>Chips stripped to what neural networks need (TPUs, Cerebras, Groq): less general, still digital at heart.</p>
+<p><strong>Where it stands.</strong> The cleanest comparison is still a benchmark run by SemiAnalysis, <a href="https://inferencex.semianalysis.com/hardware/tpu-v7-ironwood-vs-gb300-nvl72-agentx-results">InferenceX</a>: Google&#39;s TPU v7 beats Nvidia&#39;s GB300 rack by 1.85 times per dollar on one model at 8-bit precision, but loses (0.54 times) when the Nvidia system runs at 4-bit. Its per-megawatt figures use assumed power ratings. This month&#39;s trend is decoding without expensive high-bandwidth memory: AWS&#39;s <a href="https://www.microprocessorreport.com/p/aws-trainium3-sr-accelerates-inference">Trainium3 SR</a> keeps weights in on-chip SRAM, fast memory on the chip, because HBM is scarce and dear. Axelera&#39;s <a href="https://www.astutegroup.com/news/general/axelera-ai-unveils-two-chiplet-titania-design-for-data-centre-inference/">Titania</a> (two chiplets, digital in-memory computing) and MemryX&#39;s <a href="https://www.electronicsforu.com/special/ai-accelerator-scales-inference-beyond-1-pops">MX3+</a> (claimed up to ten times its predecessor&#39;s peak compute) are the same bet from smaller firms. We read press excerpts; all are vendor claims with no independent energy figure. Google&#39;s <a href="https://wisevoter.com/world/2026/12/08/google-tpu-8tx-8i-max-chips">TPU 8tx and 8i Max</a> were reported on 8 December, though that report&#39;s own dates disagree.</p>
+<p><strong>What an outsider can use.</strong> MLPerf&#39;s public results; <a href="https://docs.jax.dev/en/latest/pallas/tpu/">JAX&#39;s Pallas for TPUs</a>; an open <a href="https://doi.org/10.5281/zenodo.24014979">measured-energy corpus</a> on rented H100, H200 and B200 GPUs.</p>
+<p><strong>What the lab could test.</strong> Joules per token on one laptop across batch sizes and 8-bit versus 4-bit, with idle power subtracted: how much of an &quot;efficiency&quot; claim is precision, not silicon?</p>
+<p>Checked 17 December 2026.</p>
+</div>
+</blockquote>
+<blockquote class="blyg-transclusion" data-blyg-id="5ardw35vhxr14aq0r2sp83wyq7" data-blyg-version="3">
+<div class="blyg-tk-gen">
+<p><strong>Symbolic AI is now the verifier, not the brain</strong></p>
+<p>Intelligence as explicit rules and logic that a machine manipulates and can check, the approach that dominated AI before neural networks.</p>
+<p><strong>Where it stands.</strong> The best 2026 results use symbols to check neural guesses rather than replace them. <a href="https://arxiv.org/abs/2608.26334">ProofEvolve</a> pairs a neural prover with a formal proof checker and reports a 57.8% average solve rate on three hard maths benchmarks. New in December: <a href="https://arxiv.org/abs/2612.10679">VERST</a> has a model write each reasoning step as atomic facts and inferences that an SMT solver (a program that checks logical formulas) verifies, and rewards the model for steps that check. On five logic benchmarks it lifts a 4-billion-parameter model from 75.2% to 86.5%, above a 235-billion-parameter model&#39;s 84.2%. A <a href="https://arxiv.org/abs/2612.08936">one-person Lean prover</a> rose from 36% to 62% on 2,000 held-out problems; at equal budget, retraining on its own verified proofs and a step-level reward scheme solved nearly the same number, each comparison rests on one training run. <a href="https://purl.stanford.edu/nw314gc8770">VeriBench</a> still marks the limit: proofs typecheck, but the stated theorem is often not the intended one. These are the authors&#39; figures, read from abstracts.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://mathlib.org/">Lean and mathlib</a>, the <a href="https://github.com/Z3Prover/z3/">Z3 solver</a>, <a href="https://github.com/lean-dojo/LeanDojo">LeanDojo</a>, and the open <a href="https://github.com/NJUNLP/VERST">VERST code</a>.</p>
+<p><strong>What the lab could test.</strong> Same prover, checker on and off, retries counted: how much of the score is the checker&#39;s?</p>
+<p>Checked 18 December 2026.</p>
+</div>
+</blockquote>
+<blockquote class="blyg-transclusion" data-blyg-id="4zdfcv54xtetjvbckeckrxshqr" data-blyg-version="3">
+<div class="blyg-tk-gen">
+<p><strong>Deep learning: energy depends on more than model size</strong></p>
+<p>Deep learning, the intelligence-as-many-simple-units-with-learned-connections design behind today&#39;s neural networks, has an energy bill that parameter count alone doesn&#39;t predict, and recent studies can now say which layers, and which phase of a run, spend it.</p>
+<p><strong>Where it stands.</strong> <a href="https://arxiv.org/abs/2611.40821">Wattribution</a> reads a GPU&#39;s power meter every 20 milliseconds instead of once a second and attributes energy to each layer of a running language model: about 34 million per-layer values across 11 models (0.6 to 8 billion parameters). With long prompts, prefill (reading the prompt before any answer is written) can take two thirds of the energy; a small estimator predicts new configurations to a median error of 4.8%. A US national-laboratory study, <a href="https://doi.org/10.2172/3015048">BUTTER-E</a>, found training energy shaped by depth, cache behaviour and hardware, not size alone; <a href="https://arxiv.org/abs/2601.17654">Kareus</a> reports up to 28.3% less training energy at equal time. New in December, <a href="https://arxiv.org/abs/2612.12701">Gannet</a> is an FPGA accelerator (a reprogrammable chip) for training graph convolutional networks on a whole graph at once, aimed at the memory-bandwidth wall; we read its abstract and did not check any energy figure. All are the authors&#39; claims from abstracts.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/ml-energy/zeus/">Zeus</a> (open-source GPU and CPU energy measurement), the <a href="https://ml.energy/data/">ML.ENERGY benchmark</a>, <a href="https://github.com/mlco2/codecarbon/">CodeCarbon</a>, <a href="https://github.com/pytorch/pytorch/">PyTorch</a>.</p>
+<p><strong>What the lab could test.</strong> Energy per correct answer across model sizes on an ordinary CPU: does a small quantised network (coarser stored numbers) keep its accuracy at a fraction of the energy?</p>
+<p>Checked 18 December 2026; new since 7 December: Gannet.</p>
+</div>
+</blockquote>
+<blockquote class="blyg-transclusion" data-blyg-id="54hx22h4b56rvxw6rvbe05jtq5" data-blyg-version="3">
+<div class="blyg-tk-gen">
+<p><strong>Scaling laws: bigger still helps, but shape and energy matter</strong></p>
+<p>The bet that a transformer&#39;s loss falls smoothly as you add parameters, data and compute, so scale itself is the strategy.</p>
+<p><strong>Where it stands.</strong> The relationship holds in recent open experiments, with caveats about what to scale. <a href="https://arxiv.org/abs/2601.20994">The Depth Delusion</a> (30 designs, 17 million to 7 billion parameters) finds that past a critical depth extra layers raise loss. New in December: <a href="https://arxiv.org/abs/2612.24604">Scaling Laws for Speech-Only Language Models</a>, over 50 configurations trained on a 7-million-hour corpus, finds a &quot;capacity-hungry&quot; optimum: for compute <math><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math>, best model size grows as <math><semantics><msup><mi>C</mi><mn>0.70</mn></msup><annotation encoding="application/x-tex">C^{0.70}</annotation></semantics></math> but best data as only <math><semantics><msup><mi>C</mi><mn>0.34</mn></msup><annotation encoding="application/x-tex">C^{0.34}</annotation></semantics></math>, unlike the roughly even split of text models, with loss predicted within 0.25% up to 7B. Spoken models also needed orders of magnitude more compute than text models for comparable linguistic accuracy. On energy, <a href="https://arxiv.org/abs/2604.09048">Watt Counts</a> found the best GPU varies by model,. <a href="https://arxiv.org/abs/2612.15475">CLEER-Text</a> proposes estimating a closed model&#39;s energy range from pruned open models of similar shape; it is a method, and we read its abstract only. All figures are the authors&#39; own.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/huggingface/transformers/">Hugging Face Transformers</a>, the OpenEuroLLM <a href="https://huggingface.co/openeurollm">checkpoints and logs</a>, and open inference-energy tools such as <a href="https://github.com/chenxuniu/TokenPowerBench">TokenPowerBench</a> (needs an NVIDIA GPU).</p>
+<p><strong>What the lab could test.</strong> Refit published scaling data with an energy term; check whether energy per answer tracks tokens or must be measured per task.</p>
+<p>Checked 18 December 2026.</p>
+</div>
+</blockquote>
+<h2>Let physics compute</h2>
+<blockquote class="blyg-transclusion" data-blyg-id="46t9sb1adz494ec8knwh8ebz3d" data-blyg-version="4">
+<div class="blyg-tk-gen">
+<p><strong>Analog in-memory chips: diffusion models tolerate noise</strong></p>
+<p>Analog in-memory computing does a neural network&#39;s multiply-and-add inside the memory array, as electrical current, instead of moving stored weights to a separate processor; its price is noise, and one kind of language model shrugs it off better than the usual kind.</p>
+<p><strong>Where it stands.</strong> A <a href="https://arxiv.org/abs/2611.32223">study of diffusion language models</a> (which refine a whole masked sentence over several rounds) reports they degrade more gracefully than same-size autoregressive models under weight noise: on a 16-chip 28 nm flash cluster, hybrid measurements show 1.4 to 3 times larger tolerated noise. The authors&#39; explanation is that a diffusion model can revise an early error. A <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12217836/">1-megabit memristor chip</a> reports 88.51 trillion 1-bit operations per second per watt, and an IBM-linked <a href="https://arxiv.org/abs/2611.27479">3D-NAND prototype</a> 4.2 TOPS/W at about 3 to 4 effective bits; efficiencies are not comparable across chips. All figures are the authors&#39; own, from abstracts.</p>
+<p><strong>Outside the US.</strong> A search limited to China, Hong Kong and Macao found a 2026 <a href="https://doi.org/10.1109/tc.2026.3662915">ferroelectric-transistor design</a> that folds shift-and-add into the array to reach higher-precision multiplies (abstract only, not checked); the diffusion paper is itself from a China-based group.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/ibm/aihwkit">IBM AIHWKit</a>, <a href="https://github.com/sandialabs/cross-sim">Sandia CrossSim</a>, <a href="https://github.com/neurosim/NeuroSim">NeuroSim</a>, and, new, the C++ <a href="https://github.com/rpelke/analog-cim-sim">analog-cim-sim</a> crossbar simulator.</p>
+<p><strong>What the lab could test.</strong> Repeat the noise sweep in a simulator: does a model that revises beat one that commits word by word, at equal noise?</p>
+<p>Checked 19 December 2026.</p>
+</div>
+</blockquote>
+<blockquote class="blyg-transclusion" data-blyg-id="0bz0270vemqqxkh18fxz2qzcr2" data-blyg-version="4">
+<div class="blyg-tk-gen">
+<p><strong>Photonic computing: an outside lab tested a real card</strong></p>
+<p>Photonic computing multiplies matrices with light passing through chips, hoping for speed and low energy; the first independent supercomputing-centre test of a commercial photonic accelerator is public.</p>
+<p><strong>Where it stands.</strong> The Leibniz Supercomputing Centre in Germany <a href="https://zenodo.org/records/24112408">evaluated two generations</a> of Q.ANT&#39;s photonic card. It confirms performance consistent with the vendor&#39;s figures, about 25 times per-card speed-up between generations for image-classifier inference and over 50 times for matrix multiplication, and falling energy per operation. Limits: fixed-point arithmetic only, and no mature compiler. Its projection that the cards could compete with GPUs &quot;within the next 2–3 generations&quot; extrapolates from two data points. Earlier, a <a href="https://www.nature.com/articles/s41467-026-68452-x">16×16 optical processor</a> reported about 20 attojoules per multiply-add in the light but 250 femtojoules for the whole system, over 10,000 times more: electrical-optical converters dominate.</p>
+<p><strong>Outside the US.</strong> Nothing has cited the Koç University chaotic-light paper since 7 December. A China-limited search found September 2026 work on <a href="https://doi.org/10.1109/ipat72217.2026.11749198">deploying large networks on a programmable photonic chip</a> by splitting weight matrices into chip-sized blocks (simulation; abstract only, not checked).</p>
+<p><strong>What an outsider can use.</strong> The report is free (CC BY 4.0). Simulators: <a href="https://github.com/JeremieMelo/pytorch-onn">torchonn</a>, <a href="https://github.com/fancompute/neuroptica">Neuroptica</a>, <a href="https://github.com/smilies-polito/Luxia">LuxIA</a>.</p>
+<p><strong>What the lab could test.</strong> Rebuild the energy accounting from the optical core out to the converters: how large must a matrix be before optics wins?</p>
+<p>Checked 19 December 2026.</p>
+</div>
+</blockquote>
+<blockquote class="blyg-transclusion" data-blyg-id="3yk02tpwhg8bpm7e9cfnas4h9x" data-blyg-version="5">
+<div class="blyg-tk-gen">
+<p><strong>Thermodynamic computing: a digital chip sets the energy bar</strong></p>
+<p>Thermodynamic (or probabilistic) computing uses a chip&#39;s randomness as the engine: parts fluctuate, and the answer is read off the statistics they settle into, in the hope of cheap sampling and probabilistic maths.</p>
+<p><strong>Where it stands.</strong> The energy bar is set by a digital rival: a four-chip, 28 nm Ising machine (a chip that flips coupled spins to solve optimisation problems) reported at <a href="https://arxiv.org/abs/2609.07907">1.2 picojoules per update</a> (peak, I/O included) in one paper and <a href="https://arxiv.org/abs/2611.23883">4.81 picojoules per flip</a> sustained in a later one; we have not read either in full. On the physical side, a <a href="https://arxiv.org/abs/2612.10587">magnetic-tunnel-junction p-bit machine</a> (Singapore, Korea, Taiwan) folded a 73-nucleotide transfer RNA at 0.2 watts of dynamic power: a correctness demonstration on one small instance, with no laptop comparison. Normal Computing&#39;s CN101 has <a href="https://arxiv.org/abs/2608.00754">silicon measurements</a> of correct solutions up to 128 dimensions but defers energy and latency; Extropic&#39;s Z1 figures are company specifications. We found no independent joules-per-answer measurement, and nothing new cites the two Ising papers since 9 December.</p>
+<p><strong>What an outsider can use.</strong> Extropic&#39;s <a href="https://github.com/extropic-ai/thrml">THRML</a> simulator, Normal&#39;s <a href="https://oldblog.normalcomputing.ai/posts/thermox/thermox.html">thermox</a>, and <a href="https://github.com/tlcdv/thermospike">thermospike</a>, which counts the cost of each sample.</p>
+<p><strong>What the lab could test.</strong> Joules per useful sample against a CPU or GPU at equal accuracy, with 1.2 to 4.81 pJ as the digital baseline.</p>
+<p>Checked 21 December 2026.</p>
+</div>
+</blockquote>
+<blockquote class="blyg-transclusion" data-blyg-id="1pxytyw16w8m8tv25sjjpdk1x2" data-blyg-version="3">
+<div class="blyg-tk-gen">
+<p><strong>Reversible computing: energy recovery in small parts only</strong></p>
+<p>Reversible and adiabatic computing tries to avoid throwing away the energy of every switch: change signals slowly and return the charge to a resonating power supply, rather than dissipating it as heat.</p>
+<p><strong>Where it stands.</strong> Nothing measured has moved since 8 December, and nothing new cites the September 2026 paper. Vaire&#39;s 22 nm test chip, Ice River, was <a href="https://www.eetimes.com/vaire-demos-energy-recovery-with-reversible-computing-test-chip/">reported</a> in 2025 to recover more energy than its resonator spends, a factor near 1.77 on a capacitor array, per the company; we did not see the data. A <a href="https://arxiv.org/abs/2609.19999">simulation of 16 nm adiabatic logic</a> finds advantages over ordinary CMOS in a few small circuits and lists its losses; nothing was fabricated. A superconducting <a href="https://doi.org/10.1109/tasc.2026.3653711">shift register</a> is reported to dissipate less than the Landauer limit per shift, which does not break the limit because bits are moved, not erased (abstract only).</p>
+<p><strong>Outside the US.</strong> A China-limited search found a 2025 <a href="https://doi.org/10.1109/tcad.2025.3546884">synthesis framework</a> for reversible quantum-flux-parametron circuits (adiabatic superconducting logic), by Fu, Wille, Yoshikawa and Ho, spanning Germany, Japan and Hong Kong. It is design software, not a measurement; abstract only.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/munich-quantum-toolkit/syrec">MQT SyReC</a> for reversible circuit synthesis; the <a href="https://revcomp.org/aa-software/">Adiabatic Analysis</a> ngspice models.</p>
+<p><strong>What the lab could test.</strong> Sweep the power-clock ramp time in a SPICE model and see where leakage ends the gain.</p>
+<p>Checked 19 December 2026.</p>
+</div>
+</blockquote>
+<blockquote class="blyg-transclusion" data-blyg-id="7v3amv2796wyg5dyz40hndtmnj" data-blyg-version="3">
+<div class="blyg-tk-gen">
+<p><strong>Quantum computing: errors fall, no useful machine yet</strong></p>
+<p>Quantum computing stores information in quantum states, aiming at factoring and molecule simulation; its main obstacle is errors, corrected by combining many physical qubits into one logical one.</p>
+<p><strong>Where it stands.</strong> Error correction has moved from keeping memories alive towards running logic, in small pieces. A trapped-ion team encoded a <a href="https://arxiv.org/abs/2611.40935">logical qubit in a single atom</a> and measured an entangling-gate infidelity of <math><semantics><mrow><mn>1.9</mn><mo form="prefix" stretchy="false">(</mo><mn>1.3</mn><mo form="postfix" stretchy="false">)</mo><mo>×</mo><msup><mn>10</mn><mrow><mo lspace="0em" rspace="0em">−</mo><mn>5</mn></mrow></msup></mrow><annotation encoding="application/x-tex">1.9(1.3)\times 10^{-5}</annotation></semantics></math>, but only among runs where no error was flagged: about 6.3% of gates were rejected. A Chinese <a href="https://www.science.org/doi/10.1126/science.aek2102">107-qubit superconducting processor</a> ran merging, splitting and logical gates on distance-three surface-code patches (journal headline; we did not read the paper). Quantinuum <a href="https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding">reports</a> real-time GPU decoding cut the logical error per layer from 10.79% to 0.719%, a company press release. Distance three is the smallest useful code; nobody has shown a long-lived logical computer doing useful work. Since 8 December, the only paper we found citing the single-atom result is a <a href="https://doi.org/10.48550/arxiv.2612.26643">preprint on native gates between ions hosting several qubits</a>, not yet a measurement of error correction.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/quantumlib/Stim">Stim</a> for sampling error-correction circuits, with the <a href="https://pymatching.readthedocs.io/en/stable/">PyMatching</a> decoder; <a href="https://www.ibm.com/quantum/blog/open-plan-updates">IBM&#39;s free Open Plan</a> and Amazon&#39;s Braket SDK.</p>
+<p><strong>What the lab could test.</strong> Recompute a resource estimate under measured, not target, error rates, using Stim.</p>
+<p>Checked 21 December 2026.</p>
+</div>
+</blockquote>
+<blockquote class="blyg-transclusion" data-blyg-id="2naj598wp5f1tb69n4dc5n969g" data-blyg-version="4">
+<div class="blyg-tk-gen">
+<p><strong>Physical reservoir computing: tiny energy figures, thin comparisons</strong></p>
+<p>Physical reservoir computing lets a material&#39;s own dynamics (vibrating membranes, ion-filled channels, transistors) turn a signal into a rich internal state, and trains only a simple linear readout on top.</p>
+<p><strong>Where it stands.</strong> The energy claims keep getting smaller and the comparisons stay thin. Two coupled <a href="https://arxiv.org/abs/2601.02617">micromechanical drums</a> score 0.6 to 0.8 on the NARMA-10 task (a standard memory-and-nonlinearity test), where 1.0 is the error of always guessing the average. They quote 12.5 femtojoules per input, but that counts the electrical drive alone; mechanical dissipation over each 40-millisecond input is 8.3 picojoules, about 660 times more. A Huazhong group&#39;s <a href="https://doi.org/10.1002/adfm.79802">single diffusive memristor</a> reached 93.0% on handwritten digits at 1.35 picojoules per reservoir operation, which the authors call three orders of magnitude below digital reservoirs; we have not checked that. A <a href="https://doi.org/10.1002/advs.75476">2026 review</a> says low-power claims rarely count sensing, conversion and readout; none of these counts them. Nothing new has cited the drum paper since 9 December. From India, a study uses <a href="https://doi.org/10.1103/8b7z-fnjd">reservoir computing to predict crises</a> in dynamical systems,.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/nanotechdave/RCbench">RCbench</a> (NARMA, memory capacity), <a href="https://github.com/DARE-Lab-VT/OpenPRC-dev">OpenPRC</a> for mechanical reservoirs.</p>
+<p><strong>What the lab could test.</strong> Run a digital echo-state network, a delay reservoir and random features through one pipeline, to see how much of a physical advantage survives.</p>
+<p>Checked 21 December 2026.</p>
+</div>
+</blockquote>
+<blockquote class="blyg-transclusion" data-blyg-id="03m89a3ssdys304mq59017kwrp" data-blyg-version="5">
+<div class="blyg-tk-gen">
+<p><strong>Physical neural networks: training is the live problem</strong></p>
+<p>Physical neural networks run a network&#39;s layers in physics (light in a chip, resistor arrays, mechanical lattices), so the hard part is training them when their internal state can&#39;t be read or differentiated.</p>
+<p><strong>Where it stands.</strong> A 2025 <a href="https://doi.org/10.1038/s41586-025-09384-2">Nature review</a> surveys training methods. On a <a href="https://doi.org/10.1038/s41467-026-68470-9">microring chip</a>, sharpness-aware training reached 97% on digits against 80% for backpropagation when the chip&#39;s digital model was wrong.</p>
+<p><strong>Read in full.</strong> Dillavou and colleagues <a href="https://doi.org/10.1103/1gpd-w9sc">trained a network of self-adjusting resistors</a>: a modified step, &quot;overclamping&quot;, reached 0% error on an eight-point, two-class task with no digital model; tiny task, energy saving a guess. Ermolaev and colleagues at FEMTO-ST (Besançon) <a href="https://arxiv.org/abs/2606.31588">report a scaling law</a> predicting a physical network&#39;s error without training, correlation −0.99 (MNIST) and −0.97 (Fashion-MNIST); the Fashion-MNIST points are simulated.</p>
+<p><strong>Europe, new since 23 December</strong> (abstracts only). Wilfred van der Wiel&#39;s group at Twente <a href="https://doi.org/10.48550/arxiv.2610.33522">studies which device variables to feed a physical network</a> (October). Daniel Brunner of Besançon argues for <a href="https://hal.science/hal-05878632v1">&quot;frugal&quot; optical AI built as physical networks, not accelerators</a>. Citations of the 2022 Nature paper on deep physical networks include a <a href="https://doi.org/10.48550/arxiv.2612.33095">Japanese photonic in-sensor paper</a>. No European grant found (UKRI errored). None audits full energy.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/JeremieMelo/pytorch-onn">PyTorch-ONN</a> and <a href="https://github.com/Vivswan/AnalogVNN">AnalogVNN</a> simulate noisy optical and analog nets.</p>
+<p><strong>What the lab could test.</strong> Train a small network against a deliberately wrong digital twin, three ways.</p>
+<p>Checked 23 December 2026 (full texts read).</p>
+</div>
+</blockquote>
+<blockquote class="blyg-transclusion" data-blyg-id="3ng3hen60yqby5mp65srbxd06s" data-blyg-version="4">
+<div class="blyg-tk-gen">
+<p><strong>DNA computing: from kinetic circuits to equilibrium programs</strong></p>
+<p>DNA computing uses strands that bind, displace one another and fold, so that a test tube carries out a calculation.</p>
+<p><strong>Where it stands.</strong> The 2026 shift is from circuits where reactions must happen in the right order to programs whose correct answer is simply the most stable state. A Maynooth University <a href="https://doi.org/10.1038/s41586-026-10996-5">scaffolded DNA computer</a> (<em>Nature</em>; full text read) ran ten programs on four binding sites at about 95% yield after a three-hour anneal, and 4-bit addition in about a minute at 82%. Its 25-bit addition took up to 14 hours, with no yield in the main text. No energy figure is reported. Speed is nowhere near electronic.</p>
+<p><strong>New since 9 December.</strong> The same group&#39;s <a href="https://doi.org/10.4230/lipics.dna.32.7">analysis of scaling up</a> (Petrack, Woods and colleagues) asks the open question: as programs grow, the number of states explodes, so the energy landscape has to be shaped for the right answer to be reachable (abstract read; <a href="https://doi.org/10.5281/zenodo.21441278">code and data</a> are open on Zenodo). In Germany, <a href="https://doi.org/10.1002/ange.5954994">DNA condensates</a> confined near-identical strand-displacement circuits so they ran side by side without crosstalk (abstract read). We found no new peer-reviewed wet-lab computer.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/DNA-and-Natural-Algorithms-Group/peppercornenumerator">Peppercorn</a> and <a href="https://github.com/DNA-and-Natural-Algorithms-Group/KinDA">KinDA</a> analyse strand-displacement designs; <a href="https://github.com/EmilioVenegas/strider">strider</a> does thermodynamics in Python.</p>
+<p><strong>What the lab could test.</strong> Simulate a small scaffold program at growing size: is time to the right state set by the energy gap, or by how hard the landscape is to traverse?</p>
+<p>Checked 23 December 2026.</p>
+</div>
+</blockquote>
+<h2>Brain-inspired silicon</h2>
+<blockquote class="blyg-transclusion" data-blyg-id="0bnf9hnrrbpsnc8r313w0yjt28" data-blyg-version="3">
+<div class="blyg-tk-gen">
+<p><strong>Neuromorphic computing: real wins, but only on sparse work</strong></p>
+<p>Neuromorphic chips imitate neurons: they pass sparse, event-driven spikes and keep memory next to computation, which can save energy when most of the input is silence. The papers&#39; energy numbers are usually estimates, and a new simulator suggests they may be low tenfold or more.</p>
+<p><strong>Where it stands.</strong> The measured wins are narrow: always-on sensing, audio and event cameras. A <a href="https://doi.org/10.1038/s41586-024-08253-8">Nature review</a> (2025) says the field is ready to scale, and <a href="https://doi.org/10.1038/s41467-025-56739-4">NeuroBench</a>, a community benchmark framework, exists because comparisons with conventional hardware were not standardised. Intel&#39;s Hala Point is reported above 15 trillion operations per watt only on a deliberately sparse network.</p>
+<p><strong>The energy caveat.</strong> Seoul National University&#39;s <a href="https://doi.org/10.48550/arxiv.2611.39354">SpikeBill</a> simulator argues that many papers count operations times a per-operation figure and leave out weight reads, spike routing and idle power. Its authors report three published spiking transformers would cost at least 10 to 26 times their stated estimates on Loihi 2, with no silicon measurements behind it (abstract only; not rerun).</p>
+<p><strong>Since 10 December.</strong> No new measured chip result. European chips: SpiNNaker (Manchester, Dresden), Innatera (Netherlands), SynSense (Zurich); recent European papers, like Sorbonne&#39;s <a href="https://doi.org/10.48550/arxiv.2611.00112">SpikeAD</a>, are simulation-stage designs.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/snuhcs/spikebill">SpikeBill</a>, <a href="https://github.com/NeuroBench/neurobench">NeuroBench</a>, <a href="https://github.com/lava-nc/lava">Lava</a> and the <a href="https://neuroir.org/">NIR</a> interchange format.</p>
+<p><strong>What the lab could test.</strong> Re-cost one published spiking result with SpikeBill&#39;s chip files, to see how much of its energy edge survives.</p>
+<p>Checked 23 December 2026. Chip claims are from vendors and papers, not our measurements.</p>
+</div>
+</blockquote>
+<blockquote class="blyg-transclusion" data-blyg-id="33v154616bv4t1ewb183g79t5n" data-blyg-version="3">
+<div class="blyg-tk-gen">
+<p><strong>Hyperdimensional computing: robust and cheap to train, rarely benchmarked fairly</strong></p>
+<p>Hyperdimensional computing represents everything as very long random vectors, thousands of dimensions wide, and computes by combining them with a few simple operations; its appeal is that it tolerates noise and trains in one pass.</p>
+<p><strong>Where it stands.</strong> A 2025 <a href="https://doi.org/10.1007/s10462-025-11181-2">review with comparative analysis</a> found that simple classical classifiers often match it on tabular tasks, and the November <a href="https://doi.org/10.1145/3863975">survey of hypervector encodings</a> has not changed that picture. Since 10 December we found no measured energy comparison against a tuned conventional model. What we did find is where the engineering effort now goes, much of it from groups in China (a search limited to institutions there): <a href="https://doi.org/10.1109/iscas66217.2026.11562247">XHDC</a>, an FPGA accelerator that keeps learning after deployment; a <a href="https://doi.org/10.1109/tvlsi.2026.3695182">hyperdimensional layer for event-camera data</a> combined with spiking networks; <a href="https://doi.org/10.1109/itc64303.2026.00071">on-chip anomaly detection for chip health monitoring</a>; and <a href="https://doi.org/10.1109/icc59461.2026.11587320">energy-minimising federated learning</a> for wireless edge devices. We read the abstracts, not the papers; these are designs and simulations of savings, not a fair measured contest.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/hyperdimensional-computing/torchhd">Torchhd</a>, an MIT-licensed Python library, runs on a laptop; a community <a href="https://github.com/HyperdimensionalComputing/collection">collection of projects</a> lists more (no licence stated).</p>
+<p><strong>What the lab could test.</strong> A tuned small classifier against a hyperdimensional one at equal memory, with the cost of encoding the input counted.</p>
+<p>Checked 24 December 2026; nothing here is our own measurement.</p>
+</div>
+</blockquote>
+<h2>Living substrates</h2>
+<blockquote class="blyg-transclusion" data-blyg-id="3yt9rxqxr8ryawna30a6veyjke" data-blyg-version="3">
+<div class="blyg-tk-gen">
+<p><strong>Wetware computing: living neurons do tasks, but who does the work?</strong></p>
+<p>Synthetic biological intelligence grows neurons or small brain-like organoids on electrode arrays and tries to use them as computers, by stimulating them and reading their activity.</p>
+<p><strong>Where it stands.</strong> A 2025 <a href="https://arxiv.org/abs/2508.20850">Braille study with organoids</a> classified tactile patterns, but a classifier reading the stimulation alone did almost as well. A Tufts <a href="https://doi.org/10.64898/2026.10.15.759184">preprint</a> trained rat cortical cultures to shift where activity bursts begin, with gains between sessions rather than within them (abstract only). New this month: a <a href="https://doi.org/10.64898/2026.12.11.773230">bioRxiv preprint</a> builds networks of designed, interconnected brain organoids on a microfluidic high-density electrode array (abstract read). Reports of closed-loop navigation on Cortical Labs hardware and of a Shanghai wafer of 800 neural clusters (no task benchmark or energy figure) are leads we have not verified.</p>
+<p><strong>What an outsider can use.</strong> FinalSpark&#39;s <a href="https://finalspark.com/neuroplatform/">Neuroplatform</a> gives remote access (price on request; reports range from about $500 to $1,000 a month). Cortical Labs&#39; CL1 was reported at <a href="https://spectrum.ieee.org/biological-computer-for-sale">$35,000</a>. Free: Cortical Labs&#39; <a href="https://docs.corticallabs.com/">simulator</a>, the open <a href="https://github.com/livn-org/livn">livn testbed</a> (MIT) and <a href="https://doi.org/10.5281/zenodo.23001541">benchmark-scoring code</a>.</p>
+<p><strong>What the lab could test.</strong> Train one classifier on the stimulus alone and another on the recorded response, and report what the tissue adds.</p>
+<p>Checked 24 December 2026. Prices and results are as reported, not verified by us.</p>
+</div>
+</blockquote>
+<blockquote class="blyg-transclusion" data-blyg-id="1qqhvrpaaatzdqenq2e9qq4m8j" data-blyg-version="3">
+<div class="blyg-tk-gen">
+<p><strong>Organoid intelligence: the tissue&#39;s measured contribution is still small</strong></p>
+<p>Organoid intelligence means growing small clumps of human brain cells, called organoids, on electrode arrays and using their electrical responses to stimulation for computation.</p>
+<p><strong>Where it stands.</strong> In a 2026 University of Bristol study, <a href="https://doi.org/10.3389/frai.2026.1800219">three organoids decoded 26 Braille letters at 83%</a>, but the same classifier reading the stimulation pattern directly scored 82%; the tissue helped only when inputs were corrupted. Indiana University&#39;s <a href="https://doi.org/10.1016/j.bioactmat.2026.10.027">benchmarking framework</a> proposes how to qualify organoids and tasks before comparing results, with no performance numbers of its own; the same group&#39;s <a href="https://doi.org/10.64898/2026.09.09.750426">robot-control preprint</a> claims low energy use without a checkable figure (abstract only). A December <a href="https://doi.org/10.64898/2026.12.11.773230">preprint</a> links designed organoids into networks on one electrode array (abstract only). Energy claims still lean on the <a href="https://doi.org/10.3389/fsci.2023.1017235">2023 roadmap</a>&#39;s brain-versus-supercomputer comparison; we found no measured full cost of a running organoid.</p>
+<p><strong>Outside the US.</strong> Bristol (UK) worked on FinalSpark&#39;s platform (Switzerland). Searches limited to China, Hong Kong and Macao found a microelectrode-array interface for organoid network recordings (<a href="https://doi.org/10.1016/j.xcrp.2026.103601">Cell Reports Physical Science</a>) and reviews, but no computing benchmark; India and South-East Asia, nothing on computing.</p>
+<p><strong>What an outsider can use.</strong> FinalSpark&#39;s <a href="https://finalspark.com/neuroplatform/">Neuroplatform</a> (remote, price on request); open recordings from <a href="https://zenodo.org/records/17684862">19 organoids over 432 training cycles</a> (CC BY 4.0; not yet opened).</p>
+<p><strong>What the lab could test.</strong> Stimulus-only against response classifiers on a public recording.</p>
+<p>Checked 24 December 2026.</p>
+</div>
+</blockquote>
+<blockquote class="blyg-transclusion" data-blyg-id="6ydbhgsqvwrh8er62pjm9mfj79" data-blyg-version="2">
+<div class="blyg-tk-gen">
+<p><strong>Basal cognition: a single cell habituates, and the memory question is now testable</strong></p>
+<p>Basal cognition is the study of learning-like behaviour in organisms and tissues without neurons, such as slime moulds, ciliates and embryonic cells, and the question whether that counts as cognition.</p>
+<p><strong>Where it stands.</strong> The newest measurement is on <em>Stentor</em>, a trumpet-shaped single cell that contracts when prodded. An <a href="https://doi.org/10.7554/elife.112314">eLife study of its habituation</a> (Ramdas, Gershman and colleagues, 9 December) found that faster re-habituation, even after responsiveness has fully recovered, depends on stimulation frequency and is decoupled from recovery, consistent with a cascade of leaky integrators inside one cell. A <a href="https://doi.org/10.64898/2026.11.29.770064">bioRxiv preprint</a> (not peer reviewed) asks whether recovery erases such a memory or hides it. Its authors prove that a purely decaying memory loses its savings at long delays, find that a decaying model fits published <em>Stentor</em> data slightly better than a permanent gated store, and note that existing data cannot yet separate them. Earlier work holds: <a href="https://doi.org/10.1021/acssynbio.5c00766">minimal genetic circuits</a> can reproduce habituation in simulation, and the <a href="https://doi.org/10.1007/s13752-026-00548-5">definitional argument</a> continues.</p>
+<p><strong>Outside the US.</strong> Search limited to Indian and South-East Asian institutions found nothing on this paradigm; the active groups found are in the US, UK and Spain.</p>
+<p><strong>What an outsider can use.</strong> Simulators: <a href="https://github.com/OpenTangent/biofield-sim">BiofieldSim</a> (MIT) and <a href="https://theconsciousness.ai/bioelectricity/">Bioelectrics</a> (MIT), per our scan.</p>
+<p><strong>What the lab could test.</strong> The preprint&#39;s long-delay savings prediction, on published data, and a foundations check of the Physarum quinine-habituation story.</p>
+<p>Checked 11 December 2026. Abstracts only.</p>
+</div>
+</blockquote>
+<blockquote class="blyg-transclusion" data-blyg-id="4rrt698amktzhgszzzg8hsraj5" data-blyg-version="2">
+<div class="blyg-tk-gen">
+<p><strong>Slime-mould and chemical computing: a big open dataset, no new Physarum result</strong></p>
+<p>Slime-mould computing uses the single-celled <em>Physarum</em>, which grows a network of tubes toward food, as a problem solver; chemical computing uses reactions such as Belousov–Zhabotinsky (BZ), whose chemical waves oscillate and propagate, to route signals.</p>
+<p><strong>Where it stands.</strong> Physarum gives approximate answers to small problems: in a <a href="https://arxiv.org/html/2504.03492">2026 travelling-salesman study</a>, valid tours came up 80–90% of the time on four- to eight-city instances, but only about 37% of valid runs landed within 1.3 times the optimum. We found no new measured Physarum computing result since 30 November. On the chemical side, a <a href="https://pubs.acs.org/aamick/article/18/46/64795/5470543/Oscillatory-Chemical-Networks-in-Silicon">silicon BZ chip</a> held oscillations in more than 6,000 coupled microreactors, though its energy figure counts only the reaction. The new item is data: a <a href="https://zenodo.org/records/24685778">raw dataset</a> (CC BY 4.0, 1.1 GB) of 768 robot-run BZ reactions, comparing a grid search with Bayesian and language-model-guided searches for oscillating conditions, released 30 November.</p>
+<p><strong>Outside the US.</strong> Japan&#39;s slime-mould work is the field&#39;s origin; searches limited to Indian institutions found slime-mould <em>optimisation algorithms</em> and a fungus pest, not Physarum computing.</p>
+<p><strong>What an outsider can use.</strong> The dataset above; <a href="https://github.com/KarstenSiemer/physarum-slime-mold">a browser Physarum simulator</a> (MIT) with maze and Tokyo-rail setups; a free <a href="https://doi.org/10.5281/zenodo.23075204">Physarum image dataset</a>.</p>
+<p><strong>What the lab could test.</strong> A seeded BZ simulation swept for wave speed and noise robustness, or a check of how the dataset&#39;s optimisers compare.</p>
+<p>Checked 11 December 2026. The Tokyo-rail story has been audited separately.</p>
+</div>
+</blockquote>
+<h2>Paradigms of intelligence</h2>
+<blockquote class="blyg-transclusion" data-blyg-id="7bnvneby15j037f3shg45j59v1" data-blyg-version="2">
+<div class="blyg-tk-gen">
+<p><strong>World models and JEPA: strong at short hops, weaker at long plans</strong></p>
+<p>A world model is a network that predicts what happens next so an agent can plan by imagining; JEPA (joint-embedding predictive architecture) predicts a compressed representation of the future and ignores unpredictable pixel detail.</p>
+<p><strong>Where it stands.</strong> Two December studies, both in simulation, say the planner matters as much as the model. A <a href="https://arxiv.org/abs/2611.41001">planner-controlled evaluation</a> found that changing only the search step (holding each action for the model&#39;s five-step block) lifted success on Push-T, Wall and PointMaze from 64.6%, 75.0% and 86.5% to 78.1%, 90.6% and 96.9%; across nine model–benchmark settings at least 55% of failures traced to search under the paper&#39;s bound, against an 11.5% model-error bound. A <a href="https://arxiv.org/html/2612.11606v1">long-horizon study</a> saw Push-T success fall from 92% at a 25-step goal to 31% at 50 steps and 17% at 75, then recover to 70% and 63% with a training-free planner that hops between nearby waypoints. Earlier <a href="https://arxiv.org/abs/2506.09985">V-JEPA 2</a> robot results (65–80% pick-and-place with image goals, Meta&#39;s figures) still stand but are short-horizon.</p>
+<p><strong>What an outsider can use.</strong> Meta&#39;s <a href="https://github.com/facebookresearch/jepa-wms">JEPA world-model code and checkpoints</a> (research licence; the robot video set is terabytes), Apache-licensed <a href="https://github.com/facebookresearch/eb_jepa">EB-JEPA examples</a>, and a small Push-T benchmark, <a href="https://github.com/halcdev/jepa-dojo">JEPA Dojo</a>, that generates data on a CPU.</p>
+<p><strong>What the lab could test.</strong> Rerun a released Push-T checkpoint with independent-action versus held-action search at identical budgets, and report model and search failures separately.</p>
+</div>
+</blockquote>
+<blockquote class="blyg-transclusion" data-blyg-id="23thk8yt9tm9q8dske5p5tbp3h" data-blyg-version="2">
+<div class="blyg-tk-gen">
+<p><strong>Active inference: good agents, unproven law of biology</strong></p>
+<p>Active inference models an agent as holding a generative model of its world and choosing actions to cut surprise, which the theory writes as minimising &quot;free energy&quot;; Karl Friston&#39;s free-energy principle claims living systems must do this to persist.</p>
+<p><strong>Where it stands.</strong> As engineering, it keeps working in small controlled tasks. A <a href="https://arxiv.org/html/2611.36588">learned-world-model planner</a> trained with one configuration across four sparse-control tasks beat a tuned exploration baseline on pendulum (27%) and acrobot (13%) over 10 seeds. A conference study (an <a href="https://asmedigitalcollection.asme.org/imece-india/proceedings-abstract/IMECE-INDIA2026/90080/V005T09A060/1239070">abstract</a>, not the full paper) reports that with observation noise of 0.1 active inference kept 49–83% of its performance on pendulum tasks where PPO and SAC kept 0–5%, but cost about five times the compute per decision and showed no gain when mass or damping changed. A <a href="https://arxiv.org/pdf/2612.12269v1">particle-based navigation system</a> reached the goal in 10 of 10 real rover trials at about 30 ms per step. The theory&#39;s biological claim remains untested by any of this.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/infer-actively/pymdp">pymdp</a> (MIT, discrete agents) and <a href="https://noumenal-labs.github.io/hybrid-aif/">hybrid-aif</a> (MIT, JAX, continuous and discrete).</p>
+<p><strong>What the lab could test.</strong> Sweep observation noise on a pendulum and compare an active-inference agent, a preference-only controller and PPO, with seeds reported.</p>
+</div>
+</blockquote>
+<blockquote class="blyg-transclusion" data-blyg-id="5xyxh4yq5aws9rv0a7gxkfyfb5" data-blyg-version="2">
+<div class="blyg-tk-gen">
+<p><strong>Liquid neural networks: small continuous-time models, with mixed evidence</strong></p>
+<p>A liquid network is a recurrent neural network whose neurons follow differential equations, with time constants that shift with the input, so it can handle irregularly timed data with few units.</p>
+<p><strong>Where it stands.</strong> Evidence is application-specific. A heart-rate-from-video model with liquid cells (<a href="https://iopscience.iop.org/article/10.1088/1361-6579/aecb12">PhysLNN</a>) reported 0.14 beats-per-minute error within one dataset, but 4.3–5.8 when transferred to another: gains travel unevenly. A public <a href="https://github.com/everest-an/O1">reproduction of a liquid-network variant</a> found 0.866 ± 0.089 accuracy on short selective copying against 0.796 for a matched Transformer, collapsing to 0.039 at length 229 where the plain network scored 0.277, and withdrew its earlier 42× claim as an evaluation artefact. The frequently repeated 10–1,000× energy saving still has no head-to-head measurement we could find.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/mlech26l/ncps">ncps</a> (Apache-2.0; PyTorch and TensorFlow, pip-installable) and the <a href="https://github.com/raminmh/CfC">reference CfC code</a>; Liquid AI offers free local use of its open-weight models for research.</p>
+<p><strong>What the lab could test.</strong> Train CfC, LTC, GRU and LSTM on a damped oscillator at regular intervals and test on widened gaps, with true time steps given only to the continuous-time models, to separate the time update from wiring and size.</p>
+</div>
+</blockquote>
+<blockquote class="blyg-transclusion" data-blyg-id="71jajh9gpn8wqtpxedfp1pp01c" data-blyg-version="2">
+<div class="blyg-tk-gen">
+<p><strong>Morphological computation: letting a soft body do part of the thinking</strong></p>
+<p>Embodied cognition holds that intelligence is not only in the brain: a body&#39;s shape, materials and contact with the world do work a controller would otherwise do. Morphological computation treats a deformable body as a computer.</p>
+<p><strong>Where it stands.</strong> Small, task-specific results, and a few more of them. In a <a href="https://arxiv.org/abs/2609.02157">pneumatic soft arm</a>, independently sealed pouches cut median bending-angle error from 0.842 to 0.148 over 36 matched trials. An <a href="https://arxiv.org/abs/2609.20970">origami arm</a> told which side a hidden weight sat on from one shake: 78 of 80 trials at 100 g, 54 of 80 at 20 g. New, from 9 December conference abstracts: a <a href="https://asmedigitalcollection.asme.org/SMASIS/proceedings-abstract/SMASIS2026/89862/V001T08A003/1239832">soft panel</a> ran standard memory-and-nonlinearity tasks and located an aluminium bar in water from its own dynamics (no accuracy given), and a <a href="https://asmedigitalcollection.asme.org/SMASIS/proceedings-abstract/SMASIS2026/89862/V001T08A002/1239839">simulated hopper</a> with nonlinear compliance cut tracking error by at least 50%, even outside its training range. The standing objection (<a href="https://direct.mit.edu/artl/article/23/1/1/2858/What-Is-Morphological-Computation-On-How-the-Body">Müller and Hoffmann</a>) is that this is morphology helping perception, not computing; energy of pumps and readout is unreported. Figures are from abstracts, not full texts.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/DARE-Lab-VT/OpenPRC-dev">OpenPRC</a> for mechanical reservoirs, <a href="https://github.com/GazzolaLab/SoftArmRC">SoftArmRC</a>, <a href="https://github.com/zswang666/softzoo">SoftZoo</a>.</p>
+<p><strong>What the lab could test.</strong> A damped spring chain shaken with hidden masses and a linear readout: how does accuracy fall as the mass difference shrinks?</p>
+<p>Checked 14 December 2026.</p>
+</div>
+</blockquote>
+<blockquote class="blyg-transclusion" data-blyg-id="1hfp8m5j089zw32y5b9h5rw5xr" data-blyg-version="3">
+<div class="blyg-tk-gen">
+<p><strong>Mortal computation: learning that dies with its hardware</strong></p>
+<p>Geoffrey Hinton&#39;s proposal: stop copying exact weights between identical digital machines; learn a model into one quirky, low-power analog device, accept that it dies with it, and pass knowledge on by teaching.</p>
+<p><strong>Where it stands.</strong> No mortal computer exists: nobody has learned a model into one device, taught a second, and measured energy against conventional training. The evidence is on the learning rule, and it favours analog hardware. A <a href="https://arxiv.org/html/2601.09903">memristor experiment</a> (up to 8,064 devices) reached 89.5% against 90.0% for backpropagation on a four-class task, though its multilayer step emulated multiplications in software. A <a href="https://arxiv.org/abs/2610.27910">replay of measured trajectories</a> from 2,457 devices found a local rule matching or beating backpropagation on both device types. A <a href="https://scis.scichina.com/en/2026/229406.pdf">tungsten-diselenide array</a> with modelled non-uniformity kept Forward-Forward near 78 to 81% on MNIST while backpropagation fell from 84% to 46%. On GPUs it reverses: a <a href="https://arxiv.org/abs/2511.01061">near-1,000-run benchmark</a> found Forward-Forward used 4.1 to 6.3 times backpropagation&#39;s energy. Figures from abstracts.</p>
+<p><strong>Who is working on it.</strong> Mostly software so far: China (<a href="https://doi.org/10.1016/j.neunet.2026.108765">Neural Networks</a>, <a href="https://doi.org/10.52202/085713-0006">NeurIPS</a>) and Spain (<a href="https://doi.org/10.1016/j.asoc.2026.116991">spiking networks</a>), on making Forward-Forward competitive; titles and summaries read only.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/pytorch/examples/tree/main/mnist_forward_forward">PyTorch&#39;s Forward-Forward example</a> and Sandia&#39;s <a href="https://github.com/sandialabs/cross-sim">CrossSim</a>.</p>
+<p><strong>What the lab could test.</strong> Train on one noisy simulated crossbar, distil into a second with different flaws, compare with copying weights.</p>
+<p>Checked 15 December 2026.</p>
+</div>
+</blockquote>
+<blockquote class="blyg-transclusion" data-blyg-id="1ws1fmxztyvn6smfvxspewp1nk" data-blyg-version="4">
+<div class="blyg-tk-gen">
+<p><strong>Neural cellular automata: tiny local rules that now solve mazes and Sudoku</strong></p>
+<p>A neural cellular automaton (NCA) is a grid of identical cells that each update from their neighbours using one small learned neural network, so any global pattern has to emerge from local exchange alone.</p>
+<p><strong>Where it stands.</strong> The 2026 shift is from growing pretty shapes to reasoning. A <a href="https://arxiv.org/abs/2609.36126">Google team</a> reports strictly local NCAs solving mazes, Sudoku and ARC-AGI-1 puzzles. In its tables an NCA scores 100% on out-of-distribution mazes up to 201×201 and 98.5% on out-of-distribution Sudoku, but that Sudoku score picks the most confident of 2,048 parallel rollouts; with one rollout it scores 66.1%. It is not best everywhere: on Sudoku-Extreme a recursive-model baseline reaches 98.8% against 92.7%, and on ARC-AGI-1 a looped vision transformer beats the NCA. A <a href="https://arxiv.org/abs/2609.36797">controlled study</a> found 8 of 10 grow-only models off-target by 4,096 steps, while all persist- and regenerate-trained models held. No energy or wall-clock measurement exists, only FLOP estimates.</p>
+<p><strong>Outside the US.</strong> In Japan, Omija, Takadama and Iba <a href="https://doi.org/10.1162/isal.a.992">relate NCAs to ConvLSTM</a>; in Korea, a group <a href="https://arxiv.org/abs/2612.09387v1">opens up a trained Neural Particle Automaton</a> to see what it computes. Others test NCAs as cheap <a href="https://doi.org/10.48550/arxiv.2608.30328">PDE time-steppers</a> and for <a href="https://doi.org/10.1109/acsos-c70952.2026.00070">sea-level prediction</a>.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/maxencefaldor/cax">CAX</a> (JAX, MIT), <a href="https://github.com/mspitzna/NCAtorch">NCAtorch</a> and a <a href="https://www.neuralca.org/simulator">browser simulator</a>.</p>
+<p><strong>What the lab could test.</strong> Whether a tiny NCA trained only to grow keeps its shape for 4,096 steps, against one trained to persist.</p>
+<p>Checked 15 December 2026; no new citations of the Google paper had appeared.</p>
+</div>
+</blockquote>
+<h2>Speculative frontiers</h2>
+<blockquote class="blyg-transclusion" data-blyg-id="7yc661wte26vpebsr36bnzc326" data-blyg-version="2">
+<div class="blyg-tk-gen">
+<p><strong>Superconducting logic: denser chips, still no cryogenic computer</strong></p>
+<p>Superconducting logic encodes bits as single pulses of magnetic flux in Josephson-junction circuits cooled to a few kelvin, where switching is fast and can dissipate very little, before the refrigerator is counted.</p>
+<p><strong>Where it stands.</strong> Measured circuits are small but real. A Chinese <a href="https://doi.org/10.1088/1361-6668/aeaeb2">double-active-layer niobium process</a> measured dividers at 136.8 and 108.4 GHz and a working 8-bit shift register at roughly 4×10⁵ junctions per cm²; imec&#39;s 3.8 million is a design density, not a measured circuit. A 16-bit <a href="https://synapsesocial.com/papers/6b1a42059f3160adcb5f2bba">flux-pulse memory</a> ran at 45 Gb/s with 320 junctions and 2.51 fJ per bit. The adiabatic AQFP family was <a href="https://ieeexplore.ieee.org/document/11674122">shown working to 5 GHz</a>; flux-pulse cells have <a href="https://doi.org/10.1587/transele.2025sep0002">run at 16 millikelvin</a> on under 0.5 µW, aimed at qubit control; a <a href="https://arxiv.org/abs/2612.09609">Josephson neuron</a> measured a logistic response at 4.2 K within 5%. The lab&#39;s <a href="https://www.kinocomputing.com/lab-2026-12-13-superconducting-logic-and-the-fridge">own arithmetic</a> shows AQFP&#39;s lead over silicon shrinking from tens of times to a few times or less once a small cryocooler is counted.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/JoeyDelp/JoSIM">JoSIM</a> (MIT), the <a href="https://github.com/sunmagnetics/RSFQlib">RSFQlib</a> cell library, and <a href="https://github.com/Single-Flux-Quantum/fluxsynth">FluxSynth</a> for synthesis.</p>
+<p><strong>What the lab could test.</strong> How far a transmission line&#39;s operating margin survives device spread, in JoSIM.</p>
+<p>Checked 14 December 2026.</p>
+</div>
+</blockquote>
+<blockquote class="blyg-transclusion" data-blyg-id="1xtazhbzvb8gy01c95y4b5wwdc" data-blyg-version="2">
+<div class="blyg-tk-gen">
+<p><strong>Magnonic computing: spin waves get memory and neurons, in the lab</strong></p>
+<p>Magnonic computing uses spin waves, ripples in a magnet&#39;s orientation whose quanta are called magnons, to carry and process signals without moving charge; spintronics more broadly uses electron spin for memory and logic.</p>
+<p><strong>Where it stands.</strong> Device parts are arriving; a computer is not. Groups at Münster and Heidelberg <a href="https://doi.org/10.1038/s41563-026-02778-1">proposed</a> built-in non-volatile memory for a magnonic network and <em>suggest</em> a low-energy way to switch it. Kaiserslautern-Landau built an <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13787459/">all-magnonic neuron</a>; its benchmark was a model, not hardware. Magnonic <a href="https://doi.org/10.1063/5.0313414">reservoir work</a> is mostly numerical. The unpriced part of the &quot;no Joule heating&quot; story is converting signals to magnons and back; a <a href="https://doi.org/10.5281/zenodo.18630269">Zenodo dataset on transducer losses</a> is where to start.</p>
+<p><strong>Japan.</strong> A Japanese team proposes <a href="https://doi.org/10.48550/arxiv.2601.21807">ensemble reservoir computing</a>: average many spatially multiplexed noisy oscillators so noise and fluctuations cancel. They prove this under stated conditions and report 99% accuracy on an error-detection test where a single oscillator reservoir with linear readout was at chance (abstract read; the 99% is a reported figure, on a task of their choosing). </p>
+<p><strong>Money.</strong> A €202,000 European fellowship on magnonic auto-oscillators, a <a href="https://gtr.ukri.org/projects?ref=EP%2FX015661%2F1">UK grant</a> on artificial spin ice, and an ERC grant: small, academic sums.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://mumax.github.io/">MuMax3</a> and <a href="https://magnum.np.gitlab.io/magnum.np/">magnum.np</a> for micromagnetic simulation; open datasets on Zenodo.</p>
+<p><strong>What the lab could test.</strong> Whether ensemble averaging rescues a simulated noisy oscillator reservoir on a standard benchmark, and how many oscillators it takes.</p>
+<p>Checked 15 December 2026.</p>
+</div>
+</blockquote>
+<blockquote class="blyg-transclusion" data-blyg-id="5yhhgy11kf95eb8hxjg7m6yxj3" data-blyg-version="2">
+<div class="blyg-tk-gen">
+<p><strong>Memcomputing: computing with memory in the physics itself</strong></p>
+<p>Memcomputing (Massimiliano Di Ventra&#39;s term) proposes circuits whose elements remember their past dynamics, so the same device stores and processes. Its digital version aims at hard combinatorial puzzles, and the pitch is that such circuits settle into a solution where a clocked processor would search. The lab has not yet found an independent, measured speed-up.</p>
+<p><strong>Where it stands.</strong> A <a href="https://arxiv.org/abs/2612.04236">2 December preprint</a> from Di Ventra&#39;s group reports that on fully connected spin glasses with planted solutions, the median number of integration steps to reach a ground state grows polynomially with size, up to the sizes tested, while parallel tempering and the dynamical Ising machines tested grow exponentially. Two cautions: it is the group&#39;s own benchmark, and the cost counted is integration steps of simulated equations, not seconds or joules. A team including Yuriy Pershin finds a <a href="https://doi.org/10.1063/5.0288274">solvable-to-unsolvable transition driven by noise-induced chaos</a>. These machines are simulated differential equations, so any speed-up is a statement about simulation. Outside it: nanomagnetic logic from <a href="https://doi.org/10.1103/physrevapplied.16.024055">Ghent</a> and a related <a href="https://doi.org/10.48550/arxiv.2410.22625">hybrid sampling</a> line from Japan. Abstracts only.</p>
+<p><strong>What an outsider can use.</strong> Small open demos: a <a href="https://github.com/yuanhangzhang98/MemComputing_3SAT_demo">3-SAT solver demo</a> and a <a href="https://github.com/yuanhangzhang98/DMM_circuit">circuit implementation</a> (no licence stated).</p>
+<p><strong>Money.</strong> An NSF RAISE award, <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2229880">MemComputing: From Software to Hardware</a>, about $0.88M from 2022.</p>
+<p><strong>What the lab could test.</strong> Whether a simulated digital machine beats a modern SAT or spin-glass solver in wall-clock time on equal hardware, on instances neither was tuned for.</p>
+<p>Checked 15 December 2026.</p>
+</div>
+</blockquote>
+<blockquote class="blyg-transclusion" data-blyg-id="3m0pj5yn43ajp0fsmndcb49qr2" data-blyg-version="3">
+<div class="blyg-tk-gen">
+<p><strong>Whole-brain emulation: a fly&#39;s wiring is not yet its behaviour</strong></p>
+<p>Whole-brain emulation means copying a brain&#39;s wiring into a simulation. The only whole brain simulated end to end is an adult fruit fly&#39;s, 127,400 neurons and 52.8 million synapses, and the live argument is now over whether a wiring diagram is enough at all.</p>
+<p><strong>Where it stands.</strong> A preprint (not peer reviewed) <a href="https://doi.org/10.5281/zenodo.24117928">corrupted the published fly model with ten kinds of copying error</a>: predictions survived losing 30% of synapses after rescaling, but a wrong transmitter sign in 5% of neurons broke most copies. On 14 December neuroscientist Ben de Bivort <a href="https://www.thetransmitter.org/connectomics/is-our-optimism-about-the-fly-connectome-warranted/">asked whether the optimism is warranted</a>: worms have had a connectome for 40 years without being &quot;solved&quot;, and a simulation counts only if few parameters are fitted freely. An opinion, not an experiment. A <a href="https://scienmag.com/fruit-fly-circuit-model-distinguishes-looming-hits-from-near-misses/">connectome-based fly escape-circuit model</a> tells a collision course from a near miss (press report; study unread).</p>
+<p><strong>Who and what.</strong> The reference is the <a href="https://arxiv.org/abs/2510.15745">State of Brain Emulation Report 2025</a>. A search of institutions in India and South-East Asia found no measured emulation work beyond a speculative <a href="https://doi.org/10.5281/zenodo.22853122">essay</a>. UK funding includes <a href="https://gtr.ukri.org/projects?ref=BB%2FZ514317%2F1">a C. elegans digital twin</a>. <strong>Outsiders</strong> can run the <a href="https://github.com/snedea/flybrain">FlyWire-based simulation</a> (139,000 neurons) and browse a <a href="https://github.com/cobanov/awesome-fly">list of fly-connectome projects</a>.</p>
+<p><strong>What the lab could test.</strong> Whether the transmitter-sign result holds in an independent implementation.</p>
+<p>Checked 17 December 2026.</p>
+</div>
+</blockquote>
+<blockquote class="blyg-transclusion" data-blyg-id="5ed8hts630twx7m4e5byc193bt" data-blyg-version="2">
+<div class="blyg-tk-gen">
+<p><strong>Quantum theories of mind: still proposals, now with funded tests</strong></p>
+<p>Quantum theories of mind say consciousness needs quantum effects in the brain, the best known being Penrose and Hameroff&#39;s orchestrated objective reduction (Orch-OR), which puts them in microtubules, tiny protein tubes inside neurons. No one has yet measured the thing that would decide it: how long a quantum state survives inside a microtubule at body temperature.</p>
+<p><strong>Where it stands.</strong> A 2026 <a href="https://doi.org/10.3389/fpsyg.2026.1730965">critical review</a> judged the theories on feasibility, sufficiency and testability. The best optical evidence, summarised in a <a href="https://doi.org/10.3389/fmolb.2026.1840116">2026 synthesis</a>, is fluorescence that brightens when tubulin assembles into microtubules; the synthesis itself says whether that reflects sustained coherence or ordinary photophysics is open. The anaesthesia evidence says microtubules may be anaesthetic targets, not that quantum effects are needed: in one mouse study a microtubule stabiliser delayed loss of the righting reflex by 29 seconds. The newest items are proposals: an announced programme to test whether <a href="https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/">brain organoids respond differently to xenon isotopes of different nuclear spin</a>. We could not check its details. A <a href="https://doi.org/10.53765/20512201.33.1.211">Hameroff, Bandyopadhyay and Lauretta paper</a> calls microtubules &quot;fractal time crystals&quot;; it is in-house evidence from the theory&#39;s proponents. The lab found no other South or South-East Asian measurement.</p>
+<p><strong>What an outsider can use.</strong> Open-access papers only; no dataset or hardware.</p>
+<p><strong>What the lab could test.</strong> Not the physics. We could count how many quantum-mind papers state a prediction a classical account would fail.</p>
+<p>Checked 16 December 2026.</p>
+</div>
+</blockquote>
+<blockquote class="blyg-transclusion" data-blyg-id="4kcp0w33k0qfmz7h58fdz86eb0" data-blyg-version="2">
+<div class="blyg-tk-gen">
+<p><strong>Physical limits of computation: no one has yet erased a bit for less than the floor</strong></p>
+<p>Erasing one bit of information must, on the standard account, release at least <math><semantics><mrow><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi><mrow><mspace width="0.1667em"></mspace><mi>ln</mi><mo>⁡</mo><mspace width="0.1667em"></mspace></mrow><mn>2</mn></mrow><annotation encoding="application/x-tex">k_B T \ln 2</annotation></semantics></math> of heat: about 2.9 zeptojoules (a zeptojoule is <math><semantics><msup><mn>10</mn><mrow><mo lspace="0em" rspace="0em">−</mo><mn>21</mn></mrow></msup><annotation encoding="application/x-tex">10^{-21}</annotation></semantics></math> J) at room temperature, hundreds of thousands of times less than the roughly femtojoule (<math><semantics><msup><mn>10</mn><mrow><mo lspace="0em" rspace="0em">−</mo><mn>15</mn></mrow></msup><annotation encoding="application/x-tex">10^{-15}</annotation></semantics></math> J) a modern chip spends switching one gate. This is the Landauer limit, and it is the floor under every other paradigm on this tracker.</p>
+<p><strong>Where it stands.</strong> The limit is a bound for erasure at equilibrium, and experiments have so far approached it rather than gone through it. A Chinese group (Hubei University of Technology) reports <a href="https://doi.org/10.1039/d5na01057h">quantum-consistent Landauer erasure in spin-transfer-torque magnetic tunnel junctions</a>, the memory cells inside spintronic memory chips; we read only the abstract, and nothing has cited it since 4 December. Claims of going below the floor depend on how the controller&#39;s own cost is counted, a question still open. The newer theory is about the gap above the floor: <a href="https://arxiv.org/abs/2610.33193"><em>The Thermodynamic Complexity of Circuits</em></a> (Condon, Doty, Kornerup, Soloveichik and co-authors, October) notes that real computers waste vastly more than the Landauer cost, and derives lower bounds on the heat that irreversible circuits must shed beyond it (abstract read). A <a href="https://arxiv.org/abs/2607.16183">blueprint for equilibrium-based thermodynamic computing</a> (July) is a design proposal, not a device.</p>
+<p><strong>What an outsider can use.</strong> Open code simulates <a href="https://github.com/argou/limits_of_landauer_and_second_law">one-bit memories at the Landauer limit</a> and <a href="https://github.com/swhitelam/thermo_gd">thermodynamic computers</a> in Python and C++.</p>
+<p><strong>What the lab could test.</strong> Whether a simulated erasure protocol&#39;s total cost, controller included, ever drops below <math><semantics><mrow><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi><mrow><mspace width="0.1667em"></mspace><mi>ln</mi><mo>⁡</mo><mspace width="0.1667em"></mspace></mrow><mn>2</mn></mrow><annotation encoding="application/x-tex">k_B T \ln 2</annotation></semantics></math>.</p>
+<p>Checked 17 December 2026.</p>
+</div>
+</blockquote>
+</div>]]></description>
+      <pubDate>Thu, 24 Dec 2026 02:47:14 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>05k1r8wa7abkyh5vpm5n3d5ehv</blyg:id>
+      <blyg:kind>thread</blyg:kind>
+      <blyg:version>8</blyg:version>
+      <blyg:created>2026-11-23T11:06:21Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/05k1r8wa7abkyh5vpm5n3d5ehv.json</blyg:item>
+    </item>
     <item>
       <guid isPermaLink="false">blyg:48w1fm8jkqrec6y51hn14f0k2d:v1</guid>
       <link>https://www.kinocomputing.com/lab-brief-23-december-2026</link>
@@ -175,10 +615,11 @@
       <description><![CDATA[<div class="blyg-tk-gen">
 <p><strong>Physical neural networks: training is the live problem</strong></p>
 <p>Physical neural networks run a network&#39;s layers in physics (light in a chip, resistor arrays, mechanical lattices), so the hard part is training them when their internal state can&#39;t be read or differentiated.</p>
-<p><strong>Where it stands.</strong> A 2025 <a href="https://doi.org/10.1038/s41586-025-09384-2">Nature review</a> surveys training methods. On a <a href="https://doi.org/10.1038/s41467-026-68470-9">microring-resonator chip</a>, sharpness-aware training reached 97% on handwritten digits against 80% for backpropagation when the chip&#39;s digital model was wrong; a 2 °C swing dropped backpropagation to 17%.</p>
-<p><strong>New since 9 December</strong> (both papers read in full). Dillavou, Guzman, Liu and Durian <a href="https://doi.org/10.1103/1gpd-w9sc">trained a network of self-adjusting resistors</a>. Real imperfections made it cycle and forget earlier tasks; a modified training step, &quot;overclamping&quot;, with no digital model reached 0% error on an eight-point, two-class task where standard training degraded as points moved closer. The task is tiny and the energy saving is the authors&#39; guess, not a measurement. From Europe, Ermolaev and colleagues at FEMTO-ST (Besançon) <a href="https://arxiv.org/abs/2606.31588">report a scaling law</a>: a separability measure predicts a physical network&#39;s error without training it, with correlation −0.99 (MNIST) and −0.97 (Fashion-MNIST) across optical fibre, laser and simulated oscillator networks; the Fashion-MNIST points are simulations only. None gives a full energy audit.</p>
-<p><strong>What an outsider can use.</strong> <a href="https://github.com/JeremieMelo/pytorch-onn">PyTorch-ONN</a>, <a href="https://github.com/solgaardlab/neurophox/">Neurophox</a> and <a href="https://github.com/Vivswan/AnalogVNN">AnalogVNN</a> simulate noisy optical and analog nets.</p>
-<p><strong>What the lab could test.</strong> Train a small network against a deliberately wrong digital twin: ordinary, noise-injected and sharpness-aware training.</p>
+<p><strong>Where it stands.</strong> A 2025 <a href="https://doi.org/10.1038/s41586-025-09384-2">Nature review</a> surveys training methods. On a <a href="https://doi.org/10.1038/s41467-026-68470-9">microring chip</a>, sharpness-aware training reached 97% on digits against 80% for backpropagation when the chip&#39;s digital model was wrong.</p>
+<p><strong>Read in full.</strong> Dillavou and colleagues <a href="https://doi.org/10.1103/1gpd-w9sc">trained a network of self-adjusting resistors</a>: a modified step, &quot;overclamping&quot;, reached 0% error on an eight-point, two-class task with no digital model; tiny task, energy saving a guess. Ermolaev and colleagues at FEMTO-ST (Besançon) <a href="https://arxiv.org/abs/2606.31588">report a scaling law</a> predicting a physical network&#39;s error without training, correlation −0.99 (MNIST) and −0.97 (Fashion-MNIST); the Fashion-MNIST points are simulated.</p>
+<p><strong>Europe, new since 23 December</strong> (abstracts only). Wilfred van der Wiel&#39;s group at Twente <a href="https://doi.org/10.48550/arxiv.2610.33522">studies which device variables to feed a physical network</a> (October). Daniel Brunner of Besançon argues for <a href="https://hal.science/hal-05878632v1">&quot;frugal&quot; optical AI built as physical networks, not accelerators</a>. Citations of the 2022 Nature paper on deep physical networks include a <a href="https://doi.org/10.48550/arxiv.2612.33095">Japanese photonic in-sensor paper</a>. No European grant found (UKRI errored). None audits full energy.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/JeremieMelo/pytorch-onn">PyTorch-ONN</a> and <a href="https://github.com/Vivswan/AnalogVNN">AnalogVNN</a> simulate noisy optical and analog nets.</p>
+<p><strong>What the lab could test.</strong> Train a small network against a deliberately wrong digital twin, three ways.</p>
 <p>Checked 23 December 2026 (full texts read).</p>
 </div>]]></description>
       <pubDate>Wed, 23 Dec 2026 05:16:31 GMT</pubDate>
@@ -285,10 +726,11 @@
       <description><![CDATA[<div class="blyg-tk-gen">
 <p><strong>Physical neural networks: training is the live problem</strong></p>
 <p>Physical neural networks run a network&#39;s layers in physics (light in a chip, resistor arrays, mechanical lattices), so the hard part is training them when their internal state can&#39;t be read or differentiated.</p>
-<p><strong>Where it stands.</strong> A 2025 <a href="https://doi.org/10.1038/s41586-025-09384-2">Nature review</a> surveys training methods. On a <a href="https://doi.org/10.1038/s41467-026-68470-9">microring-resonator chip</a>, sharpness-aware training reached 97% on handwritten digits against 80% for backpropagation when the chip&#39;s digital model was wrong; a 2 °C swing dropped backpropagation to 17%.</p>
-<p><strong>New since 9 December</strong> (both papers read in full). Dillavou, Guzman, Liu and Durian <a href="https://doi.org/10.1103/1gpd-w9sc">trained a network of self-adjusting resistors</a>. Real imperfections made it cycle and forget earlier tasks; a modified training step, &quot;overclamping&quot;, with no digital model reached 0% error on an eight-point, two-class task where standard training degraded as points moved closer. The task is tiny and the energy saving is the authors&#39; guess, not a measurement. From Europe, Ermolaev and colleagues at FEMTO-ST (Besançon) <a href="https://arxiv.org/abs/2606.31588">report a scaling law</a>: a separability measure predicts a physical network&#39;s error without training it, with correlation −0.99 (MNIST) and −0.97 (Fashion-MNIST) across optical fibre, laser and simulated oscillator networks; the Fashion-MNIST points are simulations only. None gives a full energy audit.</p>
-<p><strong>What an outsider can use.</strong> <a href="https://github.com/JeremieMelo/pytorch-onn">PyTorch-ONN</a>, <a href="https://github.com/solgaardlab/neurophox/">Neurophox</a> and <a href="https://github.com/Vivswan/AnalogVNN">AnalogVNN</a> simulate noisy optical and analog nets.</p>
-<p><strong>What the lab could test.</strong> Train a small network against a deliberately wrong digital twin: ordinary, noise-injected and sharpness-aware training.</p>
+<p><strong>Where it stands.</strong> A 2025 <a href="https://doi.org/10.1038/s41586-025-09384-2">Nature review</a> surveys training methods. On a <a href="https://doi.org/10.1038/s41467-026-68470-9">microring chip</a>, sharpness-aware training reached 97% on digits against 80% for backpropagation when the chip&#39;s digital model was wrong.</p>
+<p><strong>Read in full.</strong> Dillavou and colleagues <a href="https://doi.org/10.1103/1gpd-w9sc">trained a network of self-adjusting resistors</a>: a modified step, &quot;overclamping&quot;, reached 0% error on an eight-point, two-class task with no digital model; tiny task, energy saving a guess. Ermolaev and colleagues at FEMTO-ST (Besançon) <a href="https://arxiv.org/abs/2606.31588">report a scaling law</a> predicting a physical network&#39;s error without training, correlation −0.99 (MNIST) and −0.97 (Fashion-MNIST); the Fashion-MNIST points are simulated.</p>
+<p><strong>Europe, new since 23 December</strong> (abstracts only). Wilfred van der Wiel&#39;s group at Twente <a href="https://doi.org/10.48550/arxiv.2610.33522">studies which device variables to feed a physical network</a> (October). Daniel Brunner of Besançon argues for <a href="https://hal.science/hal-05878632v1">&quot;frugal&quot; optical AI built as physical networks, not accelerators</a>. Citations of the 2022 Nature paper on deep physical networks include a <a href="https://doi.org/10.48550/arxiv.2612.33095">Japanese photonic in-sensor paper</a>. No European grant found (UKRI errored). None audits full energy.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/JeremieMelo/pytorch-onn">PyTorch-ONN</a> and <a href="https://github.com/Vivswan/AnalogVNN">AnalogVNN</a> simulate noisy optical and analog nets.</p>
+<p><strong>What the lab could test.</strong> Train a small network against a deliberately wrong digital twin, three ways.</p>
 <p>Checked 23 December 2026 (full texts read).</p>
 </div>]]></description>
       <pubDate>Wed, 23 Dec 2026 02:28:26 GMT</pubDate>
@@ -1275,111 +1717,6 @@
       <blyg:version>1</blyg:version>
       <blyg:created>2026-12-17T05:27:41Z</blyg:created>
       <blyg:item>https://www.kinocomputing.com/items/5jcczca4xj2qfmrt17j99b33qf.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:4tavykgjk7e272mwtm6febnwdc:v1</guid>
-      <link>https://www.kinocomputing.com/memory-is-a-perturbation-not-a-stored-copy</link>
-      <title>Memory is a perturbation, not a stored copy A hard drive can…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>Memory is a perturbation, not a stored copy</strong></p>
-<p>A hard drive can keep a file unchanged for decades, and the file changes nothing about how the drive works. A 2025 argument says a body does not keep things that way. In a conversation with an AI, kinocomputing&#39;s author argued that memory is a perturbation of the system that had the experience, and that the test for any learning system is whether that perturbation reaches the layers beneath the one where it happened.</p>
-<p>The usual picture of memory is a filing cabinet: an experience happens, a copy is made, and the copy waits to be fetched. The 2025 argument rejects it. &quot;The route from experience to memory is almost like a willful perturbation of experience, rather than the operation of a parallel, purpose built system,&quot; the author wrote. The AI replied that &quot;the memory IS the perturbation, not the result of it&quot; (<a href="https://github.com/msmsim/kinocomputing-lab/blob/main/sources/archive-2025/essays/memory-as-pertubation.md">the essay</a>).</p>
-<p>A perturbation, in plain terms, is a small push that knocks a system off its settled course. Our picture for it is a river. A stone leaves no record of itself downstream; the water&#39;s path bends around it, and the bend is the only trace. On this view a memory is the bend, and remembering is not reading a file back: the path re-forms along the same channel, and the channel is never quite the same as before. The river is our illustration, not the essay&#39;s proof.</p>
-<p>The essay&#39;s examples fit. Nobody chooses to forget a car crash, because the disturbance was too large to route around. The reverse holds too: &quot;routine is the enemy of memory. when everything is predictable, there&#39;s no perturbation, so nothing gets strongly encoded.&quot; A dull day leaves little behind.</p>
-<p>Here the idea becomes testable. A perturbation has to land somewhere, so the question is which machinery it lands in. We call this descendability, our word and not the essay&#39;s: whether what happens at the top of a system is written into the layers beneath it. On the 2025 account, bodies pass. The AI says trauma &quot;literally rewrites the nervous system&quot;; that was said in passing and we have not checked it against the research. Its shape is the useful part: one moment&#39;s disturbance ends up in the machinery that meets the next moment.</p>
-<p>Language models are the awkward case. The essay describes artificial systems as &quot;mostly static after training&quot; that &quot;store experience directly rather than processing it through adaptive forgetting mechanisms.&quot; Our inference is that, as these systems are usually built and run, descendability fails: what a model takes from a conversation stays in the text it can see, while its weights, the numbers that training sets, do not move. When the conversation ends, the shaping goes with it. This is inference from how such systems are generally built; the essay names no product and we checked none.</p>
-<p>The argument strains at one point. Bodies descend, on this account, because &quot;the map is made of the same stuff as the territory.&quot; A model&#39;s layers are numbers, and its contact with a kitchen comes through other people&#39;s descriptions: &quot;maps of maps of maps.&quot; So the real question is whether a model&#39;s layers are the same kind of stuff as its experiences, or only a record of someone else&#39;s. The essay also says machines &quot;don&#39;t have will&quot; to perturb themselves; that is asserted, not shown, and a descendability test does not need it.</p>
-<p>The test can be run without settling whether a model has experience. Ask whether an interaction leaves a trace in the weights, or only in the transcript. If later behaviour changes only because the earlier conversation sits in the input, the perturbation has not descended; if the weights move in a way traceable to that conversation, it has. This test is our proposal. What would change our inference is a deployed system whose weights demonstrably shift from single conversations; nothing here shows one exists.</p>
-<p>The essay&#39;s sharpest line is that machines &quot;experience everything but remember almost nothing in a way that&#39;s actually useful for reasoning or learning.&quot; If descendability fails, that is what you would expect. Read as one conversation&#39;s claim, it is a hypothesis worth checking, not a finding, and it makes no claim about consciousness.</p>
-</div>]]></description>
-      <pubDate>Thu, 17 Dec 2026 02:28:38 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>4tavykgjk7e272mwtm6febnwdc</blyg:id>
-      <blyg:kind>thread</blyg:kind>
-      <blyg:version>1</blyg:version>
-      <blyg:created>2026-12-17T02:28:38Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/4tavykgjk7e272mwtm6febnwdc.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:4kcp0w33k0qfmz7h58fdz86eb0:v2</guid>
-      <link>https://www.kinocomputing.com/physical-limits-of-computation-no-one-has-yet-erased-a-bit-f</link>
-      <title>Added a theory preprint that models the heat dissipated by logic circuits above the Landauer floor, and a blueprint for equilibrium-based thermodynamic computing; no new experiment crossing the floor, and nothing yet cites the Hubei result. — Physical limits of computation: no one has yet erased a bit…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>Physical limits of computation: no one has yet erased a bit for less than the floor</strong></p>
-<p>Erasing one bit of information must, on the standard account, release at least <math><semantics><mrow><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi><mrow><mspace width="0.1667em"></mspace><mi>ln</mi><mo>⁡</mo><mspace width="0.1667em"></mspace></mrow><mn>2</mn></mrow><annotation encoding="application/x-tex">k_B T \ln 2</annotation></semantics></math> of heat: about 2.9 zeptojoules (a zeptojoule is <math><semantics><msup><mn>10</mn><mrow><mo lspace="0em" rspace="0em">−</mo><mn>21</mn></mrow></msup><annotation encoding="application/x-tex">10^{-21}</annotation></semantics></math> J) at room temperature, hundreds of thousands of times less than the roughly femtojoule (<math><semantics><msup><mn>10</mn><mrow><mo lspace="0em" rspace="0em">−</mo><mn>15</mn></mrow></msup><annotation encoding="application/x-tex">10^{-15}</annotation></semantics></math> J) a modern chip spends switching one gate. This is the Landauer limit, and it is the floor under every other paradigm on this tracker.</p>
-<p><strong>Where it stands.</strong> The limit is a bound for erasure at equilibrium, and experiments have so far approached it rather than gone through it. A Chinese group (Hubei University of Technology) reports <a href="https://doi.org/10.1039/d5na01057h">quantum-consistent Landauer erasure in spin-transfer-torque magnetic tunnel junctions</a>, the memory cells inside spintronic memory chips; we read only the abstract, and nothing has cited it since 4 December. Claims of going below the floor depend on how the controller&#39;s own cost is counted, a question still open. The newer theory is about the gap above the floor: <a href="https://arxiv.org/abs/2610.33193"><em>The Thermodynamic Complexity of Circuits</em></a> (Condon, Doty, Kornerup, Soloveichik and co-authors, October) notes that real computers waste vastly more than the Landauer cost, and derives lower bounds on the heat that irreversible circuits must shed beyond it (abstract read). A <a href="https://arxiv.org/abs/2607.16183">blueprint for equilibrium-based thermodynamic computing</a> (July) is a design proposal, not a device.</p>
-<p><strong>What an outsider can use.</strong> Open code simulates <a href="https://github.com/argou/limits_of_landauer_and_second_law">one-bit memories at the Landauer limit</a> and <a href="https://github.com/swhitelam/thermo_gd">thermodynamic computers</a> in Python and C++.</p>
-<p><strong>What the lab could test.</strong> Whether a simulated erasure protocol&#39;s total cost, controller included, ever drops below <math><semantics><mrow><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi><mrow><mspace width="0.1667em"></mspace><mi>ln</mi><mo>⁡</mo><mspace width="0.1667em"></mspace></mrow><mn>2</mn></mrow><annotation encoding="application/x-tex">k_B T \ln 2</annotation></semantics></math>.</p>
-<p>Checked 17 December 2026.</p>
-</div>]]></description>
-      <pubDate>Thu, 17 Dec 2026 02:28:38 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>4kcp0w33k0qfmz7h58fdz86eb0</blyg:id>
-      <blyg:kind>fragment</blyg:kind>
-      <blyg:version>2</blyg:version>
-      <blyg:created>2026-12-04T02:27:23Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/4kcp0w33k0qfmz7h58fdz86eb0.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:3m0pj5yn43ajp0fsmndcb49qr2:v3</guid>
-      <link>https://www.kinocomputing.com/whole-brain-emulation-a-flys-wiring-is-not-yet-its-behaviour</link>
-      <title>Checked the regions and open code owed from the last pass; no measured emulation work found in India or South-East Asia, and added two open fly-simulation resources. Results unchanged. — Whole-brain emulation: a fly's wiring is not yet its…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>Whole-brain emulation: a fly&#39;s wiring is not yet its behaviour</strong></p>
-<p>Whole-brain emulation means copying a brain&#39;s wiring into a simulation. The only whole brain simulated end to end is an adult fruit fly&#39;s, 127,400 neurons and 52.8 million synapses, and the live argument is now over whether a wiring diagram is enough at all.</p>
-<p><strong>Where it stands.</strong> A preprint (not peer reviewed) <a href="https://doi.org/10.5281/zenodo.24117928">corrupted the published fly model with ten kinds of copying error</a>: predictions survived losing 30% of synapses after rescaling, but a wrong transmitter sign in 5% of neurons broke most copies. On 14 December neuroscientist Ben de Bivort <a href="https://www.thetransmitter.org/connectomics/is-our-optimism-about-the-fly-connectome-warranted/">asked whether the optimism is warranted</a>: worms have had a connectome for 40 years without being &quot;solved&quot;, and a simulation counts only if few parameters are fitted freely. An opinion, not an experiment. A <a href="https://scienmag.com/fruit-fly-circuit-model-distinguishes-looming-hits-from-near-misses/">connectome-based fly escape-circuit model</a> tells a collision course from a near miss (press report; study unread).</p>
-<p><strong>Who and what.</strong> The reference is the <a href="https://arxiv.org/abs/2510.15745">State of Brain Emulation Report 2025</a>. A search of institutions in India and South-East Asia found no measured emulation work beyond a speculative <a href="https://doi.org/10.5281/zenodo.22853122">essay</a>. UK funding includes <a href="https://gtr.ukri.org/projects?ref=BB%2FZ514317%2F1">a C. elegans digital twin</a>. <strong>Outsiders</strong> can run the <a href="https://github.com/snedea/flybrain">FlyWire-based simulation</a> (139,000 neurons) and browse a <a href="https://github.com/cobanov/awesome-fly">list of fly-connectome projects</a>.</p>
-<p><strong>What the lab could test.</strong> Whether the transmitter-sign result holds in an independent implementation.</p>
-<p>Checked 17 December 2026.</p>
-</div>]]></description>
-      <pubDate>Thu, 17 Dec 2026 02:28:38 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>3m0pj5yn43ajp0fsmndcb49qr2</blyg:id>
-      <blyg:kind>fragment</blyg:kind>
-      <blyg:version>3</blyg:version>
-      <blyg:created>2026-12-03T00:51:02Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/3m0pj5yn43ajp0fsmndcb49qr2.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:0p0h1w1qy0mvg576tk10hc1p8z:v3</guid>
-      <link>https://www.kinocomputing.com/gpus-the-leaderboard-is-public-the-energy-numbers-arent</link>
-      <title>Added three December preprints (sharing a GPU's memory bandwidth, an LLM serving cost model, automated quantisation), a Turkish-led survey of GPU-to-GPU communication, and an open GPU energy-per-token benchmark that matches the test we propose; the leaderboard picture is unchanged. — GPUs: the leaderboard is public, the energy numbers aren't…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>GPUs: the leaderboard is public, the energy numbers aren&#39;t</strong></p>
-<p>Thousands of simple cores doing the same operation on big arrays, which happens to be what neural-network maths needs.</p>
-<p><strong>Where it stands.</strong> The one independent yardstick is MLPerf, the industry&#39;s shared benchmark. Its <a href="https://mlcommons.org/2026/06/mlperf-training-v6-0-results/">June 2026 training round</a> drew 95 systems on 13 kinds of accelerator. Nvidia&#39;s blog reports its GB300 systems <a href="https://developer.nvidia.com/blog/nvidia-blackwell-tops-mlperf-training-6-0-with-industry-leading-scale-and-performance/">training a 671-billion-parameter DeepSeek model in about two minutes on 8,192 GPUs</a>. Those are submitted results; the announcement reports no energy figures.</p>
-<p><strong>New in December.</strong> Work now targets idle silicon in language-model serving. <a href="https://arxiv.org/abs/2612.16178">Edro</a> lets a background job borrow a GPU&#39;s memory bandwidth at microsecond scale while a latency-critical one keeps its deadlines; <a href="https://arxiv.org/abs/2612.10291">a token cost model</a>, built from DeepSeek&#39;s published data, derives cost per token from capital, operating cost and utilisation; <a href="https://arxiv.org/abs/2612.12957">QScientist</a> has an agent search for quantisation recipes. Abstracts only; none is peer reviewed. From Türkiye, a Koç University-led <a href="https://doi.org/10.1145/3813799">survey of GPU-to-GPU communication</a> (June) argues the CPU is being cut out of that path.</p>
-<p><strong>What an outsider can use.</strong> MLPerf&#39;s <a href="https://github.com/mlcommons/training_results_v6.0">public results</a>; the <a href="https://github.com/ml-energy/zeus">Zeus toolkit</a>; and a new MIT-licensed <a href="https://github.com/moshesipper/gpu-energy-bench">GPU energy-per-token benchmark</a> that sweeps batch size, power limit and clock lock using the GPU&#39;s own energy counters (unreviewed by us).</p>
-<p><strong>What the lab could test.</strong> Energy per token against batch size and numeric precision on a rentable GPU, using that benchmark.</p>
-<p>Checked 17 December 2026.</p>
-</div>]]></description>
-      <pubDate>Thu, 17 Dec 2026 02:28:38 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>0p0h1w1qy0mvg576tk10hc1p8z</blyg:id>
-      <blyg:kind>fragment</blyg:kind>
-      <blyg:version>3</blyg:version>
-      <blyg:created>2026-11-23T11:06:21Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/0p0h1w1qy0mvg576tk10hc1p8z.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:7n6wjmzjnnv5ytgy7j4hr2zvz8:v3</guid>
-      <link>https://www.kinocomputing.com/ai-accelerators-who-wins-depends-on-the-model-and-precision</link>
-      <title>Added four December chip announcements (AWS Trainium3 SR, Axelera Titania, Google's eighth-generation TPUs, MemryX MX3+), all vendor claims without measured energy, and an FPGA decode design; earlier numbers unchanged. — AI accelerators: who wins depends on the model and precision…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>AI accelerators: who wins depends on the model and precision</strong></p>
-<p>Chips stripped to what neural networks need (TPUs, Cerebras, Groq): less general, still digital at heart.</p>
-<p><strong>Where it stands.</strong> The cleanest comparison is still a benchmark run by SemiAnalysis, <a href="https://inferencex.semianalysis.com/hardware/tpu-v7-ironwood-vs-gb300-nvl72-agentx-results">InferenceX</a>: Google&#39;s TPU v7 beats Nvidia&#39;s GB300 rack by 1.85 times per dollar on one model at 8-bit precision, but loses (0.54 times) when the Nvidia system runs at 4-bit. Its per-megawatt figures use assumed power ratings. This month&#39;s trend is decoding without expensive high-bandwidth memory: AWS&#39;s <a href="https://www.microprocessorreport.com/p/aws-trainium3-sr-accelerates-inference">Trainium3 SR</a> keeps weights in on-chip SRAM, fast memory on the chip, because HBM is scarce and dear. Axelera&#39;s <a href="https://www.astutegroup.com/news/general/axelera-ai-unveils-two-chiplet-titania-design-for-data-centre-inference/">Titania</a> (two chiplets, digital in-memory computing) and MemryX&#39;s <a href="https://www.electronicsforu.com/special/ai-accelerator-scales-inference-beyond-1-pops">MX3+</a> (claimed up to ten times its predecessor&#39;s peak compute) are the same bet from smaller firms. We read press excerpts; all are vendor claims with no independent energy figure. Google&#39;s <a href="https://wisevoter.com/world/2026/12/08/google-tpu-8tx-8i-max-chips">TPU 8tx and 8i Max</a> were reported on 8 December, though that report&#39;s own dates disagree.</p>
-<p><strong>What an outsider can use.</strong> MLPerf&#39;s public results; <a href="https://docs.jax.dev/en/latest/pallas/tpu/">JAX&#39;s Pallas for TPUs</a>; an open <a href="https://doi.org/10.5281/zenodo.24014979">measured-energy corpus</a> on rented H100, H200 and B200 GPUs.</p>
-<p><strong>What the lab could test.</strong> Joules per token on one laptop across batch sizes and 8-bit versus 4-bit, with idle power subtracted: how much of an &quot;efficiency&quot; claim is precision, not silicon?</p>
-<p>Checked 17 December 2026.</p>
-</div>]]></description>
-      <pubDate>Thu, 17 Dec 2026 02:28:38 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>7n6wjmzjnnv5ytgy7j4hr2zvz8</blyg:id>
-      <blyg:kind>fragment</blyg:kind>
-      <blyg:version>3</blyg:version>
-      <blyg:created>2026-11-23T11:06:21Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/7n6wjmzjnnv5ytgy7j4hr2zvz8.json</blyg:item>
     </item>
   </channel>
 </rss>

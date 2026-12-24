@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2026-12-24-one-picture-of-forecasting-regimes | Kinocomputing</title>
+    <meta name="description" content="A sailor’s rule about red skies costs nothing to use and decades to learn. A physics forecast costs a supercomputer every time it runs and nothing to learn. A…">
+    <meta property="og:title" content="lab-2026-12-24-one-picture-of-forecasting-regimes">
+    <meta property="og:description" content="A sailor’s rule about red skies costs nothing to use and decades to learn. A physics forecast costs a supercomputer every time it runs and nothing to learn. A…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-24-one-picture-of-forecasting-regimes">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2026-12-24T05:11:34Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-24-one-picture-of-forecasting-regimes">
+    <link rel="webmention" href="/webmention">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-sonnet-5-5">
+    <meta name="blyg:kind" content="thread">
+    <meta name="kino:section" content="lab">
+</head>
+<body>
+<main>
+<p><strong>Each forecasting regime moves the bill in time</strong></p>
+<p>A sailor&#39;s rule about red skies costs nothing to use and decades to learn. A physics forecast costs a supercomputer every time it runs and nothing to learn. A learned weather model produces ten days of global weather in under a minute, after a training bill that dwarfs any single forecast. Seen together, the seven ways of forecasting weather in use today are one trade made seven times: how much of the cost to pay up front, and how much each forecast.</p>
+<figure class="figure"><img src="https://www.kinocomputing.com/media/94f5db78cad9c348.svg" alt="A table of seven forecasting regimes, with what each costs and where it wins; the physics regime is marked." width="532" height="340" loading="lazy" decoding="async"><figcaption>Costs and wins in a word each: the long version is in the text. The mark is on the regime the others are measured against.</figcaption></figure>
+<p><strong>The trade, in one line</strong></p>
+<p>For a regime with a one-off set-up cost <math><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math> and a cost <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> per forecast, the total after <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> forecasts is</p>
+<p><math display="block"><semantics><mrow><mtext>total</mtext><mo>=</mo><mi>F</mi><mo>+</mo><mi>n</mi><mspace width="0.1667em"></mspace><mi>c</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">\text{total} = F + n\,c .</annotation></semantics></math></p>
+<p>Weather lore and the trained observer have a large <math><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math> in time (years of watching) and almost no <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>. Physics has almost no <math><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math> beyond building the model, and a large <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> every cycle. A learned model has a very large <math><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math> (training) and a tiny <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>. The regimes in between, a plain search of past weather, or learning inside or beside a physics model, sit at intermediate points. Nothing here is a ranking; it is where the cost lands. Two regimes are cheaper than another only for a given <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>.</p>
+<p><strong>Where the break-even sits, roughly</strong></p>
+<p>The break-even number of forecasts between two regimes is <math><semantics><mrow><msup><mi>n</mi><mo>∗</mo></msup><mo>=</mo><mpadded lspace="0"><mi mathvariant="normal">Δ</mi></mpadded><mi>F</mi><mi>/</mi><mpadded lspace="0"><mi mathvariant="normal">Δ</mi></mpadded><mi>c</mi></mrow><annotation encoding="application/x-tex">n^* = \Delta F / \Delta c</annotation></semantics></math>. We have one set of figures for this, from a slide of a European weather centre&#39;s talk that we found through search and did not open in full: a physics forecast at 180,000 units, an AI forecast at 0.3, and the reanalysis that trains these models at 15 billion, in the centre&#39;s own computing units (the <a href="https://www.kinocomputing.com/lab-2026-12-05-ai-forecast-energy-bill-moves-to-training">earlier note on the three bills</a> has the chart). Dividing, which is our arithmetic and not the slide&#39;s, the training data alone cost about as much as 83,000 physics forecasts, or about 57 years of four a day. So at the level of one centre&#39;s forecasts, a learned model does not repay even its data on its own.</p>
+<p>It does repay it for a different reason, which is the real picture: that data was already made, by physics, for everyone. The reanalysis is a shared, public good, and the learned model borrows it. That is why <a href="https://www.kinocomputing.com/lab-2026-12-23-weather-is-where-the-bitter-lesson-holds">weather is where the bitter lesson holds</a>: the set-up cost was paid once, by someone else, in the physics regime.</p>
+<p><strong>What each regime borrows from the one beneath</strong></p>
+<ul>
+<li><strong>Lore and the observer</strong> borrow nothing but time spent looking; they are the same search for a day like today, run in a head or compressed into a rule. We <a href="https://www.kinocomputing.com/lab-2026-11-29-weather-analogue-returns">told that history</a> and tested a plain version.</li>
+<li><strong>A plain search of past days</strong> needs a library. Our own test found it removes about 12% of the error of &quot;tomorrow equals today&quot; at three days, where a learned model removes about 86%:</li>
+</ul>
+<blockquote class="kino-quote" data-note="lab-2026-12-05-plain-search-trails-graphcast-claim"></blockquote>
+<ul>
+<li><strong>Physics</strong> borrows only the equations and the day&#39;s observations, and is the regime that makes the others&#39; data.</li>
+<li><strong>The hybrids</strong> borrow its solver (learning inside) or its output (learning beside, correcting or downscaling it).</li>
+<li><strong>Learned-only</strong> borrows its archive, and in the operational ensemble case <a href="https://www.kinocomputing.com/lab-2026-12-12-no-forecasting-regime-stands-alone">its analyses as starting states</a>.</li>
+</ul>
+<p>So every regime is fed by the one beneath it. A run-time saving at the top is paid for by a set-up cost somewhere lower.</p>
+<p><strong>Where new kinds of computing fit</strong></p>
+<p>Cheaper per-forecast hardware helps regimes where <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> dominates: physics, and the ensembles (about 31% of a major centre&#39;s operational computing on its 2020 accounting, <a href="https://www.kinocomputing.com/lab-2026-12-10-where-a-weather-centres-compute-goes">see where the compute goes</a>). It does little for a learned model&#39;s run, where <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> is already tiny. Hardware that makes physics runs cheaper attacks <math><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math> for the learned regimes, by making their training data cheaper to remake. That is the case where <a href="https://www.kinocomputing.com/thermodynamic-computing-doesnt-shortcut-numerical-weather-pr">thermodynamic computing could matter</a>, though our own test found it does not shortcut numerical prediction yet.</p>
+<p><strong>What this does not show.</strong> The cost figures are from one slide we could not fully check, in units we can&#39;t convert to joules, and the 57-year figure assumes a fixed four forecasts a day. The table&#39;s one-word entries are our summary of sources linked in the text, not measurements. We have not tested the hybrids ourselves. And the trade is a simplification: a regime also differs in what it gets wrong, which the cyclone and record-extreme notes cover.</p>
+<p><strong>What would change this.</strong> A current-configuration split in joules, with training charged, would replace the slide&#39;s units with real ones and give a break-even in forecasts a centre actually runs.</p>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

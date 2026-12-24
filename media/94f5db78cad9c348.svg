@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 532 340" width="532" height="340" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" data-forms="table">
+<text x="30" y="32.5" font-size="20" fill="#1a1a1a" font-weight="600">Regime</text>
+<text x="222" y="32.5" font-size="20" fill="#1a1a1a" font-weight="600">Costs</text>
+<text x="344" y="32.5" font-size="20" fill="#1a1a1a" font-weight="600">Wins</text>
+<line x1="16" y1="44" x2="532" y2="44" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="30" y="68.5" font-size="20" fill="#333333">Weather lore</text>
+<text x="222" y="68.5" font-size="20" fill="#333333">Nothing</text>
+<text x="344" y="68.5" font-size="20" fill="#333333">Local hours</text>
+<line x1="16" y1="80" x2="532" y2="80" stroke="#a9c6ea" stroke-width="1"/>
+<text x="30" y="104.5" font-size="20" fill="#333333">Trained observer</text>
+<text x="222" y="104.5" font-size="20" fill="#333333">A career</text>
+<text x="344" y="104.5" font-size="20" fill="#333333">Local day</text>
+<line x1="16" y1="116" x2="532" y2="116" stroke="#a9c6ea" stroke-width="1"/>
+<text x="30" y="140.5" font-size="20" fill="#333333">Plain search</text>
+<text x="222" y="140.5" font-size="20" fill="#333333">Cheap</text>
+<text x="344" y="140.5" font-size="20" fill="#333333">Beats persistence</text>
+<line x1="16" y1="152" x2="532" y2="152" stroke="#a9c6ea" stroke-width="1"/>
+<rect x="2" y="158" width="5" height="24" fill="#c8553d"/>
+<text x="30" y="176.5" font-size="20" fill="#333333">Physics (NWP)</text>
+<text x="222" y="176.5" font-size="20" fill="#333333">Highest</text>
+<text x="344" y="176.5" font-size="20" fill="#333333">Trust; extremes</text>
+<line x1="16" y1="188" x2="532" y2="188" stroke="#a9c6ea" stroke-width="1"/>
+<text x="30" y="212.5" font-size="20" fill="#333333">Hybrid inside</text>
+<text x="222" y="212.5" font-size="20" fill="#333333">Far less</text>
+<text x="344" y="212.5" font-size="20" fill="#333333">1-10 days</text>
+<line x1="16" y1="224" x2="532" y2="224" stroke="#a9c6ea" stroke-width="1"/>
+<text x="30" y="248.5" font-size="20" fill="#333333">Hybrid beside</text>
+<text x="222" y="248.5" font-size="20" fill="#333333">Low extra</text>
+<text x="344" y="248.5" font-size="20" fill="#333333">Easy to adopt</text>
+<line x1="16" y1="260" x2="532" y2="260" stroke="#a9c6ea" stroke-width="1"/>
+<text x="30" y="284.5" font-size="20" fill="#333333">Learned only</text>
+<text x="222" y="284.5" font-size="20" fill="#333333">Training</text>
+<text x="344" y="284.5" font-size="20" fill="#333333">Speed; scores</text>
+<line x1="16" y1="296" x2="532" y2="296" stroke="#1a1a1a" stroke-width="1"/>
+<text x="16" y="324" font-size="20" fill="#555555" font-style="italic">Sources: notes linked below.</text>
+</svg>

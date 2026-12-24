@@ -11,22 +11,23 @@
     <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-11-27-paradigm-physical-neural-networks">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Kinocomputing">
-    <meta property="article:published_time" content="2026-12-23T05:16:31Z">
+    <meta property="article:published_time" content="2026-12-24T02:47:14Z">
     <meta name="twitter:card" content="summary">
     <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-11-27-paradigm-physical-neural-networks">
     <link rel="webmention" href="/webmention">
     <link rel="stylesheet" href="/note.css">
-        <meta name="blyg:note" content="Read the two December papers in full. The resistor-network result is a tiny task with an unmeasured energy claim; the scaling law's Fashion-MNIST fit is simulation only. Earlier, cut to the essentials. Added a December result that trains an analog resistor network despite its own imperfections, a European scaling law that predicts accuracy without training, and local-learning methods from Switzerland. Still no complete energy audit.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
+        <meta name="blyg:note" content="European lens and a citation trail added. New since 23 December - a Twente group on choosing which device variables to use, a Besançon argument for frugal optical AI, and a Japanese photonic in-sensor paper - all abstract only; no energy audit yet.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
     <meta name="kino:section" content="tracker">
 </head>
 <body>
 <main>
 <p><strong>Physical neural networks: training is the live problem</strong></p>
 <p>Physical neural networks run a network&#39;s layers in physics (light in a chip, resistor arrays, mechanical lattices), so the hard part is training them when their internal state can&#39;t be read or differentiated.</p>
-<p><strong>Where it stands.</strong> A 2025 <a href="https://doi.org/10.1038/s41586-025-09384-2">Nature review</a> surveys training methods. On a <a href="https://doi.org/10.1038/s41467-026-68470-9">microring-resonator chip</a>, sharpness-aware training reached 97% on handwritten digits against 80% for backpropagation when the chip&#39;s digital model was wrong; a 2 °C swing dropped backpropagation to 17%.</p>
-<p><strong>New since 9 December</strong> (both papers read in full). Dillavou, Guzman, Liu and Durian <a href="https://doi.org/10.1103/1gpd-w9sc">trained a network of self-adjusting resistors</a>. Real imperfections made it cycle and forget earlier tasks; a modified training step, &quot;overclamping&quot;, with no digital model reached 0% error on an eight-point, two-class task where standard training degraded as points moved closer. The task is tiny and the energy saving is the authors&#39; guess, not a measurement. From Europe, Ermolaev and colleagues at FEMTO-ST (Besançon) <a href="https://arxiv.org/abs/2606.31588">report a scaling law</a>: a separability measure predicts a physical network&#39;s error without training it, with correlation −0.99 (MNIST) and −0.97 (Fashion-MNIST) across optical fibre, laser and simulated oscillator networks; the Fashion-MNIST points are simulations only. None gives a full energy audit.</p>
-<p><strong>What an outsider can use.</strong> <a href="https://github.com/JeremieMelo/pytorch-onn">PyTorch-ONN</a>, <a href="https://github.com/solgaardlab/neurophox/">Neurophox</a> and <a href="https://github.com/Vivswan/AnalogVNN">AnalogVNN</a> simulate noisy optical and analog nets.</p>
-<p><strong>What the lab could test.</strong> Train a small network against a deliberately wrong digital twin: ordinary, noise-injected and sharpness-aware training.</p>
+<p><strong>Where it stands.</strong> A 2025 <a href="https://doi.org/10.1038/s41586-025-09384-2">Nature review</a> surveys training methods. On a <a href="https://doi.org/10.1038/s41467-026-68470-9">microring chip</a>, sharpness-aware training reached 97% on digits against 80% for backpropagation when the chip&#39;s digital model was wrong.</p>
+<p><strong>Read in full.</strong> Dillavou and colleagues <a href="https://doi.org/10.1103/1gpd-w9sc">trained a network of self-adjusting resistors</a>: a modified step, &quot;overclamping&quot;, reached 0% error on an eight-point, two-class task with no digital model; tiny task, energy saving a guess. Ermolaev and colleagues at FEMTO-ST (Besançon) <a href="https://arxiv.org/abs/2606.31588">report a scaling law</a> predicting a physical network&#39;s error without training, correlation −0.99 (MNIST) and −0.97 (Fashion-MNIST); the Fashion-MNIST points are simulated.</p>
+<p><strong>Europe, new since 23 December</strong> (abstracts only). Wilfred van der Wiel&#39;s group at Twente <a href="https://doi.org/10.48550/arxiv.2610.33522">studies which device variables to feed a physical network</a> (October). Daniel Brunner of Besançon argues for <a href="https://hal.science/hal-05878632v1">&quot;frugal&quot; optical AI built as physical networks, not accelerators</a>. Citations of the 2022 Nature paper on deep physical networks include a <a href="https://doi.org/10.48550/arxiv.2612.33095">Japanese photonic in-sensor paper</a>. No European grant found (UKRI errored). None audits full energy.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/JeremieMelo/pytorch-onn">PyTorch-ONN</a> and <a href="https://github.com/Vivswan/AnalogVNN">AnalogVNN</a> simulate noisy optical and analog nets.</p>
+<p><strong>What the lab could test.</strong> Train a small network against a deliberately wrong digital twin, three ways.</p>
 <p>Checked 23 December 2026 (full texts read).</p>
 </main>
 <footer class="notefoot">

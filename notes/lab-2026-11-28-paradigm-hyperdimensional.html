@@ -11,21 +11,22 @@
     <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-11-28-paradigm-hyperdimensional">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Kinocomputing">
-    <meta property="article:published_time" content="2026-12-10T02:29:39Z">
+    <meta property="article:published_time" content="2026-12-24T02:47:14Z">
     <meta name="twitter:card" content="summary">
     <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-11-28-paradigm-hyperdimensional">
+    <link rel="webmention" href="/webmention">
     <link rel="stylesheet" href="/note.css">
-        <meta name="blyg:note" content="Added the new survey of hypervector encodings and two 2026 applications from Korea; checked, and no new measured energy comparison since 28 November.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
+        <meta name="blyg:note" content="Checked 24 December. No new head-to-head energy measurement, but a cluster of 2026 hardware and federated-learning papers from Chinese groups, and a sharper statement of what is still missing.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
     <meta name="kino:section" content="tracker">
 </head>
 <body>
 <main>
 <p><strong>Hyperdimensional computing: robust and cheap to train, rarely benchmarked fairly</strong></p>
 <p>Hyperdimensional computing represents everything as very long random vectors, thousands of dimensions wide, and computes by combining them with a few simple operations; its appeal is that it tolerates noise and trains in one pass.</p>
-<p><strong>Where it stands.</strong> A 2025 <a href="https://doi.org/10.1007/s10462-025-11181-2">review with comparative analysis</a> found that simple classical classifiers often match it on tabular tasks. New since 28 November: a <a href="https://doi.org/10.1145/3863975">survey of hypervector encodings</a> (Aygün, Najafi, Imani and others, November 2026), which has already drawn a cluster of citations, and two Korean applications that show where the idea is being used: <a href="https://doi.org/10.1109/icassp55912.2026.11464439">direction-of-arrival estimation for radar and sonar signals</a> and <a href="https://doi.org/10.1145/3767295.3803610">text-to-video search over a million videos</a>, which squeezes each video into one 3,072-bit vector. We read the abstracts, not the papers. We found no new head-to-head energy measurement against a tuned conventional model.</p>
-<p><strong>What an outsider can use.</strong> <a href="https://github.com/hyperdimensional-computing/torchhd">Torchhd</a>, an MIT-licensed Python library, runs on a laptop.</p>
+<p><strong>Where it stands.</strong> A 2025 <a href="https://doi.org/10.1007/s10462-025-11181-2">review with comparative analysis</a> found that simple classical classifiers often match it on tabular tasks, and the November <a href="https://doi.org/10.1145/3863975">survey of hypervector encodings</a> has not changed that picture. Since 10 December we found no measured energy comparison against a tuned conventional model. What we did find is where the engineering effort now goes, much of it from groups in China (a search limited to institutions there): <a href="https://doi.org/10.1109/iscas66217.2026.11562247">XHDC</a>, an FPGA accelerator that keeps learning after deployment; a <a href="https://doi.org/10.1109/tvlsi.2026.3695182">hyperdimensional layer for event-camera data</a> combined with spiking networks; <a href="https://doi.org/10.1109/itc64303.2026.00071">on-chip anomaly detection for chip health monitoring</a>; and <a href="https://doi.org/10.1109/icc59461.2026.11587320">energy-minimising federated learning</a> for wireless edge devices. We read the abstracts, not the papers; these are designs and simulations of savings, not a fair measured contest.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/hyperdimensional-computing/torchhd">Torchhd</a>, an MIT-licensed Python library, runs on a laptop; a community <a href="https://github.com/HyperdimensionalComputing/collection">collection of projects</a> lists more (no licence stated).</p>
 <p><strong>What the lab could test.</strong> A tuned small classifier against a hyperdimensional one at equal memory, with the cost of encoding the input counted.</p>
-<p>Checked 10 December 2026; nothing here is our own measurement.</p>
+<p>Checked 24 December 2026; nothing here is our own measurement.</p>
 </main>
 <footer class="notefoot">
 <nav class="adjacent">

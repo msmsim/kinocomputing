@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "source": "https://www.kinocomputing.com/alternative-paradigms",
   "groups": [
     {
@@ -85,7 +85,7 @@
         {
           "id": "physical-neural-networks",
           "name": "Physical neural networks",
-          "last_checked": "2026-12-23",
+          "last_checked": "2026-12-24",
           "entry": "lab-2026-11-27-paradigm-physical-neural-networks"
         },
         {
@@ -108,7 +108,7 @@
         {
           "id": "hyperdimensional",
           "name": "Hyperdimensional computing / vector-symbolic architectures",
-          "last_checked": "2026-12-10",
+          "last_checked": "2026-12-24",
           "entry": "lab-2026-11-28-paradigm-hyperdimensional"
         }
       ]
@@ -119,13 +119,13 @@
         {
           "id": "wetware",
           "name": "Synthetic biological intelligence (wetware)",
-          "last_checked": "2026-12-10",
+          "last_checked": "2026-12-24",
           "entry": "lab-2026-11-28-paradigm-wetware"
         },
         {
           "id": "organoids",
           "name": "Organoid intelligence",
-          "last_checked": "2026-12-11",
+          "last_checked": "2026-12-24",
           "entry": "lab-2026-11-28-paradigm-organoids"
         },
         {

@@ -1,6 +1,99 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "items": [
+    {
+      "id": "r-89fd0e5cf0",
+      "url": "https://doi.org/10.64898/2026.12.11.773230",
+      "title": "Designable brain-organoid networks on a microfluidic high-density microelectrode array",
+      "site": "doi.org",
+      "added": "2026-12-24",
+      "from": "lab",
+      "paradigms": [
+        "organoids",
+        "wetware"
+      ],
+      "why": "A December preprint builds networks of interconnected brain organoids on one electrode array to study how architecture shapes network behaviour. Preprint; we read the abstract only.",
+      "used_in": [
+        "lab-2026-11-28-paradigm-organoids",
+        "lab-2026-11-28-paradigm-wetware"
+      ]
+    },
+    {
+      "id": "r-afd74bfeb2",
+      "url": "https://zenodo.org/records/17684862",
+      "title": "Goal-directed organoid learning data (BrainDance): HD-MEA recordings, 19 organoids, 432 training cycles",
+      "site": "zenodo.org",
+      "added": "2026-12-24",
+      "from": "lab",
+      "paradigms": [
+        "organoids"
+      ],
+      "why": "Open CC BY 4.0 recordings and closed-loop training code from cortical organoids: a candidate dataset for asking what the tissue adds. Not yet opened.",
+      "used_in": [
+        "lab-2026-11-28-paradigm-organoids"
+      ]
+    },
+    {
+      "id": "r-07e4ea11b8",
+      "url": "https://github.com/livn-org/livn",
+      "title": "livn: simulator and testbed for learning to interact with in vitro neural networks",
+      "site": "github.com",
+      "added": "2026-12-24",
+      "from": "lab",
+      "paradigms": [
+        "wetware",
+        "organoids"
+      ],
+      "why": "Open MIT-licensed Gymnasium-style simulator for closed-loop work with cultured neurons, so code can be written before touching tissue. Listed by a scan; not yet run.",
+      "used_in": [
+        "lab-2026-11-28-paradigm-wetware"
+      ]
+    },
+    {
+      "id": "r-2259bf693a",
+      "url": "https://doi.org/10.48550/arxiv.2610.33522",
+      "title": "Optimizing Physical Neural Networks through Device Variable Selection",
+      "site": "doi.org",
+      "added": "2026-12-24",
+      "from": "lab",
+      "paradigms": [
+        "physical-neural-networks"
+      ],
+      "why": "Twente group on which device variables a physical network should use as inputs and outputs. Abstract read only; no energy measurement.",
+      "used_in": [
+        "lab-2026-11-27-paradigm-physical-neural-networks"
+      ]
+    },
+    {
+      "id": "r-d2e22bcc93",
+      "url": "https://hal.science/hal-05878632v1",
+      "title": "Towards 'frugal' optical AI – physical Neural Networks, not accelerators",
+      "site": "hal.science",
+      "added": "2026-12-24",
+      "from": "lab",
+      "paradigms": [
+        "physical-neural-networks"
+      ],
+      "why": "Daniel Brunner (Besançon) argues optical AI should be built as physical neural networks rather than accelerators for digital models. A position piece, not a measurement.",
+      "used_in": [
+        "lab-2026-11-27-paradigm-physical-neural-networks"
+      ]
+    },
+    {
+      "id": "r-400be9fee7",
+      "url": "https://doi.org/10.1109/iscas66217.2026.11562247",
+      "title": "XHDC: An Adaptive Hyperdimensional Computing Accelerator with Incremental Learning",
+      "site": "doi.org",
+      "added": "2026-12-24",
+      "from": "lab",
+      "paradigms": [
+        "hyperdimensional"
+      ],
+      "why": "An FPGA accelerator for hyperdimensional classification that keeps learning after deployment. A design with reported speed-ups; abstract read only, no fair head-to-head energy test.",
+      "used_in": [
+        "lab-2026-11-28-paradigm-hyperdimensional"
+      ]
+    },
     {
       "id": "r-bc095abe17",
       "url": "https://doi.org/10.48550/arxiv.2606.31588",

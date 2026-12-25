@@ -2278,10 +2278,10 @@
     "lab-2026-11-28-paradigm-basal-cognition": {
       "id": "6ydbhgsqvwrh8er62pjm9mfj79",
       "created": "2026-11-28T05:12:28Z",
-      "hash": "sha256:f3e295cc607e4597a25ac4f50043cf525f3d0836013ed0b84def7787bc6a1f4d",
+      "hash": "sha256:f7045820746fc222184e265e396275e2976b103913319fc138d648d98bf3d36f",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-11T02:29:50Z"
+        "at": "2026-12-25T02:38:18Z"
       },
       "changelog": [
         {
@@ -2293,12 +2293,18 @@
           "version": 2,
           "at": "2026-12-11T02:29:50Z",
           "note": "Added two December results on single-cell habituation in Stentor (a measured eLife study and a theory preprint that turns \"is the memory erased or hidden?\" into a test), both read as abstracts, and the open simulators found."
+        },
+        {
+          "version": 3,
+          "at": "2026-12-25T02:38:18Z",
+          "note": "Checked; no new measured Stentor result since 11 December (nothing has yet cited the eLife study). Added a Japanese model of amoeba habituation, a Stentor genome-and-transcriptome preprint on the molecules behind habituation, and open Stentor code and data."
         }
       ],
-      "seen": "6674b0c2d6f9137e",
-      "page": "basal-cognition-a-single-cell-habituates-and-the-memory-ques",
+      "seen": "2b6f55a63a2422f8",
+      "page": "basal-cognition-a-single-cell-habituates-and-the-molecules-a",
       "moved_from": [
-        "basal-cognition-learning-without-neurons-with-the-hard-part"
+        "basal-cognition-learning-without-neurons-with-the-hard-part",
+        "basal-cognition-a-single-cell-habituates-and-the-memory-ques"
       ]
     },
     "lab-2026-11-28-paradigm-hyperdimensional": {
@@ -2755,10 +2761,10 @@
     "lab-2026-11-30-paradigm-slime-mould-chemical": {
       "id": "4rrt698amktzhgszzzg8hsraj5",
       "created": "2026-11-30T17:25:02Z",
-      "hash": "sha256:33ee14e26c9c1fea342293054f79da6d5fb07ee20609d55f9c1e31be33cda3c5",
+      "hash": "sha256:c27f3f42adc8fbe042264224e0facea3469e9ca9632c810f8ef1fc86b5d52e40",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-11T02:29:50Z"
+        "at": "2026-12-25T02:38:18Z"
       },
       "changelog": [
         {
@@ -2770,21 +2776,27 @@
           "version": 2,
           "at": "2026-12-11T02:29:50Z",
           "note": "Added an open Belousov-Zhabotinsky dataset (768 robot-run reactions, released 30 November) checked at its Zenodo record, and the open Physarum simulators; checked, no new measured Physarum computing result since 30 November."
+        },
+        {
+          "version": 3,
+          "at": "2026-12-25T02:38:18Z",
+          "note": "The slime-mould travelling-salesman study is now peer reviewed (Science Advances, 11 December), with its prediction result and exact quality figures; the earlier entry cited the preprint and described the 37% as a share of valid runs, when it is 15 of 41 trials. Added open Physarum time-lapse and robot BZ data, and a Japanese amoeba model."
         }
       ],
-      "seen": "8f2386bc5ec2eca3",
-      "page": "slime-mould-and-chemical-computing-a-big-open-dataset-no-new",
+      "seen": "21960ee8cdb02c29",
+      "page": "slime-mould-computing-valid-tours-mostly-mediocre-readable-h",
       "moved_from": [
-        "slime-mould-and-chemical-computing-small-wins-big-caveats"
+        "slime-mould-and-chemical-computing-small-wins-big-caveats",
+        "slime-mould-and-chemical-computing-a-big-open-dataset-no-new"
       ]
     },
     "lab-2026-11-30-paradigm-world-models": {
       "id": "7bnvneby15j037f3shg45j59v1",
       "created": "2026-11-30T17:25:02Z",
-      "hash": "sha256:2d02d02fe2d95fbd74556b2e7784f9448d7138e9f26fb86f872ffc90a77631ae",
+      "hash": "sha256:61f3faaf519b89f5aeee04a80d07f8f5d32273aaa26257417587270d553e09cc",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-12T02:38:07Z"
+        "at": "2026-12-25T02:38:18Z"
       },
       "changelog": [
         {
@@ -2796,12 +2808,18 @@
           "version": 2,
           "at": "2026-12-12T02:38:07Z",
           "note": "New December results show JEPA planners failing at long goals and a lot of reported failure coming from the search step, not the model."
+        },
+        {
+          "version": 3,
+          "at": "2026-12-25T02:38:18Z",
+          "note": "Added a week of new JEPA planning results (abstract-level) and the open small-scale libraries; the earlier finding that search, not the model, causes many failures still stands."
         }
       ],
-      "seen": "4772a8381a39819f",
-      "page": "world-models-and-jepa-strong-at-short-hops-weaker-at-long-pl",
+      "seen": "8cea6a86d33609fd",
+      "page": "world-models-and-jepa-better-scores-mostly-on-simulated-benc",
       "moved_from": [
-        "world-models-and-jepa-predicting-in-meaning-space-not-pixels"
+        "world-models-and-jepa-predicting-in-meaning-space-not-pixels",
+        "world-models-and-jepa-strong-at-short-hops-weaker-at-long-pl"
       ]
     },
     "lab-2026-11-30-slime-mould-tokyo-rail-overstretched": {
@@ -5408,6 +5426,25 @@
       ],
       "seen": "21d73fb25afe7005",
       "page": "each-forecasting-regime-moves-the-bill-in-time"
+    },
+    "lab-2026-12-25-slime-mould-tours-mostly-mediocre": {
+      "id": "7vav1ccs1h0143x5vhn9b98mq8",
+      "created": "2026-12-25T02:38:18Z",
+      "hash": "sha256:906cb4ac1afedbba7745a563903a067160b267f4c45a88b2f42fca3b643f96ef",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-25T02:38:18Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-25T02:38:18Z",
+          "note": null
+        }
+      ],
+      "seen": "7c8ddc0b985ecf88",
+      "page": "a-slime-moulds-tours-are-valid-nine-times-in-ten-good-one-in"
     }
   }
 }

@@ -1,0 +1,39 @@
+{
+  "blyg": "0.3",
+  "id": "7vav1ccs1h0143x5vhn9b98mq8",
+  "kind": "thread",
+  "origin": "https://www.kinocomputing.com/",
+  "page": "a-slime-moulds-tours-are-valid-nine-times-in-ten-good-one-in",
+  "author": {
+    "name": "Matthew McDowell-Sweet",
+    "url": "https://www.msweet.net/"
+  },
+  "created": "2026-12-25T02:38:18Z",
+  "updated": "2026-12-25T02:38:18Z",
+  "version": 1,
+  "content_md": "**A slime mould's tours are valid nine times in ten, good one in three**\n\nA single-celled slime mould, *Physarum polycephalum*, can be steered to \"solve\" the travelling-salesman problem (the shortest round trip through a set of cities) with light feedback. A peer-reviewed [study in Science Advances](https://www.science.org/doi/10.1126/sciadv.aeh5542) (Howard University with Amoeba Energy, Tokyo) now gives numbers we can score: a valid tour most of the time, a good one rarely, and a tell-tale rhythm that gives the answer away early.\n\n**The numbers.** On four to eight cities, the organism produced a valid tour 80–90% of the time. Among 41 trials with valid tours, 15 (about 37%) were within 1.3 times the shortest possible length and 30 (about 73%) within 1.5 times, per the [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC13860261/); the rest, 11 by subtraction, were worse. The best eight-city tour, per the scan we ran, was 1.17 times optimal (not checked in the text).\n\n![Share of 41 slime-mould tours by quality](https://www.kinocomputing.com/media/9ff1e3a2705b10f2.svg \"Most valid tours were within 1.5 times optimal; about a third were within 1.3.\")\n\n**The part that is new.** The authors report that synchronised oscillations in the organism's tubes predicted 100% of the tours it finally chose by the midpoint of the light-feedback period (paired t test, P \\< 0.005). That makes the organism's own rhythm a readout of its decision, which is a measurement, not a performance claim.\n\n**What it does and doesn't show.** A good heuristic on a eight-city problem is a pocket calculator's job: a nearest-neighbour rule on a laptop finishes in microseconds, and the paper does not claim speed. Nor does one study say how quality falls as cities are added, or what the energy per answer is. What it supports is narrower and more interesting: a living network can be read, mid-computation, like a circuit. The lab's next step is to run the same instances through a simple agent model and a nearest-neighbour tour, to see whether 37% is what a crude rule would score too. That comparison is untested; we read the abstract and results summary, not the methods in full.",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>A slime mould&#39;s tours are valid nine times in ten, good one in three</strong></p>\n<p>A single-celled slime mould, <em>Physarum polycephalum</em>, can be steered to &quot;solve&quot; the travelling-salesman problem (the shortest round trip through a set of cities) with light feedback. A peer-reviewed <a href=\"https://www.science.org/doi/10.1126/sciadv.aeh5542\">study in Science Advances</a> (Howard University with Amoeba Energy, Tokyo) now gives numbers we can score: a valid tour most of the time, a good one rarely, and a tell-tale rhythm that gives the answer away early.</p>\n<p><strong>The numbers.</strong> On four to eight cities, the organism produced a valid tour 80–90% of the time. Among 41 trials with valid tours, 15 (about 37%) were within 1.3 times the shortest possible length and 30 (about 73%) within 1.5 times, per the <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC13860261/\">full text</a>; the rest, 11 by subtraction, were worse. The best eight-city tour, per the scan we ran, was 1.17 times optimal (not checked in the text).</p>\n<figure class=\"figure\"><img src=\"https://www.kinocomputing.com/media/9ff1e3a2705b10f2.svg\" alt=\"Share of 41 slime-mould tours by quality\" width=\"523\" height=\"196\" loading=\"lazy\" decoding=\"async\"><figcaption>Most valid tours were within 1.5 times optimal; about a third were within 1.3.</figcaption></figure>\n<p><strong>The part that is new.</strong> The authors report that synchronised oscillations in the organism&#39;s tubes predicted 100% of the tours it finally chose by the midpoint of the light-feedback period (paired t test, P &lt; 0.005). That makes the organism&#39;s own rhythm a readout of its decision, which is a measurement, not a performance claim.</p>\n<p><strong>What it does and doesn&#39;t show.</strong> A good heuristic on a eight-city problem is a pocket calculator&#39;s job: a nearest-neighbour rule on a laptop finishes in microseconds, and the paper does not claim speed. Nor does one study say how quality falls as cities are added, or what the energy per answer is. What it supports is narrower and more interesting: a living network can be read, mid-computation, like a circuit. The lab&#39;s next step is to run the same instances through a simple agent model and a nearest-neighbour tour, to see whether 37% is what a crude rule would score too. That comparison is untested; we read the abstract and results summary, not the methods in full.</p>\n</div>",
+  "content_hash": "sha256:906cb4ac1afedbba7745a563903a067160b267f4c45a88b2f42fca3b643f96ef",
+  "media": [
+    {
+      "url": "https://www.kinocomputing.com/media/9ff1e3a2705b10f2.svg",
+      "mime": "image/svg+xml",
+      "alt": "Share of 41 slime-mould tours by quality"
+    }
+  ],
+  "transclusions": [],
+  "generated": [
+    {
+      "sources": [],
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-25T02:38:18Z"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-25T02:38:18Z",
+      "note": null
+    }
+  ]
+}

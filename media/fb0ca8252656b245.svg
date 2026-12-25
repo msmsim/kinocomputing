@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 589 268" width="589" height="268" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" data-forms="table">
+<text x="30" y="32.5" font-size="20" fill="#1a1a1a" font-weight="600">Permanent</text>
+<text x="162" y="32.5" font-size="20" fill="#1a1a1a" font-weight="600">Never</text>
+<text x="250" y="32.5" font-size="20" fill="#1a1a1a" font-weight="600">Steady</text>
+<text x="349" y="32.5" font-size="20" fill="#1a1a1a" font-weight="600">Redo 300</text>
+<text x="470" y="32.5" font-size="20" fill="#1a1a1a" font-weight="600">Redo 1000</text>
+<line x1="16" y1="44" x2="589" y2="44" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="134" y="68.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">0%</text>
+<text x="222" y="68.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">0.061</text>
+<text x="321" y="68.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">0.070</text>
+<text x="442" y="68.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">0.071</text>
+<text x="575" y="68.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">0.064</text>
+<line x1="16" y1="80" x2="589" y2="80" stroke="#a9c6ea" stroke-width="1"/>
+<text x="134" y="104.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">25%</text>
+<text x="222" y="104.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">0.145</text>
+<text x="321" y="104.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">0.070</text>
+<text x="442" y="104.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">0.078</text>
+<text x="575" y="104.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">0.088</text>
+<line x1="16" y1="116" x2="589" y2="116" stroke="#a9c6ea" stroke-width="1"/>
+<text x="134" y="140.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">50%</text>
+<text x="222" y="140.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">0.239</text>
+<text x="321" y="140.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">0.065</text>
+<text x="442" y="140.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">0.080</text>
+<text x="575" y="140.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">0.102</text>
+<line x1="16" y1="152" x2="589" y2="152" stroke="#a9c6ea" stroke-width="1"/>
+<text x="134" y="176.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">75%</text>
+<text x="222" y="176.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">0.417</text>
+<text x="321" y="176.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">0.058</text>
+<text x="442" y="176.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">0.085</text>
+<text x="575" y="176.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">0.127</text>
+<line x1="16" y1="188" x2="589" y2="188" stroke="#a9c6ea" stroke-width="1"/>
+<rect x="2" y="194" width="5" height="24" fill="#c8553d"/>
+<text x="134" y="212.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">100%</text>
+<text x="222" y="212.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">0.514</text>
+<text x="321" y="212.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">0.042</text>
+<text x="442" y="212.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">0.072</text>
+<text x="575" y="212.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">0.124</text>
+<line x1="16" y1="224" x2="589" y2="224" stroke="#1a1a1a" stroke-width="1"/>
+<text x="16" y="252" font-size="20" fill="#555555" font-style="italic">Squared error; lower is better.</text>
+</svg>

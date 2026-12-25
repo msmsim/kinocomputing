@@ -5427,6 +5427,33 @@
       "seen": "21d73fb25afe7005",
       "page": "each-forecasting-regime-moves-the-bill-in-time"
     },
+    "lab-2026-12-25-retraining-loses-to-steady-descent": {
+      "id": "06acwvk3stzg06s76wz34reqmz",
+      "created": "2026-12-25T05:15:43Z",
+      "hash": "sha256:21ea5cf0843812caf2e2b78c9a4803f8d77fa22314f75bd5ce49ec538f789f11",
+      "kind": "thread",
+      "quotes": [
+        {
+          "slug": "lab-2026-12-25-steady-descent-beats-retraining-claim",
+          "id": "3eewh8dbktm5bbtp5jydczre0p",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>A steady trickle of lessons beat scheduled retraining</strong></p>\n<p>In a noise-free linear toy where lessons arrive every ~300 steps and are permanent or fade after 100, a learner passing 3% of its fast weights to a slow layer each step had lower error than one refitting its slow weights every 300 or 1,000 steps, at every mix with a quarter or more permanent lessons (error 0.042 vs 0.072 and 0.124 when all permanent), on two seeds. Retraining won only when no lesson was permanent, where never descending was best. Thin margin at a quarter permanent; retraining periods untuned. In simulation only. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e032-retrain-vs-continuous-descent/RESULTS.md\">Experiment</a>.</p>\n</div>"
+        }
+      ],
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-25T05:15:43Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-25T05:15:43Z",
+          "note": null
+        }
+      ],
+      "seen": "1a244ee9930a5b05",
+      "page": "retraining-on-a-schedule-trails-a-steady-trickle-of-lessons"
+    },
     "lab-2026-12-25-slime-mould-tours-mostly-mediocre": {
       "id": "7vav1ccs1h0143x5vhn9b98mq8",
       "created": "2026-12-25T02:38:18Z",
@@ -5445,6 +5472,24 @@
       ],
       "seen": "7c8ddc0b985ecf88",
       "page": "a-slime-moulds-tours-are-valid-nine-times-in-ten-good-one-in"
+    },
+    "lab-2026-12-25-steady-descent-beats-retraining-claim": {
+      "id": "3eewh8dbktm5bbtp5jydczre0p",
+      "created": "2026-12-25T05:15:43Z",
+      "hash": "sha256:fbba71fe0f11c8e3b8de2efee22010dd66a8e9e2e112a2d715a8130fa83b148d",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-25T05:15:43Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-25T05:15:43Z",
+          "note": null
+        }
+      ],
+      "seen": "b343a7e91e8bffa7",
+      "page": "a-steady-trickle-of-lessons-beat-scheduled-retraining"
     }
   }
 }

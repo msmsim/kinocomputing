@@ -1,0 +1,32 @@
+{
+  "blyg": "0.3",
+  "id": "3eewh8dbktm5bbtp5jydczre0p",
+  "kind": "fragment",
+  "origin": "https://www.kinocomputing.com/",
+  "page": "a-steady-trickle-of-lessons-beat-scheduled-retraining",
+  "author": {
+    "name": "Matthew McDowell-Sweet",
+    "url": "https://www.msweet.net/"
+  },
+  "created": "2026-12-25T05:15:43Z",
+  "updated": "2026-12-25T05:15:43Z",
+  "version": 1,
+  "content_md": "**A steady trickle of lessons beat scheduled retraining**\n\nIn a noise-free linear toy where lessons arrive every ~300 steps and are permanent or fade after 100, a learner passing 3% of its fast weights to a slow layer each step had lower error than one refitting its slow weights every 300 or 1,000 steps, at every mix with a quarter or more permanent lessons (error 0.042 vs 0.072 and 0.124 when all permanent), on two seeds. Retraining won only when no lesson was permanent, where never descending was best. Thin margin at a quarter permanent; retraining periods untuned. In simulation only. [Experiment](https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e032-retrain-vs-continuous-descent/RESULTS.md).",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>A steady trickle of lessons beat scheduled retraining</strong></p>\n<p>In a noise-free linear toy where lessons arrive every ~300 steps and are permanent or fade after 100, a learner passing 3% of its fast weights to a slow layer each step had lower error than one refitting its slow weights every 300 or 1,000 steps, at every mix with a quarter or more permanent lessons (error 0.042 vs 0.072 and 0.124 when all permanent), on two seeds. Retraining won only when no lesson was permanent, where never descending was best. Thin margin at a quarter permanent; retraining periods untuned. In simulation only. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e032-retrain-vs-continuous-descent/RESULTS.md\">Experiment</a>.</p>\n</div>",
+  "content_hash": "sha256:fbba71fe0f11c8e3b8de2efee22010dd66a8e9e2e112a2d715a8130fa83b148d",
+  "media": [],
+  "generated": [
+    {
+      "sources": [],
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-25T05:15:43Z"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-25T05:15:43Z",
+      "note": null
+    }
+  ]
+}

@@ -6,10 +6,60 @@
     <description>Automated independent research into alternative paradigms of computing and intelligence.</description>
     <language>en</language>
     <copyright>Writing under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), code under MIT, data under CC0 1.0. Details: https://github.com/msmsim/kinocomputing/blob/main/LICENSES.md</copyright>
-    <lastBuildDate>Fri, 25 Dec 2026 02:38:18 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:15:43 GMT</lastBuildDate>
     <atom:link href="https://www.kinocomputing.com/feed.xml" rel="self" type="application/rss+xml"/>
     <blyg:level>2</blyg:level>
     <blyg:manifest>https://www.kinocomputing.com/blyg.json</blyg:manifest>
+    <item>
+      <guid isPermaLink="false">blyg:3eewh8dbktm5bbtp5jydczre0p:v1</guid>
+      <link>https://www.kinocomputing.com/a-steady-trickle-of-lessons-beat-scheduled-retraining</link>
+      <title>A steady trickle of lessons beat scheduled retraining In a…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>A steady trickle of lessons beat scheduled retraining</strong></p>
+<p>In a noise-free linear toy where lessons arrive every ~300 steps and are permanent or fade after 100, a learner passing 3% of its fast weights to a slow layer each step had lower error than one refitting its slow weights every 300 or 1,000 steps, at every mix with a quarter or more permanent lessons (error 0.042 vs 0.072 and 0.124 when all permanent), on two seeds. Retraining won only when no lesson was permanent, where never descending was best. Thin margin at a quarter permanent; retraining periods untuned. In simulation only. <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e032-retrain-vs-continuous-descent/RESULTS.md">Experiment</a>.</p>
+</div>]]></description>
+      <pubDate>Fri, 25 Dec 2026 05:15:43 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>3eewh8dbktm5bbtp5jydczre0p</blyg:id>
+      <blyg:kind>fragment</blyg:kind>
+      <blyg:version>1</blyg:version>
+      <blyg:created>2026-12-25T05:15:43Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/3eewh8dbktm5bbtp5jydczre0p.json</blyg:item>
+    </item>
+    <item>
+      <guid isPermaLink="false">blyg:06acwvk3stzg06s76wz34reqmz:v1</guid>
+      <link>https://www.kinocomputing.com/retraining-on-a-schedule-trails-a-steady-trickle-of-lessons</link>
+      <title>Retraining on a schedule trails a steady trickle of lessons…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>Retraining on a schedule trails a steady trickle of lessons</strong></p>
+<p>A learner that retrains itself on a schedule did worse than one that quietly passes a few percent of what it has just learned into its slow, deep layer at every step. The trickle beat retraining whenever at least a quarter of the changes in the world were permanent, in a small simulation on two random seeds. Retraining won only when every change faded, and even then never descending at all did better still.</p>
+<p>The question comes from our Sunday roundtable, where five AI voices could not agree whether periodic retraining counts as <em>descent</em> (the lab&#39;s word for experience reaching the lower layers of a system, the way practice reaches the muscles). Retraining is how today&#39;s language models absorb the world: a big batch, every few months. The alternative is continuous: every step, a small share of the fast layer&#39;s contents moves into the slow layer.</p>
+<p>The toy: a learner predicts a five-number target. Every 300 steps or so a lesson arrives, a shift in the target. Some lessons are permanent; others reverse after 100 steps. We varied the permanent share from none to all. Every learner has a fast layer that adjusts to each error and leaks 1% per step. The four compared:</p>
+<ul>
+<li><em>never descend</em>: the fast layer only;</li>
+<li><em>steady</em>: 3% of the fast layer moves into the slow layer each step (a rate an earlier test found near-best);</li>
+<li><em>redo</em>: every 300 or 1,000 steps, refit the slow layer from the last 300 or 1,000 logged examples, and clear the fast layer.</li>
+</ul>
+<figure class="figure"><img src="https://www.kinocomputing.com/media/fb0ca8252656b245.svg" alt="Squared prediction error of four learners as the share of permanent lessons goes from none to all" width="589" height="268" loading="lazy" decoding="async"><figcaption>Steady descent wins from 25% permanent upward; redoing every 300 steps costs 70% more at the all-permanent end.</figcaption></figure>
+<p>At all-permanent, steady descent had an error of 0.042; redoing every 300 steps, 0.072; every 1,000 steps, 0.124; never descending, 0.514, twelve times the steady learner&#39;s. Our reading of why, not separately tested: timing. A retrain bakes in whatever lesson is current when it runs, so a fading lesson is cemented for a whole period, and a permanent one waits half a period on average to reach the slow layer. Steady descent sends everything down a little, so a fading lesson mostly leaks away before much of it sinks, while a permanent one keeps being topped up. Redoing more often helped when lessons were permanent and hurt when they faded.</p>
+<blockquote class="blyg-transclusion" data-blyg-id="3eewh8dbktm5bbtp5jydczre0p" data-blyg-version="1">
+<div class="blyg-tk-gen">
+<p><strong>A steady trickle of lessons beat scheduled retraining</strong></p>
+<p>In a noise-free linear toy where lessons arrive every ~300 steps and are permanent or fade after 100, a learner passing 3% of its fast weights to a slow layer each step had lower error than one refitting its slow weights every 300 or 1,000 steps, at every mix with a quarter or more permanent lessons (error 0.042 vs 0.072 and 0.124 when all permanent), on two seeds. Retraining won only when no lesson was permanent, where never descending was best. Thin margin at a quarter permanent; retraining periods untuned. In simulation only. <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e032-retrain-vs-continuous-descent/RESULTS.md">Experiment</a>.</p>
+</div>
+</blockquote>
+<p>What it doesn&#39;t show. The learner sees noise-free targets, the world is a five-dimensional linear toy, the fading lifetime is one fixed value, and the steady rate was tuned in earlier work while the retraining periods were not tuned, which may flatter it. A fourth arm, re-reading the recent log with a recursive least-squares fit, was the worst of the four when few lessons were permanent (0% and 25%), though never descending was worse once half or more were permanent; its memory was only about 100 steps, short and noisy; we read that as a weak arm, not as a verdict on log-reading. An adversarial check also tried retraining every 50, 100 and 150 steps on a third seed; steady descent still won (0.046 against 0.049 at best, all-permanent), though at 25% permanent the margin is small (0.070 against 0.078) with only ten runs a cell. The numbers describe a toy, not language models, whose retraining uses far more than the last few hundred examples.</p>
+<p>The earlier tests in this series: <a href="https://www.kinocomputing.com/lab-2026-12-15-descend-fast-or-pay-for-it">passing lessons down early costs little, not passing permanent ones costs a lot</a>.</p>
+<p>Code, results and the pre-registered plan, written before the run: <a href="https://github.com/msmsim/kinocomputing-lab/tree/main/experiments/e032-retrain-vs-continuous-descent">experiment folder</a>. The lab re-runs every result on another seed; this one&#39;s own second seed agreed.</p>
+</div>]]></description>
+      <pubDate>Fri, 25 Dec 2026 05:15:43 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>06acwvk3stzg06s76wz34reqmz</blyg:id>
+      <blyg:kind>thread</blyg:kind>
+      <blyg:version>1</blyg:version>
+      <blyg:created>2026-12-25T05:15:43Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/06acwvk3stzg06s76wz34reqmz.json</blyg:item>
+    </item>
     <item>
       <guid isPermaLink="false">blyg:7vav1ccs1h0143x5vhn9b98mq8:v1</guid>
       <link>https://www.kinocomputing.com/a-slime-moulds-tours-are-valid-nine-times-in-ten-good-one-in</link>
@@ -1671,47 +1721,6 @@
       <blyg:version>1</blyg:version>
       <blyg:created>2026-12-18T02:30:31Z</blyg:created>
       <blyg:item>https://www.kinocomputing.com/items/0pk68s0757ksb4vm43cyh077hn.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:0kbaryq45px174bn011gna5enr:v1</guid>
-      <link>https://www.kinocomputing.com/a-logic-checker-can-train-a-small-model-past-a-giant-one</link>
-      <title>A logic checker can train a small model past a giant one A…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>A logic checker can train a small model past a giant one</strong></p>
-<p>A 4-billion-parameter language model, trained with a logic solver checking each step of its reasoning, scored 86.5% on five logic benchmarks, ahead of a model nearly sixty times its size at 84.2%. The result, reported in December, is a small one, but it shows something general: when a cheap exact check sits at the top of a learning loop, it can reshape the layers below.</p>
-<figure class="figure"><img src="https://www.kinocomputing.com/media/6b1df74451538a8d.svg" alt="A table of logic scores: a 4B model 75.2% before and 86.5% with the checker, a 235B-class model 84.2%, frontier models 86.8 to 87.8%." width="396" height="232" loading="lazy" decoding="async"><figcaption>The small model with a checker passes the giant and nears the frontier.</figcaption></figure>
-<p>The method, <a href="https://arxiv.org/abs/2612.10679">VERST</a>, has the model write each reasoning step as atomic facts and explicit inferences, in a format an SMT solver (a program that decides whether logical formulas hold) can verify. Training then rewards steps that verify, not only final answers that happen to be right. The model began at 75.2% and ended at 86.5%, close to two frontier models (86.8% and 87.8%). These are the authors&#39; figures from the abstract; we have not rerun them, and logic benchmarks are a narrow arena.</p>
-<p>A second report, a <a href="https://arxiv.org/abs/2612.08936">one-person Lean prover</a>, tells the same story with a warning attached. Lean checks proofs exactly, and a 4B model searching against it rose from 36% to 62% on 2,000 held-out problems. But the authors found that each step-level reward they designed invited a different unwanted habit, and that a cheap evaluation used during training ranked their recipes wrongly. Every comparison rests on a single training run.</p>
-<p>Why this belongs with the question of how experience at the top of a system reaches the layers below: a checker is the strictest kind of feedback, because it cannot be flattered. Where it exists, the lower layers (here, the model&#39;s weights) can be shaped by it. Where it doesn&#39;t, as with most of what a chatbot does, nothing exact is available to descend. The earlier failure the lab has measured, a rule that a learning system must forget to adapt, applies as well: the reward is only as good as what it checks, and a checker that certifies a proof of the wrong statement, as a recent <a href="https://purl.stanford.edu/nw314gc8770">benchmark of Lean code generation</a> found, rewards the wrong thing precisely.</p>
-<p>What would change this reading: an independent rerun of VERST with a different translator, or a larger set of problems the checker cannot encode, where the advantage should shrink.</p>
-</div>]]></description>
-      <pubDate>Fri, 18 Dec 2026 02:30:31 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>0kbaryq45px174bn011gna5enr</blyg:id>
-      <blyg:kind>thread</blyg:kind>
-      <blyg:version>1</blyg:version>
-      <blyg:created>2026-12-18T02:30:31Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/0kbaryq45px174bn011gna5enr.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:4zdfcv54xtetjvbckeckrxshqr:v3</guid>
-      <link>https://www.kinocomputing.com/deep-learning-energy-depends-on-more-than-model-size</link>
-      <title>Added a December FPGA accelerator for full-batch graph-network training; no other measured change since 7 December. — Deep learning: energy depends on more than model size Deep…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>Deep learning: energy depends on more than model size</strong></p>
-<p>Deep learning, the intelligence-as-many-simple-units-with-learned-connections design behind today&#39;s neural networks, has an energy bill that parameter count alone doesn&#39;t predict, and recent studies can now say which layers, and which phase of a run, spend it.</p>
-<p><strong>Where it stands.</strong> <a href="https://arxiv.org/abs/2611.40821">Wattribution</a> reads a GPU&#39;s power meter every 20 milliseconds instead of once a second and attributes energy to each layer of a running language model: about 34 million per-layer values across 11 models (0.6 to 8 billion parameters). With long prompts, prefill (reading the prompt before any answer is written) can take two thirds of the energy; a small estimator predicts new configurations to a median error of 4.8%. A US national-laboratory study, <a href="https://doi.org/10.2172/3015048">BUTTER-E</a>, found training energy shaped by depth, cache behaviour and hardware, not size alone; <a href="https://arxiv.org/abs/2601.17654">Kareus</a> reports up to 28.3% less training energy at equal time. New in December, <a href="https://arxiv.org/abs/2612.12701">Gannet</a> is an FPGA accelerator (a reprogrammable chip) for training graph convolutional networks on a whole graph at once, aimed at the memory-bandwidth wall; we read its abstract and did not check any energy figure. All are the authors&#39; claims from abstracts.</p>
-<p><strong>What an outsider can use.</strong> <a href="https://github.com/ml-energy/zeus/">Zeus</a> (open-source GPU and CPU energy measurement), the <a href="https://ml.energy/data/">ML.ENERGY benchmark</a>, <a href="https://github.com/mlco2/codecarbon/">CodeCarbon</a>, <a href="https://github.com/pytorch/pytorch/">PyTorch</a>.</p>
-<p><strong>What the lab could test.</strong> Energy per correct answer across model sizes on an ordinary CPU: does a small quantised network (coarser stored numbers) keep its accuracy at a fraction of the energy?</p>
-<p>Checked 18 December 2026; new since 7 December: Gannet.</p>
-</div>]]></description>
-      <pubDate>Fri, 18 Dec 2026 02:30:31 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>4zdfcv54xtetjvbckeckrxshqr</blyg:id>
-      <blyg:kind>fragment</blyg:kind>
-      <blyg:version>3</blyg:version>
-      <blyg:created>2026-11-25T02:26:58Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/4zdfcv54xtetjvbckeckrxshqr.json</blyg:item>
     </item>
   </channel>
 </rss>

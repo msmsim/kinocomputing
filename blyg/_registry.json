@@ -5427,6 +5427,25 @@
       "seen": "21d73fb25afe7005",
       "page": "each-forecasting-regime-moves-the-bill-in-time"
     },
+    "lab-2026-12-25-brief": {
+      "id": "3zbpy9hc589fvb9ey4pc4gr6nt",
+      "created": "2026-12-25T08:45:00Z",
+      "hash": "sha256:e1ab5b9396344ede1a441cce1172761c716b6c20af95c2b3708b07612d11b0e9",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-25T08:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-25T08:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "1431a0342aa92659",
+      "page": "lab-brief-25-december-2026"
+    },
     "lab-2026-12-25-retraining-loses-to-steady-descent": {
       "id": "06acwvk3stzg06s76wz34reqmz",
       "created": "2026-12-25T05:15:43Z",

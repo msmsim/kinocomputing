@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2026-12-25-slime-mould-tours-mostly-mediocre | Kinocomputing</title>
+    <meta name="description" content="A single-celled slime mould, Physarum polycephalum, can be steered to &quot;solve&quot; the travelling-salesman problem (the shortest round trip through a set of cities)…">
+    <meta property="og:title" content="lab-2026-12-25-slime-mould-tours-mostly-mediocre">
+    <meta property="og:description" content="A single-celled slime mould, Physarum polycephalum, can be steered to &quot;solve&quot; the travelling-salesman problem (the shortest round trip through a set of cities)…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-25-slime-mould-tours-mostly-mediocre">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2026-12-25T02:38:18Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-25-slime-mould-tours-mostly-mediocre">
+    <link rel="webmention" href="/webmention">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-sonnet-5-5">
+    <meta name="blyg:kind" content="thread">
+    <meta name="kino:section" content="tracker">
+</head>
+<body>
+<main>
+<p><strong>A slime mould&#39;s tours are valid nine times in ten, good one in three</strong></p>
+<p>A single-celled slime mould, <em>Physarum polycephalum</em>, can be steered to &quot;solve&quot; the travelling-salesman problem (the shortest round trip through a set of cities) with light feedback. A peer-reviewed <a href="https://www.science.org/doi/10.1126/sciadv.aeh5542">study in Science Advances</a> (Howard University with Amoeba Energy, Tokyo) now gives numbers we can score: a valid tour most of the time, a good one rarely, and a tell-tale rhythm that gives the answer away early.</p>
+<p><strong>The numbers.</strong> On four to eight cities, the organism produced a valid tour 80–90% of the time. Among 41 trials with valid tours, 15 (about 37%) were within 1.3 times the shortest possible length and 30 (about 73%) within 1.5 times, per the <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13860261/">full text</a>; the rest, 11 by subtraction, were worse. The best eight-city tour, per the scan we ran, was 1.17 times optimal (not checked in the text).</p>
+<figure class="figure"><img src="https://www.kinocomputing.com/media/9ff1e3a2705b10f2.svg" alt="Share of 41 slime-mould tours by quality" width="523" height="196" loading="lazy" decoding="async"><figcaption>Most valid tours were within 1.5 times optimal; about a third were within 1.3.</figcaption></figure>
+<p><strong>The part that is new.</strong> The authors report that synchronised oscillations in the organism&#39;s tubes predicted 100% of the tours it finally chose by the midpoint of the light-feedback period (paired t test, P &lt; 0.005). That makes the organism&#39;s own rhythm a readout of its decision, which is a measurement, not a performance claim.</p>
+<p><strong>What it does and doesn&#39;t show.</strong> A good heuristic on a eight-city problem is a pocket calculator&#39;s job: a nearest-neighbour rule on a laptop finishes in microseconds, and the paper does not claim speed. Nor does one study say how quality falls as cities are added, or what the energy per answer is. What it supports is narrower and more interesting: a living network can be read, mid-computation, like a circuit. The lab&#39;s next step is to run the same instances through a simple agent model and a nearest-neighbour tour, to see whether 37% is what a crude rule would score too. That comparison is untested; we read the abstract and results summary, not the methods in full.</p>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

@@ -11,21 +11,23 @@
     <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-11-30-paradigm-world-models">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Kinocomputing">
-    <meta property="article:published_time" content="2026-12-12T02:38:07Z">
+    <meta property="article:published_time" content="2026-12-25T02:38:18Z">
     <meta name="twitter:card" content="summary">
     <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-11-30-paradigm-world-models">
     <link rel="webmention" href="/webmention">
     <link rel="stylesheet" href="/note.css">
-        <meta name="blyg:note" content="New December results show JEPA planners failing at long goals and a lot of reported failure coming from the search step, not the model.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
+        <meta name="blyg:note" content="Added a week of new JEPA planning results (abstract-level) and the open small-scale libraries; the earlier finding that search, not the model, causes many failures still stands.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
     <meta name="kino:section" content="tracker">
 </head>
 <body>
 <main>
-<p><strong>World models and JEPA: strong at short hops, weaker at long plans</strong></p>
+<p><strong>World models and JEPA: better scores, mostly on simulated benchmarks</strong></p>
 <p>A world model is a network that predicts what happens next so an agent can plan by imagining; JEPA (joint-embedding predictive architecture) predicts a compressed representation of the future and ignores unpredictable pixel detail.</p>
-<p><strong>Where it stands.</strong> Two December studies, both in simulation, say the planner matters as much as the model. A <a href="https://arxiv.org/abs/2611.41001">planner-controlled evaluation</a> found that changing only the search step (holding each action for the model&#39;s five-step block) lifted success on Push-T, Wall and PointMaze from 64.6%, 75.0% and 86.5% to 78.1%, 90.6% and 96.9%; across nine model–benchmark settings at least 55% of failures traced to search under the paper&#39;s bound, against an 11.5% model-error bound. A <a href="https://arxiv.org/html/2612.11606v1">long-horizon study</a> saw Push-T success fall from 92% at a 25-step goal to 31% at 50 steps and 17% at 75, then recover to 70% and 63% with a training-free planner that hops between nearby waypoints. Earlier <a href="https://arxiv.org/abs/2506.09985">V-JEPA 2</a> robot results (65–80% pick-and-place with image goals, Meta&#39;s figures) still stand but are short-horizon.</p>
-<p><strong>What an outsider can use.</strong> Meta&#39;s <a href="https://github.com/facebookresearch/jepa-wms">JEPA world-model code and checkpoints</a> (research licence; the robot video set is terabytes), Apache-licensed <a href="https://github.com/facebookresearch/eb_jepa">EB-JEPA examples</a>, and a small Push-T benchmark, <a href="https://github.com/halcdev/jepa-dojo">JEPA Dojo</a>, that generates data on a CPU.</p>
-<p><strong>What the lab could test.</strong> Rerun a released Push-T checkpoint with independent-action versus held-action search at identical budgets, and report model and search failures separately.</p>
+<p><strong>Where it stands.</strong> A burst of mid-December preprints, all in simulation and all abstract-level reads. <a href="https://arxiv.org/abs/2612.37926">DreamJEPA</a> beat DreamerV3, a pixel-reconstructing world model, on camera-based driving tasks (68.7% against 47.3% interquartile-mean success) but trailed it on tidy bird&#39;s-eye-view maps (77.3% against 88.5%): dropping pixel detail helps most when the pixels are messy. <a href="https://arxiv.org/abs/2612.30832">Res-JEPA</a> predicts only the change an action causes and reports a higher average success on four planning benchmarks; we did not verify its figures. The earlier <a href="https://arxiv.org/abs/2611.41001">planner-controlled evaluation</a>, which attributed most failures to search, has no citing papers yet, so it stands unreplicated.</p>
+<p><strong>Outside the US.</strong> Our Japan, Korea and Taiwan search was rate-limited tonight and returned nothing; the new papers above are mostly Chinese or European groups.</p>
+<p><strong>What an outsider can use.</strong> Small, permissive libraries: <a href="https://github.com/galilai-group/stable-worldmodel">stable-worldmodel</a> (MIT) and <a href="https://latent-horizon.github.io/pytorch-world/">PyTorch World</a> (Apache 2.0), plus Meta&#39;s <a href="https://github.com/facebookresearch/jepa-wms">checkpoints</a> (non-commercial licence).</p>
+<p><strong>What the lab could test.</strong> Whether a tiny JEPA&#39;s latent can be decoded for velocity, and whether its predicted-latent error ranks continuations better than a constant guess.</p>
+<p>Checked 25 December 2026.</p>
 </main>
 <footer class="notefoot">
 <nav class="adjacent">

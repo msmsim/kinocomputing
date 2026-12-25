@@ -1,6 +1,97 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "items": [
+    {
+      "id": "r-145fe017c4",
+      "url": "https://doi.org/10.64898/2026.07.23.740246",
+      "title": "An improved Stentor coeruleus genome and time-resolved transcriptomics link cyclic nucleotide-dependent kinase signaling to single-cell habituation",
+      "site": "doi.org",
+      "added": "2026-12-25",
+      "from": "lab",
+      "paradigms": [
+        "basal-cognition"
+      ],
+      "why": "Preprint (not peer reviewed): gene-expression and genome work pointing to kinase signalling as a molecular candidate for single-cell habituation in Stentor.",
+      "used_in": [
+        "lab-2026-11-28-paradigm-basal-cognition"
+      ]
+    },
+    {
+      "id": "r-754f660e45",
+      "url": "https://arxiv.org/abs/2612.37926",
+      "title": "DreamJEPA: Scaling Observation Fidelity from Traffic Maps to Cameras",
+      "site": "arxiv.org",
+      "added": "2026-12-25",
+      "from": "lab",
+      "paradigms": [
+        "world-models"
+      ],
+      "why": "JEPA world model beats DreamerV3 on camera-based simulated driving (68.7% vs 47.3%) but trails it on bird's-eye maps (77.3% vs 88.5%).",
+      "used_in": [
+        "lab-2026-11-30-paradigm-world-models"
+      ]
+    },
+    {
+      "id": "r-3002927efd",
+      "url": "https://doi.org/10.1007/s00285-026-02438-7",
+      "title": "Mathematical modeling for a primitive form of habituation in an amoeba",
+      "site": "doi.org",
+      "added": "2026-12-25",
+      "from": "lab",
+      "paradigms": [
+        "basal-cognition"
+      ],
+      "why": "Model of habituation in a single-celled amoeba from Nakagaki and Tero, the Japanese slime-mould group; a theory paper, read as abstract only.",
+      "used_in": [
+        "lab-2026-11-28-paradigm-basal-cognition"
+      ]
+    },
+    {
+      "id": "r-b27165d387",
+      "url": "https://karstensiemer.github.io/physarum-slime-mold/",
+      "title": "Physarum slime mold simulator",
+      "site": "karstensiemer.github.io",
+      "added": "2026-12-25",
+      "from": "lab",
+      "paradigms": [
+        "slime-mould-chemical"
+      ],
+      "why": "Browser simulator of Physarum with Tokyo-rail and maze setups, MIT-licensed; a free way to try the paradigm.",
+      "used_in": [
+        "lab-2026-11-30-paradigm-slime-mould-chemical"
+      ]
+    },
+    {
+      "id": "r-1181b44c0e",
+      "url": "https://arxiv.org/abs/2612.30832",
+      "title": "Res-JEPA: Residual Prediction for Latent World Modeling",
+      "site": "arxiv.org",
+      "added": "2026-12-25",
+      "from": "lab",
+      "paradigms": [
+        "world-models"
+      ],
+      "why": "Latent world model that predicts only the action-caused change in the representation, for goal-conditioned planning; reported gains not verified by the lab.",
+      "used_in": [
+        "lab-2026-11-30-paradigm-world-models"
+      ]
+    },
+    {
+      "id": "r-7339b39990",
+      "url": "https://www.science.org/doi/10.1126/sciadv.aeh5542",
+      "title": "Tracking and distinguishing slime mold solutions to traveling salesperson problem instances through synchronized amplification",
+      "site": "science.org",
+      "added": "2026-12-25",
+      "from": "lab",
+      "paradigms": [
+        "slime-mould-chemical"
+      ],
+      "why": "Peer-reviewed Physarum travelling-salesman trials on 4–8 cities: valid tours 80–90% of the time, a third within 1.3x optimal, and tube synchronisation predicts the chosen tour by mid-run.",
+      "used_in": [
+        "lab-2026-12-25-slime-mould-tours-mostly-mediocre",
+        "lab-2026-11-30-paradigm-slime-mould-chemical"
+      ]
+    },
     {
       "id": "r-89fd0e5cf0",
       "url": "https://doi.org/10.64898/2026.12.11.773230",

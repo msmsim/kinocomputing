@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "source": "https://www.kinocomputing.com/alternative-paradigms",
   "groups": [
     {
@@ -131,13 +131,13 @@
         {
           "id": "basal-cognition",
           "name": "Basal cognition / diverse intelligence",
-          "last_checked": "2026-12-11",
+          "last_checked": "2026-12-25",
           "entry": "lab-2026-11-28-paradigm-basal-cognition"
         },
         {
           "id": "slime-mould-chemical",
           "name": "Slime-mould and chemical computing",
-          "last_checked": "2026-12-11",
+          "last_checked": "2026-12-25",
           "entry": "lab-2026-11-30-paradigm-slime-mould-chemical"
         }
       ]
@@ -148,7 +148,7 @@
         {
           "id": "world-models",
           "name": "World models / JEPA",
-          "last_checked": "2026-12-12",
+          "last_checked": "2026-12-25",
           "entry": "lab-2026-11-30-paradigm-world-models"
         },
         {

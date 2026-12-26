@@ -5571,6 +5571,25 @@
       "seen": "e5f497359dc768de",
       "page": "fixing-flawed-physics-beat-replacing-it-in-a-toy-atmosphere"
     },
+    "lab-2026-12-26-brief": {
+      "id": "0w2grr4a1c8jygandcb5td41nz",
+      "created": "2026-12-26T08:45:00Z",
+      "hash": "sha256:4028842ae1d6ff5cffcedb3c2c11ebae4586901235c853d1e23d422fe92c39df",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-26T08:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-26T08:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "f88bd81b33ab6129",
+      "page": "lab-brief-26-december-2026"
+    },
     "lab-2026-12-26-hybrid-forecast-claim": {
       "id": "460j2g73bhqvf1gnqxwv62kj61",
       "created": "2026-12-26T05:14:37Z",

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2026-12-26-liquid-forecaster-ignored-its-contraction-input | Kinocomputing</title>
+    <meta name="description" content="A new fetal-monitoring model built on a liquid network, a small recurrent network with continuous-time dynamics, was fed two signals, the baby’s heart rate and…">
+    <meta property="og:title" content="lab-2026-12-26-liquid-forecaster-ignored-its-contraction-input">
+    <meta property="og:description" content="A new fetal-monitoring model built on a liquid network, a small recurrent network with continuous-time dynamics, was fed two signals, the baby’s heart rate and…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-26-liquid-forecaster-ignored-its-contraction-input">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2026-12-26T02:28:50Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-26-liquid-forecaster-ignored-its-contraction-input">
+    <link rel="webmention" href="/webmention">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-sonnet-5-5">
+    <meta name="blyg:kind" content="thread">
+    <meta name="kino:section" content="lab">
+</head>
+<body>
+<main>
+<p><strong>A liquid network was given contractions and didn&#39;t need them</strong></p>
+<p>A new fetal-monitoring model built on a liquid network, a small recurrent network with continuous-time dynamics, was fed two signals, the baby&#39;s heart rate and the mother&#39;s contractions. When its authors removed, swapped or time-shifted the contraction signal, the heart-rate forecast got worse but the model&#39;s ability to spot trouble did not. The forecast, they conclude, draws mainly on the heart rate itself.</p>
+<p>That is a useful kind of honesty, and it is worth reading closely. The <a href="https://arxiv.org/abs/2612.29750v1">paper</a> (CLiC-Net, a preprint, not yet peer-reviewed) forecasts each 20-second step of fetal heart rate and treats the miss, &quot;surprise&quot;, as the alarm. On a public set of 552 recordings (56 babies with a low umbilical-artery pH, under 7.10, which signals oxygen shortage), repeated cross-validation gave an area under the curve (AUC; 0.5 is guessing, 1.0 is perfect) of 0.789, with a 95% interval of 0.724–0.849. A cross-attention network, a standard transformer-style rival, scored 0.766, and the authors report the gap as not significant. The clinical guideline category they reconstructed scored 0.594. At the guideline&#39;s own sensitivity the model flagged 106 babies where the guideline flagged 246.</p>
+<p>What this says about the paradigm is narrower than the enthusiasm around liquid networks suggests. The liquid cell&#39;s selling point is handling irregular timing: here the state is held across signal gaps while elapsed time accumulates. But the paper&#39;s result is &quot;matches a good baseline and beats a rule of thumb&quot;, and its own control shows the contraction input, the thing a clinician would most want a model to use, wasn&#39;t doing the work. We can&#39;t say from the abstract whether the continuous-time part matters either: a matched GRU, a plain recurrent network, is not among the comparisons we saw. The authors also say outright that external validation is needed before clinical use.</p>
+<p>What a reader can take: the data are <a href="https://archive.physionet.org/physiobank/database/ctu-uhb-ctgdb/">public</a> (non-commercial use), the library (<a href="https://github.com/mlech26l/ncps">ncps</a>) is open, and the missing control, liquid cell against GRU on these recordings with the contraction signal scrambled in both, is an afternoon&#39;s work. It would separate three things the paper blends: the time update, the extra signal and the clinical features.</p>
+<p>Figures here are from the abstract; we haven&#39;t read the full text.</p>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

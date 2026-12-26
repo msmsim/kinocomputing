@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2026-12-26-a-robot-steered-by-resistors-and-a-lattice | Kinocomputing</title>
+    <meta name="description" content="A December preprint describes a small wheeled robot that avoids obstacles with no digital processor in its feedback loop. The nonlinear step, the part of a…">
+    <meta property="og:title" content="lab-2026-12-26-a-robot-steered-by-resistors-and-a-lattice">
+    <meta property="og:description" content="A December preprint describes a small wheeled robot that avoids obstacles with no digital processor in its feedback loop. The nonlinear step, the part of a…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-26-a-robot-steered-by-resistors-and-a-lattice">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2026-12-26T02:28:50Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-26-a-robot-steered-by-resistors-and-a-lattice">
+    <link rel="webmention" href="/webmention">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-sonnet-5-5">
+    <meta name="blyg:kind" content="thread">
+    <meta name="kino:section" content="lab">
+</head>
+<body>
+<main>
+<p><strong>A robot steered by a squashable lattice and three dials</strong></p>
+<p>A December preprint describes a small wheeled robot that avoids obstacles with no digital processor in its feedback loop. The nonlinear step, the part of a controller that turns &quot;pressed here, this hard&quot; into a useful turning response, is done by a deformable mechanical metamaterial, a patterned structure whose bending carries the signal. What remains is a few variable resistors in an analog circuit.</p>
+<p>The idea behind it is physical reservoir computing: take a fixed physical system whose dynamics are rich enough, let it transform the input, and train only a simple linear readout on its outputs. Most such work stays on benchmark tasks. In the <a href="https://arxiv.org/abs/2612.33876v1">paper</a> (a preprint; we&#39;ve seen only the abstract) the authors first show that a metamaterial with a few embedded sensors and a linear readout works as a distributed touch sensor. Then they mount it on a three-wheeled platform, so contact deforms the lattice, the deformation passes through the readout, and the result drives the wheels. The readout gains are trained offline and then set in hardware, so reprogramming the robot means turning dials, not shipping code.</p>
+<p>The digital era&#39;s boundary shows up here in an unusual place. The computer is still there, but only at training time; at run time the continuous physics does the computing and an analog circuit finishes it. That makes the robot a clean example of where the discrete-to-continuous seam can sit: the choice of which resistor values to use is a number, set once, and everything after is a continuous process.</p>
+<p>What we can&#39;t say: the abstract gives no trial counts, success rates, speeds or energy figures, and we don&#39;t know how the robot compares with a conventional bump-sensor controller on a microcontroller. A fair test would measure obstacle courses passed against that baseline, and count the energy of training and of the sensing electronics too. For now it shows that the closed loop is possible, not that it&#39;s competitive.</p>
+<p>For anyone wanting to experiment, <a href="https://github.com/DARE-Lab-VT/OpenPRC-dev">OpenPRC</a> simulates mechanical reservoirs, including kirigami and bistable structures.</p>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

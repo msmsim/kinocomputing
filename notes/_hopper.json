@@ -1,6 +1,85 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "items": [
+    {
+      "id": "r-3449ad60fb",
+      "url": "https://arxiv.org/abs/2612.29750v1",
+      "title": "A Liquid Neural Network That Learns Expectation and Surprise for Fetal Heart Rate Deceleration Detection",
+      "site": "arxiv.org",
+      "added": "2026-12-26",
+      "from": "lab",
+      "paradigms": [
+        "liquid-networks"
+      ],
+      "why": "A liquid network forecasts fetal heart rate; AUC 0.789 vs 0.766 for a transformer-style rival (not significant), and scrambling the contraction input did not hurt detection.",
+      "used_in": [
+        "lab-2026-12-26-liquid-forecaster-ignored-its-contraction-input",
+        "lab-2026-12-01-paradigm-liquid-networks"
+      ]
+    },
+    {
+      "id": "r-ad9ae0eee9",
+      "url": "https://archive.physionet.org/physiobank/database/ctu-uhb-ctgdb/",
+      "title": "CTU-UHB intrapartum cardiotocography database",
+      "site": "archive.physionet.org",
+      "added": "2026-12-26",
+      "from": "lab",
+      "paradigms": [
+        "liquid-networks"
+      ],
+      "why": "552 public fetal heart-rate and contraction recordings, free for non-commercial research; the test bed for the new liquid-network heart-rate model.",
+      "used_in": [
+        "lab-2026-12-26-liquid-forecaster-ignored-its-contraction-input",
+        "lab-2026-12-01-paradigm-liquid-networks"
+      ]
+    },
+    {
+      "id": "r-e7a23e8b4f",
+      "url": "https://arxiv.org/abs/2612.37999v1",
+      "title": "How minimal is the minimal theory of adaptive perception?",
+      "site": "arxiv.org",
+      "added": "2026-12-26",
+      "from": "lab",
+      "paradigms": [
+        "active-inference"
+      ],
+      "why": "A commentary on whether active inference implies a minimal theory of consciousness; theory, not measurement.",
+      "used_in": [
+        "lab-2026-11-30-paradigm-active-inference"
+      ]
+    },
+    {
+      "id": "r-ed22d64e54",
+      "url": "https://arxiv.org/abs/2611.40124v1",
+      "title": "LiquidMPPI: Liquid Neural Networks for Model-Based Control of Aerial Robots",
+      "site": "arxiv.org",
+      "added": "2026-12-26",
+      "from": "lab",
+      "paradigms": [
+        "liquid-networks"
+      ],
+      "why": "An eight-unit CfC liquid network predicts quadrotor dynamics; on hardware about 19% lower sine-tracking error than an LSTM.",
+      "used_in": [
+        "lab-2026-12-01-paradigm-liquid-networks"
+      ]
+    },
+    {
+      "id": "r-a3e7ee26b3",
+      "url": "https://arxiv.org/abs/2612.33876v1",
+      "title": "Mechanical metamaterials enable analog reprogrammable robotic navigation",
+      "site": "arxiv.org",
+      "added": "2026-12-26",
+      "from": "lab",
+      "paradigms": [
+        "embodied-cognition",
+        "physical-reservoir"
+      ],
+      "why": "A robot that senses contact through a deformable lattice and steers through a few analog resistors, with no digital processor in its feedback loop; abstract only, no trial counts.",
+      "used_in": [
+        "lab-2026-12-26-a-robot-steered-by-resistors-and-a-lattice",
+        "lab-2026-12-01-paradigm-embodied-cognition"
+      ]
+    },
     {
       "id": "r-145fe017c4",
       "url": "https://doi.org/10.64898/2026.07.23.740246",

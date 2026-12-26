@@ -11,21 +11,22 @@
     <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-01-paradigm-liquid-networks">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Kinocomputing">
-    <meta property="article:published_time" content="2026-12-12T02:38:07Z">
+    <meta property="article:published_time" content="2026-12-26T02:28:50Z">
     <meta name="twitter:card" content="summary">
     <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-01-paradigm-liquid-networks">
     <link rel="webmention" href="/webmention">
     <link rel="stylesheet" href="/note.css">
-        <meta name="blyg:note" content="Shortened to fit the length limit and updated with December results, including a public correction of an inflated benchmark claim.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
+        <meta name="blyg:note" content="Added two December results, one on a quadrotor and one on fetal heart-rate monitoring, and a public clinical dataset; the earlier evidence is unchanged.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
     <meta name="kino:section" content="tracker">
 </head>
 <body>
 <main>
 <p><strong>Liquid neural networks: small continuous-time models, with mixed evidence</strong></p>
 <p>A liquid network is a recurrent neural network whose neurons follow differential equations, with time constants that shift with the input, so it can handle irregularly timed data with few units.</p>
-<p><strong>Where it stands.</strong> Evidence is application-specific. A heart-rate-from-video model with liquid cells (<a href="https://iopscience.iop.org/article/10.1088/1361-6579/aecb12">PhysLNN</a>) reported 0.14 beats-per-minute error within one dataset, but 4.3–5.8 when transferred to another: gains travel unevenly. A public <a href="https://github.com/everest-an/O1">reproduction of a liquid-network variant</a> found 0.866 ± 0.089 accuracy on short selective copying against 0.796 for a matched Transformer, collapsing to 0.039 at length 229 where the plain network scored 0.277, and withdrew its earlier 42× claim as an evaluation artefact. The frequently repeated 10–1,000× energy saving still has no head-to-head measurement we could find.</p>
-<p><strong>What an outsider can use.</strong> <a href="https://github.com/mlech26l/ncps">ncps</a> (Apache-2.0; PyTorch and TensorFlow, pip-installable) and the <a href="https://github.com/raminmh/CfC">reference CfC code</a>; Liquid AI offers free local use of its open-weight models for research.</p>
-<p><strong>What the lab could test.</strong> Train CfC, LTC, GRU and LSTM on a damped oscillator at regular intervals and test on widened gaps, with true time steps given only to the continuous-time models, to separate the time update from wiring and size.</p>
+<p><strong>Where it stands.</strong> Evidence is application-specific. A <a href="https://arxiv.org/abs/2611.40124v1">quadrotor controller</a> used an eight-unit closed-form (CfC) liquid network to predict the drone&#39;s motion and tracked five trajectories on hardware, with about 19% lower sine-tracking error than an LSTM. A <a href="https://arxiv.org/abs/2612.29750v1">fetal heart-rate model</a> reached an AUC of 0.789 against 0.766 for a cross-attention network on 552 recordings, a difference the authors report as not significant; it did beat the guideline category (0.594). Heart-rate-from-video (<a href="https://iopscience.iop.org/article/10.1088/1361-6579/aecb12">PhysLNN</a>) fell from 0.14 to 4.3–5.8 beats per minute on another dataset. A public <a href="https://github.com/everest-an/O1">reproduction</a> withdrew its earlier 42× claim as an evaluation artefact. The frequently repeated 10–1,000× energy saving still has no head-to-head measurement we could find. Figures are from abstracts.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/mlech26l/ncps">ncps</a> (Apache-2.0; PyTorch and TensorFlow) and the <a href="https://github.com/raminmh/CfC">reference CfC code</a>; the heart-rate recordings are public (<a href="https://archive.physionet.org/physiobank/database/ctu-uhb-ctgdb/">CTU-UHB</a>, non-commercial use).</p>
+<p><strong>What the lab could test.</strong> Train CfC, LTC, GRU and LSTM on a damped oscillator at regular intervals and test on widened gaps, with true time steps given only to the continuous-time models.</p>
+<p>Checked 26 December 2026.</p>
 </main>
 <footer class="notefoot">
 <nav class="adjacent">

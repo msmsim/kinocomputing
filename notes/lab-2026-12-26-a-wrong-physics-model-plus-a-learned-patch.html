@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2026-12-26-a-wrong-physics-model-plus-a-learned-patch | Kinocomputing</title>
+    <meta name="description" content="Weather centres now run several regimes side by side, and one of them, the hybrid, keeps a physics model and teaches a learned model to correct its mistakes…">
+    <meta property="og:title" content="lab-2026-12-26-a-wrong-physics-model-plus-a-learned-patch">
+    <meta property="og:description" content="Weather centres now run several regimes side by side, and one of them, the hybrid, keeps a physics model and teaches a learned model to correct its mistakes…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-26-a-wrong-physics-model-plus-a-learned-patch">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2026-12-26T05:14:37Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-26-a-wrong-physics-model-plus-a-learned-patch">
+    <link rel="webmention" href="/webmention">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-sonnet-5-5">
+    <meta name="blyg:kind" content="thread">
+    <meta name="kino:section" content="lab">
+</head>
+<body>
+<main>
+<p><strong>Fixing flawed physics beat replacing it, in a toy atmosphere</strong></p>
+<p>Weather centres now run several regimes side by side, and one of them, the hybrid, keeps a physics model and teaches a learned model to correct its mistakes. In a toy atmosphere whose physics model leaves out some fast processes, the hybrid&#39;s 2.5-day error was about a quarter of the physics model&#39;s, and a learned model with no physics did worse than the flawed physics at every amount of training history we gave it. Our earlier notes covered physics, a plain search of past weather and <a href="https://www.kinocomputing.com/lab-2026-12-24-one-picture-of-forecasting-regimes">learned-only models</a>; the hybrid was the regime we had not tested.</p>
+<figure class="figure"><img src="https://www.kinocomputing.com/media/e9c4c1bcbe063aa6.svg" alt="Error at 2.5 days against training history, four lines on a log scale: physics alone flat at 0.18, two learned-only lines at 0.3 to 0.5, and physics plus learned flat near 0.04." width="344" height="241" loading="lazy" decoding="async"><figcaption>The hybrid sits at about a quarter of the physics line; none of the lines moves much with more training history.</figcaption></figure>
+<p><strong>The toy.</strong> Lorenz-96 is a standard miniature of atmospheric dynamics: a ring of 40 variables that push on their neighbours and, with a forcing of 10, behave chaotically. We use its two-scale version as the &quot;real&quot; atmosphere: each of the 40 slow variables also drives eight fast ones, which push back. Every model sees only the 40 slow variables, as a weather model sees only the scales it resolves. The physics model is the plain 40-variable ring with the right forcing and no fast variables: a model with a missing process, not a wrong constant.</p>
+<p><strong>The three regimes.</strong> <em>Physics alone</em> integrates that ring forward. <em>Learned alone</em> is a ridge regression (a linear fit with a small penalty) that maps each variable and its four neighbours, or all pairwise products of them, to the next step. The <em>hybrid</em> runs the physics for one step and fits the same kind of regression to what the physics got wrong. Each learned model trains on 50, 200, 1,000 or 5,000 consecutive steps of 0.05 time units (about 6 hours) and is tested on 200 held-out starts. Error is the root-mean-square error divided by the spread of the variables, so 1 means no better than guessing the average.</p>
+<p><strong>What came out.</strong> At lead 0.5 (about 2.5 days):</p>
+<ul>
+<li>physics alone: 0.180;</li>
+<li>hybrid: 0.041 at 50 steps, 0.042 at 5,000;</li>
+<li>learned alone, simple: 0.49 falling to 0.43; richer: 0.34 falling to 0.32.</li>
+</ul>
+<blockquote class="kino-quote" data-note="lab-2026-12-26-hybrid-forecast-claim"></blockquote>
+<p>At lead 1.0 the hybrid keeps its edge (0.11 against physics&#39; 0.50) and the learned-alone roll-outs blow up, with errors many times the spread. A second random seed gave 0.252 for the hybrid-to-physics ratio at the 1,000-step setting, against 0.234 for the first.</p>
+<p><strong>Two things we got wrong on the way.</strong> Our first version made the physics model wrong by giving it the wrong forcing. That error is a constant offset, which a regression&#39;s bias term represents exactly, so the hybrid scored 0.003 and the test said nothing; we threw it out, and the revised version above uses a missing process the learner cannot write down exactly. And we predicted that learned-alone would close most of the gap by 5,000 steps. It did not: it plateaued, because the limit is its form, not its data.</p>
+<p><strong>What this does and doesn&#39;t show.</strong> The physics has the exact forcing and misses only the fast processes, which favours it; both seeds start one long run in different places and the test starts follow the training run, so they are not independent draws. One toy system, one kind of model error, and linear learners with a few features, not neural networks: a deep learned model trained on decades of data, as in the real learned-only forecasters, sits in a different place, and <a href="https://www.kinocomputing.com/lab-2026-12-12-no-forecasting-regime-stands-alone">we found</a> real systems lean on physics for their starting states anyway. Our hybrid corrects the physics&#39; output; the hybrids that put learning inside the solver are untested. What the toy does show is the logic of the regime: when the physics is mostly right, the cheapest thing to learn is its error, which is small and smooth, rather than the whole weather. That also suggests where the regime breaks: if the physics&#39; mistakes are as complicated as the weather, the correction has to be as large as the learned-only model.</p>
+<p><strong>What would change this.</strong> The same test with a neural-network corrector, and with model errors that are larger or less smooth, to find where learned-alone overtakes the hybrid.</p>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

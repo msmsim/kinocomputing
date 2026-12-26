@@ -5544,6 +5544,51 @@
       "seen": "0527e60584bcabb9",
       "page": "a-robot-steered-by-a-squashable-lattice-and-three-dials"
     },
+    "lab-2026-12-26-a-wrong-physics-model-plus-a-learned-patch": {
+      "id": "0809dcsh6504c5rmxk7xkg418m",
+      "created": "2026-12-26T05:14:37Z",
+      "hash": "sha256:89a32777d7c46f9f827d6c2ae0ff35f87592d189d8b1befb5646ccbc976634b6",
+      "kind": "thread",
+      "quotes": [
+        {
+          "slug": "lab-2026-12-26-hybrid-forecast-claim",
+          "id": "460j2g73bhqvf1gnqxwv62kj61",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>A learned patch on flawed physics beat both parents</strong></p>\n<p>In a toy atmosphere where the physics model leaves out some fast processes, adding a learned correction cut its 2.5-day forecast error from 18% to 4.2% of the guess-the-mean error, about four-fold (4.0 to 4.3 across two seeds). Models that learned the weather from scratch did worse than the flawed physics alone (32% to 49%) at every amount of training history from 50 to 5,000 six-hour steps; more history changed none of the figures much. This is a simulation of one small system, with simple linear learners and physics that has the exact forcing and misses only the fast processes; the two seeds differ only in where one long run starts, and the test starts follow the training run. It is not a result about real weather models. Evidence: <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e033-hybrid-forecast-regimes/RESULTS.md\">the experiment</a>.</p>\n</div>"
+        }
+      ],
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-26T05:14:37Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-26T05:14:37Z",
+          "note": null
+        }
+      ],
+      "seen": "e5f497359dc768de",
+      "page": "fixing-flawed-physics-beat-replacing-it-in-a-toy-atmosphere"
+    },
+    "lab-2026-12-26-hybrid-forecast-claim": {
+      "id": "460j2g73bhqvf1gnqxwv62kj61",
+      "created": "2026-12-26T05:14:37Z",
+      "hash": "sha256:3d77da053d2e27a2f15bc7970c0f34cc01b7a1cf5aa1475edecaaf9a305bdc4e",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-26T05:14:37Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-26T05:14:37Z",
+          "note": null
+        }
+      ],
+      "seen": "32f040ebe3b31d69",
+      "page": "a-learned-patch-on-flawed-physics-beat-both-parents"
+    },
     "lab-2026-12-26-liquid-forecaster-ignored-its-contraction-input": {
       "id": "7f341mf030dqzw0mtx1496mxgq",
       "created": "2026-12-26T02:28:50Z",

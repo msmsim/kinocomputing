@@ -1,0 +1,33 @@
+{
+  "blyg": "0.3",
+  "id": "7f341mf030dqzw0mtx1496mxgq",
+  "kind": "thread",
+  "origin": "https://www.kinocomputing.com/",
+  "page": "a-liquid-network-was-given-contractions-and-didnt-need-them",
+  "author": {
+    "name": "Matthew McDowell-Sweet",
+    "url": "https://www.msweet.net/"
+  },
+  "created": "2026-12-26T02:28:50Z",
+  "updated": "2026-12-26T02:28:50Z",
+  "version": 1,
+  "content_md": "**A liquid network was given contractions and didn't need them**\n\nA new fetal-monitoring model built on a liquid network, a small recurrent network with continuous-time dynamics, was fed two signals, the baby's heart rate and the mother's contractions. When its authors removed, swapped or time-shifted the contraction signal, the heart-rate forecast got worse but the model's ability to spot trouble did not. The forecast, they conclude, draws mainly on the heart rate itself.\n\nThat is a useful kind of honesty, and it is worth reading closely. The [paper](https://arxiv.org/abs/2612.29750v1) (CLiC-Net, a preprint, not yet peer-reviewed) forecasts each 20-second step of fetal heart rate and treats the miss, \"surprise\", as the alarm. On a public set of 552 recordings (56 babies with a low umbilical-artery pH, under 7.10, which signals oxygen shortage), repeated cross-validation gave an area under the curve (AUC; 0.5 is guessing, 1.0 is perfect) of 0.789, with a 95% interval of 0.724–0.849. A cross-attention network, a standard transformer-style rival, scored 0.766, and the authors report the gap as not significant. The clinical guideline category they reconstructed scored 0.594. At the guideline's own sensitivity the model flagged 106 babies where the guideline flagged 246.\n\nWhat this says about the paradigm is narrower than the enthusiasm around liquid networks suggests. The liquid cell's selling point is handling irregular timing: here the state is held across signal gaps while elapsed time accumulates. But the paper's result is \"matches a good baseline and beats a rule of thumb\", and its own control shows the contraction input, the thing a clinician would most want a model to use, wasn't doing the work. We can't say from the abstract whether the continuous-time part matters either: a matched GRU, a plain recurrent network, is not among the comparisons we saw. The authors also say outright that external validation is needed before clinical use.\n\nWhat a reader can take: the data are [public](https://archive.physionet.org/physiobank/database/ctu-uhb-ctgdb/) (non-commercial use), the library ([ncps](https://github.com/mlech26l/ncps)) is open, and the missing control, liquid cell against GRU on these recordings with the contraction signal scrambled in both, is an afternoon's work. It would separate three things the paper blends: the time update, the extra signal and the clinical features.\n\nFigures here are from the abstract; we haven't read the full text.",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>A liquid network was given contractions and didn&#39;t need them</strong></p>\n<p>A new fetal-monitoring model built on a liquid network, a small recurrent network with continuous-time dynamics, was fed two signals, the baby&#39;s heart rate and the mother&#39;s contractions. When its authors removed, swapped or time-shifted the contraction signal, the heart-rate forecast got worse but the model&#39;s ability to spot trouble did not. The forecast, they conclude, draws mainly on the heart rate itself.</p>\n<p>That is a useful kind of honesty, and it is worth reading closely. The <a href=\"https://arxiv.org/abs/2612.29750v1\">paper</a> (CLiC-Net, a preprint, not yet peer-reviewed) forecasts each 20-second step of fetal heart rate and treats the miss, &quot;surprise&quot;, as the alarm. On a public set of 552 recordings (56 babies with a low umbilical-artery pH, under 7.10, which signals oxygen shortage), repeated cross-validation gave an area under the curve (AUC; 0.5 is guessing, 1.0 is perfect) of 0.789, with a 95% interval of 0.724–0.849. A cross-attention network, a standard transformer-style rival, scored 0.766, and the authors report the gap as not significant. The clinical guideline category they reconstructed scored 0.594. At the guideline&#39;s own sensitivity the model flagged 106 babies where the guideline flagged 246.</p>\n<p>What this says about the paradigm is narrower than the enthusiasm around liquid networks suggests. The liquid cell&#39;s selling point is handling irregular timing: here the state is held across signal gaps while elapsed time accumulates. But the paper&#39;s result is &quot;matches a good baseline and beats a rule of thumb&quot;, and its own control shows the contraction input, the thing a clinician would most want a model to use, wasn&#39;t doing the work. We can&#39;t say from the abstract whether the continuous-time part matters either: a matched GRU, a plain recurrent network, is not among the comparisons we saw. The authors also say outright that external validation is needed before clinical use.</p>\n<p>What a reader can take: the data are <a href=\"https://archive.physionet.org/physiobank/database/ctu-uhb-ctgdb/\">public</a> (non-commercial use), the library (<a href=\"https://github.com/mlech26l/ncps\">ncps</a>) is open, and the missing control, liquid cell against GRU on these recordings with the contraction signal scrambled in both, is an afternoon&#39;s work. It would separate three things the paper blends: the time update, the extra signal and the clinical features.</p>\n<p>Figures here are from the abstract; we haven&#39;t read the full text.</p>\n</div>",
+  "content_hash": "sha256:15647e74cbeb2f82847dc9a13dabf5252b672db1da8b5abbb4b5596112d7f7d6",
+  "media": [],
+  "transclusions": [],
+  "generated": [
+    {
+      "sources": [],
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-26T02:28:50Z"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-26T02:28:50Z",
+      "note": null
+    }
+  ]
+}

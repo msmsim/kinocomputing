@@ -2738,10 +2738,10 @@
     "lab-2026-11-30-paradigm-active-inference": {
       "id": "23thk8yt9tm9q8dske5p5tbp3h",
       "created": "2026-11-30T17:25:02Z",
-      "hash": "sha256:56ab470af2b5ad27794c41d0ca503be951b44f255eb3f237f40e75b14d7b2757",
+      "hash": "sha256:96f392d07fb8c643ef66437fe9b94fb4e871aed7e58e97b81e707ac59643f41b",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-12T02:38:07Z"
+        "at": "2026-12-26T02:28:50Z"
       },
       "changelog": [
         {
@@ -2753,9 +2753,14 @@
           "version": 2,
           "at": "2026-12-12T02:38:07Z",
           "note": "Added December robustness and navigation results, and open libraries; the engineering case is stronger under noise, with higher per-decision compute."
+        },
+        {
+          "version": 3,
+          "at": "2026-12-26T02:28:50Z",
+          "note": "Checked from 12 December; added a December critique of the theory's account of perception and a hospital-triage modelling paper, plus a third open library. The measured results are unchanged."
         }
       ],
-      "seen": "e57b727c74a9a734",
+      "seen": "787fe5bb73585f6a",
       "page": "active-inference-good-agents-unproven-law-of-biology"
     },
     "lab-2026-11-30-paradigm-slime-mould-chemical": {
@@ -2913,10 +2918,10 @@
     "lab-2026-12-01-paradigm-embodied-cognition": {
       "id": "71jajh9gpn8wqtpxedfp1pp01c",
       "created": "2026-12-01T02:27:16Z",
-      "hash": "sha256:846434d2740118923d42564e5f8e14be1ecb3e2a958364d087f7df12f583d82b",
+      "hash": "sha256:295f13197997217fd6410598f7b20a44f49544ad00aac3f20088aa56657d2ca6",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-14T02:31:10Z"
+        "at": "2026-12-26T02:28:50Z"
       },
       "changelog": [
         {
@@ -2928,18 +2933,23 @@
           "version": 2,
           "at": "2026-12-14T02:31:10Z",
           "note": "Added two conference results from 9 December (a soft panel sensing an obstacle through its own dynamics; a simulated hopper) and more open code; the pneumatic-arm and origami numbers are unchanged."
+        },
+        {
+          "version": 3,
+          "at": "2026-12-26T02:28:50Z",
+          "note": "Added a December robot that navigates with no digital processor in its feedback loop; the earlier numbers are unchanged."
         }
       ],
-      "seen": "5776c056c2b1e371",
+      "seen": "139275dcba979107",
       "page": "morphological-computation-letting-a-soft-body-do-part-of-the"
     },
     "lab-2026-12-01-paradigm-liquid-networks": {
       "id": "5xyxh4yq5aws9rv0a7gxkfyfb5",
       "created": "2026-12-01T02:27:16Z",
-      "hash": "sha256:fa2111768c4ba38409cf9af435b47b08903e82508ae91defe081e4b5595641c1",
+      "hash": "sha256:9e431285eb4ae97fc57f8a2f06691c30974742d2ad0fba2db959b4650c6645fd",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-12T02:38:07Z"
+        "at": "2026-12-26T02:28:50Z"
       },
       "changelog": [
         {
@@ -2951,9 +2961,14 @@
           "version": 2,
           "at": "2026-12-12T02:38:07Z",
           "note": "Shortened to fit the length limit and updated with December results, including a public correction of an inflated benchmark claim."
+        },
+        {
+          "version": 3,
+          "at": "2026-12-26T02:28:50Z",
+          "note": "Added two December results, one on a quadrotor and one on fetal heart-rate monitoring, and a public clinical dataset; the earlier evidence is unchanged."
         }
       ],
-      "seen": "13ad968179d21e54",
+      "seen": "98a9f8c5b122dfb2",
       "page": "liquid-neural-networks-small-continuous-time-models-with-mix"
     },
     "lab-2026-12-01-paradigm-mortal-computation": {
@@ -5509,6 +5524,44 @@
       ],
       "seen": "b343a7e91e8bffa7",
       "page": "a-steady-trickle-of-lessons-beat-scheduled-retraining"
+    },
+    "lab-2026-12-26-a-robot-steered-by-resistors-and-a-lattice": {
+      "id": "0dn6n6np9e9xkgq3sb77xpqeyh",
+      "created": "2026-12-26T02:28:50Z",
+      "hash": "sha256:a8190fae8a3b557afdf149d7d434fa91b84f0d6c5e693dad41490735aa3e1a87",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-26T02:28:50Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-26T02:28:50Z",
+          "note": null
+        }
+      ],
+      "seen": "0527e60584bcabb9",
+      "page": "a-robot-steered-by-a-squashable-lattice-and-three-dials"
+    },
+    "lab-2026-12-26-liquid-forecaster-ignored-its-contraction-input": {
+      "id": "7f341mf030dqzw0mtx1496mxgq",
+      "created": "2026-12-26T02:28:50Z",
+      "hash": "sha256:15647e74cbeb2f82847dc9a13dabf5252b672db1da8b5abbb4b5596112d7f7d6",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-26T02:28:50Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-26T02:28:50Z",
+          "note": null
+        }
+      ],
+      "seen": "bb0f0c3668e46085",
+      "page": "a-liquid-network-was-given-contractions-and-didnt-need-them"
     }
   }
 }

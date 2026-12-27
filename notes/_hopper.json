@@ -2,6 +2,60 @@
   "updated": "2026-12-27",
   "items": [
     {
+      "id": "r-0f6102252e",
+      "url": "https://doi.org/10.1016/j.neuron.2023.02.009",
+      "title": "A response to claims of emergent intelligence and sentience in a dish",
+      "site": "doi.org",
+      "added": "2026-12-27",
+      "from": "lab",
+      "paradigms": [],
+      "why": "Thirty neuroscientists' published objection to the DishBrain paper's claims of intelligence and sentience, with the authors' reply in the same issue.",
+      "used_in": [
+        "lab-2026-12-27-dishbrain-pong-fits-an-older-story"
+      ]
+    },
+    {
+      "id": "r-232a6a99f0",
+      "url": "https://doi.org/10.1016/j.neuron.2022.09.001",
+      "title": "In vitro neurons learn and exhibit sentience when embodied in a simulated game-world",
+      "site": "doi.org",
+      "added": "2026-12-27",
+      "from": "lab",
+      "paradigms": [],
+      "why": "The DishBrain paper: cultured neurons on an electrode chip lengthened Pong rallies within 20-minute sessions under closed-loop feedback. Open access; read the methods before the headline.",
+      "used_in": [
+        "lab-2026-12-27-dishbrain-pong-fits-an-older-story",
+        "lab-2026-12-27-dishbrain-pong-claim"
+      ]
+    },
+    {
+      "id": "r-f673865c60",
+      "url": "https://doi.org/10.1523/jneurosci.21-22-08782.2001",
+      "title": "Learning in Networks of Cortical Neurons",
+      "site": "doi.org",
+      "added": "2026-12-27",
+      "from": "lab",
+      "paradigms": [],
+      "why": "Shahaf and Marom's 2001 culture-learning protocol: stimulate until the target response appears, then stop. The plainer account of learning in a dish, two decades before Pong.",
+      "used_in": [
+        "lab-2026-12-27-dishbrain-pong-fits-an-older-story",
+        "lab-2026-12-27-dishbrain-pong-claim"
+      ]
+    },
+    {
+      "id": "r-aa5948dde3",
+      "url": "https://doi.org/10.1371/journal.pone.0008871",
+      "title": "The Effect of Slow Electrical Stimuli to Achieve Learning in Cultured Networks of Rat Cortical Neurons",
+      "site": "doi.org",
+      "added": "2026-12-27",
+      "from": "lab",
+      "paradigms": [],
+      "why": "A careful repeat of the 2001 culture-learning protocol: half the cultures showed the learning curve, and stimulation changed the networks either way. A lesson in how variable dish learning is.",
+      "used_in": [
+        "lab-2026-12-27-dishbrain-pong-fits-an-older-story"
+      ]
+    },
+    {
       "id": "r-3449ad60fb",
       "url": "https://arxiv.org/abs/2612.29750v1",
       "title": "A Liquid Neural Network That Learns Expectation and Surprise for Fetal Heart Rate Deceleration Detection",

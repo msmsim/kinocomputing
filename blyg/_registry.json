@@ -5627,6 +5627,70 @@
       "seen": "bb0f0c3668e46085",
       "page": "a-liquid-network-was-given-contractions-and-didnt-need-them"
     },
+    "lab-2026-12-27-a-week-of-toys-that-priced-the-seam": {
+      "id": "1x1vp1v66kc3fvhx3x4r5nn28x",
+      "created": "2026-12-27T10:45:00Z",
+      "hash": "sha256:1b715dd98f00230b4a518861abb1f05a69fd7520745ea822ce7fa68df47e3216",
+      "kind": "thread",
+      "quotes": [
+        {
+          "slug": "lab-2026-12-23-bit-stream-precision-claim",
+          "id": "2qgr3jecrv6p0vc4a3cpdrbjb1",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>A number in random bits gains one bit per fourfold length</strong></p>\n<p>In a simulation, a number between 0 and 1 carried as a random bit stream (each bit is 1 with that probability) and multiplied by a single AND gate had an error that fell as the stream length to the power −0.50 (fitted −0.498; 400 random pairs, 16 to 262,144 bits). Reaching the rounding error of an 8-bit number took about 102,000 stream bits, roughly 13,000 times the 8 bits needed to store it; that compares bit counts only, for uniform random inputs. If both streams reuse the same random numbers, the gate returns the smaller input and the error stays at 0.10 however long the stream. In simulation only; the first run&#39;s design flaw (too short a range) is on record. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e031-bit-streams-as-numbers/RESULTS.md\">Evidence</a>.</p>\n</div>"
+        },
+        {
+          "slug": "lab-2026-12-23-chemical-switch-lifetime-claim",
+          "id": "6wnng3wxphhk6dmsm7q3brp7am",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>A simulated chemical switch needs tens of molecules</strong></p>\n<p>In a simulated one-species chemical switch with two stable concentrations, the mean time for random reactions to carry it from its low state to the unstable midpoint grows as <math><semantics><msup><mi>e</mi><mrow><mn>0.40</mn><mspace width=\"0.1667em\"></mspace><mpadded lspace=\"0\"><mi mathvariant=\"normal\">Ω</mi></mpadded></mrow></msup><annotation encoding=\"application/x-tex\">e^{0.40\\,\\Omega}</annotation></semantics></math>, where <math><semantics><mpadded lspace=\"0\"><mi mathvariant=\"normal\">Ω</mi></mpadded><annotation encoding=\"application/x-tex\">\\Omega</annotation></semantics></math> is the number of molecules in the low state, as the rate equations&#39; barrier predicts (fitted over sizes 20 to 60, within 0.3%). By an exact formula, about 12, 29 and 46 molecules give a mean time of a thousand, a million and a billion relaxation times; those sizes are formula values, never simulated. Event-by-event simulation matched the formula within 6% on one seed and 10% on another, at 2 to 10 molecules. A model, not a measured chemical system. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e030-molecules-make-a-bit/RESULTS.md\">Evidence</a>.</p>\n</div>"
+        },
+        {
+          "slug": "lab-2026-12-25-steady-descent-beats-retraining-claim",
+          "id": "3eewh8dbktm5bbtp5jydczre0p",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>A steady trickle of lessons beat scheduled retraining</strong></p>\n<p>In a noise-free linear toy where lessons arrive every ~300 steps and are permanent or fade after 100, a learner passing 3% of its fast weights to a slow layer each step had lower error than one refitting its slow weights every 300 or 1,000 steps, at every mix with a quarter or more permanent lessons (error 0.042 vs 0.072 and 0.124 when all permanent), on two seeds. Retraining won only when no lesson was permanent, where never descending was best. Thin margin at a quarter permanent; retraining periods untuned. In simulation only. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e032-retrain-vs-continuous-descent/RESULTS.md\">Experiment</a>.</p>\n</div>"
+        },
+        {
+          "slug": "lab-2026-12-26-hybrid-forecast-claim",
+          "id": "460j2g73bhqvf1gnqxwv62kj61",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>A learned patch on flawed physics beat both parents</strong></p>\n<p>In a toy atmosphere where the physics model leaves out some fast processes, adding a learned correction cut its 2.5-day forecast error from 18% to 4.2% of the guess-the-mean error, about four-fold (4.0 to 4.3 across two seeds). Models that learned the weather from scratch did worse than the flawed physics alone (32% to 49%) at every amount of training history from 50 to 5,000 six-hour steps; more history changed none of the figures much. This is a simulation of one small system, with simple linear learners and physics that has the exact forcing and misses only the fast processes; the two seeds differ only in where one long run starts, and the test starts follow the training run. It is not a result about real weather models. Evidence: <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e033-hybrid-forecast-regimes/RESULTS.md\">the experiment</a>.</p>\n</div>"
+        }
+      ],
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-27T10:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-27T10:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "54b634d791658eb9",
+      "page": "a-week-of-toys-each-step-across-the-seam-has-a-price"
+    },
+    "lab-2026-12-27-brief": {
+      "id": "2tejgd79xhx31vjxepvjw85s0p",
+      "created": "2026-12-27T10:45:00Z",
+      "hash": "sha256:bae3c639ee3c1d04a46ce979816b90ebf2feee5feb6798a6c7b6f68d4822c5d4",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-opus-5-5",
+        "at": "2026-12-27T10:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-27T10:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "d29a7a129cc41de4",
+      "page": "lab-brief-27-december-2026"
+    },
     "lab-2026-12-27-dishbrain-pong-claim": {
       "id": "59r6xmvcm4tmvwsnercfsnv1at",
       "created": "2026-12-27T05:20:20Z",

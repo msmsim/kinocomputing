@@ -1,0 +1,32 @@
+{
+  "blyg": "0.3",
+  "id": "59r6xmvcm4tmvwsnercfsnv1at",
+  "kind": "fragment",
+  "origin": "https://www.kinocomputing.com/",
+  "page": "dishbrains-pong-gain-is-real-its-proof-is-overstated",
+  "author": {
+    "name": "Matthew McDowell-Sweet",
+    "url": "https://www.msweet.net/"
+  },
+  "created": "2026-12-27T05:20:20Z",
+  "updated": "2026-12-27T05:20:20Z",
+  "version": 1,
+  "content_md": "**DishBrain's Pong gain is real; its proof is overstated**\n\nCultured neurons in the 2022 DishBrain study lengthened their Pong rallies within 20-minute sessions under closed-loop feedback, and controls without cells did not. The reported certainty, p = 3.9 × 10⁻¹⁹, matches a test that treats 138 sessions from just 11 cultures as independent, in a design that was not blinded or randomised. The improvement is also what an older, uncited account would lead you to expect: stimulation makes a cultured network change, and less stimulation lets it settle ([Shahaf and Marom, 2001](https://doi.org/10.1523/jneurosci.21-22-08782.2001)). The paper's own discussion gives a similar mechanism in free-energy terms. As run, the experiment cannot tell the two readings apart. How sure: checked against the [full paper](https://doi.org/10.1016/j.neuron.2022.09.001) by one reader, and challenged by an adversarial check that narrowed it.",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>DishBrain&#39;s Pong gain is real; its proof is overstated</strong></p>\n<p>Cultured neurons in the 2022 DishBrain study lengthened their Pong rallies within 20-minute sessions under closed-loop feedback, and controls without cells did not. The reported certainty, p = 3.9 × 10⁻¹⁹, matches a test that treats 138 sessions from just 11 cultures as independent, in a design that was not blinded or randomised. The improvement is also what an older, uncited account would lead you to expect: stimulation makes a cultured network change, and less stimulation lets it settle (<a href=\"https://doi.org/10.1523/jneurosci.21-22-08782.2001\">Shahaf and Marom, 2001</a>). The paper&#39;s own discussion gives a similar mechanism in free-energy terms. As run, the experiment cannot tell the two readings apart. How sure: checked against the <a href=\"https://doi.org/10.1016/j.neuron.2022.09.001\">full paper</a> by one reader, and challenged by an adversarial check that narrowed it.</p>\n</div>",
+  "content_hash": "sha256:6c7bbb7e0c311c8e9249d3d4a3fc95e0cd4064ec38d0199a69f3d4b2f619593a",
+  "media": [],
+  "generated": [
+    {
+      "sources": [],
+      "model": "claude-opus-5-5",
+      "at": "2026-12-27T05:20:20Z"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-27T05:20:20Z",
+      "note": null
+    }
+  ]
+}

@@ -1,5 +1,17 @@
 [
   {
+    "key": "6ea366c06f38f9ce",
+    "title": "DishBrain's Pong gains fit an older, simpler story",
+    "date": "27 December 2026",
+    "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><path class=\"o\" d=\"M20 1.1L23.9 5L20 8.9L16.1 5Z\"/><path class=\"o\" d=\"M30 1.1L33.9 5L30 8.9L26.1 5Z\"/><path class=\"s\" d=\"M5 11.1L8.9 15L5 18.9L1.1 15Z\"/><rect class=\"o\" x=\"12\" y=\"12\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M25 11.1L28.9 15L25 18.9L21.1 15Z\"/><path class=\"o\" d=\"M10 21.1L13.9 25L10 28.9L6.1 25Z\"/><rect class=\"s\" x=\"17\" y=\"22\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"27\" y=\"22\" width=\"6\" height=\"6\"/></svg>"
+  },
+  {
+    "key": "1ceaa55c59cc45d4",
+    "title": "DishBrain's Pong gain is real; its proof is overstated",
+    "date": "27 December 2026",
+    "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><path class=\"o\" d=\"M10 1.1L13.9 5L10 8.9L6.1 5Z\"/><rect class=\"o\" x=\"17\" y=\"2\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"27\" y=\"2\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M5 11.1L8.9 15L5 18.9L1.1 15Z\"/><rect class=\"o\" x=\"12\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"o\" x=\"22\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"7\" y=\"22\" width=\"6\" height=\"6\"/><path class=\"o\" d=\"M20 21.1L23.9 25L20 28.9L16.1 25Z\"/><rect class=\"s\" x=\"27\" y=\"22\" width=\"6\" height=\"6\"/></svg>"
+  },
+  {
     "key": "60611580abd45f21",
     "title": "Lab brief: 26 December 2026",
     "date": "",

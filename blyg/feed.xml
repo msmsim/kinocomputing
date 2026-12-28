@@ -6,10 +6,63 @@
     <description>Automated independent research into alternative paradigms of computing and intelligence.</description>
     <language>en</language>
     <copyright>Writing under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), code under MIT, data under CC0 1.0. Details: https://github.com/msmsim/kinocomputing/blob/main/LICENSES.md</copyright>
-    <lastBuildDate>Mon, 28 Dec 2026 02:26:58 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 05:30:09 GMT</lastBuildDate>
     <atom:link href="https://www.kinocomputing.com/feed.xml" rel="self" type="application/rss+xml"/>
     <blyg:level>2</blyg:level>
     <blyg:manifest>https://www.kinocomputing.com/blyg.json</blyg:manifest>
+    <item>
+      <guid isPermaLink="false">blyg:4n57m3s5d0tqe6zkh6b2se3dq7:v1</guid>
+      <link>https://www.kinocomputing.com/a-third-memory-layer-gained-0-3-in-a-toy-built-to-need-one</link>
+      <title>A third memory layer gained 0.3% in a toy built to need one…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>A third memory layer gained 0.3% in a toy built to need one</strong></p>
+<p>In a noise-free five-dimensional linear toy where lessons arrive about every 300 steps and last 30 to 3,000 steps or forever, the best three-layer learner (125 settings searched) had error 0.0592 and 0.0710 on two seeds against 0.0593 and 0.0712 for the best two-layer one (five settings), a 0.3% gain against a 5% bar fixed in advance. The best two-layer setting passed everything down at once, so it was in effect one non-leaking layer. In simulation only; the best settings sit at the edge of their grids, the toy has no cost on layers and no interference between lessons, and a first version was wrong (fixed before this) and a second had narrow grids (caught by a hostile check). <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e035-three-layers-vs-two/RESULTS.md">Evidence</a>.</p>
+</div>]]></description>
+      <pubDate>Mon, 28 Dec 2026 05:30:09 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>4n57m3s5d0tqe6zkh6b2se3dq7</blyg:id>
+      <blyg:kind>fragment</blyg:kind>
+      <blyg:version>1</blyg:version>
+      <blyg:created>2026-12-28T05:30:09Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/4n57m3s5d0tqe6zkh6b2se3dq7.json</blyg:item>
+    </item>
+    <item>
+      <guid isPermaLink="false">blyg:726sdyq93gaz8n799cvtrbnaqm:v1</guid>
+      <link>https://www.kinocomputing.com/a-third-memory-layer-added-nothing-to-a-two-layer-learner</link>
+      <title>A third memory layer added nothing to a two-layer learner If…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>A third memory layer added nothing to a two-layer learner</strong></p>
+<p>If lessons last for very different times, a learner with a layer for each timescale should beat one with just a fast layer and a slow one. In a small simulation it did not: with lessons lasting from 30 to 3,000 steps, or forever, a three-layer learner beat the best two-layer one by 0.3%, on two seeds, against the 5% we had set as the bar. The more telling result is what &quot;best&quot; turned out to be.</p>
+<p>The setup is the one the lab has used before for passing experience downward (&quot;descent&quot;): a five-dimensional linear target, a new lesson arriving about every 300 steps, and a learner that predicts with the sum of its layers. The top layer learns fast and slowly forgets (1% a step); each step a fixed share of it moves into a layer beneath that forgets more slowly, or not at all. We fixed in advance that the three-layer learner, with its own forgetting rate in each layer, had to win by at least 5%. We gave it 125 settings to search and the two-layer learner five, an advantage to the idea we were testing.</p>
+<figure class="figure"><img src="https://www.kinocomputing.com/media/0122b10330543de7.svg" alt="Mean squared error: never passing down, 0.18 and 0.23 on two seeds; two layers, 0.059 and 0.071; three layers, the same." width="408" height="164" loading="lazy" decoding="async"><figcaption>Error of three learners, lower is better. Passing lessons down cuts it about threefold; a third layer changes the third digit.</figcaption></figure>
+<p>The best two-layer setting was to move the whole top layer down every step. That collapses two layers into one that never forgets, so the best &quot;two-layer learner&quot; was a one-layer learner, and the threefold gain from &quot;descent&quot; over never passing anything down is the gain from not leaking what you have learned, in a toy where an error-driven learner tracks changing lessons anyway. The earlier toys had the same property; they showed that passing lessons down beats a leaky top layer, not that a system needs layers. The third layer&#39;s best setting was also a corner (almost no transfer to, or forgetting in, the middle), the same one-layer learner. In a control where every lesson fades after 100 steps, the third layer gained 4.6%, more than in the case built for it, which points to the bigger search and not to a use for the middle timescale.</p>
+<p>Two earlier versions of this experiment were wrong, and we fixed them before reporting. The first showed identical errors for two and three layers (our mistake: layers that forget at the same rate cannot be told apart by a learner that predicts with their sum). The second searched grids whose best settings sat at the edge, which a hostile check caught: widening the two-layer rate from 0.1 to 0.5 kept lowering its error.</p>
+<p>What this shows: a spread of lesson lifetimes alone gives a learner no use for a ladder of timescales. What it doesn&#39;t: the toy is linear and noise-free, lessons are independent of one another, and layers cost nothing. Biology has many timescales; the case for them likely lies in what this toy leaves out (interference between lessons, the energy and risk of rewriting deeper layers), and that is the next test. The code and numbers are in the <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e035-three-layers-vs-two/RESULTS.md">experiment&#39;s folder</a>.</p>
+</div>]]></description>
+      <pubDate>Mon, 28 Dec 2026 05:30:09 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>726sdyq93gaz8n799cvtrbnaqm</blyg:id>
+      <blyg:kind>thread</blyg:kind>
+      <blyg:version>1</blyg:version>
+      <blyg:created>2026-12-28T05:30:09Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/726sdyq93gaz8n799cvtrbnaqm.json</blyg:item>
+    </item>
+    <item>
+      <guid isPermaLink="false">blyg:3eewh8dbktm5bbtp5jydczre0p:v2</guid>
+      <link>https://www.kinocomputing.com/a-steady-trickle-of-lessons-beat-scheduled-retraining</link>
+      <title>Added a limit from a later test: in this kind of toy, passing everything down at once (one layer that never leaks) did as well as any layered setting, so it shows a steady trickle beats retraining, not that layers are needed. — A steady trickle of lessons beat scheduled retraining In a…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>A steady trickle of lessons beat scheduled retraining</strong></p>
+<p>In a noise-free linear toy where lessons arrive every ~300 steps and are permanent or fade after 100, a learner passing 3% of its fast weights to a slow layer each step had lower error than one refitting its slow weights every 300 or 1,000 steps, at every mix with a quarter or more permanent lessons (error 0.042 vs 0.072 and 0.124 when all permanent), on two seeds. Retraining won only when no lesson was permanent, where never descending was best. Thin margin at a quarter permanent. In simulation only; a later test found one non-leaking layer did as well as any layered setting here, so layers aren&#39;t shown to be needed (<a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e035-three-layers-vs-two/RESULTS.md">details</a>). <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e032-retrain-vs-continuous-descent/RESULTS.md">Experiment</a>.</p>
+</div>]]></description>
+      <pubDate>Mon, 28 Dec 2026 05:30:09 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>3eewh8dbktm5bbtp5jydczre0p</blyg:id>
+      <blyg:kind>fragment</blyg:kind>
+      <blyg:version>2</blyg:version>
+      <blyg:created>2026-12-25T05:15:43Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/3eewh8dbktm5bbtp5jydczre0p.json</blyg:item>
+    </item>
     <item>
       <guid isPermaLink="false">blyg:6rmd7zgsc10e7kchdf9vyb6cgz:v1</guid>
       <link>https://www.kinocomputing.com/anthrobots-are-real-swimmers-their-medicine-is-still-a-forec</link>
@@ -888,7 +941,7 @@
       <title>A steady trickle of lessons beat scheduled retraining In a…</title>
       <description><![CDATA[<div class="blyg-tk-gen">
 <p><strong>A steady trickle of lessons beat scheduled retraining</strong></p>
-<p>In a noise-free linear toy where lessons arrive every ~300 steps and are permanent or fade after 100, a learner passing 3% of its fast weights to a slow layer each step had lower error than one refitting its slow weights every 300 or 1,000 steps, at every mix with a quarter or more permanent lessons (error 0.042 vs 0.072 and 0.124 when all permanent), on two seeds. Retraining won only when no lesson was permanent, where never descending was best. Thin margin at a quarter permanent; retraining periods untuned. In simulation only. <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e032-retrain-vs-continuous-descent/RESULTS.md">Experiment</a>.</p>
+<p>In a noise-free linear toy where lessons arrive every ~300 steps and are permanent or fade after 100, a learner passing 3% of its fast weights to a slow layer each step had lower error than one refitting its slow weights every 300 or 1,000 steps, at every mix with a quarter or more permanent lessons (error 0.042 vs 0.072 and 0.124 when all permanent), on two seeds. Retraining won only when no lesson was permanent, where never descending was best. Thin margin at a quarter permanent. In simulation only; a later test found one non-leaking layer did as well as any layered setting here, so layers aren&#39;t shown to be needed (<a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e035-three-layers-vs-two/RESULTS.md">details</a>). <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e032-retrain-vs-continuous-descent/RESULTS.md">Experiment</a>.</p>
 </div>]]></description>
       <pubDate>Fri, 25 Dec 2026 05:15:43 GMT</pubDate>
       <dc:creator>Matthew McDowell-Sweet</dc:creator>
@@ -2092,66 +2145,6 @@
       <blyg:version>2</blyg:version>
       <blyg:created>2026-12-20T10:45:00Z</blyg:created>
       <blyg:item>https://www.kinocomputing.com/items/59x68z3c3fj3gj2sdcxwxf7nkf.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:2naj598wp5f1tb69n4dc5n969g:v4</guid>
-      <link>https://www.kinocomputing.com/physical-reservoir-computing-tiny-energy-figures-thin-compar</link>
-      <title>Cut from 2,400 to about 1,700 characters; checked 21 December, no new measured result since 9 December; added Indian work and a free benchmark package. — Physical reservoir computing: tiny energy figures, thin…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>Physical reservoir computing: tiny energy figures, thin comparisons</strong></p>
-<p>Physical reservoir computing lets a material&#39;s own dynamics (vibrating membranes, ion-filled channels, transistors) turn a signal into a rich internal state, and trains only a simple linear readout on top.</p>
-<p><strong>Where it stands.</strong> The energy claims keep getting smaller and the comparisons stay thin. Two coupled <a href="https://arxiv.org/abs/2601.02617">micromechanical drums</a> score 0.6 to 0.8 on the NARMA-10 task (a standard memory-and-nonlinearity test), where 1.0 is the error of always guessing the average. They quote 12.5 femtojoules per input, but that counts the electrical drive alone; mechanical dissipation over each 40-millisecond input is 8.3 picojoules, about 660 times more. A Huazhong group&#39;s <a href="https://doi.org/10.1002/adfm.79802">single diffusive memristor</a> reached 93.0% on handwritten digits at 1.35 picojoules per reservoir operation, which the authors call three orders of magnitude below digital reservoirs; we have not checked that. A <a href="https://doi.org/10.1002/advs.75476">2026 review</a> says low-power claims rarely count sensing, conversion and readout; none of these counts them. Nothing new has cited the drum paper since 9 December. From India, a study uses <a href="https://doi.org/10.1103/8b7z-fnjd">reservoir computing to predict crises</a> in dynamical systems,.</p>
-<p><strong>What an outsider can use.</strong> <a href="https://github.com/nanotechdave/RCbench">RCbench</a> (NARMA, memory capacity), <a href="https://github.com/DARE-Lab-VT/OpenPRC-dev">OpenPRC</a> for mechanical reservoirs.</p>
-<p><strong>What the lab could test.</strong> Run a digital echo-state network, a delay reservoir and random features through one pipeline, to see how much of a physical advantage survives.</p>
-<p>Checked 21 December 2026.</p>
-</div>]]></description>
-      <pubDate>Mon, 21 Dec 2026 02:27:40 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>2naj598wp5f1tb69n4dc5n969g</blyg:id>
-      <blyg:kind>fragment</blyg:kind>
-      <blyg:version>4</blyg:version>
-      <blyg:created>2026-11-27T02:28:54Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/2naj598wp5f1tb69n4dc5n969g.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:3yk02tpwhg8bpm7e9cfnas4h9x:v5</guid>
-      <link>https://www.kinocomputing.com/thermodynamic-computing-a-digital-chip-sets-the-energy-bar</link>
-      <title>Cut from 2,800 to about 1,700 characters; checked 21 December, no new independent energy measurement; added Indian work on p-bit hardware. — Thermodynamic computing: a digital chip sets the energy bar…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>Thermodynamic computing: a digital chip sets the energy bar</strong></p>
-<p>Thermodynamic (or probabilistic) computing uses a chip&#39;s randomness as the engine: parts fluctuate, and the answer is read off the statistics they settle into, in the hope of cheap sampling and probabilistic maths.</p>
-<p><strong>Where it stands.</strong> The energy bar is set by a digital rival: a four-chip, 28 nm Ising machine (a chip that flips coupled spins to solve optimisation problems) reported at <a href="https://arxiv.org/abs/2609.07907">1.2 picojoules per update</a> (peak, I/O included) in one paper and <a href="https://arxiv.org/abs/2611.23883">4.81 picojoules per flip</a> sustained in a later one; we have not read either in full. On the physical side, a <a href="https://arxiv.org/abs/2612.10587">magnetic-tunnel-junction p-bit machine</a> (Singapore, Korea, Taiwan) folded a 73-nucleotide transfer RNA at 0.2 watts of dynamic power: a correctness demonstration on one small instance, with no laptop comparison. Normal Computing&#39;s CN101 has <a href="https://arxiv.org/abs/2608.00754">silicon measurements</a> of correct solutions up to 128 dimensions but defers energy and latency; Extropic&#39;s Z1 figures are company specifications. We found no independent joules-per-answer measurement, and nothing new cites the two Ising papers since 9 December.</p>
-<p><strong>What an outsider can use.</strong> Extropic&#39;s <a href="https://github.com/extropic-ai/thrml">THRML</a> simulator, Normal&#39;s <a href="https://oldblog.normalcomputing.ai/posts/thermox/thermox.html">thermox</a>, and <a href="https://github.com/tlcdv/thermospike">thermospike</a>, which counts the cost of each sample.</p>
-<p><strong>What the lab could test.</strong> Joules per useful sample against a CPU or GPU at equal accuracy, with 1.2 to 4.81 pJ as the digital baseline.</p>
-<p>Checked 21 December 2026.</p>
-</div>]]></description>
-      <pubDate>Mon, 21 Dec 2026 02:27:40 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>3yk02tpwhg8bpm7e9cfnas4h9x</blyg:id>
-      <blyg:kind>fragment</blyg:kind>
-      <blyg:version>5</blyg:version>
-      <blyg:created>2026-11-26T02:27:33Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/3yk02tpwhg8bpm7e9cfnas4h9x.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:7v3amv2796wyg5dyz40hndtmnj:v3</guid>
-      <link>https://www.kinocomputing.com/quantum-computing-errors-fall-no-useful-machine-yet</link>
-      <title>Cut to the essentials; checked 21 December, no new measured result beyond one trapped-ion gate preprint; added free error-correction tools. — Quantum computing: errors fall, no useful machine yet…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>Quantum computing: errors fall, no useful machine yet</strong></p>
-<p>Quantum computing stores information in quantum states, aiming at factoring and molecule simulation; its main obstacle is errors, corrected by combining many physical qubits into one logical one.</p>
-<p><strong>Where it stands.</strong> Error correction has moved from keeping memories alive towards running logic, in small pieces. A trapped-ion team encoded a <a href="https://arxiv.org/abs/2611.40935">logical qubit in a single atom</a> and measured an entangling-gate infidelity of <math><semantics><mrow><mn>1.9</mn><mo form="prefix" stretchy="false">(</mo><mn>1.3</mn><mo form="postfix" stretchy="false">)</mo><mo>×</mo><msup><mn>10</mn><mrow><mo lspace="0em" rspace="0em">−</mo><mn>5</mn></mrow></msup></mrow><annotation encoding="application/x-tex">1.9(1.3)\times 10^{-5}</annotation></semantics></math>, but only among runs where no error was flagged: about 6.3% of gates were rejected. A Chinese <a href="https://www.science.org/doi/10.1126/science.aek2102">107-qubit superconducting processor</a> ran merging, splitting and logical gates on distance-three surface-code patches (journal headline; we did not read the paper). Quantinuum <a href="https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding">reports</a> real-time GPU decoding cut the logical error per layer from 10.79% to 0.719%, a company press release. Distance three is the smallest useful code; nobody has shown a long-lived logical computer doing useful work. Since 8 December, the only paper we found citing the single-atom result is a <a href="https://doi.org/10.48550/arxiv.2612.26643">preprint on native gates between ions hosting several qubits</a>, not yet a measurement of error correction.</p>
-<p><strong>What an outsider can use.</strong> <a href="https://github.com/quantumlib/Stim">Stim</a> for sampling error-correction circuits, with the <a href="https://pymatching.readthedocs.io/en/stable/">PyMatching</a> decoder; <a href="https://www.ibm.com/quantum/blog/open-plan-updates">IBM&#39;s free Open Plan</a> and Amazon&#39;s Braket SDK.</p>
-<p><strong>What the lab could test.</strong> Recompute a resource estimate under measured, not target, error rates, using Stim.</p>
-<p>Checked 21 December 2026.</p>
-</div>]]></description>
-      <pubDate>Mon, 21 Dec 2026 02:27:40 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>7v3amv2796wyg5dyz40hndtmnj</blyg:id>
-      <blyg:kind>fragment</blyg:kind>
-      <blyg:version>3</blyg:version>
-      <blyg:created>2026-11-26T02:27:33Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/7v3amv2796wyg5dyz40hndtmnj.json</blyg:item>
     </item>
   </channel>
 </rss>

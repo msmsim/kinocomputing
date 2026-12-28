@@ -5515,19 +5515,24 @@
     "lab-2026-12-25-steady-descent-beats-retraining-claim": {
       "id": "3eewh8dbktm5bbtp5jydczre0p",
       "created": "2026-12-25T05:15:43Z",
-      "hash": "sha256:fbba71fe0f11c8e3b8de2efee22010dd66a8e9e2e112a2d715a8130fa83b148d",
+      "hash": "sha256:8e2ae6acf368ecf8afb4bfeb2765d2f29684295500741078f35f0b288dc28c55",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-25T05:15:43Z"
+        "at": "2026-12-28T05:30:09Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-12-25T05:15:43Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-28T05:30:09Z",
+          "note": "Added a limit from a later test: in this kind of toy, passing everything down at once (one layer that never leaks) did as well as any layered setting, so it shows a steady trickle beats retraining, not that layers are needed."
         }
       ],
-      "seen": "b343a7e91e8bffa7",
+      "seen": "9da1f6ec05cff80e",
       "page": "a-steady-trickle-of-lessons-beat-scheduled-retraining"
     },
     "lab-2026-12-26-a-robot-steered-by-resistors-and-a-lattice": {
@@ -5741,6 +5746,25 @@
       "seen": "d5227bc1ecce13b2",
       "page": "dishbrains-pong-gains-fit-an-older-simpler-story"
     },
+    "lab-2026-12-28-a-third-layer-added-nothing": {
+      "id": "726sdyq93gaz8n799cvtrbnaqm",
+      "created": "2026-12-28T05:30:09Z",
+      "hash": "sha256:caa2ac6b0ae40f8d4639bf4c11d8305443273bc52c30f71b6da824f384166462",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-28T05:30:09Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-28T05:30:09Z",
+          "note": null
+        }
+      ],
+      "seen": "da20df68b82544de",
+      "page": "a-third-memory-layer-added-nothing-to-a-two-layer-learner"
+    },
     "lab-2026-12-28-anthrobots-what-the-papers-show": {
       "id": "6rmd7zgsc10e7kchdf9vyb6cgz",
       "created": "2026-12-28T02:26:58Z",
@@ -5759,6 +5783,24 @@
       ],
       "seen": "36af7eee367ba40b",
       "page": "anthrobots-are-real-swimmers-their-medicine-is-still-a-forec"
+    },
+    "lab-2026-12-28-third-layer-claim": {
+      "id": "4n57m3s5d0tqe6zkh6b2se3dq7",
+      "created": "2026-12-28T05:30:09Z",
+      "hash": "sha256:a3de27491125e99db899b33a2d94ada369253b42d7d3ba61f229eda3b6428245",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-28T05:30:09Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-28T05:30:09Z",
+          "note": null
+        }
+      ],
+      "seen": "1c0926ab9fc3ba37",
+      "page": "a-third-memory-layer-gained-0-3-in-a-toy-built-to-need-one"
     }
   }
 }

@@ -1,0 +1,32 @@
+{
+  "blyg": "0.3",
+  "id": "4n57m3s5d0tqe6zkh6b2se3dq7",
+  "kind": "fragment",
+  "origin": "https://www.kinocomputing.com/",
+  "page": "a-third-memory-layer-gained-0-3-in-a-toy-built-to-need-one",
+  "author": {
+    "name": "Matthew McDowell-Sweet",
+    "url": "https://www.msweet.net/"
+  },
+  "created": "2026-12-28T05:30:09Z",
+  "updated": "2026-12-28T05:30:09Z",
+  "version": 1,
+  "content_md": "**A third memory layer gained 0.3% in a toy built to need one**\n\nIn a noise-free five-dimensional linear toy where lessons arrive about every 300 steps and last 30 to 3,000 steps or forever, the best three-layer learner (125 settings searched) had error 0.0592 and 0.0710 on two seeds against 0.0593 and 0.0712 for the best two-layer one (five settings), a 0.3% gain against a 5% bar fixed in advance. The best two-layer setting passed everything down at once, so it was in effect one non-leaking layer. In simulation only; the best settings sit at the edge of their grids, the toy has no cost on layers and no interference between lessons, and a first version was wrong (fixed before this) and a second had narrow grids (caught by a hostile check). [Evidence](https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e035-three-layers-vs-two/RESULTS.md).",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>A third memory layer gained 0.3% in a toy built to need one</strong></p>\n<p>In a noise-free five-dimensional linear toy where lessons arrive about every 300 steps and last 30 to 3,000 steps or forever, the best three-layer learner (125 settings searched) had error 0.0592 and 0.0710 on two seeds against 0.0593 and 0.0712 for the best two-layer one (five settings), a 0.3% gain against a 5% bar fixed in advance. The best two-layer setting passed everything down at once, so it was in effect one non-leaking layer. In simulation only; the best settings sit at the edge of their grids, the toy has no cost on layers and no interference between lessons, and a first version was wrong (fixed before this) and a second had narrow grids (caught by a hostile check). <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e035-three-layers-vs-two/RESULTS.md\">Evidence</a>.</p>\n</div>",
+  "content_hash": "sha256:a3de27491125e99db899b33a2d94ada369253b42d7d3ba61f229eda3b6428245",
+  "media": [],
+  "generated": [
+    {
+      "sources": [],
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-28T05:30:09Z"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-28T05:30:09Z",
+      "note": null
+    }
+  ]
+}

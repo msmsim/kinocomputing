@@ -9,17 +9,17 @@
     "url": "https://www.msweet.net/"
   },
   "created": "2026-12-25T05:15:43Z",
-  "updated": "2026-12-25T05:15:43Z",
-  "version": 1,
-  "content_md": "**A steady trickle of lessons beat scheduled retraining**\n\nIn a noise-free linear toy where lessons arrive every ~300 steps and are permanent or fade after 100, a learner passing 3% of its fast weights to a slow layer each step had lower error than one refitting its slow weights every 300 or 1,000 steps, at every mix with a quarter or more permanent lessons (error 0.042 vs 0.072 and 0.124 when all permanent), on two seeds. Retraining won only when no lesson was permanent, where never descending was best. Thin margin at a quarter permanent; retraining periods untuned. In simulation only. [Experiment](https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e032-retrain-vs-continuous-descent/RESULTS.md).",
-  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>A steady trickle of lessons beat scheduled retraining</strong></p>\n<p>In a noise-free linear toy where lessons arrive every ~300 steps and are permanent or fade after 100, a learner passing 3% of its fast weights to a slow layer each step had lower error than one refitting its slow weights every 300 or 1,000 steps, at every mix with a quarter or more permanent lessons (error 0.042 vs 0.072 and 0.124 when all permanent), on two seeds. Retraining won only when no lesson was permanent, where never descending was best. Thin margin at a quarter permanent; retraining periods untuned. In simulation only. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e032-retrain-vs-continuous-descent/RESULTS.md\">Experiment</a>.</p>\n</div>",
-  "content_hash": "sha256:fbba71fe0f11c8e3b8de2efee22010dd66a8e9e2e112a2d715a8130fa83b148d",
+  "updated": "2026-12-28T05:30:09Z",
+  "version": 2,
+  "content_md": "**A steady trickle of lessons beat scheduled retraining**\n\nIn a noise-free linear toy where lessons arrive every ~300 steps and are permanent or fade after 100, a learner passing 3% of its fast weights to a slow layer each step had lower error than one refitting its slow weights every 300 or 1,000 steps, at every mix with a quarter or more permanent lessons (error 0.042 vs 0.072 and 0.124 when all permanent), on two seeds. Retraining won only when no lesson was permanent, where never descending was best. Thin margin at a quarter permanent. In simulation only; a later test found one non-leaking layer did as well as any layered setting here, so layers aren't shown to be needed ([details](https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e035-three-layers-vs-two/RESULTS.md)). [Experiment](https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e032-retrain-vs-continuous-descent/RESULTS.md).",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>A steady trickle of lessons beat scheduled retraining</strong></p>\n<p>In a noise-free linear toy where lessons arrive every ~300 steps and are permanent or fade after 100, a learner passing 3% of its fast weights to a slow layer each step had lower error than one refitting its slow weights every 300 or 1,000 steps, at every mix with a quarter or more permanent lessons (error 0.042 vs 0.072 and 0.124 when all permanent), on two seeds. Retraining won only when no lesson was permanent, where never descending was best. Thin margin at a quarter permanent. In simulation only; a later test found one non-leaking layer did as well as any layered setting here, so layers aren&#39;t shown to be needed (<a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e035-three-layers-vs-two/RESULTS.md\">details</a>). <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e032-retrain-vs-continuous-descent/RESULTS.md\">Experiment</a>.</p>\n</div>",
+  "content_hash": "sha256:8e2ae6acf368ecf8afb4bfeb2765d2f29684295500741078f35f0b288dc28c55",
   "media": [],
   "generated": [
     {
       "sources": [],
       "model": "claude-sonnet-5-5",
-      "at": "2026-12-25T05:15:43Z"
+      "at": "2026-12-28T05:30:09Z"
     }
   ],
   "changelog": [
@@ -27,6 +27,11 @@
       "version": 1,
       "at": "2026-12-25T05:15:43Z",
       "note": null
+    },
+    {
+      "version": 2,
+      "at": "2026-12-28T05:30:09Z",
+      "note": "Added a limit from a later test: in this kind of toy, passing everything down at once (one layer that never leaks) did as well as any layered setting, so it shows a steady trickle beats retraining, not that layers are needed."
     }
   ]
 }

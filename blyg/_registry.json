@@ -5784,6 +5784,25 @@
       "seen": "36af7eee367ba40b",
       "page": "anthrobots-are-real-swimmers-their-medicine-is-still-a-forec"
     },
+    "lab-2026-12-28-brief": {
+      "id": "59mzk1xq3h8mzv7gn7pee1rcj6",
+      "created": "2026-12-28T08:45:00Z",
+      "hash": "sha256:c27ecd8630611de871228932bd14a6cd03e1481edff1d0f61a8df1bb362ff9a3",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-28T08:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-28T08:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "bb2270d21cc9c257",
+      "page": "lab-brief-28-december-2026"
+    },
     "lab-2026-12-28-third-layer-claim": {
       "id": "4n57m3s5d0tqe6zkh6b2se3dq7",
       "created": "2026-12-28T05:30:09Z",

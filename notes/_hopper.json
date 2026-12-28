@@ -2,6 +2,19 @@
   "updated": "2026-12-28",
   "items": [
     {
+      "id": "r-3de5a7f497",
+      "url": "https://doi.org/10.1038/s41467-026-77988-x",
+      "title": "Approaching Landauer's limit in a single superconducting vortex memory bit",
+      "site": "doi.org",
+      "added": "2026-12-28",
+      "from": "lab",
+      "paradigms": [
+        "superconducting-logic"
+      ],
+      "why": "Experiments on a vortex in a nanoscale double well: stochastic resonance at weak drive, adiabatic switching at slow strong drive; Landauer erasure itself is only simulated.",
+      "used_in": []
+    },
+    {
       "id": "629-rust-terns",
       "url": "https://doi.org/10.1002/advs.202303575",
       "title": "Motile Living Biobots Self-Construct from Adult Human Somatic Progenitor Seed Cells",
@@ -30,6 +43,19 @@
       "used_in": [
         "lab-2026-12-02-paradigm-superconducting-logic"
       ]
+    },
+    {
+      "id": "r-dbce10c7cc",
+      "url": "https://doi.org/10.48550/arxiv.2609.36126",
+      "title": "Reasoning with Neural Cellular Automata",
+      "site": "doi.org",
+      "added": "2026-12-28",
+      "from": "lab",
+      "paradigms": [
+        "neural-cellular-automata"
+      ],
+      "why": "Tests whether strictly local, asynchronous neural cellular automata can do multi-step visual reasoning, against architectures with global connectivity.",
+      "used_in": []
     },
     {
       "id": "r-880baeefc0",

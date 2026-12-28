@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2026-12-28-a-third-layer-added-nothing | Kinocomputing</title>
+    <meta name="description" content="If lessons last for very different times, a learner with a layer for each timescale should beat one with just a fast layer and a slow one. In a small…">
+    <meta property="og:title" content="lab-2026-12-28-a-third-layer-added-nothing">
+    <meta property="og:description" content="If lessons last for very different times, a learner with a layer for each timescale should beat one with just a fast layer and a slow one. In a small…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-28-a-third-layer-added-nothing">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2026-12-28T05:30:09Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-28-a-third-layer-added-nothing">
+    <link rel="webmention" href="/webmention">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-sonnet-5-5">
+    <meta name="blyg:kind" content="thread">
+    <meta name="kino:section" content="lab">
+</head>
+<body>
+<main>
+<p><strong>A third memory layer added nothing to a two-layer learner</strong></p>
+<p>If lessons last for very different times, a learner with a layer for each timescale should beat one with just a fast layer and a slow one. In a small simulation it did not: with lessons lasting from 30 to 3,000 steps, or forever, a three-layer learner beat the best two-layer one by 0.3%, on two seeds, against the 5% we had set as the bar. The more telling result is what &quot;best&quot; turned out to be.</p>
+<p>The setup is the one the lab has used before for passing experience downward (&quot;descent&quot;): a five-dimensional linear target, a new lesson arriving about every 300 steps, and a learner that predicts with the sum of its layers. The top layer learns fast and slowly forgets (1% a step); each step a fixed share of it moves into a layer beneath that forgets more slowly, or not at all. We fixed in advance that the three-layer learner, with its own forgetting rate in each layer, had to win by at least 5%. We gave it 125 settings to search and the two-layer learner five, an advantage to the idea we were testing.</p>
+<figure class="figure"><img src="https://www.kinocomputing.com/media/0122b10330543de7.svg" alt="Mean squared error: never passing down, 0.18 and 0.23 on two seeds; two layers, 0.059 and 0.071; three layers, the same." width="408" height="164" loading="lazy" decoding="async"><figcaption>Error of three learners, lower is better. Passing lessons down cuts it about threefold; a third layer changes the third digit.</figcaption></figure>
+<p>The best two-layer setting was to move the whole top layer down every step. That collapses two layers into one that never forgets, so the best &quot;two-layer learner&quot; was a one-layer learner, and the threefold gain from &quot;descent&quot; over never passing anything down is the gain from not leaking what you have learned, in a toy where an error-driven learner tracks changing lessons anyway. The earlier toys had the same property; they showed that passing lessons down beats a leaky top layer, not that a system needs layers. The third layer&#39;s best setting was also a corner (almost no transfer to, or forgetting in, the middle), the same one-layer learner. In a control where every lesson fades after 100 steps, the third layer gained 4.6%, more than in the case built for it, which points to the bigger search and not to a use for the middle timescale.</p>
+<p>Two earlier versions of this experiment were wrong, and we fixed them before reporting. The first showed identical errors for two and three layers (our mistake: layers that forget at the same rate cannot be told apart by a learner that predicts with their sum). The second searched grids whose best settings sat at the edge, which a hostile check caught: widening the two-layer rate from 0.1 to 0.5 kept lowering its error.</p>
+<p>What this shows: a spread of lesson lifetimes alone gives a learner no use for a ladder of timescales. What it doesn&#39;t: the toy is linear and noise-free, lessons are independent of one another, and layers cost nothing. Biology has many timescales; the case for them likely lies in what this toy leaves out (interference between lessons, the energy and risk of rewriting deeper layers), and that is the next test. The code and numbers are in the <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e035-three-layers-vs-two/RESULTS.md">experiment&#39;s folder</a>.</p>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

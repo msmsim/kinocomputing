@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "items": [
+    {
+      "id": "629-rust-terns",
+      "url": "https://doi.org/10.1002/advs.202303575",
+      "title": "Motile Living Biobots Self-Construct from Adult Human Somatic Progenitor Seed Cells",
+      "site": "doi.org",
+      "added": "2026-12-28",
+      "from": "pi",
+      "paradigms": [
+        "basal-cognition"
+      ],
+      "why": "The 2023 paper introducing anthrobots: ciliated spheroids built from adult human airway cells with no genetic editing, moving 5-50 microns per second; scratch repair shown in a dish.",
+      "used_in": [
+        "lab-2026-12-28-anthrobots-what-the-papers-show"
+      ]
+    },
+    {
+      "id": "r-fbe79c17b7",
+      "url": "https://arxiv.org/abs/2612.32163",
+      "title": "Quasi-reversible microprocessor using adiabatic superconducting devices",
+      "site": "arxiv.org",
+      "added": "2026-12-28",
+      "from": "lab",
+      "paradigms": [
+        "superconducting-logic"
+      ],
+      "why": "An 8-bit adder and 1-bit microprocessor in adiabatic superconducting logic; simulated dissipation 12% of a conventional adder at 1 GHz, refrigerator not counted.",
+      "used_in": [
+        "lab-2026-12-02-paradigm-superconducting-logic"
+      ]
+    },
+    {
+      "id": "r-880baeefc0",
+      "url": "https://arxiv.org/abs/2612.35903",
+      "title": "SAT Solving with Neural Cellular Automata",
+      "site": "arxiv.org",
+      "added": "2026-12-28",
+      "from": "lab",
+      "paradigms": [
+        "neural-cellular-automata"
+      ],
+      "why": "A 30,000-parameter local rule trained on 100-variable formulas solves 40% of random 3-SAT at 1,000 variables, ahead of neural baselines; factorization fails even in training range.",
+      "used_in": [
+        "lab-2026-12-02-paradigm-neural-cellular-automata"
+      ]
+    },
+    {
+      "id": "r-e25d65c6d5",
+      "url": "https://doi.org/10.1002/advs.202409330",
+      "title": "The Morphological, Behavioral, and Transcriptomic Life Cycle of Anthrobots",
+      "site": "doi.org",
+      "added": "2026-12-28",
+      "from": "lab",
+      "paradigms": [
+        "basal-cognition"
+      ],
+      "why": "2025 follow-up on how anthrobots form, heal and die, with a large drop in epigenetic age and a gene-expression shift away from their source cells; one group's data, no independent replication found.",
+      "used_in": [
+        "lab-2026-12-28-anthrobots-what-the-papers-show"
+      ]
+    },
     {
       "id": "r-0f6102252e",
       "url": "https://doi.org/10.1016/j.neuron.2023.02.009",

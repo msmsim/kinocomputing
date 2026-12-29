@@ -2,6 +2,32 @@
   "updated": "2026-12-29",
   "items": [
     {
+      "id": "r-2b821576f5",
+      "url": "https://doi.org/10.1148/radiol.222176",
+      "title": "Automation Bias in Mammography: The Impact of Artificial Intelligence BI-RADS Suggestions on Reader Performance",
+      "site": "doi.org",
+      "added": "2026-12-29",
+      "from": "lab",
+      "paradigms": [],
+      "why": "Experiment with 27 radiologists: planted wrong AI suggestions cut accuracy to 20-45% against about 80% when right, at every experience level.",
+      "used_in": [
+        "lab-2026-12-29-deferring-to-wrong-ai-advice-is-a-design-effect"
+      ]
+    },
+    {
+      "id": "r-7a73390e96",
+      "url": "https://doi.org/10.1136/amiajnl-2011-000089",
+      "title": "Automation bias: a systematic review of frequency, effect mediators, and mitigators",
+      "site": "doi.org",
+      "added": "2026-12-29",
+      "from": "lab",
+      "paradigms": [],
+      "why": "Review of 74 studies: deference to decision support rises with workload, time pressure and trust, and falls with training, accountability and showing confidence.",
+      "used_in": [
+        "lab-2026-12-29-deferring-to-wrong-ai-advice-is-a-design-effect"
+      ]
+    },
+    {
       "id": "r-41a057d4b5",
       "url": "https://arxiv.org/abs/2612.37992",
       "title": "Hardware Acceleration of Digital Memcomputing: A Scalable FPGA Approach with Double Buffering",
@@ -14,6 +40,19 @@
       "why": "A 3-SAT memcomputing solver on an FPGA at 200 MHz, reporting power-law scaling and a faster time-to-solution than a reference C++ solver; baseline and energy not stated in the abstract.",
       "used_in": [
         "lab-2026-12-03-paradigm-memcomputing"
+      ]
+    },
+    {
+      "id": "r-73057300f1",
+      "url": "https://arxiv.org/abs/2612.15734",
+      "title": "HealDA v2: Scaling AI data assimilation until it outperforms its own training target",
+      "site": "arxiv.org",
+      "added": "2026-12-29",
+      "from": "lab",
+      "paradigms": [],
+      "why": "NVIDIA preprint: a network turns raw observations into a starting state that beats ERA5 for three AI forecast models, but trails the operational physics analysis by 7 to 12 hours of lead.",
+      "used_in": [
+        "lab-2026-12-29-ai-weather-assimilation-still-learns-from-physics"
       ]
     },
     {

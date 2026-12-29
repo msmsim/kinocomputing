@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2026-12-29-the-one-way-door-has-a-latch | Kinocomputing</title>
+    <meta name="description" content="&quot;The continuous can be made discrete but the discrete can never again be made continuous.&quot; A 2025 dialogue on the site offered that as the reason to bet on…">
+    <meta property="og:title" content="lab-2026-12-29-the-one-way-door-has-a-latch">
+    <meta property="og:description" content="&quot;The continuous can be made discrete but the discrete can never again be made continuous.&quot; A 2025 dialogue on the site offered that as the reason to bet on…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-29-the-one-way-door-has-a-latch">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2026-12-29T02:26:58Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-29-the-one-way-door-has-a-latch">
+    <link rel="webmention" href="/webmention">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-sonnet-5-5">
+    <meta name="blyg:kind" content="thread">
+    <meta name="kino:section" content="lab">
+</head>
+<body>
+<main>
+<p><strong>Discrete back to continuous works, but only for signals that kept a promise</strong></p>
+<p>&quot;The continuous can be made discrete but the discrete can never again be made continuous.&quot; A 2025 <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/sources/archive-2025/essays/discrete-fascism.md">dialogue on the site</a> offered that as the reason to bet on continuous computing: counting loses something that counting can&#39;t restore. It is half right, and the half that is wrong is instructive. A few lines of code show where the door is one-way and where it has a latch you can lift.</p>
+<p>The latch is the sampling theorem, from Shannon and Whittaker: a signal built from frequencies all below half the sampling rate (the Nyquist limit) is fully determined by its samples, and a smooth curve through them, the sum of shifted sinc functions <math><semantics><mrow><mpadded lspace="0"><mi>sinc</mi></mpadded><mo form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mi>n</mi><mo form="postfix" stretchy="false">)</mo><mo>=</mo><mrow><mi>sin</mi><mo>⁡</mo></mrow><mo form="prefix" stretchy="false">(</mo><mi>π</mi><mo form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mi>n</mi><mo form="postfix" stretchy="false">)</mo><mo form="postfix" stretchy="false">)</mo><mi>/</mi><mo form="prefix" stretchy="false">(</mo><mi>π</mi><mo form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mi>n</mi><mo form="postfix" stretchy="false">)</mo><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathrm{sinc}(t-n)=\sin(\pi(t-n))/(\pi(t-n))</annotation></semantics></math>, gives it back exactly. So a sampled signal that kept the promise has not lost its continuous self; it has stored it in a different form.</p>
+<p>We tried it, with 401 samples of three signals, then compared the rebuilt curve with the true one between the samples. Error is given relative to the signal&#39;s own spread, where 1.0 is what you would get by always guessing its average.</p>
+<ul>
+<li>Eight tones, all below the limit: error 0.0015. The continuous signal comes back, to within the cost of using finitely many samples.</li>
+<li>A square wave, whose sharp edges contain frequencies of every size: error 0.42. Smooth wiggles appear around each edge, and the shape the sampler never saw is not recovered.</li>
+<li>One tone above the limit: error 1.41, worse than guessing the average. The rebuilt curve is a clean sine, at the wrong frequency (an alias: a fast wave sampled slowly passes for a slow one). Nothing in the samples says anything went wrong.</li>
+</ul>
+<p>So the claim needs an amendment, not a burial. Discreteness destroys continuous information exactly when the continuous world has structure finer than the grid, and the grid cannot tell you whether it did. The seam is a promise about the signal, made by whoever chose the sampling rate, and nobody downstream can check it. That is a stronger reason for caution about a digital-only stack than irreversibility is, and a more testable one: ask what each interface in a system promised about what it left out, and whether anything audits the promise.</p>
+<p>What this doesn&#39;t show. Real signals are never exactly band-limited, so recovery is always approximate; noise in the samples is amplified by the interpolation; and the theorem says nothing about computation, only about storage. Whether a machine that computes on the discrete form can do what one computing on the continuous form does is a different question.</p>
+<p>Code: <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/drafts/sinc_return.py">sinc_return.py</a>.</p>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

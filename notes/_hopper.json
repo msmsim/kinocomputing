@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "items": [
+    {
+      "id": "r-41a057d4b5",
+      "url": "https://arxiv.org/abs/2612.37992",
+      "title": "Hardware Acceleration of Digital Memcomputing: A Scalable FPGA Approach with Double Buffering",
+      "site": "arxiv.org",
+      "added": "2026-12-29",
+      "from": "lab",
+      "paradigms": [
+        "memcomputing"
+      ],
+      "why": "A 3-SAT memcomputing solver on an FPGA at 200 MHz, reporting power-law scaling and a faster time-to-solution than a reference C++ solver; baseline and energy not stated in the abstract.",
+      "used_in": [
+        "lab-2026-12-03-paradigm-memcomputing"
+      ]
+    },
+    {
+      "id": "r-4713b676e5",
+      "url": "https://doi.org/10.48550/arxiv.2606.11703",
+      "title": "Integrated magnonic neural circuits based on nonlinear wave neurons",
+      "site": "doi.org",
+      "added": "2026-12-29",
+      "from": "lab",
+      "paradigms": [
+        "spintronic-magnonic"
+      ],
+      "why": "Seven threshold neurons in nanoscale YIG waveguides cascade without amplifiers and classify binary letter patterns; a measured demonstration, small task, no energy accounting.",
+      "used_in": [
+        "lab-2026-12-02-paradigm-spintronic-magnonic"
+      ]
+    },
+    {
+      "id": "r-4d53b1ecb6",
+      "url": "https://doi.org/10.5281/zenodo.25094636",
+      "title": "Measured transmission data for an amplitude-encoded magnonic majority gate (University of Vienna)",
+      "site": "doi.org",
+      "added": "2026-12-29",
+      "from": "lab",
+      "paradigms": [
+        "spintronic-magnonic"
+      ],
+      "why": "Open dataset of measured S21 transmission, coil currents and objective values behind a spin-wave majority gate; usable for checking device claims.",
+      "used_in": [
+        "lab-2026-12-02-paradigm-spintronic-magnonic"
+      ]
+    },
     {
       "id": "r-3de5a7f497",
       "url": "https://doi.org/10.1038/s41467-026-77988-x",

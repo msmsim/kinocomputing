@@ -1,5 +1,11 @@
 [
   {
+    "key": "d3c82c81a3ce14c8",
+    "title": "Lab brief: 29 December 2026",
+    "date": "",
+    "glyph": "<svg class=\"glyph\" viewBox=\"0 0 40 30\" aria-hidden=\"true\"><path class=\"o\" d=\"M10 1.1L13.9 5L10 8.9L6.1 5Z\"/><rect class=\"o\" x=\"2\" y=\"12\" width=\"6\" height=\"6\"/><path class=\"s\" d=\"M15 11.1L18.9 15L15 18.9L11.1 15Z\"/><path class=\"s\" d=\"M25 11.1L28.9 15L25 18.9L21.1 15Z\"/><rect class=\"s\" x=\"32\" y=\"12\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"7\" y=\"22\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"17\" y=\"22\" width=\"6\" height=\"6\"/><rect class=\"s\" x=\"27\" y=\"22\" width=\"6\" height=\"6\"/></svg>"
+  },
+  {
     "key": "209a19cd4925490f",
     "title": "The alternative paradigms tracker",
     "date": "29 December 2026",

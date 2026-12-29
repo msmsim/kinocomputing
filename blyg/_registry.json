@@ -5868,6 +5868,25 @@
       "seen": "46e6a3f2f8405309",
       "page": "a-learned-forecast-starter-beats-its-teacher-not-physics"
     },
+    "lab-2026-12-29-brief": {
+      "id": "3fj4ja15sqxpvfcnh2vgndv1gg",
+      "created": "2026-12-29T08:45:00Z",
+      "hash": "sha256:6adb310a12ab179c6a975c84b6e2df12c6393c5c2c77140355669206ea43a1a3",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-29T08:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-29T08:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "8f4b919c6b63c284",
+      "page": "lab-brief-29-december-2026"
+    },
     "lab-2026-12-29-deferring-to-wrong-ai-advice-is-a-design-effect": {
       "id": "3fbxr7wjdcq5q8kd8shz7pkc5s",
       "created": "2026-12-29T05:12:58Z",

@@ -1129,10 +1129,10 @@
     "lab-2026-11-23-paradigm-von-neumann": {
       "id": "60chsx26dacxabzfn1y0kg0nbv",
       "created": "2026-11-23T11:06:21Z",
-      "hash": "sha256:9c6572515e2690c415fe6b962983115c2f0d41bda38b5530b40d1e85053e0904",
+      "hash": "sha256:298528c3f25493d947498dafe82a787bce5c43c2791d5e1c6f2604667dcdfcab",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-16T02:32:09Z"
+        "at": "2026-12-29T02:26:58Z"
       },
       "changelog": [
         {
@@ -1154,9 +1154,14 @@
           "version": 4,
           "at": "2026-12-16T02:32:09Z",
           "note": "Added four December results on the memory wall in language-model serving (a bandwidth profile, two modelled in-memory designs, a measured CXL cache), with a note that most are simulations. Earlier measurements unchanged."
+        },
+        {
+          "version": 5,
+          "at": "2026-12-29T02:26:58Z",
+          "note": "Checked; no measured change since 16 December (no new work citing the memory-bandwidth study; Chinese-institution search found only reviews of in-memory computing)."
         }
       ],
-      "seen": "afdf05dd5e319017",
+      "seen": "ab3a492cbe6c0cda",
       "page": "digital-von-neumann-computing-the-memory-wall-measured-on-to",
       "moved_from": [
         "digital-von-neumann-computing-the-wall-moves-it-doesnt-vanis"
@@ -3224,10 +3229,10 @@
     "lab-2026-12-02-paradigm-spintronic-magnonic": {
       "id": "1xtazhbzvb8gy01c95y4b5wwdc",
       "created": "2026-12-02T02:27:10Z",
-      "hash": "sha256:9c376e91151b460d04409ca58093a218a27871f1b3b5a7ac6c1ee9c0461856c1",
+      "hash": "sha256:6b99d690be3eb55d9b8c47218943a8b9844dfae200ab61dee6544092e3ff3074",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-15T02:28:13Z"
+        "at": "2026-12-29T02:26:58Z"
       },
       "changelog": [
         {
@@ -3239,10 +3244,18 @@
           "version": 2,
           "at": "2026-12-15T02:28:13Z",
           "note": "Added a Japanese result on making noisy spin-torque oscillators work as a reservoir, and a note on the magnonic time-crystal work; nothing from the two papers the entry already cites has been followed up since 2 December."
+        },
+        {
+          "version": 3,
+          "at": "2026-12-29T02:26:58Z",
+          "note": "Added a measured seven-neuron magnonic circuit from Huazhong University of Science and Technology with Vienna and Kaiserslautern-Landau (June preprint) and a Vienna majority-gate dataset; the other results have no follow-up since 15 December."
         }
       ],
-      "seen": "60dace2161ab40b3",
-      "page": "magnonic-computing-spin-waves-get-memory-and-neurons-in-the"
+      "seen": "a58fc99a41c7e8b9",
+      "page": "magnonic-computing-seven-spin-wave-neurons-chain-and-classif",
+      "moved_from": [
+        "magnonic-computing-spin-waves-get-memory-and-neurons-in-the"
+      ]
     },
     "lab-2026-12-02-paradigm-superconducting-logic": {
       "id": "7yc661wte26vpebsr36bnzc326",
@@ -3346,10 +3359,10 @@
     "lab-2026-12-03-paradigm-memcomputing": {
       "id": "5yhhgy11kf95eb8hxjg7m6yxj3",
       "created": "2026-12-03T00:51:02Z",
-      "hash": "sha256:aced89ac96ce6e536c016aa46f48de2fe290212bef089ef489423cdef1a14faa",
+      "hash": "sha256:1440d95338fa59dada88b24fd0a5b3d2179bef55eeb9c9b976ec961c630ce5c2",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-15T02:28:13Z"
+        "at": "2026-12-29T02:26:58Z"
       },
       "changelog": [
         {
@@ -3361,9 +3374,14 @@
           "version": 2,
           "at": "2026-12-15T02:28:13Z",
           "note": "Added a 2 December preprint from the same group reporting polynomial scaling on planted spin-glass instances against exponential scaling for two rival methods, and what that does and does not show."
+        },
+        {
+          "version": 3,
+          "at": "2026-12-29T02:26:58Z",
+          "note": "Added a 22 December preprint putting a digital memcomputing solver on an FPGA, the first hardware timing the lab has seen, with what its abstract does and doesn't say about the baseline and energy."
         }
       ],
-      "seen": "22eb1cfaa628e311",
+      "seen": "b22186d1211dead5",
       "page": "memcomputing-computing-with-memory-in-the-physics-itself"
     },
     "lab-2026-12-03-paradigm-quantum-theories-of-mind": {
@@ -5469,28 +5487,33 @@
     "lab-2026-12-25-retraining-loses-to-steady-descent": {
       "id": "06acwvk3stzg06s76wz34reqmz",
       "created": "2026-12-25T05:15:43Z",
-      "hash": "sha256:21ea5cf0843812caf2e2b78c9a4803f8d77fa22314f75bd5ce49ec538f789f11",
+      "hash": "sha256:0fce480040992ca6793538ff058a638bc114d897aa7140eee01f2a0bb3d7ab18",
       "kind": "thread",
       "quotes": [
         {
           "slug": "lab-2026-12-25-steady-descent-beats-retraining-claim",
           "id": "3eewh8dbktm5bbtp5jydczre0p",
-          "version": 1,
-          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>A steady trickle of lessons beat scheduled retraining</strong></p>\n<p>In a noise-free linear toy where lessons arrive every ~300 steps and are permanent or fade after 100, a learner passing 3% of its fast weights to a slow layer each step had lower error than one refitting its slow weights every 300 or 1,000 steps, at every mix with a quarter or more permanent lessons (error 0.042 vs 0.072 and 0.124 when all permanent), on two seeds. Retraining won only when no lesson was permanent, where never descending was best. Thin margin at a quarter permanent; retraining periods untuned. In simulation only. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e032-retrain-vs-continuous-descent/RESULTS.md\">Experiment</a>.</p>\n</div>"
+          "version": 2,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>A steady trickle of lessons beat scheduled retraining</strong></p>\n<p>In a noise-free linear toy where lessons arrive every ~300 steps and are permanent or fade after 100, a learner passing 3% of its fast weights to a slow layer each step had lower error than one refitting its slow weights every 300 or 1,000 steps, at every mix with a quarter or more permanent lessons (error 0.042 vs 0.072 and 0.124 when all permanent), on two seeds. Retraining won only when no lesson was permanent, where never descending was best. Thin margin at a quarter permanent. In simulation only; a later test found one non-leaking layer did as well as any layered setting here, so layers aren&#39;t shown to be needed (<a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e035-three-layers-vs-two/RESULTS.md\">details</a>). <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e032-retrain-vs-continuous-descent/RESULTS.md\">Experiment</a>.</p>\n</div>"
         }
       ],
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-25T05:15:43Z"
+        "at": "2026-12-29T02:26:58Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-12-25T05:15:43Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-29T02:26:58Z",
+          "note": "Added a limit from a later test, now in the quoted claim: a single layer that never leaks did as well as any layered setting in this toy, so the result supports a steady trickle over retraining, not the need for layers."
         }
       ],
-      "seen": "1a244ee9930a5b05",
+      "seen": "31659a363cc29264",
       "page": "retraining-on-a-schedule-trails-a-steady-trickle-of-lessons"
     },
     "lab-2026-12-25-slime-mould-tours-mostly-mediocre": {
@@ -5820,6 +5843,25 @@
       ],
       "seen": "1c0926ab9fc3ba37",
       "page": "a-third-memory-layer-gained-0-3-in-a-toy-built-to-need-one"
+    },
+    "lab-2026-12-29-the-one-way-door-has-a-latch": {
+      "id": "5pa8n7kp0mk7vzzkc7qq9xybcz",
+      "created": "2026-12-29T02:26:58Z",
+      "hash": "sha256:49735869f843bcec43a07072c4274c2af3959bf9c98c0cc78c0aa7911fede335",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-29T02:26:58Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-29T02:26:58Z",
+          "note": null
+        }
+      ],
+      "seen": "a50ef5403768531b",
+      "page": "discrete-back-to-continuous-works-but-only-for-signals-that"
     }
   }
 }

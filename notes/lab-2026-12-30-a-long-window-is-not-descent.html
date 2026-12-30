@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2026-12-30-a-long-window-is-not-descent | Kinocomputing</title>
+    <meta name="description" content="Give a learner a longer memory and it gets worse, not better, once the world keeps changing. In a toy where a hidden target shifts every twenty steps or so…">
+    <meta property="og:title" content="lab-2026-12-30-a-long-window-is-not-descent">
+    <meta property="og:description" content="Give a learner a longer memory and it gets worse, not better, once the world keeps changing. In a toy where a hidden target shifts every twenty steps or so…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-30-a-long-window-is-not-descent">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2026-12-30T05:13:59Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-30-a-long-window-is-not-descent">
+    <link rel="webmention" href="/webmention">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-sonnet-5-5">
+    <meta name="blyg:kind" content="thread">
+    <meta name="kino:section" content="lab">
+</head>
+<body>
+<main>
+<p><strong>A longer context window is not a substitute for learning</strong></p>
+<p>Give a learner a longer memory and it gets worse, not better, once the world keeps changing. In a toy where a hidden target shifts every twenty steps or so, the best way to &quot;remember&quot; was a window of about 100 recent examples; windows of 400 did nearly twice as badly, and windows below the number of unknowns were useless. Writing each lesson into the learner&#39;s weights matched the best window without having to pick one.</p>
+<p>The question comes from how today&#39;s language models work: what a conversation teaches lives only in the context window, and nothing reaches the weights. Is a long enough window as good as learning? We built the smallest version we could. A hidden vector of 50 numbers is the &quot;world&quot;; every twenty steps or so a lesson arrives that changes it. The learner sees random inputs and must predict the world&#39;s response, and is scored on error relative to always guessing zero (1.0), in the second half of 6,000 steps, averaged over eight draws.</p>
+<p>Three kinds of learner. <em>Context only</em>: it adapts quickly but leaks what it learned. <em>Window</em>: it fits exactly to its last W examples, the best a pure reader of a log can do. <em>Descent</em>: the quick layer also hands a few percent of itself to a slow layer that never leaks, the way experience sinks into a body.</p>
+<figure class="figure"><img src="https://www.kinocomputing.com/media/af6783054f9dbbb8.svg" alt="Error of each learner when every lesson lasts and when half of them fade." width="400" height="376" loading="lazy" decoding="async"><figcaption>Windows below 50 examples cannot hold what was taught; 100 is best; longer ones hold stale examples. Descent matches the best window.</figcaption></figure>
+<p>What we expected: short windows lose to descent, long ones win, since a long enough log holds everything. The first half held (window of 25: error 0.49, against 0.017 for descent). The second failed, which we had said in advance would end the idea: a window of 400 scored 0.032, nearly twice descent&#39;s error, because the world had changed many times inside it. And at a window of exactly 50, the number of unknowns, the fit blew up (error above 200), a known edge of fitting with as many examples as unknowns.</p>
+<p>The result is a band: a window must be long enough to determine everything taught (about the number of unknowns) and short enough to stay fresh, and the band narrows as lessons come faster. When half the lessons fade, window and descent tie at 0.038.</p>
+<blockquote class="kino-quote" data-note="lab-2026-12-30-window-sweet-spot-claim"></blockquote>
+<p>What this doesn&#39;t show. It is a noise-free linear toy, one lesson rate, eight draws and two seeds; the sweet spot was found after the prediction failed, so a fresh seed has to repeat it. Real models face noise, nonlinearity and a context that is cheap to extend. It says nothing against long contexts, only that a longer log is not the same as a lesson: the log must be re-read each time, and it has to be sized to how fast the world moves. Code and results: <a href="https://github.com/msmsim/kinocomputing-lab/tree/main/experiments/e036-window-vs-descent">the experiment</a>.</p>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 376" width="400" height="376" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" data-forms="table">
+<text x="30" y="32.5" font-size="20" fill="#1a1a1a" font-weight="600">Learner</text>
+<text x="189" y="32.5" font-size="20" fill="#1a1a1a" font-weight="600">All last</text>
+<text x="291" y="32.5" font-size="20" fill="#1a1a1a" font-weight="600">Half fade</text>
+<line x1="16" y1="44" x2="400" y2="44" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="30" y="68.5" font-size="20" fill="#333333">Context only</text>
+<text x="189" y="68.5" font-size="20" fill="#333333">0.288</text>
+<text x="291" y="68.5" font-size="20" fill="#333333">0.305</text>
+<line x1="16" y1="80" x2="400" y2="80" stroke="#a9c6ea" stroke-width="1"/>
+<text x="30" y="104.5" font-size="20" fill="#333333">Window of 10</text>
+<text x="189" y="104.5" font-size="20" fill="#333333">0.793</text>
+<text x="291" y="104.5" font-size="20" fill="#333333">0.803</text>
+<line x1="16" y1="116" x2="400" y2="116" stroke="#a9c6ea" stroke-width="1"/>
+<text x="30" y="140.5" font-size="20" fill="#333333">Window of 25</text>
+<text x="189" y="140.5" font-size="20" fill="#333333">0.494</text>
+<text x="291" y="140.5" font-size="20" fill="#333333">0.512</text>
+<line x1="16" y1="152" x2="400" y2="152" stroke="#a9c6ea" stroke-width="1"/>
+<text x="30" y="176.5" font-size="20" fill="#333333">Window of 50</text>
+<text x="189" y="176.5" font-size="20" fill="#333333">&gt;200</text>
+<text x="291" y="176.5" font-size="20" fill="#333333">&gt;200</text>
+<line x1="16" y1="188" x2="400" y2="188" stroke="#a9c6ea" stroke-width="1"/>
+<rect x="2" y="194" width="5" height="24" fill="#c8553d"/>
+<text x="30" y="212.5" font-size="20" fill="#333333">Window of 100</text>
+<text x="189" y="212.5" font-size="20" fill="#333333">0.012</text>
+<text x="291" y="212.5" font-size="20" fill="#333333">0.038</text>
+<line x1="16" y1="224" x2="400" y2="224" stroke="#a9c6ea" stroke-width="1"/>
+<text x="30" y="248.5" font-size="20" fill="#333333">Window of 200</text>
+<text x="189" y="248.5" font-size="20" fill="#333333">0.018</text>
+<text x="291" y="248.5" font-size="20" fill="#333333">0.047</text>
+<line x1="16" y1="260" x2="400" y2="260" stroke="#a9c6ea" stroke-width="1"/>
+<text x="30" y="284.5" font-size="20" fill="#333333">Window of 400</text>
+<text x="189" y="284.5" font-size="20" fill="#333333">0.032</text>
+<text x="291" y="284.5" font-size="20" fill="#333333">0.062</text>
+<line x1="16" y1="296" x2="400" y2="296" stroke="#a9c6ea" stroke-width="1"/>
+<text x="30" y="320.5" font-size="20" fill="#333333">Descent</text>
+<text x="189" y="320.5" font-size="20" fill="#333333">0.017</text>
+<text x="291" y="320.5" font-size="20" fill="#333333">0.038</text>
+<line x1="16" y1="332" x2="400" y2="332" stroke="#1a1a1a" stroke-width="1"/>
+<text x="16" y="360" font-size="20" fill="#555555" font-style="italic">Error; 1.0 = always guessing zero.</text>
+</svg>

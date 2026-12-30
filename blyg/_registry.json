@@ -1106,10 +1106,10 @@
     "lab-2026-11-23-paradigm-gpus": {
       "id": "0p0h1w1qy0mvg576tk10hc1p8z",
       "created": "2026-11-23T11:06:21Z",
-      "hash": "sha256:a016c43460f3a62fe2ade8ec0789fcedd740835e122f94e1f9da381cc74a565a",
+      "hash": "sha256:c5daf605976c560fc4f1fc4236f4cbc1c0a5b2ab2286613cbff69d6dfc6e218e",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-17T02:28:38Z"
+        "at": "2026-12-30T02:29:17Z"
       },
       "changelog": [
         {
@@ -1126,9 +1126,14 @@
           "version": 3,
           "at": "2026-12-17T02:28:38Z",
           "note": "Added three December preprints (sharing a GPU's memory bandwidth, an LLM serving cost model, automated quantisation), a Turkish-led survey of GPU-to-GPU communication, and an open GPU energy-per-token benchmark that matches the test we propose; the leaderboard picture is unchanged."
+        },
+        {
+          "version": 4,
+          "at": "2026-12-30T02:29:17Z",
+          "note": "Added late-December measurements (a consumer-GPU study showing the lowest energy per token comes from overloaded, SLO-failing runs; a metering study; Rubin and MI355X throughput claims) and Korean work on GPU frequency control. The leaderboard picture is unchanged."
         }
       ],
-      "seen": "1c6fcd7b7288e788",
+      "seen": "c4b3dfe099409ec8",
       "page": "gpus-the-leaderboard-is-public-the-energy-numbers-arent"
     },
     "lab-2026-11-23-paradigm-von-neumann": {
@@ -3392,10 +3397,10 @@
     "lab-2026-12-03-paradigm-quantum-theories-of-mind": {
       "id": "5ed8hts630twx7m4e5byc193bt",
       "created": "2026-12-03T00:51:02Z",
-      "hash": "sha256:56125f02bdea5dfdb376c5e79891322a849d075b84907c7b01b47f68f9c4ae05",
+      "hash": "sha256:407d3a926872888056a360eac9549b5ad28ae2a98f75c9df174cd853901c37d8",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-16T02:32:09Z"
+        "at": "2026-12-30T02:29:17Z"
       },
       "changelog": [
         {
@@ -3407,9 +3412,14 @@
           "version": 2,
           "at": "2026-12-16T02:32:09Z",
           "note": "Checked since 3 December: no new direct measurement; added the proposed xenon-isotope organoid programme, the anaesthesia evidence's limits, and a regional search. Earlier results unchanged."
+        },
+        {
+          "version": 3,
+          "at": "2026-12-30T02:29:17Z",
+          "note": "Added a December quantum-hardware test of an information-integration measure on IBM qubits, and a Korean circuit model of microtubules. Neither measures coherence in a brain; earlier results unchanged."
         }
       ],
-      "seen": "50162e45dbe0a7fd",
+      "seen": "65c97b1150b0eb46",
       "page": "quantum-theories-of-mind-still-proposals-now-with-funded-tes",
       "moved_from": [
         "quantum-theories-of-mind-more-experiments-proposed-than-run"
@@ -5668,7 +5678,7 @@
     "lab-2026-12-27-a-week-of-toys-that-priced-the-seam": {
       "id": "1x1vp1v66kc3fvhx3x4r5nn28x",
       "created": "2026-12-27T10:45:00Z",
-      "hash": "sha256:1b715dd98f00230b4a518861abb1f05a69fd7520745ea822ce7fa68df47e3216",
+      "hash": "sha256:4c6f8311877b28f77505ef908fa12ca5555f5af894e6663cb907d180c8d0ba64",
       "kind": "thread",
       "quotes": [
         {
@@ -5686,8 +5696,8 @@
         {
           "slug": "lab-2026-12-25-steady-descent-beats-retraining-claim",
           "id": "3eewh8dbktm5bbtp5jydczre0p",
-          "version": 1,
-          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>A steady trickle of lessons beat scheduled retraining</strong></p>\n<p>In a noise-free linear toy where lessons arrive every ~300 steps and are permanent or fade after 100, a learner passing 3% of its fast weights to a slow layer each step had lower error than one refitting its slow weights every 300 or 1,000 steps, at every mix with a quarter or more permanent lessons (error 0.042 vs 0.072 and 0.124 when all permanent), on two seeds. Retraining won only when no lesson was permanent, where never descending was best. Thin margin at a quarter permanent; retraining periods untuned. In simulation only. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e032-retrain-vs-continuous-descent/RESULTS.md\">Experiment</a>.</p>\n</div>"
+          "version": 2,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>A steady trickle of lessons beat scheduled retraining</strong></p>\n<p>In a noise-free linear toy where lessons arrive every ~300 steps and are permanent or fade after 100, a learner passing 3% of its fast weights to a slow layer each step had lower error than one refitting its slow weights every 300 or 1,000 steps, at every mix with a quarter or more permanent lessons (error 0.042 vs 0.072 and 0.124 when all permanent), on two seeds. Retraining won only when no lesson was permanent, where never descending was best. Thin margin at a quarter permanent. In simulation only; a later test found one non-leaking layer did as well as any layered setting here, so layers aren&#39;t shown to be needed (<a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e035-three-layers-vs-two/RESULTS.md\">details</a>). <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e032-retrain-vs-continuous-descent/RESULTS.md\">Experiment</a>.</p>\n</div>"
         },
         {
           "slug": "lab-2026-12-26-hybrid-forecast-claim",
@@ -5698,16 +5708,21 @@
       ],
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-27T10:45:00Z"
+        "at": "2026-12-30T02:29:17Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-12-27T10:45:00Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2026-12-30T02:29:17Z",
+          "note": "The quoted steady-descent result now carries a limit found afterwards - in this toy a single layer that never leaks did as well as any layered setting - and the thread summary says so."
         }
       ],
-      "seen": "54b634d791658eb9",
+      "seen": "08e6ba2498fee937",
       "page": "a-week-of-toys-each-step-across-the-seam-has-a-price"
     },
     "lab-2026-12-27-brief": {
@@ -5924,6 +5939,25 @@
       ],
       "seen": "a50ef5403768531b",
       "page": "discrete-back-to-continuous-works-but-only-for-signals-that"
+    },
+    "lab-2026-12-30-joules-per-token-depends-on-load-and-meter": {
+      "id": "7bjgcmnna4hy17dpn827wymqv8",
+      "created": "2026-12-30T02:29:17Z",
+      "hash": "sha256:09015a2c5f4915c194da45a9af5f3109786881b2350acfd9ecaaab905769f632",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-30T02:29:17Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-30T02:29:17Z",
+          "note": null
+        }
+      ],
+      "seen": "cd86aded4c3d57ce",
+      "page": "cheapest-gpu-tokens-come-from-runs-that-miss-their-deadline"
     }
   }
 }

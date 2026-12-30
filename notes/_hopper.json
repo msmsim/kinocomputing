@@ -1,6 +1,97 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "items": [
+    {
+      "id": "r-4a985648d2",
+      "url": "https://arxiv.org/abs/2612.37608",
+      "title": "A witness of nonclassical information integration in artificial and living systems",
+      "site": "arxiv.org",
+      "added": "2026-12-30",
+      "from": "lab",
+      "paradigms": [
+        "quantum-theories-of-mind"
+      ],
+      "why": "Four IBM superconducting qubits exceed the classical two-bit bound on an integrated-information measure; also applied to crab neurons. A test on qubits, not brains.",
+      "used_in": [
+        "lab-2026-12-03-paradigm-quantum-theories-of-mind"
+      ]
+    },
+    {
+      "id": "r-c712e81ac2",
+      "url": "https://doi.org/10.1126/sciadv.aeg1429",
+      "title": "An all-magnonic neuron with tunable fading memory",
+      "site": "doi.org",
+      "added": "2026-12-30",
+      "from": "lab",
+      "paradigms": [
+        "spintronic-magnonic"
+      ],
+      "why": "Science Advances paper on a spin-wave neuron with tunable fading memory (Kaiserslautern group); found in the magnonic literature search, abstract only.",
+      "used_in": []
+    },
+    {
+      "id": "r-347dd6af98",
+      "url": "https://inferencex.semianalysis.com/compare/glm-5-3-tpuv7-vs-trn3",
+      "title": "InferenceX: GLM-5.3 TPU7x vs Trainium3",
+      "site": "inferencex.semianalysis.com",
+      "added": "2026-12-30",
+      "from": "lab",
+      "paradigms": [
+        "ai-accelerators"
+      ],
+      "why": "SemiAnalysis's public benchmark page comparing TPU7x and Trainium3 on tokens per chip, per dollar and per megawatt (assumed power).",
+      "used_in": [
+        "lab-2026-11-23-paradigm-ai-accelerators"
+      ]
+    },
+    {
+      "id": "r-b4d531bc9f",
+      "url": "https://arxiv.org/abs/2612.41490",
+      "title": "One Run, Several Meters: How LLM-Inference Energy Is Measured and What That Does to Joules per Token",
+      "site": "arxiv.org",
+      "added": "2026-12-30",
+      "from": "lab",
+      "paradigms": [
+        "gpus",
+        "ai-accelerators"
+      ],
+      "why": "Five meters on one RTX 5080: a second program polling the GPU's energy counter lowers its reading, clock locking cuts energy 12-17%, and few papers cross-check the software counter against a physical meter.",
+      "used_in": [
+        "lab-2026-12-30-joules-per-token-depends-on-load-and-meter",
+        "lab-2026-11-23-paradigm-ai-accelerators"
+      ]
+    },
+    {
+      "id": "r-0b9932e714",
+      "url": "https://doi.org/10.1109/ccgrid68966.2026.00014",
+      "title": "Quicktopia: Iteration-Level GPU Frequency Control for Energy-Latency Co-Optimization in LLM Inference",
+      "site": "doi.org",
+      "added": "2026-12-30",
+      "from": "lab",
+      "paradigms": [
+        "gpus"
+      ],
+      "why": "Korean work tuning GPU clock per iteration in LLM inference to trade energy against latency; abstract read only.",
+      "used_in": [
+        "lab-2026-11-23-paradigm-gpus"
+      ]
+    },
+    {
+      "id": "r-0b74af38f8",
+      "url": "https://arxiv.org/abs/2612.28002",
+      "title": "What Tokens per Second Hides: Load, Energy, and Goodput in LLM Serving on a Consumer GPU",
+      "site": "arxiv.org",
+      "added": "2026-12-30",
+      "from": "lab",
+      "paradigms": [
+        "gpus"
+      ],
+      "why": "57 runs on an RTX 4090: energy per token is lowest under overload, where latency targets fail; meeting them costs up to 2.34 times more.",
+      "used_in": [
+        "lab-2026-12-30-joules-per-token-depends-on-load-and-meter",
+        "lab-2026-11-23-paradigm-gpus"
+      ]
+    },
     {
       "id": "r-2b821576f5",
       "url": "https://doi.org/10.1148/radiol.222176",

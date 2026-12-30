@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "source": "https://www.kinocomputing.com/alternative-paradigms",
   "groups": [
     {
@@ -14,7 +14,7 @@
         {
           "id": "gpus",
           "name": "GPUs and massively parallel acceleration",
-          "last_checked": "2026-12-17",
+          "last_checked": "2026-12-30",
           "entry": "lab-2026-11-23-paradigm-gpus"
         },
         {
@@ -213,7 +213,7 @@
         {
           "id": "quantum-theories-of-mind",
           "name": "Quantum theories of mind",
-          "last_checked": "2026-12-16",
+          "last_checked": "2026-12-30",
           "entry": "lab-2026-12-03-paradigm-quantum-theories-of-mind"
         },
         {

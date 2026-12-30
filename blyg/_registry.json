@@ -502,7 +502,7 @@
     "lab-2026-11-21-paradigm-tracker": {
       "id": "05k1r8wa7abkyh5vpm5n3d5ehv",
       "created": "2026-11-23T11:06:21Z",
-      "hash": "sha256:139009b6b7412f551725f78cb43f3391967337832e069101732293930630f0a0",
+      "hash": "sha256:39cb9bf5066b997dda297c66f5d4d023f00dfdc6240c400362a413061d8e6863",
       "kind": "thread",
       "quotes": [
         {
@@ -514,14 +514,14 @@
         {
           "slug": "lab-2026-11-23-paradigm-gpus",
           "id": "0p0h1w1qy0mvg576tk10hc1p8z",
-          "version": 3,
-          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>GPUs: the leaderboard is public, the energy numbers aren&#39;t</strong></p>\n<p>Thousands of simple cores doing the same operation on big arrays, which happens to be what neural-network maths needs.</p>\n<p><strong>Where it stands.</strong> The one independent yardstick is MLPerf, the industry&#39;s shared benchmark. Its <a href=\"https://mlcommons.org/2026/06/mlperf-training-v6-0-results/\">June 2026 training round</a> drew 95 systems on 13 kinds of accelerator. Nvidia&#39;s blog reports its GB300 systems <a href=\"https://developer.nvidia.com/blog/nvidia-blackwell-tops-mlperf-training-6-0-with-industry-leading-scale-and-performance/\">training a 671-billion-parameter DeepSeek model in about two minutes on 8,192 GPUs</a>. Those are submitted results; the announcement reports no energy figures.</p>\n<p><strong>New in December.</strong> Work now targets idle silicon in language-model serving. <a href=\"https://arxiv.org/abs/2612.16178\">Edro</a> lets a background job borrow a GPU&#39;s memory bandwidth at microsecond scale while a latency-critical one keeps its deadlines; <a href=\"https://arxiv.org/abs/2612.10291\">a token cost model</a>, built from DeepSeek&#39;s published data, derives cost per token from capital, operating cost and utilisation; <a href=\"https://arxiv.org/abs/2612.12957\">QScientist</a> has an agent search for quantisation recipes. Abstracts only; none is peer reviewed. From Türkiye, a Koç University-led <a href=\"https://doi.org/10.1145/3813799\">survey of GPU-to-GPU communication</a> (June) argues the CPU is being cut out of that path.</p>\n<p><strong>What an outsider can use.</strong> MLPerf&#39;s <a href=\"https://github.com/mlcommons/training_results_v6.0\">public results</a>; the <a href=\"https://github.com/ml-energy/zeus\">Zeus toolkit</a>; and a new MIT-licensed <a href=\"https://github.com/moshesipper/gpu-energy-bench\">GPU energy-per-token benchmark</a> that sweeps batch size, power limit and clock lock using the GPU&#39;s own energy counters (unreviewed by us).</p>\n<p><strong>What the lab could test.</strong> Energy per token against batch size and numeric precision on a rentable GPU, using that benchmark.</p>\n<p>Checked 17 December 2026.</p>\n</div>"
+          "version": 4,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>GPUs: the leaderboard is public, the energy numbers aren&#39;t</strong></p>\n<p>Thousands of simple cores doing the same operation on big arrays, which happens to be what neural-network maths needs.</p>\n<p><strong>Where it stands.</strong> The one independent yardstick is MLPerf, the industry&#39;s shared benchmark. Its <a href=\"https://mlcommons.org/2026/06/mlperf-training-v6-0-results/\">June 2026 training round</a> drew 95 systems on 13 kinds of accelerator. Nvidia says its GB300 systems <a href=\"https://developer.nvidia.com/blog/nvidia-blackwell-tops-mlperf-training-6-0-with-industry-leading-scale-and-performance/\">trained a 671-billion-parameter DeepSeek model in about two minutes on 8,192 GPUs</a>; no energy figures were reported.</p>\n<p><strong>Joules per token depends on the load.</strong> In 57 runs on one RTX 4090, <a href=\"https://arxiv.org/abs/2612.28002\">energy per token was lowest under overload</a>, where requests missed a 1-second first-token deadline. Meeting the deadline cost 2.34 times the minimum for the long workload (5.6% more for the short one, from a single run). So a headline joules-per-token figure without its load and latency target can flatter a GPU. One-machine preprint.</p>\n<p><strong>Throughput claims.</strong> A SemiAnalysis <a href=\"https://inferencex.semianalysis.com/news/2026-12-29-glm-54-mi355x-tokenspeed\">AMD MI355X run</a> reports 17.1K tokens a second per GPU (throughput, not energy). From Korea, <a href=\"https://doi.org/10.1109/ccgrid68966.2026.00014\">Quicktopia</a> tunes GPU clock frequency per iteration to trade energy against latency in LLM inference (abstract only).</p>\n<p><strong>What an outsider can use.</strong> MLPerf&#39;s <a href=\"https://github.com/mlcommons/training_results_v6.0\">public results</a>; the <a href=\"https://github.com/ml-energy/zeus\">Zeus toolkit</a>; an MIT-licensed <a href=\"https://github.com/moshesipper/gpu-energy-bench\">GPU energy-per-token benchmark</a> (unreviewed by us).</p>\n<p><strong>What the lab could test.</strong> Energy per token against batch size and precision on a rentable GPU, reported with the latency target it met.</p>\n<p>Checked 30 December 2026.</p>\n</div>"
         },
         {
           "slug": "lab-2026-11-23-paradigm-ai-accelerators",
           "id": "7n6wjmzjnnv5ytgy7j4hr2zvz8",
-          "version": 3,
-          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>AI accelerators: who wins depends on the model and precision</strong></p>\n<p>Chips stripped to what neural networks need (TPUs, Cerebras, Groq): less general, still digital at heart.</p>\n<p><strong>Where it stands.</strong> The cleanest comparison is still a benchmark run by SemiAnalysis, <a href=\"https://inferencex.semianalysis.com/hardware/tpu-v7-ironwood-vs-gb300-nvl72-agentx-results\">InferenceX</a>: Google&#39;s TPU v7 beats Nvidia&#39;s GB300 rack by 1.85 times per dollar on one model at 8-bit precision, but loses (0.54 times) when the Nvidia system runs at 4-bit. Its per-megawatt figures use assumed power ratings. This month&#39;s trend is decoding without expensive high-bandwidth memory: AWS&#39;s <a href=\"https://www.microprocessorreport.com/p/aws-trainium3-sr-accelerates-inference\">Trainium3 SR</a> keeps weights in on-chip SRAM, fast memory on the chip, because HBM is scarce and dear. Axelera&#39;s <a href=\"https://www.astutegroup.com/news/general/axelera-ai-unveils-two-chiplet-titania-design-for-data-centre-inference/\">Titania</a> (two chiplets, digital in-memory computing) and MemryX&#39;s <a href=\"https://www.electronicsforu.com/special/ai-accelerator-scales-inference-beyond-1-pops\">MX3+</a> (claimed up to ten times its predecessor&#39;s peak compute) are the same bet from smaller firms. We read press excerpts; all are vendor claims with no independent energy figure. Google&#39;s <a href=\"https://wisevoter.com/world/2026/12/08/google-tpu-8tx-8i-max-chips\">TPU 8tx and 8i Max</a> were reported on 8 December, though that report&#39;s own dates disagree.</p>\n<p><strong>What an outsider can use.</strong> MLPerf&#39;s public results; <a href=\"https://docs.jax.dev/en/latest/pallas/tpu/\">JAX&#39;s Pallas for TPUs</a>; an open <a href=\"https://doi.org/10.5281/zenodo.24014979\">measured-energy corpus</a> on rented H100, H200 and B200 GPUs.</p>\n<p><strong>What the lab could test.</strong> Joules per token on one laptop across batch sizes and 8-bit versus 4-bit, with idle power subtracted: how much of an &quot;efficiency&quot; claim is precision, not silicon?</p>\n<p>Checked 17 December 2026.</p>\n</div>"
+          "version": 4,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>AI accelerators: who wins depends on the model and precision</strong></p>\n<p>Chips stripped to what neural networks need (TPUs, Cerebras, Groq): less general, still digital.</p>\n<p><strong>Where it stands.</strong> The cleanest comparison is SemiAnalysis&#39;s benchmark, <a href=\"https://inferencex.semianalysis.com/hardware/tpu-v7-ironwood-vs-gb300-nvl72-agentx-results\">InferenceX</a>: Google&#39;s TPU v7 beats Nvidia&#39;s GB300 rack by 1.85 times per dollar on one model at 8-bit, but loses (0.54 times) when Nvidia runs at 4-bit.</p>\n<p><strong>New in December.</strong> InferenceX&#39;s <a href=\"https://inferencex.semianalysis.com/news/2026-12-18-tpu7x-sglang-deepseek-v41-flash\">18 December run</a> gives one TPU7x node 2.2 to 3.8 times the tokens per dollar of one GB300 node on a single model; the rack still wins. Its <a href=\"https://inferencex.semianalysis.com/compare/glm-5-3-tpuv7-vs-trn3\">21 December comparison</a> puts TPU7x ahead of Trainium3 on one model (17.2 against 14.9 million tokens a second per megawatt, at assumed power). AWS&#39;s own <a href=\"https://futurumgroup.com/insights/aws-custom-silicon-becomes-a-frontier-class-inference-system-at-reinvent-with-4-bit-precision/\">Trainium3 speed claims</a> give no batch size, power or price, so they cannot become joules. All of it is one benchmark site or vendor claims.</p>\n<p><strong>The meter matters.</strong> One RTX 5080 study <a href=\"https://arxiv.org/abs/2612.41490\">used five meters</a>: a second program polling the GPU&#39;s counter lowered joules per token by 5 to 9%, and locking the core clock by 16 to 17%.</p>\n<p><strong>What an outsider can use.</strong> MLPerf&#39;s public results; <a href=\"https://docs.jax.dev/en/latest/pallas/tpu/\">JAX&#39;s Pallas for TPUs</a>.</p>\n<p><strong>What the lab could test.</strong> Joules per token on one laptop at 8-bit versus 4-bit, idle power subtracted: how much of an &quot;efficiency&quot; claim is precision, not silicon?</p>\n<p>Checked 30 December 2026.</p>\n</div>"
         },
         {
           "slug": "lab-2026-11-24-paradigm-symbolic-ai",
@@ -688,8 +688,8 @@
         {
           "slug": "lab-2026-12-03-paradigm-quantum-theories-of-mind",
           "id": "5ed8hts630twx7m4e5byc193bt",
-          "version": 2,
-          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>Quantum theories of mind: still proposals, now with funded tests</strong></p>\n<p>Quantum theories of mind say consciousness needs quantum effects in the brain, the best known being Penrose and Hameroff&#39;s orchestrated objective reduction (Orch-OR), which puts them in microtubules, tiny protein tubes inside neurons. No one has yet measured the thing that would decide it: how long a quantum state survives inside a microtubule at body temperature.</p>\n<p><strong>Where it stands.</strong> A 2026 <a href=\"https://doi.org/10.3389/fpsyg.2026.1730965\">critical review</a> judged the theories on feasibility, sufficiency and testability. The best optical evidence, summarised in a <a href=\"https://doi.org/10.3389/fmolb.2026.1840116\">2026 synthesis</a>, is fluorescence that brightens when tubulin assembles into microtubules; the synthesis itself says whether that reflects sustained coherence or ordinary photophysics is open. The anaesthesia evidence says microtubules may be anaesthetic targets, not that quantum effects are needed: in one mouse study a microtubule stabiliser delayed loss of the righting reflex by 29 seconds. The newest items are proposals: an announced programme to test whether <a href=\"https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/\">brain organoids respond differently to xenon isotopes of different nuclear spin</a>. We could not check its details. A <a href=\"https://doi.org/10.53765/20512201.33.1.211\">Hameroff, Bandyopadhyay and Lauretta paper</a> calls microtubules &quot;fractal time crystals&quot;; it is in-house evidence from the theory&#39;s proponents. The lab found no other South or South-East Asian measurement.</p>\n<p><strong>What an outsider can use.</strong> Open-access papers only; no dataset or hardware.</p>\n<p><strong>What the lab could test.</strong> Not the physics. We could count how many quantum-mind papers state a prediction a classical account would fail.</p>\n<p>Checked 16 December 2026.</p>\n</div>"
+          "version": 3,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>Quantum theories of mind: still proposals, now with funded tests</strong></p>\n<p>Quantum theories of mind say consciousness needs quantum effects in the brain, the best known being Penrose and Hameroff&#39;s orchestrated objective reduction (Orch-OR), which puts them in microtubules, tiny protein tubes inside neurons. No one has yet measured the thing that would decide it: how long a quantum state survives inside a microtubule at body temperature.</p>\n<p><strong>Where it stands.</strong> A 2026 <a href=\"https://doi.org/10.3389/fpsyg.2026.1730965\">critical review</a> judged the theories on feasibility and testability. The best optical evidence, a <a href=\"https://doi.org/10.3389/fmolb.2026.1840116\">2026 synthesis</a>, is fluorescence that brightens as tubulin assembles; whether that is coherence or ordinary photophysics is open. Anaesthesia evidence says microtubules may be anaesthetic targets, not that quantum effects are needed.</p>\n<p><strong>New in December.</strong> The one new measurement is on qubits, not brains. Daniele Faccio&#39;s group <a href=\"https://arxiv.org/abs/2612.37608\">ran four superconducting qubits on IBM hardware</a> and showed a measure of integrated information (borrowed from a theory of consciousness) exceeding the two-bit limit any classical network can reach, while a differently wired network did not. That shows a quantum network can beat a classical bound; it says nothing about whether brains do.</p>\n<p><strong>What an outsider can use.</strong> Open-access papers.</p>\n<p><strong>What the lab could test.</strong> Not the physics: count how many quantum-mind papers state a prediction a classical account would fail.</p>\n<p>Checked 30 December 2026.</p>\n</div>"
         },
         {
           "slug": "lab-2026-12-04-paradigm-physical-limits",
@@ -700,7 +700,7 @@
       ],
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-29T05:12:58Z"
+        "at": "2026-12-30T05:13:59Z"
       },
       "changelog": [
         {
@@ -752,9 +752,14 @@
           "version": 10,
           "at": "2026-12-29T05:12:58Z",
           "note": "Republished so the quoted entries are their current versions. Three moved since the last republish: magnonic computing (a seven-neuron spin-wave circuit that chains and classifies in a lab), memcomputing (a first chip implementation of a memcomputing solver, baseline unconfirmed) and the digital von Neumann entry (checked, no new measurement)."
+        },
+        {
+          "version": 11,
+          "at": "2026-12-30T05:13:59Z",
+          "note": "Republished so the quoted entries are their current versions. Three moved: GPUs and AI accelerators now carry December benchmark runs and a study of how the meter changes joules per token, and the quantum theories of mind entry adds a four-qubit test on IBM hardware that says nothing about brains."
         }
       ],
-      "seen": "9048b75f05c237e2",
+      "seen": "047ab3067ea3e8cb",
       "page": "the-alternative-paradigms-tracker"
     },
     "lab-2026-11-21-physical-reservoir-wider": {
@@ -1078,10 +1083,10 @@
     "lab-2026-11-23-paradigm-ai-accelerators": {
       "id": "7n6wjmzjnnv5ytgy7j4hr2zvz8",
       "created": "2026-11-23T11:06:21Z",
-      "hash": "sha256:a29f6617fabc439915b16c670d3d5c33059008c90cbc3f8f555154d3aa881b9d",
+      "hash": "sha256:2a6bac1854bc67a4a894a4199b881c38c0a13329cebffdf6ddc6c0da0a69098f",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-17T02:28:38Z"
+        "at": "2026-12-30T05:13:59Z"
       },
       "changelog": [
         {
@@ -1098,9 +1103,14 @@
           "version": 3,
           "at": "2026-12-17T02:28:38Z",
           "note": "Added four December chip announcements (AWS Trainium3 SR, Axelera Titania, Google's eighth-generation TPUs, MemryX MX3+), all vendor claims without measured energy, and an FPGA decode design; earlier numbers unchanged."
+        },
+        {
+          "version": 4,
+          "at": "2026-12-30T05:13:59Z",
+          "note": "Added SemiAnalysis's December TPU7x versus Trainium3 and GB300 runs, AWS's Trainium3 SR speed claims (still no power figure), and a metering study showing how the meter moves joules per token; earlier numbers unchanged."
         }
       ],
-      "seen": "c8e01570ddd849e9",
+      "seen": "d473b45c2bba26f1",
       "page": "ai-accelerators-who-wins-depends-on-the-model-and-precision"
     },
     "lab-2026-11-23-paradigm-gpus": {
@@ -5940,6 +5950,52 @@
       "seen": "a50ef5403768531b",
       "page": "discrete-back-to-continuous-works-but-only-for-signals-that"
     },
+    "lab-2026-12-30-a-long-window-is-not-descent": {
+      "id": "1dsjrzwmwj0bjr4f2rzgv14ax5",
+      "created": "2026-12-30T05:13:59Z",
+      "hash": "sha256:5eb67095c9cd77ae5e4ff29f97735184924695b2433173061aa400f300d859e8",
+      "kind": "thread",
+      "quotes": [
+        {
+          "slug": "lab-2026-12-30-window-sweet-spot-claim",
+          "id": "63feqknhvvx454f0hbcjcgms49",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>A memory window has a sweet spot; descent needs none</strong></p>\n<p>In a simulated 50-dimensional toy where lessons keep arriving, a learner that only re-reads its last W examples does well only for W near twice the dimension (error 0.012, against 0.017 for a learner that writes lessons into its weights), and badly for shorter windows (0.49 at 25) and for longer ones (0.032 at 400). Two seeds agree. The sweet spot was found after a pre-registered prediction failed, so this is a conjecture, in simulation only, until a fresh seed repeats it. Evidence: <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e036-window-vs-descent/RESULTS.md\">results</a>.</p>\n</div>"
+        }
+      ],
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-30T05:13:59Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-30T05:13:59Z",
+          "note": null
+        }
+      ],
+      "seen": "e9220dddfe84dcf8",
+      "page": "a-longer-context-window-is-not-a-substitute-for-learning"
+    },
+    "lab-2026-12-30-a-sceptic-says-the-seam-is-not-a-choice": {
+      "id": "3zmjjcff6np2cbp918643cen3v",
+      "created": "2026-12-30T05:13:59Z",
+      "hash": "sha256:3ee4956abe4b58ffe8aae1a2cfe254e9c7eb3403125e74a3c99646f0dc116b7e",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-30T05:13:59Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-30T05:13:59Z",
+          "note": null
+        }
+      ],
+      "seen": "f82e0e17a8bc8172",
+      "page": "the-seam-is-a-place-to-audit-not-a-side-to-pick"
+    },
     "lab-2026-12-30-joules-per-token-depends-on-load-and-meter": {
       "id": "7bjgcmnna4hy17dpn827wymqv8",
       "created": "2026-12-30T02:29:17Z",
@@ -5958,6 +6014,24 @@
       ],
       "seen": "cd86aded4c3d57ce",
       "page": "cheapest-gpu-tokens-come-from-runs-that-miss-their-deadline"
+    },
+    "lab-2026-12-30-window-sweet-spot-claim": {
+      "id": "63feqknhvvx454f0hbcjcgms49",
+      "created": "2026-12-30T05:13:59Z",
+      "hash": "sha256:2805f455e36e2ea8c31b15415e67f446af8ada9a2712337e505bf5cce8282ec9",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-30T05:13:59Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-30T05:13:59Z",
+          "note": null
+        }
+      ],
+      "seen": "3c64184b845f7043",
+      "page": "a-memory-window-has-a-sweet-spot-descent-needs-none"
     }
   }
 }

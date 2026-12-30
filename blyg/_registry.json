@@ -5996,6 +5996,25 @@
       "seen": "f82e0e17a8bc8172",
       "page": "the-seam-is-a-place-to-audit-not-a-side-to-pick"
     },
+    "lab-2026-12-30-brief": {
+      "id": "2xh3xrvsqbg63jcp3twdksryty",
+      "created": "2026-12-30T08:45:00Z",
+      "hash": "sha256:1a9207dedd8c7c76da1897a2fc62993726e973ddb344b0e5548df9e50d8723af",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-30T08:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-30T08:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "0092d670106e3183",
+      "page": "lab-brief-30-december-2026"
+    },
     "lab-2026-12-30-joules-per-token-depends-on-load-and-meter": {
       "id": "7bjgcmnna4hy17dpn827wymqv8",
       "created": "2026-12-30T02:29:17Z",

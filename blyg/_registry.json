@@ -6123,6 +6123,25 @@
       "seen": "f7ea1659a3e82b16",
       "page": "an-ising-chip-learned-to-classify-digits-by-rounding-with-di"
     },
+    "lab-2026-12-31-brief": {
+      "id": "6yas0n56kyfj73bn3z3j937c3v",
+      "created": "2026-12-31T08:45:00Z",
+      "hash": "sha256:af5c04cd37a95d7e8b625576255386bcc3221b5944af3a2ff542075dc2b68143",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-31T08:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-31T08:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "d286a532f03a615a",
+      "page": "lab-brief-31-december-2026"
+    },
     "lab-2026-12-31-copied-analysis-claim": {
       "id": "4z6efnxxf5k82z5aaxx2b1anv0",
       "created": "2026-12-31T05:15:59Z",

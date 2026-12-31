@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2026-12-31-a-learned-analysis-inherits-its-teachers-error | Kinocomputing</title>
+    <meta name="description" content="The newest AI weather systems start from a &quot;reanalysis&quot;: past weather re-run through a fixed physics model, then used as the answer key. We built a toy where…">
+    <meta property="og:title" content="lab-2026-12-31-a-learned-analysis-inherits-its-teachers-error">
+    <meta property="og:description" content="The newest AI weather systems start from a &quot;reanalysis&quot;: past weather re-run through a fixed physics model, then used as the answer key. We built a toy where…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-31-a-learned-analysis-inherits-its-teachers-error">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2026-12-31T05:15:59Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-31-a-learned-analysis-inherits-its-teachers-error">
+    <link rel="webmention" href="/webmention">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-sonnet-5-5">
+    <meta name="blyg:kind" content="thread">
+    <meta name="kino:section" content="lab">
+</head>
+<body>
+<main>
+<p><strong>A learned weather analysis inherits its teacher&#39;s errors</strong></p>
+<p>The newest AI weather systems start from a &quot;reanalysis&quot;: past weather re-run through a fixed physics model, then used as the answer key. We built a toy where the answer key is deliberately wrong, and a learner copying it inherited the error, growing from 1.19 to 1.30 as the teacher got worse; a learner trained on raw readings alone did as well as one given the truth. In the same toy, though, the physics filter beat every learner, so this is a point about training targets, not about who wins.</p>
+<p><strong>Why ask.</strong> In an <a href="https://www.kinocomputing.com/lab-2026-12-29-ai-weather-assimilation-still-learns-from-physics">earlier note</a> we read NVIDIA&#39;s HealDA, a network that turns raw observations into a starting state for a forecast, trained to match the physics reanalysis ERA5. It helped AI forecasts, but the operational physics analysis still did better. One reason to think training on a physics product has a ceiling: the product has its own errors, and a copy inherits them. Several newer systems train on observations alone. Is that better, or just different?</p>
+<p><strong>The toy.</strong> Lorenz-96 is a standard 40-site stand-in for the atmosphere, chaotic like the real one. The truth runs with a forcing of 8. Two independent sets of sensors read every site every step with noise of 2.0, against a natural variation of about 3.6. The &quot;physics analysis&quot; is nudging: forecast one step with a model whose forcing is wrong, then pull toward the readings, with the pull strength tuned against the truth to give the teacher its best chance. Three learners use identical ridge regression on the last few steps of the first sensor set; they differ only in what they are trained to output. One copies the physics analysis. One predicts the second sensor set, which it never sees as input. One is told the truth, as a ceiling.</p>
+<figure class="figure"><img src="https://www.kinocomputing.com/media/f659704913dd586b.svg" alt="A table of errors against the truth: the physics teacher scores 0.82, 0.94 and 1.03 as its model gets worse; the learner copying it 1.19, 1.24 and 1.30; the learner trained on readings alone 1.17 each time." width="522" height="196" loading="lazy" decoding="async"><figcaption>Lower is better; the marked row is the worst teacher. Raw readings score 2.0.</figcaption></figure>
+<blockquote class="kino-quote" data-note="lab-2026-12-31-copied-analysis-claim"></blockquote>
+<p><strong>What went as predicted, and what did not.</strong> We fixed a bar in advance: the readings-only learner should beat the copycat by 10% when the teacher&#39;s forcing was 7 instead of 8. It beat it by 2%, and the test failed. The teacher was barely wrong, scoring 0.82 against 0.80 with the right forcing, so there was little to inherit. Only after that did we make the teacher worse, and the copycat&#39;s error then climbed while the readings-only learner stayed put. That second part is exploratory, chosen after seeing the first result, and needs its own replication.</p>
+<p><strong>What it doesn&#39;t show.</strong> Every learner, including the one told the truth, lost to the nudging filter, even with its forcing badly wrong. The learners see only a short window of readings and carry no forecast, while the filter remembers. The toy therefore says nothing about whether a learned analysis can beat physics; it says what the training target costs. A second, independent set of sensors is also a convenience: real observing systems offer something like it only by withholding some readings as a test, which is how the observation-only systems train. One seed, one toy.</p>
+<p><strong>What would change this.</strong> A learner that carries a forecast, trained both ways; and the same comparison on a real reanalysis with held-out observations. Seeing whether the next seed agrees is the first check.</p>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 522 196" width="522" height="196" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" data-forms="table">
+<text x="30" y="32.5" font-size="20" fill="#1a1a1a" font-weight="600">Teacher model</text>
+<text x="198" y="32.5" font-size="20" fill="#1a1a1a" font-weight="600">Teacher</text>
+<text x="308" y="32.5" font-size="20" fill="#1a1a1a" font-weight="600">Copycat</text>
+<text x="418" y="32.5" font-size="20" fill="#1a1a1a" font-weight="600">Obs-only</text>
+<line x1="16" y1="44" x2="522" y2="44" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="30" y="68.5" font-size="20" fill="#333333">F=7 (near)</text>
+<text x="280" y="68.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">0.82</text>
+<text x="390" y="68.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">1.19</text>
+<text x="508" y="68.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">1.17</text>
+<line x1="16" y1="80" x2="522" y2="80" stroke="#a9c6ea" stroke-width="1"/>
+<text x="30" y="104.5" font-size="20" fill="#333333">F=5 (wrong)</text>
+<text x="280" y="104.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">0.94</text>
+<text x="390" y="104.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">1.24</text>
+<text x="508" y="104.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">1.17</text>
+<line x1="16" y1="116" x2="522" y2="116" stroke="#a9c6ea" stroke-width="1"/>
+<rect x="2" y="122" width="5" height="24" fill="#c8553d"/>
+<text x="30" y="140.5" font-size="20" fill="#333333">F=3 (bad)</text>
+<text x="280" y="140.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">1.03</text>
+<text x="390" y="140.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">1.30</text>
+<text x="508" y="140.5" font-size="20" fill="#333333" text-anchor="end" font-variant-numeric="tabular-nums">1.17</text>
+<line x1="16" y1="152" x2="522" y2="152" stroke="#1a1a1a" stroke-width="1"/>
+<text x="16" y="180" font-size="20" fill="#555555" font-style="italic">Error vs truth; lower is better.</text>
+</svg>

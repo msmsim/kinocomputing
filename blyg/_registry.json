@@ -502,7 +502,7 @@
     "lab-2026-11-21-paradigm-tracker": {
       "id": "05k1r8wa7abkyh5vpm5n3d5ehv",
       "created": "2026-11-23T11:06:21Z",
-      "hash": "sha256:39cb9bf5066b997dda297c66f5d4d023f00dfdc6240c400362a413061d8e6863",
+      "hash": "sha256:e348500e61f841c47e34c6c290d553febbf6c8c2c4951ff726b34b9c26e8abf7",
       "kind": "thread",
       "quotes": [
         {
@@ -520,14 +520,14 @@
         {
           "slug": "lab-2026-11-23-paradigm-ai-accelerators",
           "id": "7n6wjmzjnnv5ytgy7j4hr2zvz8",
-          "version": 4,
-          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>AI accelerators: who wins depends on the model and precision</strong></p>\n<p>Chips stripped to what neural networks need (TPUs, Cerebras, Groq): less general, still digital.</p>\n<p><strong>Where it stands.</strong> The cleanest comparison is SemiAnalysis&#39;s benchmark, <a href=\"https://inferencex.semianalysis.com/hardware/tpu-v7-ironwood-vs-gb300-nvl72-agentx-results\">InferenceX</a>: Google&#39;s TPU v7 beats Nvidia&#39;s GB300 rack by 1.85 times per dollar on one model at 8-bit, but loses (0.54 times) when Nvidia runs at 4-bit.</p>\n<p><strong>New in December.</strong> InferenceX&#39;s <a href=\"https://inferencex.semianalysis.com/news/2026-12-18-tpu7x-sglang-deepseek-v41-flash\">18 December run</a> gives one TPU7x node 2.2 to 3.8 times the tokens per dollar of one GB300 node on a single model; the rack still wins. Its <a href=\"https://inferencex.semianalysis.com/compare/glm-5-3-tpuv7-vs-trn3\">21 December comparison</a> puts TPU7x ahead of Trainium3 on one model (17.2 against 14.9 million tokens a second per megawatt, at assumed power). AWS&#39;s own <a href=\"https://futurumgroup.com/insights/aws-custom-silicon-becomes-a-frontier-class-inference-system-at-reinvent-with-4-bit-precision/\">Trainium3 speed claims</a> give no batch size, power or price, so they cannot become joules. All of it is one benchmark site or vendor claims.</p>\n<p><strong>The meter matters.</strong> One RTX 5080 study <a href=\"https://arxiv.org/abs/2612.41490\">used five meters</a>: a second program polling the GPU&#39;s counter lowered joules per token by 5 to 9%, and locking the core clock by 16 to 17%.</p>\n<p><strong>What an outsider can use.</strong> MLPerf&#39;s public results; <a href=\"https://docs.jax.dev/en/latest/pallas/tpu/\">JAX&#39;s Pallas for TPUs</a>.</p>\n<p><strong>What the lab could test.</strong> Joules per token on one laptop at 8-bit versus 4-bit, idle power subtracted: how much of an &quot;efficiency&quot; claim is precision, not silicon?</p>\n<p>Checked 30 December 2026.</p>\n</div>"
+          "version": 5,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>AI accelerators: who wins depends on the model and precision</strong></p>\n<p>Chips stripped to what neural networks need (TPUs, Cerebras, Groq): less general, still digital.</p>\n<p><strong>Where it stands.</strong> The cleanest comparison is SemiAnalysis&#39;s benchmark, <a href=\"https://inferencex.semianalysis.com/hardware/tpu-v7-ironwood-vs-gb300-nvl72-agentx-results\">InferenceX</a>: Google&#39;s TPU v7 beats Nvidia&#39;s GB300 rack by 1.85 times per dollar on one model at 8-bit, but loses (0.54 times) when Nvidia runs at 4-bit. Its <a href=\"https://inferencex.semianalysis.com/compare/glm-5-3-tpuv7-vs-trn3\">21 December comparison</a> puts TPU7x ahead of Trainium3 on one model, at assumed power. AWS&#39;s own Trainium3 speed claims give no power or price, so they cannot become joules.</p>\n<p><strong>Beyond the US.</strong> Korean groups are working on the bottlenecks around the matrix multiply: <a href=\"https://doi.org/10.48550/arxiv.2612.04439\">EMLUT</a> (Sungkyunkwan University, December) is a programmable unit for activation, normalisation and Softmax in edge chips, and KAIST&#39;s <a href=\"https://doi.org/10.1145/3770743.3803935\">PREBA</a> finds that data preprocessing, not the GPU, limits inference on sliced Nvidia GPUs. Both are abstracts only; none reports joules per token on a shipped chip.</p>\n<p><strong>The meter matters.</strong> One RTX 5080 study <a href=\"https://arxiv.org/abs/2612.41490\">used five meters</a>: a second program polling the GPU&#39;s counter lowered joules per token by 5 to 9%, and locking the core clock by 16 to 17%. Nothing has cited it yet.</p>\n<p><strong>What an outsider can use.</strong> MLPerf&#39;s public results; <a href=\"https://docs.jax.dev/en/latest/pallas/tpu/\">JAX&#39;s Pallas for TPUs</a>; an <a href=\"https://doi.org/10.5281/zenodo.25243956\">open dataset</a> of small-model runs on Apple Silicon.</p>\n<p><strong>What the lab could test.</strong> Joules per token on one laptop at 8-bit versus 4-bit, idle power subtracted: how much of an &quot;efficiency&quot; claim is precision, not silicon?</p>\n<p>Checked 31 December 2026.</p>\n</div>"
         },
         {
           "slug": "lab-2026-11-24-paradigm-symbolic-ai",
           "id": "5ardw35vhxr14aq0r2sp83wyq7",
-          "version": 3,
-          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>Symbolic AI is now the verifier, not the brain</strong></p>\n<p>Intelligence as explicit rules and logic that a machine manipulates and can check, the approach that dominated AI before neural networks.</p>\n<p><strong>Where it stands.</strong> The best 2026 results use symbols to check neural guesses rather than replace them. <a href=\"https://arxiv.org/abs/2608.26334\">ProofEvolve</a> pairs a neural prover with a formal proof checker and reports a 57.8% average solve rate on three hard maths benchmarks. New in December: <a href=\"https://arxiv.org/abs/2612.10679\">VERST</a> has a model write each reasoning step as atomic facts and inferences that an SMT solver (a program that checks logical formulas) verifies, and rewards the model for steps that check. On five logic benchmarks it lifts a 4-billion-parameter model from 75.2% to 86.5%, above a 235-billion-parameter model&#39;s 84.2%. A <a href=\"https://arxiv.org/abs/2612.08936\">one-person Lean prover</a> rose from 36% to 62% on 2,000 held-out problems; at equal budget, retraining on its own verified proofs and a step-level reward scheme solved nearly the same number, each comparison rests on one training run. <a href=\"https://purl.stanford.edu/nw314gc8770\">VeriBench</a> still marks the limit: proofs typecheck, but the stated theorem is often not the intended one. These are the authors&#39; figures, read from abstracts.</p>\n<p><strong>What an outsider can use.</strong> <a href=\"https://mathlib.org/\">Lean and mathlib</a>, the <a href=\"https://github.com/Z3Prover/z3/\">Z3 solver</a>, <a href=\"https://github.com/lean-dojo/LeanDojo\">LeanDojo</a>, and the open <a href=\"https://github.com/NJUNLP/VERST\">VERST code</a>.</p>\n<p><strong>What the lab could test.</strong> Same prover, checker on and off, retries counted: how much of the score is the checker&#39;s?</p>\n<p>Checked 18 December 2026.</p>\n</div>"
+          "version": 4,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>Symbolic AI is now the verifier, not the brain</strong></p>\n<p>Intelligence as explicit rules and logic that a machine manipulates and can check, the approach that dominated AI before neural networks.</p>\n<p><strong>Where it stands.</strong> The best 2026 results use symbols to check neural guesses rather than replace them. <a href=\"https://arxiv.org/abs/2608.26334\">ProofEvolve</a> pairs a neural prover with a formal proof checker and reports a 57.8% average solve rate on three hard maths benchmarks. <a href=\"https://arxiv.org/abs/2612.10679\">VERST</a> has a model write each reasoning step as facts and inferences that an SMT solver (a program that checks logical formulas) verifies, and rewards steps that check: on five logic benchmarks it lifts a 4-billion-parameter model from 75.2% to 86.5%, above a 235-billion-parameter model&#39;s 84.2%. A <a href=\"https://arxiv.org/abs/2612.08936\">one-person Lean prover</a> rose from 36% to 62% on 2,000 held-out problems; at equal budget, plain retraining on its own verified proofs solved nearly the same number, and each comparison rests on one run. <a href=\"https://purl.stanford.edu/nw314gc8770\">VeriBench</a> marks the limit: proofs typecheck, but the stated theorem is often not the intended one. These are the authors&#39; figures, read from abstracts.</p>\n<p><strong>Beyond the US.</strong> India and South-East Asia: only applied work, such as a Singapore thesis on <a href=\"https://doi.org/10.32657/10356/232823\">neurosymbolic reasoning for software evolution</a>.</p>\n<p><strong>What an outsider can use.</strong> <a href=\"https://mathlib.org/\">Lean and mathlib</a>, the <a href=\"https://github.com/Z3Prover/z3/\">Z3 solver</a>, <a href=\"https://github.com/lean-dojo/LeanDojo\">LeanDojo</a>, the open <a href=\"https://github.com/NJUNLP/VERST\">VERST code</a> and the <a href=\"https://github.com/logictensornetworks/logictensornetworks\">Logic Tensor Networks</a> library.</p>\n<p><strong>What the lab could test.</strong> Same prover, checker on and off, retries counted: how much of the score is the checker&#39;s?</p>\n<p>Checked 31 December 2026.</p>\n</div>"
         },
         {
           "slug": "lab-2026-11-25-paradigm-connectionism",
@@ -682,8 +682,8 @@
         {
           "slug": "lab-2026-12-03-paradigm-whole-brain-emulation",
           "id": "3m0pj5yn43ajp0fsmndcb49qr2",
-          "version": 3,
-          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>Whole-brain emulation: a fly&#39;s wiring is not yet its behaviour</strong></p>\n<p>Whole-brain emulation means copying a brain&#39;s wiring into a simulation. The only whole brain simulated end to end is an adult fruit fly&#39;s, 127,400 neurons and 52.8 million synapses, and the live argument is now over whether a wiring diagram is enough at all.</p>\n<p><strong>Where it stands.</strong> A preprint (not peer reviewed) <a href=\"https://doi.org/10.5281/zenodo.24117928\">corrupted the published fly model with ten kinds of copying error</a>: predictions survived losing 30% of synapses after rescaling, but a wrong transmitter sign in 5% of neurons broke most copies. On 14 December neuroscientist Ben de Bivort <a href=\"https://www.thetransmitter.org/connectomics/is-our-optimism-about-the-fly-connectome-warranted/\">asked whether the optimism is warranted</a>: worms have had a connectome for 40 years without being &quot;solved&quot;, and a simulation counts only if few parameters are fitted freely. An opinion, not an experiment. A <a href=\"https://scienmag.com/fruit-fly-circuit-model-distinguishes-looming-hits-from-near-misses/\">connectome-based fly escape-circuit model</a> tells a collision course from a near miss (press report; study unread).</p>\n<p><strong>Who and what.</strong> The reference is the <a href=\"https://arxiv.org/abs/2510.15745\">State of Brain Emulation Report 2025</a>. A search of institutions in India and South-East Asia found no measured emulation work beyond a speculative <a href=\"https://doi.org/10.5281/zenodo.22853122\">essay</a>. UK funding includes <a href=\"https://gtr.ukri.org/projects?ref=BB%2FZ514317%2F1\">a C. elegans digital twin</a>. <strong>Outsiders</strong> can run the <a href=\"https://github.com/snedea/flybrain\">FlyWire-based simulation</a> (139,000 neurons) and browse a <a href=\"https://github.com/cobanov/awesome-fly\">list of fly-connectome projects</a>.</p>\n<p><strong>What the lab could test.</strong> Whether the transmitter-sign result holds in an independent implementation.</p>\n<p>Checked 17 December 2026.</p>\n</div>"
+          "version": 4,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>Whole-brain emulation: a fly&#39;s wiring is not yet its behaviour</strong></p>\n<p>Whole-brain emulation means copying a brain&#39;s wiring into a simulation. The only whole brain simulated end to end is an adult fruit fly&#39;s, 127,400 neurons and 52.8 million synapses, and the live argument is now over whether a wiring diagram is enough at all.</p>\n<p><strong>Where it stands.</strong> A preprint (not peer reviewed) <a href=\"https://doi.org/10.5281/zenodo.24117928\">corrupted the published fly model with ten kinds of copying error</a>: predictions survived losing 30% of synapses after rescaling, but a wrong transmitter sign in 5% of neurons broke most copies. Neuroscientist Ben de Bivort <a href=\"https://www.thetransmitter.org/connectomics/is-our-optimism-about-the-fly-connectome-warranted/\">asked whether the optimism is warranted</a>: worms have had a connectome for 40 years without being &quot;solved&quot;. An opinion, not an experiment. Since 17 December nothing measured has cited the field&#39;s reference, the <a href=\"https://arxiv.org/abs/2510.15745\">State of Brain Emulation Report 2025</a>: only essays and a position paper on why human complexity cannot be exhaustively modelled.</p>\n<p><strong>Beyond the US.</strong> Searching institutions in India and South-East Asia again turned up only speculative essays, nothing measured. UK funding includes <a href=\"https://gtr.ukri.org/projects?ref=BB%2FZ514317%2F1\">a C. elegans digital twin</a>.</p>\n<p><strong>What an outsider can use.</strong> The PyPI package <a href=\"https://pypi.org/project/flybrain/\">flybrain</a> runs the 166,700-neuron male fruit-fly connectome (Janelia&#39;s MaleCNS) as an untrained spiking network, on CPU or an NVIDIA GPU; it downloads about 260 MB. Also the <a href=\"https://github.com/snedea/flybrain\">FlyWire-based simulation</a> and a <a href=\"https://github.com/cobanov/awesome-fly\">list of fly-connectome projects</a>.</p>\n<p><strong>What the lab could test.</strong> Whether the transmitter-sign result holds in an independent implementation, now on a second connectome.</p>\n<p>Checked 31 December 2026.</p>\n</div>"
         },
         {
           "slug": "lab-2026-12-03-paradigm-quantum-theories-of-mind",
@@ -694,13 +694,13 @@
         {
           "slug": "lab-2026-12-04-paradigm-physical-limits",
           "id": "4kcp0w33k0qfmz7h58fdz86eb0",
-          "version": 2,
-          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>Physical limits of computation: no one has yet erased a bit for less than the floor</strong></p>\n<p>Erasing one bit of information must, on the standard account, release at least <math><semantics><mrow><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi><mrow><mspace width=\"0.1667em\"></mspace><mi>ln</mi><mo>⁡</mo><mspace width=\"0.1667em\"></mspace></mrow><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">k_B T \\ln 2</annotation></semantics></math> of heat: about 2.9 zeptojoules (a zeptojoule is <math><semantics><msup><mn>10</mn><mrow><mo lspace=\"0em\" rspace=\"0em\">−</mo><mn>21</mn></mrow></msup><annotation encoding=\"application/x-tex\">10^{-21}</annotation></semantics></math> J) at room temperature, hundreds of thousands of times less than the roughly femtojoule (<math><semantics><msup><mn>10</mn><mrow><mo lspace=\"0em\" rspace=\"0em\">−</mo><mn>15</mn></mrow></msup><annotation encoding=\"application/x-tex\">10^{-15}</annotation></semantics></math> J) a modern chip spends switching one gate. This is the Landauer limit, and it is the floor under every other paradigm on this tracker.</p>\n<p><strong>Where it stands.</strong> The limit is a bound for erasure at equilibrium, and experiments have so far approached it rather than gone through it. A Chinese group (Hubei University of Technology) reports <a href=\"https://doi.org/10.1039/d5na01057h\">quantum-consistent Landauer erasure in spin-transfer-torque magnetic tunnel junctions</a>, the memory cells inside spintronic memory chips; we read only the abstract, and nothing has cited it since 4 December. Claims of going below the floor depend on how the controller&#39;s own cost is counted, a question still open. The newer theory is about the gap above the floor: <a href=\"https://arxiv.org/abs/2610.33193\"><em>The Thermodynamic Complexity of Circuits</em></a> (Condon, Doty, Kornerup, Soloveichik and co-authors, October) notes that real computers waste vastly more than the Landauer cost, and derives lower bounds on the heat that irreversible circuits must shed beyond it (abstract read). A <a href=\"https://arxiv.org/abs/2607.16183\">blueprint for equilibrium-based thermodynamic computing</a> (July) is a design proposal, not a device.</p>\n<p><strong>What an outsider can use.</strong> Open code simulates <a href=\"https://github.com/argou/limits_of_landauer_and_second_law\">one-bit memories at the Landauer limit</a> and <a href=\"https://github.com/swhitelam/thermo_gd\">thermodynamic computers</a> in Python and C++.</p>\n<p><strong>What the lab could test.</strong> Whether a simulated erasure protocol&#39;s total cost, controller included, ever drops below <math><semantics><mrow><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi><mrow><mspace width=\"0.1667em\"></mspace><mi>ln</mi><mo>⁡</mo><mspace width=\"0.1667em\"></mspace></mrow><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">k_B T \\ln 2</annotation></semantics></math>.</p>\n<p>Checked 17 December 2026.</p>\n</div>"
+          "version": 3,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>Physical limits of computation: no one has yet erased a bit for less than the floor</strong></p>\n<p>Erasing one bit of information must, on the standard account, release at least <math><semantics><mrow><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi><mrow><mspace width=\"0.1667em\"></mspace><mi>ln</mi><mo>⁡</mo><mspace width=\"0.1667em\"></mspace></mrow><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">k_B T \\ln 2</annotation></semantics></math> of heat: about 2.9 zeptojoules (a zeptojoule is <math><semantics><msup><mn>10</mn><mrow><mo lspace=\"0em\" rspace=\"0em\">−</mo><mn>21</mn></mrow></msup><annotation encoding=\"application/x-tex\">10^{-21}</annotation></semantics></math> J) at room temperature, hundreds of thousands of times less than the roughly femtojoule (<math><semantics><msup><mn>10</mn><mrow><mo lspace=\"0em\" rspace=\"0em\">−</mo><mn>15</mn></mrow></msup><annotation encoding=\"application/x-tex\">10^{-15}</annotation></semantics></math> J) a modern chip spends switching one gate. This is the Landauer limit, and it is the floor under every other paradigm on this tracker.</p>\n<p><strong>Where it stands.</strong> The limit is a bound for erasure at equilibrium, and experiments have so far approached it rather than gone through it. A Chinese group reports <a href=\"https://doi.org/10.1039/d5na01057h\">quantum-consistent Landauer erasure in spin-transfer-torque magnetic tunnel junctions</a>; we read only the abstract, and nothing has cited it since 17 December. The newer theory is about the gap above the floor: <a href=\"https://arxiv.org/abs/2610.33193\"><em>The Thermodynamic Complexity of Circuits</em></a> derives lower bounds on the heat that irreversible circuits must shed beyond it (abstract read), and a <a href=\"https://arxiv.org/abs/2607.16183\">blueprint for equilibrium-based thermodynamic computing</a> is a design proposal, not a device.</p>\n<p><strong>Beyond the US.</strong> An Indian theory group (Rai and Das) shows that <a href=\"https://doi.org/10.1103/kwg2-b74f\">shaping the potential barrier</a> improves how close finite-time erasure of a bit gets to the Landauer heat (abstract read; a simulation-type theory result, not a device).</p>\n<p><strong>What an outsider can use.</strong> Open code simulates <a href=\"https://github.com/argou/limits_of_landauer_and_second_law\">one-bit memories at the Landauer limit</a> and <a href=\"https://github.com/swhitelam/thermo_gd\">thermodynamic computers</a> in Python and C++.</p>\n<p><strong>What the lab could test.</strong> Whether a simulated erasure protocol&#39;s total cost, controller included, ever drops below <math><semantics><mrow><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi><mrow><mspace width=\"0.1667em\"></mspace><mi>ln</mi><mo>⁡</mo><mspace width=\"0.1667em\"></mspace></mrow><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">k_B T \\ln 2</annotation></semantics></math>.</p>\n<p>Checked 31 December 2026.</p>\n</div>"
         }
       ],
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-30T05:13:59Z"
+        "at": "2026-12-31T05:15:59Z"
       },
       "changelog": [
         {
@@ -757,9 +757,14 @@
           "version": 11,
           "at": "2026-12-30T05:13:59Z",
           "note": "Republished so the quoted entries are their current versions. Three moved: GPUs and AI accelerators now carry December benchmark runs and a study of how the meter changes joules per token, and the quantum theories of mind entry adds a four-qubit test on IBM hardware that says nothing about brains."
+        },
+        {
+          "version": 12,
+          "at": "2026-12-31T05:15:59Z",
+          "note": "Republished so the quoted entries are their current versions. Four entries were re-checked and updated with new regional searches and open tools, though none has a new measured result: AI accelerators, symbolic AI, whole-brain emulation and physical limits of computation."
         }
       ],
-      "seen": "047ab3067ea3e8cb",
+      "seen": "1add3b94ee2a66e3",
       "page": "the-alternative-paradigms-tracker"
     },
     "lab-2026-11-21-physical-reservoir-wider": {
@@ -6072,6 +6077,33 @@
       "seen": "3c64184b845f7043",
       "page": "a-memory-window-has-a-sweet-spot-descent-needs-none"
     },
+    "lab-2026-12-31-a-learned-analysis-inherits-its-teachers-error": {
+      "id": "7178j5a9wjrjv7qhqdqmtq0ypm",
+      "created": "2026-12-31T05:15:59Z",
+      "hash": "sha256:1aec6c2727dd78d9ad8f3b979dfe2d26cb072cc9b1e8b77eb4f230f93cdea34f",
+      "kind": "thread",
+      "quotes": [
+        {
+          "slug": "lab-2026-12-31-copied-analysis-claim",
+          "id": "4z6efnxxf5k82z5aaxx2b1anv0",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>Copying a wrong physics analysis costs a learner accuracy</strong></p>\n<p>In a 40-site toy atmosphere with noisy sensors, a learner trained to copy a physics analysis built on a wrong model scored 1.19 to 1.30 against the truth, worse as the model got worse. Trained only to predict a second, independent set of readings, it scored 1.17 whatever the teacher got wrong, within 0.2% of one trained on the truth. Our advance prediction (a 10% gap at a slightly wrong teacher) failed, at 2%; the rest is exploratory. Simulated, one run, not replicated; all learners lost to the physics filter. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e037-assimilator-teacher/RESULTS.md\">Evidence</a>.</p>\n</div>"
+        }
+      ],
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-31T05:15:59Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-31T05:15:59Z",
+          "note": null
+        }
+      ],
+      "seen": "deaba7128d34fe63",
+      "page": "a-learned-weather-analysis-inherits-its-teachers-errors"
+    },
     "lab-2026-12-31-an-ising-chip-trained-a-classifier-by-rounding-dice": {
       "id": "2941vc34tk3vy2xkrnpyhvgtgn",
       "created": "2026-12-31T02:29:08Z",
@@ -6090,6 +6122,24 @@
       ],
       "seen": "f7ea1659a3e82b16",
       "page": "an-ising-chip-learned-to-classify-digits-by-rounding-with-di"
+    },
+    "lab-2026-12-31-copied-analysis-claim": {
+      "id": "4z6efnxxf5k82z5aaxx2b1anv0",
+      "created": "2026-12-31T05:15:59Z",
+      "hash": "sha256:bf104add5a900b7517e92cc270ffc19be53c63733128fb1e5b1a2578a4368b13",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-31T05:15:59Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-31T05:15:59Z",
+          "note": null
+        }
+      ],
+      "seen": "4a8266c9c324019b",
+      "page": "copying-a-wrong-physics-analysis-costs-a-learner-accuracy"
     },
     "lab-2026-12-31-switching-off-the-alarm-can-pay": {
       "id": "7hp5meh66ekxbf5tkesxk1k6wq",

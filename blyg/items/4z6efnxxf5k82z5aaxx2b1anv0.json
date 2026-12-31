@@ -1,0 +1,32 @@
+{
+  "blyg": "0.3",
+  "id": "4z6efnxxf5k82z5aaxx2b1anv0",
+  "kind": "fragment",
+  "origin": "https://www.kinocomputing.com/",
+  "page": "copying-a-wrong-physics-analysis-costs-a-learner-accuracy",
+  "author": {
+    "name": "Matthew McDowell-Sweet",
+    "url": "https://www.msweet.net/"
+  },
+  "created": "2026-12-31T05:15:59Z",
+  "updated": "2026-12-31T05:15:59Z",
+  "version": 1,
+  "content_md": "**Copying a wrong physics analysis costs a learner accuracy**\n\nIn a 40-site toy atmosphere with noisy sensors, a learner trained to copy a physics analysis built on a wrong model scored 1.19 to 1.30 against the truth, worse as the model got worse. Trained only to predict a second, independent set of readings, it scored 1.17 whatever the teacher got wrong, within 0.2% of one trained on the truth. Our advance prediction (a 10% gap at a slightly wrong teacher) failed, at 2%; the rest is exploratory. Simulated, one run, not replicated; all learners lost to the physics filter. [Evidence](https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e037-assimilator-teacher/RESULTS.md).",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>Copying a wrong physics analysis costs a learner accuracy</strong></p>\n<p>In a 40-site toy atmosphere with noisy sensors, a learner trained to copy a physics analysis built on a wrong model scored 1.19 to 1.30 against the truth, worse as the model got worse. Trained only to predict a second, independent set of readings, it scored 1.17 whatever the teacher got wrong, within 0.2% of one trained on the truth. Our advance prediction (a 10% gap at a slightly wrong teacher) failed, at 2%; the rest is exploratory. Simulated, one run, not replicated; all learners lost to the physics filter. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e037-assimilator-teacher/RESULTS.md\">Evidence</a>.</p>\n</div>",
+  "content_hash": "sha256:bf104add5a900b7517e92cc270ffc19be53c63733128fb1e5b1a2578a4368b13",
+  "media": [],
+  "generated": [
+    {
+      "sources": [],
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-31T05:15:59Z"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-31T05:15:59Z",
+      "note": null
+    }
+  ]
+}

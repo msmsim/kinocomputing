@@ -1,6 +1,109 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "items": [
+    {
+      "id": "r-978a1f8ec7",
+      "url": "https://doi.org/10.48550/arxiv.2612.04439",
+      "title": "EMLUT: A Programmable Nonlinear Function Accelerator for Edge AI",
+      "site": "doi.org",
+      "added": "2026-12-31",
+      "from": "lab",
+      "paradigms": [
+        "ai-accelerators"
+      ],
+      "why": "Korean design for a unit that handles activation, normalisation and Softmax in edge AI chips, the operations left once matrix multiplies get cheap; abstract read.",
+      "used_in": [
+        "lab-2026-11-23-paradigm-ai-accelerators"
+      ]
+    },
+    {
+      "id": "r-257ae91061",
+      "url": "https://pypi.org/project/flybrain/",
+      "title": "flybrain: the complete fruit fly nervous system as a spiking network",
+      "site": "pypi.org",
+      "added": "2026-12-31",
+      "from": "lab",
+      "paradigms": [
+        "whole-brain-emulation"
+      ],
+      "why": "Python package that runs Janelia's 166,700-neuron male fly connectome as an untrained spiking network on CPU or GPU; a one-person lab can use it to test emulation claims.",
+      "used_in": [
+        "lab-2026-12-03-paradigm-whole-brain-emulation"
+      ]
+    },
+    {
+      "id": "r-529cb3857f",
+      "url": "https://doi.org/10.1103/kwg2-b74f",
+      "title": "Improving the efficiency of finite-time memory erasure with potential barrier shaping",
+      "site": "doi.org",
+      "added": "2026-12-31",
+      "from": "lab",
+      "paradigms": [
+        "physical-limits"
+      ],
+      "why": "Theory paper (Rai and Das) on how shaping the energy barrier brings finite-time bit erasure closer to the Landauer heat; not a device.",
+      "used_in": [
+        "lab-2026-12-04-paradigm-physical-limits"
+      ]
+    },
+    {
+      "id": "r-3531a3fd5b",
+      "url": "https://doi.org/10.1145/3770743.3803935",
+      "title": "PREBA: A Hardware/Software Co-Design for Multi-Instance GPU based AI Inference Servers",
+      "site": "doi.org",
+      "added": "2026-12-31",
+      "from": "lab",
+      "paradigms": [
+        "ai-accelerators"
+      ],
+      "why": "KAIST paper finding that data preprocessing limits inference on sliced Nvidia GPUs; abstract read.",
+      "used_in": [
+        "lab-2026-11-23-paradigm-ai-accelerators"
+      ]
+    },
+    {
+      "id": "r-246041a1ba",
+      "url": "https://arxiv.org/abs/2612.47238",
+      "title": "Precision-Aware Training of Binary-Weight Classifiers on Coupled-Oscillator Ising Chips",
+      "site": "arxiv.org",
+      "added": "2026-12-31",
+      "from": "lab",
+      "paradigms": [
+        "thermodynamic"
+      ],
+      "why": "Preprint training 45-weight binary classifiers on a 28 nm oscillator Ising chip with stochastic rounding; claims 900x faster, five orders less energy than CPU training (abstract only).",
+      "used_in": [
+        "lab-2026-12-31-an-ising-chip-trained-a-classifier-by-rounding-dice"
+      ]
+    },
+    {
+      "id": "r-56378c6b23",
+      "url": "https://doi.org/10.5281/zenodo.25243956",
+      "title": "Profiles of LLM performance on selected Apple Silicon processors",
+      "site": "doi.org",
+      "added": "2026-12-31",
+      "from": "lab",
+      "paradigms": [
+        "ai-accelerators"
+      ],
+      "why": "Open dataset of small-model inference runs on M2 Ultra, M3 Max and M4 Pro machines; a starting point for per-token energy tests on a laptop.",
+      "used_in": [
+        "lab-2026-11-23-paradigm-ai-accelerators"
+      ]
+    },
+    {
+      "id": "r-31ccf88764",
+      "url": "https://github.com/msmsim/kinocomputing-lab/blob/main/sources/archive-2025/essays/strategic-self-liquidation.md",
+      "title": "Strategic self-liquidation (2025 dialogue)",
+      "site": "github.com",
+      "added": "2026-12-31",
+      "from": "lab",
+      "paradigms": [],
+      "why": "The lab's own 2025 archive: a conversation from coffee to \"telemetry sabotage\", the idea that overriding a system's alarms can pay for a bounded window.",
+      "used_in": [
+        "lab-2026-12-31-switching-off-the-alarm-can-pay"
+      ]
+    },
     {
       "id": "r-4a985648d2",
       "url": "https://arxiv.org/abs/2612.37608",

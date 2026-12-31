@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "source": "https://www.kinocomputing.com/alternative-paradigms",
   "groups": [
     {
@@ -20,13 +20,13 @@
         {
           "id": "ai-accelerators",
           "name": "Domain-specific AI accelerators",
-          "last_checked": "2026-12-30",
+          "last_checked": "2026-12-31",
           "entry": "lab-2026-11-23-paradigm-ai-accelerators"
         },
         {
           "id": "symbolic-ai",
           "name": "Symbolic AI",
-          "last_checked": "2026-12-18",
+          "last_checked": "2026-12-31",
           "entry": "lab-2026-11-24-paradigm-symbolic-ai"
         },
         {
@@ -207,7 +207,7 @@
         {
           "id": "whole-brain-emulation",
           "name": "Whole-brain emulation",
-          "last_checked": "2026-12-17",
+          "last_checked": "2026-12-31",
           "entry": "lab-2026-12-03-paradigm-whole-brain-emulation"
         },
         {
@@ -219,7 +219,7 @@
         {
           "id": "physical-limits",
           "name": "The physical limits of computation",
-          "last_checked": "2026-12-17",
+          "last_checked": "2026-12-31",
           "entry": "lab-2026-12-04-paradigm-physical-limits"
         }
       ]

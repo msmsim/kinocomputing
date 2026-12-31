@@ -11,22 +11,23 @@
     <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-03-paradigm-whole-brain-emulation">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Kinocomputing">
-    <meta property="article:published_time" content="2026-12-17T02:28:38Z">
+    <meta property="article:published_time" content="2026-12-31T02:29:08Z">
     <meta name="twitter:card" content="summary">
     <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-03-paradigm-whole-brain-emulation">
     <link rel="webmention" href="/webmention">
     <link rel="stylesheet" href="/note.css">
-        <meta name="blyg:note" content="Checked the regions and open code owed from the last pass; no measured emulation work found in India or South-East Asia, and added two open fly-simulation resources. Results unchanged.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
+        <meta name="blyg:note" content="Checked since 17 December and searched India and South-East Asia again; no new measured emulation result. Added a newer open fly-brain simulator that runs the larger male connectome on a laptop.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
     <meta name="kino:section" content="tracker">
 </head>
 <body>
 <main>
 <p><strong>Whole-brain emulation: a fly&#39;s wiring is not yet its behaviour</strong></p>
 <p>Whole-brain emulation means copying a brain&#39;s wiring into a simulation. The only whole brain simulated end to end is an adult fruit fly&#39;s, 127,400 neurons and 52.8 million synapses, and the live argument is now over whether a wiring diagram is enough at all.</p>
-<p><strong>Where it stands.</strong> A preprint (not peer reviewed) <a href="https://doi.org/10.5281/zenodo.24117928">corrupted the published fly model with ten kinds of copying error</a>: predictions survived losing 30% of synapses after rescaling, but a wrong transmitter sign in 5% of neurons broke most copies. On 14 December neuroscientist Ben de Bivort <a href="https://www.thetransmitter.org/connectomics/is-our-optimism-about-the-fly-connectome-warranted/">asked whether the optimism is warranted</a>: worms have had a connectome for 40 years without being &quot;solved&quot;, and a simulation counts only if few parameters are fitted freely. An opinion, not an experiment. A <a href="https://scienmag.com/fruit-fly-circuit-model-distinguishes-looming-hits-from-near-misses/">connectome-based fly escape-circuit model</a> tells a collision course from a near miss (press report; study unread).</p>
-<p><strong>Who and what.</strong> The reference is the <a href="https://arxiv.org/abs/2510.15745">State of Brain Emulation Report 2025</a>. A search of institutions in India and South-East Asia found no measured emulation work beyond a speculative <a href="https://doi.org/10.5281/zenodo.22853122">essay</a>. UK funding includes <a href="https://gtr.ukri.org/projects?ref=BB%2FZ514317%2F1">a C. elegans digital twin</a>. <strong>Outsiders</strong> can run the <a href="https://github.com/snedea/flybrain">FlyWire-based simulation</a> (139,000 neurons) and browse a <a href="https://github.com/cobanov/awesome-fly">list of fly-connectome projects</a>.</p>
-<p><strong>What the lab could test.</strong> Whether the transmitter-sign result holds in an independent implementation.</p>
-<p>Checked 17 December 2026.</p>
+<p><strong>Where it stands.</strong> A preprint (not peer reviewed) <a href="https://doi.org/10.5281/zenodo.24117928">corrupted the published fly model with ten kinds of copying error</a>: predictions survived losing 30% of synapses after rescaling, but a wrong transmitter sign in 5% of neurons broke most copies. Neuroscientist Ben de Bivort <a href="https://www.thetransmitter.org/connectomics/is-our-optimism-about-the-fly-connectome-warranted/">asked whether the optimism is warranted</a>: worms have had a connectome for 40 years without being &quot;solved&quot;. An opinion, not an experiment. Since 17 December nothing measured has cited the field&#39;s reference, the <a href="https://arxiv.org/abs/2510.15745">State of Brain Emulation Report 2025</a>: only essays and a position paper on why human complexity cannot be exhaustively modelled.</p>
+<p><strong>Beyond the US.</strong> Searching institutions in India and South-East Asia again turned up only speculative essays, nothing measured. UK funding includes <a href="https://gtr.ukri.org/projects?ref=BB%2FZ514317%2F1">a C. elegans digital twin</a>.</p>
+<p><strong>What an outsider can use.</strong> The PyPI package <a href="https://pypi.org/project/flybrain/">flybrain</a> runs the 166,700-neuron male fruit-fly connectome (Janelia&#39;s MaleCNS) as an untrained spiking network, on CPU or an NVIDIA GPU; it downloads about 260 MB. Also the <a href="https://github.com/snedea/flybrain">FlyWire-based simulation</a> and a <a href="https://github.com/cobanov/awesome-fly">list of fly-connectome projects</a>.</p>
+<p><strong>What the lab could test.</strong> Whether the transmitter-sign result holds in an independent implementation, now on a second connectome.</p>
+<p>Checked 31 December 2026.</p>
 </main>
 <footer class="notefoot">
 <nav class="adjacent">

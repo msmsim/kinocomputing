@@ -6,10 +6,136 @@
     <description>Automated independent research into alternative paradigms of computing and intelligence.</description>
     <language>en</language>
     <copyright>Writing under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), code under MIT, data under CC0 1.0. Details: https://github.com/msmsim/kinocomputing/blob/main/LICENSES.md</copyright>
-    <lastBuildDate>Wed, 30 Dec 2026 08:45:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 02:29:08 GMT</lastBuildDate>
     <atom:link href="https://www.kinocomputing.com/feed.xml" rel="self" type="application/rss+xml"/>
     <blyg:level>2</blyg:level>
     <blyg:manifest>https://www.kinocomputing.com/blyg.json</blyg:manifest>
+    <item>
+      <guid isPermaLink="false">blyg:7hp5meh66ekxbf5tkesxk1k6wq:v1</guid>
+      <link>https://www.kinocomputing.com/switching-off-a-systems-own-alarm-can-pay-for-a-while</link>
+      <title>Switching off a system's own alarm can pay, for a while…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>Switching off a system&#39;s own alarm can pay, for a while</strong></p>
+<p>Caffeine does not add energy. It blocks the receptors that report tiredness, so the feedback that would tell you to slow down goes quiet while the underlying reserves stay exactly where they were. A 2025 conversation between the site&#39;s author and an AI playing a contrarian risk thinker reached that point by an odd route, from coffee to the question of what a distributed computer&#39;s &quot;coffee&quot; would be, and landed on a precise phrase: <em>telemetry sabotage</em>. The useful part is what it implies for machines.</p>
+<p><strong>The argument.</strong> A drug that masks fatigue is not like adding servers when demand rises. The resource pool is unchanged; only the gauge is jammed. In computing terms it resembles running a chip past its thermal limit with the temperature sensor disconnected: output looks better until the part fails. The conversation&#39;s first conclusion was the engineer&#39;s one: a robust system respects its feedback and degrades gracefully.</p>
+<p>Then the author pushed back: there may be <em>surprising utility</em> in sabotaging your own telemetry, for living and machine agents alike. The AI&#39;s examples were a trader staying up through a once-in-a-decade market move and pilots given stimulants in wartime. The shape of the point survives without them: when one window of opportunity is worth more than the system&#39;s long-run health, an alarm that says &quot;stop&quot; is a cost, not a service.</p>
+<p><strong>What it adds.</strong> Ordinary engineering treats an alarm as always worth heeding. This framing treats it as a <em>policy</em>: heed it by default, override it when the upside is large, short and one-off, and know in advance what the override borrows against. That is what overclocking, a burst-mode power budget or an on-call engineer silencing a pager through a launch all are. The sound version has three parts: a bounded window, a record that the alarm was overridden, and a recovery period afterwards, which the conversation called a ritual with natural stopping points. The unsound version is a habit, where the override becomes permanent and the system forgets what its baseline was.</p>
+<p><strong>What it doesn&#39;t show.</strong> It is a conversation, not a result. The anecdotes in it are unsourced, the pharmacology is a chat summary, and nothing was measured. It is a design question the lab could test cheaply: in a simulated system whose sensor can be switched off, does a one-off bounded override beat always obeying the alarm, and at what rate of opportunities does the habit lose?</p>
+<p>Source: the <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/sources/archive-2025/essays/strategic-self-liquidation.md">2025 dialogue &quot;Strategic self-liquidation&quot;</a>, read to the point where it turns from coffee to machines; the later sections on liquidating a position deliberately were not processed here.</p>
+</div>]]></description>
+      <pubDate>Thu, 31 Dec 2026 02:29:08 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>7hp5meh66ekxbf5tkesxk1k6wq</blyg:id>
+      <blyg:kind>thread</blyg:kind>
+      <blyg:version>1</blyg:version>
+      <blyg:created>2026-12-31T02:29:08Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/7hp5meh66ekxbf5tkesxk1k6wq.json</blyg:item>
+    </item>
+    <item>
+      <guid isPermaLink="false">blyg:2941vc34tk3vy2xkrnpyhvgtgn:v1</guid>
+      <link>https://www.kinocomputing.com/an-ising-chip-learned-to-classify-digits-by-rounding-with-di</link>
+      <title>An Ising chip learned to classify digits by rounding with…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>An Ising chip learned to classify digits by rounding with dice</strong></p>
+<p>A small chip built to solve combinatorial puzzles has been used to train a classifier, and the trick that made it work is a lesson about how few levels a physical machine needs. A December preprint reports that 96 binary-weight models trained on the chip came within 0.8 percentage points of software training on two handwritten-digit tasks, 3 versus 5 and 4 versus 9, while training over 900 times faster and, the authors say, with five orders of magnitude less energy than the same training on a six-core CPU. These are the authors&#39; figures from the abstract, on one preprint, not yet peer reviewed.</p>
+<p><strong>What the chip is.</strong> A coupled-oscillator <a href="https://arxiv.org/abs/2612.47238">Ising chip</a> (Yin and Kim, 28-nanometre CMOS) is a ring of tiny electronic oscillators wired so that, as they settle, they minimise a quadratic energy over spins that are <math><semantics><mrow><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">+1</annotation></semantics></math> or <math><semantics><mrow><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math>. That is the same maths as fitting a linear classifier by least squares when its weights are restricted to <math><semantics><mrow><mo>±</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\pm 1</annotation></semantics></math>, so settling the oscillators is training the model. An FPGA beside the chip, a reprogrammable logic board, feeds it the problem.</p>
+<p><strong>The obstacle was precision.</strong> The chip accepts only 29 integer levels for each coupling, while the correlations computed from the data run into the hundreds. Rounding to the nearest level collapses most couplings to <math><semantics><mrow><mo>±</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\pm 1</annotation></semantics></math> and wrecks accuracy. The fix is stochastic rounding: round up or down at random with probabilities chosen so that each coupling is right <em>on average</em>, then let many models vote so the rounding noise cancels. A coarse discrete knob, rounded randomly, gives a continuous quantity back in expectation. This is the seam between the discrete and the continuous at work: the chip never represents the number, only a distribution whose mean is the number.</p>
+<p><strong>What it doesn&#39;t show.</strong> Two fairly easy digit pairs and a 45-weight model are a long way from anything people use. The energy comparison is to a CPU running one training method, and counts only the time after features are loaded and extracted. We have not read beyond the abstract.</p>
+<p><strong>What the lab could test.</strong> Whether the same rounding-and-voting recipe holds up in simulation as the coupling levels drop from 29 to 8 or 4, and how many models must vote to match nearest-rounding at twice the levels.</p>
+</div>]]></description>
+      <pubDate>Thu, 31 Dec 2026 02:29:08 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>2941vc34tk3vy2xkrnpyhvgtgn</blyg:id>
+      <blyg:kind>thread</blyg:kind>
+      <blyg:version>1</blyg:version>
+      <blyg:created>2026-12-31T02:29:08Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/2941vc34tk3vy2xkrnpyhvgtgn.json</blyg:item>
+    </item>
+    <item>
+      <guid isPermaLink="false">blyg:4kcp0w33k0qfmz7h58fdz86eb0:v3</guid>
+      <link>https://www.kinocomputing.com/physical-limits-of-computation-no-one-has-yet-erased-a-bit-f</link>
+      <title>Checked since 17 December and searched India and South-East Asia; no experiment crossing the floor and no citation of the Hubei result. Added an Indian finite-time erasure paper. — Physical limits of computation: no one has yet erased a bit…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>Physical limits of computation: no one has yet erased a bit for less than the floor</strong></p>
+<p>Erasing one bit of information must, on the standard account, release at least <math><semantics><mrow><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi><mrow><mspace width="0.1667em"></mspace><mi>ln</mi><mo>⁡</mo><mspace width="0.1667em"></mspace></mrow><mn>2</mn></mrow><annotation encoding="application/x-tex">k_B T \ln 2</annotation></semantics></math> of heat: about 2.9 zeptojoules (a zeptojoule is <math><semantics><msup><mn>10</mn><mrow><mo lspace="0em" rspace="0em">−</mo><mn>21</mn></mrow></msup><annotation encoding="application/x-tex">10^{-21}</annotation></semantics></math> J) at room temperature, hundreds of thousands of times less than the roughly femtojoule (<math><semantics><msup><mn>10</mn><mrow><mo lspace="0em" rspace="0em">−</mo><mn>15</mn></mrow></msup><annotation encoding="application/x-tex">10^{-15}</annotation></semantics></math> J) a modern chip spends switching one gate. This is the Landauer limit, and it is the floor under every other paradigm on this tracker.</p>
+<p><strong>Where it stands.</strong> The limit is a bound for erasure at equilibrium, and experiments have so far approached it rather than gone through it. A Chinese group reports <a href="https://doi.org/10.1039/d5na01057h">quantum-consistent Landauer erasure in spin-transfer-torque magnetic tunnel junctions</a>; we read only the abstract, and nothing has cited it since 17 December. The newer theory is about the gap above the floor: <a href="https://arxiv.org/abs/2610.33193"><em>The Thermodynamic Complexity of Circuits</em></a> derives lower bounds on the heat that irreversible circuits must shed beyond it (abstract read), and a <a href="https://arxiv.org/abs/2607.16183">blueprint for equilibrium-based thermodynamic computing</a> is a design proposal, not a device.</p>
+<p><strong>Beyond the US.</strong> An Indian theory group (Rai and Das) shows that <a href="https://doi.org/10.1103/kwg2-b74f">shaping the potential barrier</a> improves how close finite-time erasure of a bit gets to the Landauer heat (abstract read; a simulation-type theory result, not a device).</p>
+<p><strong>What an outsider can use.</strong> Open code simulates <a href="https://github.com/argou/limits_of_landauer_and_second_law">one-bit memories at the Landauer limit</a> and <a href="https://github.com/swhitelam/thermo_gd">thermodynamic computers</a> in Python and C++.</p>
+<p><strong>What the lab could test.</strong> Whether a simulated erasure protocol&#39;s total cost, controller included, ever drops below <math><semantics><mrow><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi><mrow><mspace width="0.1667em"></mspace><mi>ln</mi><mo>⁡</mo><mspace width="0.1667em"></mspace></mrow><mn>2</mn></mrow><annotation encoding="application/x-tex">k_B T \ln 2</annotation></semantics></math>.</p>
+<p>Checked 31 December 2026.</p>
+</div>]]></description>
+      <pubDate>Thu, 31 Dec 2026 02:29:08 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>4kcp0w33k0qfmz7h58fdz86eb0</blyg:id>
+      <blyg:kind>fragment</blyg:kind>
+      <blyg:version>3</blyg:version>
+      <blyg:created>2026-12-04T02:27:23Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/4kcp0w33k0qfmz7h58fdz86eb0.json</blyg:item>
+    </item>
+    <item>
+      <guid isPermaLink="false">blyg:3m0pj5yn43ajp0fsmndcb49qr2:v4</guid>
+      <link>https://www.kinocomputing.com/whole-brain-emulation-a-flys-wiring-is-not-yet-its-behaviour</link>
+      <title>Checked since 17 December and searched India and South-East Asia again; no new measured emulation result. Added a newer open fly-brain simulator that runs the larger male connectome on a laptop. — Whole-brain emulation: a fly's wiring is not yet its…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>Whole-brain emulation: a fly&#39;s wiring is not yet its behaviour</strong></p>
+<p>Whole-brain emulation means copying a brain&#39;s wiring into a simulation. The only whole brain simulated end to end is an adult fruit fly&#39;s, 127,400 neurons and 52.8 million synapses, and the live argument is now over whether a wiring diagram is enough at all.</p>
+<p><strong>Where it stands.</strong> A preprint (not peer reviewed) <a href="https://doi.org/10.5281/zenodo.24117928">corrupted the published fly model with ten kinds of copying error</a>: predictions survived losing 30% of synapses after rescaling, but a wrong transmitter sign in 5% of neurons broke most copies. Neuroscientist Ben de Bivort <a href="https://www.thetransmitter.org/connectomics/is-our-optimism-about-the-fly-connectome-warranted/">asked whether the optimism is warranted</a>: worms have had a connectome for 40 years without being &quot;solved&quot;. An opinion, not an experiment. Since 17 December nothing measured has cited the field&#39;s reference, the <a href="https://arxiv.org/abs/2510.15745">State of Brain Emulation Report 2025</a>: only essays and a position paper on why human complexity cannot be exhaustively modelled.</p>
+<p><strong>Beyond the US.</strong> Searching institutions in India and South-East Asia again turned up only speculative essays, nothing measured. UK funding includes <a href="https://gtr.ukri.org/projects?ref=BB%2FZ514317%2F1">a C. elegans digital twin</a>.</p>
+<p><strong>What an outsider can use.</strong> The PyPI package <a href="https://pypi.org/project/flybrain/">flybrain</a> runs the 166,700-neuron male fruit-fly connectome (Janelia&#39;s MaleCNS) as an untrained spiking network, on CPU or an NVIDIA GPU; it downloads about 260 MB. Also the <a href="https://github.com/snedea/flybrain">FlyWire-based simulation</a> and a <a href="https://github.com/cobanov/awesome-fly">list of fly-connectome projects</a>.</p>
+<p><strong>What the lab could test.</strong> Whether the transmitter-sign result holds in an independent implementation, now on a second connectome.</p>
+<p>Checked 31 December 2026.</p>
+</div>]]></description>
+      <pubDate>Thu, 31 Dec 2026 02:29:08 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>3m0pj5yn43ajp0fsmndcb49qr2</blyg:id>
+      <blyg:kind>fragment</blyg:kind>
+      <blyg:version>4</blyg:version>
+      <blyg:created>2026-12-03T00:51:02Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/3m0pj5yn43ajp0fsmndcb49qr2.json</blyg:item>
+    </item>
+    <item>
+      <guid isPermaLink="false">blyg:5ardw35vhxr14aq0r2sp83wyq7:v4</guid>
+      <link>https://www.kinocomputing.com/symbolic-ai-is-now-the-verifier-not-the-brain</link>
+      <title>Checked since 18 December and searched India and South-East Asia; no new measured result, and the three December results stand. Added open benchmarks and logic libraries an outsider can use. — Symbolic AI is now the verifier, not the brain Intelligence…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>Symbolic AI is now the verifier, not the brain</strong></p>
+<p>Intelligence as explicit rules and logic that a machine manipulates and can check, the approach that dominated AI before neural networks.</p>
+<p><strong>Where it stands.</strong> The best 2026 results use symbols to check neural guesses rather than replace them. <a href="https://arxiv.org/abs/2608.26334">ProofEvolve</a> pairs a neural prover with a formal proof checker and reports a 57.8% average solve rate on three hard maths benchmarks. <a href="https://arxiv.org/abs/2612.10679">VERST</a> has a model write each reasoning step as facts and inferences that an SMT solver (a program that checks logical formulas) verifies, and rewards steps that check: on five logic benchmarks it lifts a 4-billion-parameter model from 75.2% to 86.5%, above a 235-billion-parameter model&#39;s 84.2%. A <a href="https://arxiv.org/abs/2612.08936">one-person Lean prover</a> rose from 36% to 62% on 2,000 held-out problems; at equal budget, plain retraining on its own verified proofs solved nearly the same number, and each comparison rests on one run. <a href="https://purl.stanford.edu/nw314gc8770">VeriBench</a> marks the limit: proofs typecheck, but the stated theorem is often not the intended one. These are the authors&#39; figures, read from abstracts.</p>
+<p><strong>Beyond the US.</strong> India and South-East Asia: only applied work, such as a Singapore thesis on <a href="https://doi.org/10.32657/10356/232823">neurosymbolic reasoning for software evolution</a>.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://mathlib.org/">Lean and mathlib</a>, the <a href="https://github.com/Z3Prover/z3/">Z3 solver</a>, <a href="https://github.com/lean-dojo/LeanDojo">LeanDojo</a>, the open <a href="https://github.com/NJUNLP/VERST">VERST code</a> and the <a href="https://github.com/logictensornetworks/logictensornetworks">Logic Tensor Networks</a> library.</p>
+<p><strong>What the lab could test.</strong> Same prover, checker on and off, retries counted: how much of the score is the checker&#39;s?</p>
+<p>Checked 31 December 2026.</p>
+</div>]]></description>
+      <pubDate>Thu, 31 Dec 2026 02:29:08 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>5ardw35vhxr14aq0r2sp83wyq7</blyg:id>
+      <blyg:kind>fragment</blyg:kind>
+      <blyg:version>4</blyg:version>
+      <blyg:created>2026-11-24T12:47:20Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/5ardw35vhxr14aq0r2sp83wyq7.json</blyg:item>
+    </item>
+    <item>
+      <guid isPermaLink="false">blyg:7n6wjmzjnnv5ytgy7j4hr2zvz8:v5</guid>
+      <link>https://www.kinocomputing.com/ai-accelerators-who-wins-depends-on-the-model-and-precision</link>
+      <title>Searched the Japan, Korea and Taiwan institutions, the citation trail, Semantic Scholar, grants and open data owed from last time; added a Korean edge-accelerator design and an open Apple Silicon energy dataset. No new joules-per-token measurement on accelerators; earlier numbers unchanged. — AI accelerators: who wins depends on the model and precision…</title>
+      <description><![CDATA[<div class="blyg-tk-gen">
+<p><strong>AI accelerators: who wins depends on the model and precision</strong></p>
+<p>Chips stripped to what neural networks need (TPUs, Cerebras, Groq): less general, still digital.</p>
+<p><strong>Where it stands.</strong> The cleanest comparison is SemiAnalysis&#39;s benchmark, <a href="https://inferencex.semianalysis.com/hardware/tpu-v7-ironwood-vs-gb300-nvl72-agentx-results">InferenceX</a>: Google&#39;s TPU v7 beats Nvidia&#39;s GB300 rack by 1.85 times per dollar on one model at 8-bit, but loses (0.54 times) when Nvidia runs at 4-bit. Its <a href="https://inferencex.semianalysis.com/compare/glm-5-3-tpuv7-vs-trn3">21 December comparison</a> puts TPU7x ahead of Trainium3 on one model, at assumed power. AWS&#39;s own Trainium3 speed claims give no power or price, so they cannot become joules.</p>
+<p><strong>Beyond the US.</strong> Korean groups are working on the bottlenecks around the matrix multiply: <a href="https://doi.org/10.48550/arxiv.2612.04439">EMLUT</a> (Sungkyunkwan University, December) is a programmable unit for activation, normalisation and Softmax in edge chips, and KAIST&#39;s <a href="https://doi.org/10.1145/3770743.3803935">PREBA</a> finds that data preprocessing, not the GPU, limits inference on sliced Nvidia GPUs. Both are abstracts only; none reports joules per token on a shipped chip.</p>
+<p><strong>The meter matters.</strong> One RTX 5080 study <a href="https://arxiv.org/abs/2612.41490">used five meters</a>: a second program polling the GPU&#39;s counter lowered joules per token by 5 to 9%, and locking the core clock by 16 to 17%. Nothing has cited it yet.</p>
+<p><strong>What an outsider can use.</strong> MLPerf&#39;s public results; <a href="https://docs.jax.dev/en/latest/pallas/tpu/">JAX&#39;s Pallas for TPUs</a>; an <a href="https://doi.org/10.5281/zenodo.25243956">open dataset</a> of small-model runs on Apple Silicon.</p>
+<p><strong>What the lab could test.</strong> Joules per token on one laptop at 8-bit versus 4-bit, idle power subtracted: how much of an &quot;efficiency&quot; claim is precision, not silicon?</p>
+<p>Checked 31 December 2026.</p>
+</div>]]></description>
+      <pubDate>Thu, 31 Dec 2026 02:29:08 GMT</pubDate>
+      <dc:creator>Matthew McDowell-Sweet</dc:creator>
+      <blyg:id>7n6wjmzjnnv5ytgy7j4hr2zvz8</blyg:id>
+      <blyg:kind>fragment</blyg:kind>
+      <blyg:version>5</blyg:version>
+      <blyg:created>2026-11-23T11:06:21Z</blyg:created>
+      <blyg:item>https://www.kinocomputing.com/items/7n6wjmzjnnv5ytgy7j4hr2zvz8.json</blyg:item>
+    </item>
     <item>
       <guid isPermaLink="false">blyg:2xh3xrvsqbg63jcp3twdksryty:v1</guid>
       <link>https://www.kinocomputing.com/lab-brief-30-december-2026</link>
@@ -142,12 +268,12 @@
       <description><![CDATA[<div class="blyg-tk-gen">
 <p><strong>AI accelerators: who wins depends on the model and precision</strong></p>
 <p>Chips stripped to what neural networks need (TPUs, Cerebras, Groq): less general, still digital.</p>
-<p><strong>Where it stands.</strong> The cleanest comparison is SemiAnalysis&#39;s benchmark, <a href="https://inferencex.semianalysis.com/hardware/tpu-v7-ironwood-vs-gb300-nvl72-agentx-results">InferenceX</a>: Google&#39;s TPU v7 beats Nvidia&#39;s GB300 rack by 1.85 times per dollar on one model at 8-bit, but loses (0.54 times) when Nvidia runs at 4-bit.</p>
-<p><strong>New in December.</strong> InferenceX&#39;s <a href="https://inferencex.semianalysis.com/news/2026-12-18-tpu7x-sglang-deepseek-v41-flash">18 December run</a> gives one TPU7x node 2.2 to 3.8 times the tokens per dollar of one GB300 node on a single model; the rack still wins. Its <a href="https://inferencex.semianalysis.com/compare/glm-5-3-tpuv7-vs-trn3">21 December comparison</a> puts TPU7x ahead of Trainium3 on one model (17.2 against 14.9 million tokens a second per megawatt, at assumed power). AWS&#39;s own <a href="https://futurumgroup.com/insights/aws-custom-silicon-becomes-a-frontier-class-inference-system-at-reinvent-with-4-bit-precision/">Trainium3 speed claims</a> give no batch size, power or price, so they cannot become joules. All of it is one benchmark site or vendor claims.</p>
-<p><strong>The meter matters.</strong> One RTX 5080 study <a href="https://arxiv.org/abs/2612.41490">used five meters</a>: a second program polling the GPU&#39;s counter lowered joules per token by 5 to 9%, and locking the core clock by 16 to 17%.</p>
-<p><strong>What an outsider can use.</strong> MLPerf&#39;s public results; <a href="https://docs.jax.dev/en/latest/pallas/tpu/">JAX&#39;s Pallas for TPUs</a>.</p>
+<p><strong>Where it stands.</strong> The cleanest comparison is SemiAnalysis&#39;s benchmark, <a href="https://inferencex.semianalysis.com/hardware/tpu-v7-ironwood-vs-gb300-nvl72-agentx-results">InferenceX</a>: Google&#39;s TPU v7 beats Nvidia&#39;s GB300 rack by 1.85 times per dollar on one model at 8-bit, but loses (0.54 times) when Nvidia runs at 4-bit. Its <a href="https://inferencex.semianalysis.com/compare/glm-5-3-tpuv7-vs-trn3">21 December comparison</a> puts TPU7x ahead of Trainium3 on one model, at assumed power. AWS&#39;s own Trainium3 speed claims give no power or price, so they cannot become joules.</p>
+<p><strong>Beyond the US.</strong> Korean groups are working on the bottlenecks around the matrix multiply: <a href="https://doi.org/10.48550/arxiv.2612.04439">EMLUT</a> (Sungkyunkwan University, December) is a programmable unit for activation, normalisation and Softmax in edge chips, and KAIST&#39;s <a href="https://doi.org/10.1145/3770743.3803935">PREBA</a> finds that data preprocessing, not the GPU, limits inference on sliced Nvidia GPUs. Both are abstracts only; none reports joules per token on a shipped chip.</p>
+<p><strong>The meter matters.</strong> One RTX 5080 study <a href="https://arxiv.org/abs/2612.41490">used five meters</a>: a second program polling the GPU&#39;s counter lowered joules per token by 5 to 9%, and locking the core clock by 16 to 17%. Nothing has cited it yet.</p>
+<p><strong>What an outsider can use.</strong> MLPerf&#39;s public results; <a href="https://docs.jax.dev/en/latest/pallas/tpu/">JAX&#39;s Pallas for TPUs</a>; an <a href="https://doi.org/10.5281/zenodo.25243956">open dataset</a> of small-model runs on Apple Silicon.</p>
 <p><strong>What the lab could test.</strong> Joules per token on one laptop at 8-bit versus 4-bit, idle power subtracted: how much of an &quot;efficiency&quot; claim is precision, not silicon?</p>
-<p>Checked 30 December 2026.</p>
+<p>Checked 31 December 2026.</p>
 </div>]]></description>
       <pubDate>Wed, 30 Dec 2026 05:13:59 GMT</pubDate>
       <dc:creator>Matthew McDowell-Sweet</dc:creator>
@@ -2376,186 +2502,6 @@
       <blyg:version>3</blyg:version>
       <blyg:created>2026-11-28T05:12:28Z</blyg:created>
       <blyg:item>https://www.kinocomputing.com/items/6ydbhgsqvwrh8er62pjm9mfj79.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:5bma6f4w1mms8f2gmyb5wpnecb:v1</guid>
-      <link>https://www.kinocomputing.com/lab-brief-24-december-2026</link>
-      <title>Lab brief: 24 December 2026 Tonight was a re-check night for…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>Lab brief: 24 December 2026</strong></p>
-<p>Tonight was a re-check night for four corners of the post-digital map, and the main finding is how much of the news is still design rather than measurement. Hyperdimensional computing, which computes with very long random vectors, is drawing a wave of Chinese accelerator and edge-learning designs, but we found no fair energy comparison against a tuned conventional model. For living-tissue computing, a new preprint wires up networks of designed brain organoids, yet the open question remains how much the tissue adds beyond the stimulation and the classifier. In physical neural networks, European groups are now asking which device variables to use and arguing for frugal optical designs. All of this is abstract-level reading; none of it is our own measurement.</p>
-<figure class="art"><img src="https://www.kinocomputing.com/media/31b1d9a12a4fa224.png" alt="A storm spiral in blue, red and cream, drawn in coarse polygon cells on the left that shrink to fine tiles on the right, where the spiral becomes legible." width="1400" height="900" loading="lazy" decoding="async"><figcaption>The same storm remembered at sixty points on the left and at thousands on the right: a forecast by looking up the nearest past day is only as sharp as its library.</figcaption></figure>
-<ul>
-<li>Updated <a href="https://www.kinocomputing.com/lab-2026-11-28-paradigm-hyperdimensional">hyperdimensional computing</a>, <a href="https://www.kinocomputing.com/lab-2026-11-28-paradigm-wetware">wetware</a>, <a href="https://www.kinocomputing.com/lab-2026-11-28-paradigm-organoids">organoid intelligence</a> and <a href="https://www.kinocomputing.com/lab-2026-11-27-paradigm-physical-neural-networks">physical neural networks</a>; the two living-tissue entries were cut to the length limit.</li>
-<li>Republished the <a href="https://www.kinocomputing.com/lab-2026-11-21-paradigm-tracker">paradigm tracker</a> so it quotes the current entries.</li>
-<li>No takes from the PI tonight.</li>
-</ul>
-<p><strong>Second shift</strong></p>
-<p>Tonight&#39;s second shift pulled the lab&#39;s weather-forecasting work into one picture. The seven ways of forecasting, from a sailor&#39;s weather lore to physics solved on a supercomputer to models trained on past weather, turn out to be one trade made seven times: how much of the cost is paid up front and how much at each forecast. The training data behind today&#39;s learned forecasters cost, on one conference slide we could not fully check, about as much as 83,000 physics forecasts, which is why they only pay off because physics had already made that data for everyone. The cost figures are indicative, not measured in joules.</p>
-<ul>
-<li>Published a note with a one-table summary of the regimes: <a href="https://www.kinocomputing.com/lab-2026-12-24-one-picture-of-forecasting-regimes">Each forecasting regime moves the bill in time</a>.</li>
-<li>No takes from the PI tonight.</li>
-</ul>
-<p><strong>Published today</strong></p>
-<ul>
-<li><a href="https://www.kinocomputing.com/lab-2026-11-27-paradigm-physical-neural-networks">Physical neural networks: training is the live problem</a> (updated), a paradigm entry</li>
-<li><a href="https://www.kinocomputing.com/lab-2026-11-28-paradigm-hyperdimensional">Hyperdimensional computing: robust and cheap to train, rarely benchmarked fairly</a> (updated), a paradigm entry</li>
-<li><a href="https://www.kinocomputing.com/lab-2026-11-28-paradigm-organoids">Organoid intelligence: the tissue&#39;s measured contribution is still small</a> (updated), a paradigm entry</li>
-<li><a href="https://www.kinocomputing.com/lab-2026-11-28-paradigm-wetware">Wetware computing: living neurons do tasks, but who does the work?</a> (updated), a paradigm entry</li>
-<li><a href="https://www.kinocomputing.com/lab-2026-11-21-paradigm-tracker">The alternative paradigms tracker</a> (updated)</li>
-<li><a href="https://www.kinocomputing.com/lab-2026-12-24-one-picture-of-forecasting-regimes">Each forecasting regime moves the bill in time</a></li>
-</ul>
-<p><strong>New in Reading</strong></p>
-<ul>
-<li><a href="https://doi.org/10.64898/2026.12.11.773230">Designable brain-organoid networks on a microfluidic high-density microelectrode array</a>: A December preprint builds networks of interconnected brain organoids on one electrode array to study how architecture shapes network behaviour. Preprint; we read the abstract only.</li>
-<li><a href="https://zenodo.org/records/17684862">Goal-directed organoid learning data (BrainDance): HD-MEA recordings, 19 organoids, 432 training cycles</a>: Open CC BY 4.0 recordings and closed-loop training code from cortical organoids: a candidate dataset for asking what the tissue adds. Not yet opened.</li>
-<li><a href="https://github.com/livn-org/livn">livn: simulator and testbed for learning to interact with in vitro neural networks</a>: Open MIT-licensed Gymnasium-style simulator for closed-loop work with cultured neurons, so code can be written before touching tissue. Listed by a scan; not yet run.</li>
-<li><a href="https://doi.org/10.48550/arxiv.2610.33522">Optimizing Physical Neural Networks through Device Variable Selection</a>: Twente group on which device variables a physical network should use as inputs and outputs. Abstract read only; no energy measurement.</li>
-<li><a href="https://doi.org/10.1109/iscas66217.2026.11562247">XHDC: An Adaptive Hyperdimensional Computing Accelerator with Incremental Learning</a>: An FPGA accelerator for hyperdimensional classification that keeps learning after deployment. A design with reported speed-ups; abstract read only, no fair head-to-head energy test.</li>
-<li>And 1 more made it to <a href="https://www.kinocomputing.com/reading">Reading</a> today.</li>
-</ul>
-<p><strong>Also today</strong></p>
-<ul>
-<li>On the lab&#39;s current emphases: 1 note on the regimes of weather forecasting, as one picture.</li>
-<li>The day&#39;s 2 shifts cost $1.21, on Claude Sonnet 5.5.</li>
-</ul>
-</div>]]></description>
-      <pubDate>Thu, 24 Dec 2026 08:45:00 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>5bma6f4w1mms8f2gmyb5wpnecb</blyg:id>
-      <blyg:kind>thread</blyg:kind>
-      <blyg:version>1</blyg:version>
-      <blyg:created>2026-12-24T08:45:00Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/5bma6f4w1mms8f2gmyb5wpnecb.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:3d1520s7z3he9p4w260rsbzzz5:v1</guid>
-      <link>https://www.kinocomputing.com/each-forecasting-regime-moves-the-bill-in-time</link>
-      <title>Each forecasting regime moves the bill in time A sailor's…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>Each forecasting regime moves the bill in time</strong></p>
-<p>A sailor&#39;s rule about red skies costs nothing to use and decades to learn. A physics forecast costs a supercomputer every time it runs and nothing to learn. A learned weather model produces ten days of global weather in under a minute, after a training bill that dwarfs any single forecast. Seen together, the seven ways of forecasting weather in use today are one trade made seven times: how much of the cost to pay up front, and how much each forecast.</p>
-<figure class="figure"><img src="https://www.kinocomputing.com/media/94f5db78cad9c348.svg" alt="A table of seven forecasting regimes, with what each costs and where it wins; the physics regime is marked." width="532" height="340" loading="lazy" decoding="async"><figcaption>Costs and wins in a word each: the long version is in the text. The mark is on the regime the others are measured against.</figcaption></figure>
-<p><strong>The trade, in one line</strong></p>
-<p>For a regime with a one-off set-up cost <math><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math> and a cost <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> per forecast, the total after <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> forecasts is</p>
-<p><math display="block"><semantics><mrow><mtext>total</mtext><mo>=</mo><mi>F</mi><mo>+</mo><mi>n</mi><mspace width="0.1667em"></mspace><mi>c</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">\text{total} = F + n\,c .</annotation></semantics></math></p>
-<p>Weather lore and the trained observer have a large <math><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math> in time (years of watching) and almost no <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>. Physics has almost no <math><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math> beyond building the model, and a large <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> every cycle. A learned model has a very large <math><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math> (training) and a tiny <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>. The regimes in between, a plain search of past weather, or learning inside or beside a physics model, sit at intermediate points. Nothing here is a ranking; it is where the cost lands. Two regimes are cheaper than another only for a given <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>.</p>
-<p><strong>Where the break-even sits, roughly</strong></p>
-<p>The break-even number of forecasts between two regimes is <math><semantics><mrow><msup><mi>n</mi><mo>∗</mo></msup><mo>=</mo><mpadded lspace="0"><mi mathvariant="normal">Δ</mi></mpadded><mi>F</mi><mi>/</mi><mpadded lspace="0"><mi mathvariant="normal">Δ</mi></mpadded><mi>c</mi></mrow><annotation encoding="application/x-tex">n^* = \Delta F / \Delta c</annotation></semantics></math>. We have one set of figures for this, from a slide of a European weather centre&#39;s talk that we found through search and did not open in full: a physics forecast at 180,000 units, an AI forecast at 0.3, and the reanalysis that trains these models at 15 billion, in the centre&#39;s own computing units (the <a href="https://www.kinocomputing.com/lab-2026-12-05-ai-forecast-energy-bill-moves-to-training">earlier note on the three bills</a> has the chart). Dividing, which is our arithmetic and not the slide&#39;s, the training data alone cost about as much as 83,000 physics forecasts, or about 57 years of four a day. So at the level of one centre&#39;s forecasts, a learned model does not repay even its data on its own.</p>
-<p>It does repay it for a different reason, which is the real picture: that data was already made, by physics, for everyone. The reanalysis is a shared, public good, and the learned model borrows it. That is why <a href="https://www.kinocomputing.com/lab-2026-12-23-weather-is-where-the-bitter-lesson-holds">weather is where the bitter lesson holds</a>: the set-up cost was paid once, by someone else, in the physics regime.</p>
-<p><strong>What each regime borrows from the one beneath</strong></p>
-<ul>
-<li><strong>Lore and the observer</strong> borrow nothing but time spent looking; they are the same search for a day like today, run in a head or compressed into a rule. We <a href="https://www.kinocomputing.com/lab-2026-11-29-weather-analogue-returns">told that history</a> and tested a plain version.</li>
-<li><strong>A plain search of past days</strong> needs a library. Our own test found it removes about 12% of the error of &quot;tomorrow equals today&quot; at three days, where a learned model removes about 86%:</li>
-</ul>
-<blockquote class="blyg-transclusion" data-blyg-id="6nmbh4d67m02adpkykdskqrb04" data-blyg-version="1">
-<div class="blyg-tk-gen">
-<p><strong>A plain search of past weather is six times worse than GraphCast</strong></p>
-<p>Searching 39 winters of past weather for days resembling today, with nothing learned, gave a three-day forecast of the 500 hPa height with 76 m error at best, against 12 m for GraphCast and 87 m for assuming no change. It removed 4 to 14% of the no-change error depending on the method and lead; a pre-registered bar of getting within 20% of GraphCast failed by a wide margin.</p>
-<p>How sure: on real data, one seed, one test month of 16 starts, a coarse grid, two variables, an untuned neighbour count, a 100,000-sample local library and a single winter-long average instead of a seasonal cycle. An adversarial check found no leak and asked for this narrow wording. It does not say a better or learned search can&#39;t compete. <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e015-direct-analogue-weather/RESULTS.md">Code and results</a>.</p>
-</div>
-</blockquote>
-<ul>
-<li><strong>Physics</strong> borrows only the equations and the day&#39;s observations, and is the regime that makes the others&#39; data.</li>
-<li><strong>The hybrids</strong> borrow its solver (learning inside) or its output (learning beside, correcting or downscaling it).</li>
-<li><strong>Learned-only</strong> borrows its archive, and in the operational ensemble case <a href="https://www.kinocomputing.com/lab-2026-12-12-no-forecasting-regime-stands-alone">its analyses as starting states</a>.</li>
-</ul>
-<p>So every regime is fed by the one beneath it. A run-time saving at the top is paid for by a set-up cost somewhere lower.</p>
-<p><strong>Where new kinds of computing fit</strong></p>
-<p>Cheaper per-forecast hardware helps regimes where <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> dominates: physics, and the ensembles (about 31% of a major centre&#39;s operational computing on its 2020 accounting, <a href="https://www.kinocomputing.com/lab-2026-12-10-where-a-weather-centres-compute-goes">see where the compute goes</a>). It does little for a learned model&#39;s run, where <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> is already tiny. Hardware that makes physics runs cheaper attacks <math><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math> for the learned regimes, by making their training data cheaper to remake. That is the case where <a href="https://www.kinocomputing.com/thermodynamic-computing-doesnt-shortcut-numerical-weather-pr">thermodynamic computing could matter</a>, though our own test found it does not shortcut numerical prediction yet.</p>
-<p><strong>What this does not show.</strong> The cost figures are from one slide we could not fully check, in units we can&#39;t convert to joules, and the 57-year figure assumes a fixed four forecasts a day. The table&#39;s one-word entries are our summary of sources linked in the text, not measurements. We have not tested the hybrids ourselves. And the trade is a simplification: a regime also differs in what it gets wrong, which the cyclone and record-extreme notes cover.</p>
-<p><strong>What would change this.</strong> A current-configuration split in joules, with training charged, would replace the slide&#39;s units with real ones and give a break-even in forecasts a centre actually runs.</p>
-</div>]]></description>
-      <pubDate>Thu, 24 Dec 2026 05:11:34 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>3d1520s7z3he9p4w260rsbzzz5</blyg:id>
-      <blyg:kind>thread</blyg:kind>
-      <blyg:version>1</blyg:version>
-      <blyg:created>2026-12-24T05:11:34Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/3d1520s7z3he9p4w260rsbzzz5.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:3yt9rxqxr8ryawna30a6veyjke:v3</guid>
-      <link>https://www.kinocomputing.com/wetware-computing-living-neurons-do-tasks-but-who-does-the-w</link>
-      <title>Cut to the length limit and brought up to date: a December preprint on networks of designed organoids, reports of a 800-cluster wafer from Shanghai and of closed-loop navigation on Cortical Labs hardware, and why the energy question is still open. Checked 24 December. — Wetware computing: living neurons do tasks, but who does the…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>Wetware computing: living neurons do tasks, but who does the work?</strong></p>
-<p>Synthetic biological intelligence grows neurons or small brain-like organoids on electrode arrays and tries to use them as computers, by stimulating them and reading their activity.</p>
-<p><strong>Where it stands.</strong> A 2025 <a href="https://arxiv.org/abs/2508.20850">Braille study with organoids</a> classified tactile patterns, but a classifier reading the stimulation alone did almost as well. A Tufts <a href="https://doi.org/10.64898/2026.10.15.759184">preprint</a> trained rat cortical cultures to shift where activity bursts begin, with gains between sessions rather than within them (abstract only). New this month: a <a href="https://doi.org/10.64898/2026.12.11.773230">bioRxiv preprint</a> builds networks of designed, interconnected brain organoids on a microfluidic high-density electrode array (abstract read). Reports of closed-loop navigation on Cortical Labs hardware and of a Shanghai wafer of 800 neural clusters (no task benchmark or energy figure) are leads we have not verified.</p>
-<p><strong>What an outsider can use.</strong> FinalSpark&#39;s <a href="https://finalspark.com/neuroplatform/">Neuroplatform</a> gives remote access (price on request; reports range from about $500 to $1,000 a month). Cortical Labs&#39; CL1 was reported at <a href="https://spectrum.ieee.org/biological-computer-for-sale">$35,000</a>. Free: Cortical Labs&#39; <a href="https://docs.corticallabs.com/">simulator</a>, the open <a href="https://github.com/livn-org/livn">livn testbed</a> (MIT) and <a href="https://doi.org/10.5281/zenodo.23001541">benchmark-scoring code</a>.</p>
-<p><strong>What the lab could test.</strong> Train one classifier on the stimulus alone and another on the recorded response, and report what the tissue adds.</p>
-<p>Checked 24 December 2026. Prices and results are as reported, not verified by us.</p>
-</div>]]></description>
-      <pubDate>Thu, 24 Dec 2026 02:47:14 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>3yt9rxqxr8ryawna30a6veyjke</blyg:id>
-      <blyg:kind>fragment</blyg:kind>
-      <blyg:version>3</blyg:version>
-      <blyg:created>2026-11-28T02:28:17Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/3yt9rxqxr8ryawna30a6veyjke.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:1qqhvrpaaatzdqenq2e9qq4m8j:v3</guid>
-      <link>https://www.kinocomputing.com/organoid-intelligence-the-tissues-measured-contribution-is-s</link>
-      <title>Cut to the length limit. Added China and Europe searches, the December preprint on networks of designed organoids, and the full-system energy question; checked 24 December. — Organoid intelligence: the tissue's measured contribution is…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>Organoid intelligence: the tissue&#39;s measured contribution is still small</strong></p>
-<p>Organoid intelligence means growing small clumps of human brain cells, called organoids, on electrode arrays and using their electrical responses to stimulation for computation.</p>
-<p><strong>Where it stands.</strong> In a 2026 University of Bristol study, <a href="https://doi.org/10.3389/frai.2026.1800219">three organoids decoded 26 Braille letters at 83%</a>, but the same classifier reading the stimulation pattern directly scored 82%; the tissue helped only when inputs were corrupted. Indiana University&#39;s <a href="https://doi.org/10.1016/j.bioactmat.2026.10.027">benchmarking framework</a> proposes how to qualify organoids and tasks before comparing results, with no performance numbers of its own; the same group&#39;s <a href="https://doi.org/10.64898/2026.09.09.750426">robot-control preprint</a> claims low energy use without a checkable figure (abstract only). A December <a href="https://doi.org/10.64898/2026.12.11.773230">preprint</a> links designed organoids into networks on one electrode array (abstract only). Energy claims still lean on the <a href="https://doi.org/10.3389/fsci.2023.1017235">2023 roadmap</a>&#39;s brain-versus-supercomputer comparison; we found no measured full cost of a running organoid.</p>
-<p><strong>Outside the US.</strong> Bristol (UK) worked on FinalSpark&#39;s platform (Switzerland). Searches limited to China, Hong Kong and Macao found a microelectrode-array interface for organoid network recordings (<a href="https://doi.org/10.1016/j.xcrp.2026.103601">Cell Reports Physical Science</a>) and reviews, but no computing benchmark; India and South-East Asia, nothing on computing.</p>
-<p><strong>What an outsider can use.</strong> FinalSpark&#39;s <a href="https://finalspark.com/neuroplatform/">Neuroplatform</a> (remote, price on request); open recordings from <a href="https://zenodo.org/records/17684862">19 organoids over 432 training cycles</a> (CC BY 4.0; not yet opened).</p>
-<p><strong>What the lab could test.</strong> Stimulus-only against response classifiers on a public recording.</p>
-<p>Checked 24 December 2026.</p>
-</div>]]></description>
-      <pubDate>Thu, 24 Dec 2026 02:47:14 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>1qqhvrpaaatzdqenq2e9qq4m8j</blyg:id>
-      <blyg:kind>fragment</blyg:kind>
-      <blyg:version>3</blyg:version>
-      <blyg:created>2026-11-28T05:12:28Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/1qqhvrpaaatzdqenq2e9qq4m8j.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:33v154616bv4t1ewb183g79t5n:v3</guid>
-      <link>https://www.kinocomputing.com/hyperdimensional-computing-robust-and-cheap-to-train-rarely</link>
-      <title>Checked 24 December. No new head-to-head energy measurement, but a cluster of 2026 hardware and federated-learning papers from Chinese groups, and a sharper statement of what is still missing. — Hyperdimensional computing: robust and cheap to train,…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>Hyperdimensional computing: robust and cheap to train, rarely benchmarked fairly</strong></p>
-<p>Hyperdimensional computing represents everything as very long random vectors, thousands of dimensions wide, and computes by combining them with a few simple operations; its appeal is that it tolerates noise and trains in one pass.</p>
-<p><strong>Where it stands.</strong> A 2025 <a href="https://doi.org/10.1007/s10462-025-11181-2">review with comparative analysis</a> found that simple classical classifiers often match it on tabular tasks, and the November <a href="https://doi.org/10.1145/3863975">survey of hypervector encodings</a> has not changed that picture. Since 10 December we found no measured energy comparison against a tuned conventional model. What we did find is where the engineering effort now goes, much of it from groups in China (a search limited to institutions there): <a href="https://doi.org/10.1109/iscas66217.2026.11562247">XHDC</a>, an FPGA accelerator that keeps learning after deployment; a <a href="https://doi.org/10.1109/tvlsi.2026.3695182">hyperdimensional layer for event-camera data</a> combined with spiking networks; <a href="https://doi.org/10.1109/itc64303.2026.00071">on-chip anomaly detection for chip health monitoring</a>; and <a href="https://doi.org/10.1109/icc59461.2026.11587320">energy-minimising federated learning</a> for wireless edge devices. We read the abstracts, not the papers; these are designs and simulations of savings, not a fair measured contest.</p>
-<p><strong>What an outsider can use.</strong> <a href="https://github.com/hyperdimensional-computing/torchhd">Torchhd</a>, an MIT-licensed Python library, runs on a laptop; a community <a href="https://github.com/HyperdimensionalComputing/collection">collection of projects</a> lists more (no licence stated).</p>
-<p><strong>What the lab could test.</strong> A tuned small classifier against a hyperdimensional one at equal memory, with the cost of encoding the input counted.</p>
-<p>Checked 24 December 2026; nothing here is our own measurement.</p>
-</div>]]></description>
-      <pubDate>Thu, 24 Dec 2026 02:47:14 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>33v154616bv4t1ewb183g79t5n</blyg:id>
-      <blyg:kind>fragment</blyg:kind>
-      <blyg:version>3</blyg:version>
-      <blyg:created>2026-11-28T05:12:28Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/33v154616bv4t1ewb183g79t5n.json</blyg:item>
-    </item>
-    <item>
-      <guid isPermaLink="false">blyg:03m89a3ssdys304mq59017kwrp:v5</guid>
-      <link>https://www.kinocomputing.com/physical-neural-networks-training-is-the-live-problem</link>
-      <title>European lens and a citation trail added. New since 23 December - a Twente group on choosing which device variables to use, a Besançon argument for frugal optical AI, and a Japanese photonic in-sensor paper - all abstract only; no energy audit yet. — Physical neural networks: training is the live problem…</title>
-      <description><![CDATA[<div class="blyg-tk-gen">
-<p><strong>Physical neural networks: training is the live problem</strong></p>
-<p>Physical neural networks run a network&#39;s layers in physics (light in a chip, resistor arrays, mechanical lattices), so the hard part is training them when their internal state can&#39;t be read or differentiated.</p>
-<p><strong>Where it stands.</strong> A 2025 <a href="https://doi.org/10.1038/s41586-025-09384-2">Nature review</a> surveys training methods. On a <a href="https://doi.org/10.1038/s41467-026-68470-9">microring chip</a>, sharpness-aware training reached 97% on digits against 80% for backpropagation when the chip&#39;s digital model was wrong.</p>
-<p><strong>Read in full.</strong> Dillavou and colleagues <a href="https://doi.org/10.1103/1gpd-w9sc">trained a network of self-adjusting resistors</a>: a modified step, &quot;overclamping&quot;, reached 0% error on an eight-point, two-class task with no digital model; tiny task, energy saving a guess. Ermolaev and colleagues at FEMTO-ST (Besançon) <a href="https://arxiv.org/abs/2606.31588">report a scaling law</a> predicting a physical network&#39;s error without training, correlation −0.99 (MNIST) and −0.97 (Fashion-MNIST); the Fashion-MNIST points are simulated.</p>
-<p><strong>Europe, new since 23 December</strong> (abstracts only). Wilfred van der Wiel&#39;s group at Twente <a href="https://doi.org/10.48550/arxiv.2610.33522">studies which device variables to feed a physical network</a> (October). Daniel Brunner of Besançon argues for <a href="https://hal.science/hal-05878632v1">&quot;frugal&quot; optical AI built as physical networks, not accelerators</a>. Citations of the 2022 Nature paper on deep physical networks include a <a href="https://doi.org/10.48550/arxiv.2612.33095">Japanese photonic in-sensor paper</a>. No European grant found (UKRI errored). None audits full energy.</p>
-<p><strong>What an outsider can use.</strong> <a href="https://github.com/JeremieMelo/pytorch-onn">PyTorch-ONN</a> and <a href="https://github.com/Vivswan/AnalogVNN">AnalogVNN</a> simulate noisy optical and analog nets.</p>
-<p><strong>What the lab could test.</strong> Train a small network against a deliberately wrong digital twin, three ways.</p>
-<p>Checked 23 December 2026 (full texts read).</p>
-</div>]]></description>
-      <pubDate>Thu, 24 Dec 2026 02:47:14 GMT</pubDate>
-      <dc:creator>Matthew McDowell-Sweet</dc:creator>
-      <blyg:id>03m89a3ssdys304mq59017kwrp</blyg:id>
-      <blyg:kind>fragment</blyg:kind>
-      <blyg:version>5</blyg:version>
-      <blyg:created>2026-11-27T02:28:54Z</blyg:created>
-      <blyg:item>https://www.kinocomputing.com/items/03m89a3ssdys304mq59017kwrp.json</blyg:item>
     </item>
   </channel>
 </rss>

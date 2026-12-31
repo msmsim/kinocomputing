@@ -1083,10 +1083,10 @@
     "lab-2026-11-23-paradigm-ai-accelerators": {
       "id": "7n6wjmzjnnv5ytgy7j4hr2zvz8",
       "created": "2026-11-23T11:06:21Z",
-      "hash": "sha256:2a6bac1854bc67a4a894a4199b881c38c0a13329cebffdf6ddc6c0da0a69098f",
+      "hash": "sha256:f366cab212e99a70e3d44c363d1bae72ffc51277586818994367ef15d5387c74",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-30T05:13:59Z"
+        "at": "2026-12-31T02:29:08Z"
       },
       "changelog": [
         {
@@ -1108,9 +1108,14 @@
           "version": 4,
           "at": "2026-12-30T05:13:59Z",
           "note": "Added SemiAnalysis's December TPU7x versus Trainium3 and GB300 runs, AWS's Trainium3 SR speed claims (still no power figure), and a metering study showing how the meter moves joules per token; earlier numbers unchanged."
+        },
+        {
+          "version": 5,
+          "at": "2026-12-31T02:29:08Z",
+          "note": "Searched the Japan, Korea and Taiwan institutions, the citation trail, Semantic Scholar, grants and open data owed from last time; added a Korean edge-accelerator design and an open Apple Silicon energy dataset. No new joules-per-token measurement on accelerators; earlier numbers unchanged."
         }
       ],
-      "seen": "d473b45c2bba26f1",
+      "seen": "ebe7e9e5ffd035bf",
       "page": "ai-accelerators-who-wins-depends-on-the-model-and-precision"
     },
     "lab-2026-11-23-paradigm-gpus": {
@@ -1275,10 +1280,10 @@
     "lab-2026-11-24-paradigm-symbolic-ai": {
       "id": "5ardw35vhxr14aq0r2sp83wyq7",
       "created": "2026-11-24T12:47:20Z",
-      "hash": "sha256:547175782cb9be467c5b768db57efd26c39b976715b0bf9919d9d9c8f4ea56d4",
+      "hash": "sha256:e3c6ed333db74610468499cf49f4f65abefe6c7af433f17f306ebe793005432f",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-18T02:30:31Z"
+        "at": "2026-12-31T02:29:08Z"
       },
       "changelog": [
         {
@@ -1295,9 +1300,14 @@
           "version": 3,
           "at": "2026-12-18T02:30:31Z",
           "note": "Added two December results where a logic checker trains or guides a small model (a 4B logic reasoner and a 4B Lean prover), with the caveats their authors give; earlier results unchanged."
+        },
+        {
+          "version": 4,
+          "at": "2026-12-31T02:29:08Z",
+          "note": "Checked since 18 December and searched India and South-East Asia; no new measured result, and the three December results stand. Added open benchmarks and logic libraries an outsider can use."
         }
       ],
-      "seen": "6d1a4284b264bfe8",
+      "seen": "f023be5eb76f2fca",
       "page": "symbolic-ai-is-now-the-verifier-not-the-brain"
     },
     "lab-2026-11-24-paradigm-transformers-scaling": {
@@ -3438,10 +3448,10 @@
     "lab-2026-12-03-paradigm-whole-brain-emulation": {
       "id": "3m0pj5yn43ajp0fsmndcb49qr2",
       "created": "2026-12-03T00:51:02Z",
-      "hash": "sha256:dfda81157499a83bcf0743cb2bfa37e02ea76933fbd5f5c5a898bc59f95ccf4a",
+      "hash": "sha256:469d50b264f7c55a41a8ee900b62918a1aca9a33ab42a1e9a630c5c3171e3063",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-17T02:28:38Z"
+        "at": "2026-12-31T02:29:08Z"
       },
       "changelog": [
         {
@@ -3458,9 +3468,14 @@
           "version": 3,
           "at": "2026-12-17T02:28:38Z",
           "note": "Checked the regions and open code owed from the last pass; no measured emulation work found in India or South-East Asia, and added two open fly-simulation resources. Results unchanged."
+        },
+        {
+          "version": 4,
+          "at": "2026-12-31T02:29:08Z",
+          "note": "Checked since 17 December and searched India and South-East Asia again; no new measured emulation result. Added a newer open fly-brain simulator that runs the larger male connectome on a laptop."
         }
       ],
-      "seen": "0c5a99b9b563c2ef",
+      "seen": "86ffc4d79df9e01c",
       "page": "whole-brain-emulation-a-flys-wiring-is-not-yet-its-behaviour",
       "moved_from": [
         "whole-brain-emulation-simulating-a-fly-brain-not-yet-a-mind"
@@ -3568,10 +3583,10 @@
     "lab-2026-12-04-paradigm-physical-limits": {
       "id": "4kcp0w33k0qfmz7h58fdz86eb0",
       "created": "2026-12-04T02:27:23Z",
-      "hash": "sha256:399ac2df45881af3a887e47cc8956972d845a0c73e7411f0720b28b4a73eadae",
+      "hash": "sha256:2ff9df1c082f48a9fc5df0e6a9b4b42a6f46fce65d7f6ada5058527a2781de8c",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-17T02:28:38Z"
+        "at": "2026-12-31T02:29:08Z"
       },
       "changelog": [
         {
@@ -3583,9 +3598,14 @@
           "version": 2,
           "at": "2026-12-17T02:28:38Z",
           "note": "Added a theory preprint that models the heat dissipated by logic circuits above the Landauer floor, and a blueprint for equilibrium-based thermodynamic computing; no new experiment crossing the floor, and nothing yet cites the Hubei result."
+        },
+        {
+          "version": 3,
+          "at": "2026-12-31T02:29:08Z",
+          "note": "Checked since 17 December and searched India and South-East Asia; no experiment crossing the floor and no citation of the Hubei result. Added an Indian finite-time erasure paper."
         }
       ],
-      "seen": "bed263936878cfdc",
+      "seen": "8c7979a4dfb8e5ff",
       "page": "physical-limits-of-computation-no-one-has-yet-erased-a-bit-f"
     },
     "lab-2026-12-05-ai-forecast-energy-bill-moves-to-training": {
@@ -6051,6 +6071,44 @@
       ],
       "seen": "3c64184b845f7043",
       "page": "a-memory-window-has-a-sweet-spot-descent-needs-none"
+    },
+    "lab-2026-12-31-an-ising-chip-trained-a-classifier-by-rounding-dice": {
+      "id": "2941vc34tk3vy2xkrnpyhvgtgn",
+      "created": "2026-12-31T02:29:08Z",
+      "hash": "sha256:86e82ef22009da98a32f0adfa0fefffa0595f9e0a3c6ea92c14724df536c07ae",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-31T02:29:08Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-31T02:29:08Z",
+          "note": null
+        }
+      ],
+      "seen": "f7ea1659a3e82b16",
+      "page": "an-ising-chip-learned-to-classify-digits-by-rounding-with-di"
+    },
+    "lab-2026-12-31-switching-off-the-alarm-can-pay": {
+      "id": "7hp5meh66ekxbf5tkesxk1k6wq",
+      "created": "2026-12-31T02:29:08Z",
+      "hash": "sha256:c8292628a61934780b0ae346acc6a3d2e6c8a68ca420cd6785afcdcc44d04437",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2026-12-31T02:29:08Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2026-12-31T02:29:08Z",
+          "note": null
+        }
+      ],
+      "seen": "d75e6949a88483f8",
+      "page": "switching-off-a-systems-own-alarm-can-pay-for-a-while"
     }
   }
 }

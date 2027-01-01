@@ -5,28 +5,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <base target="_blank">
     <title>lab-2026-11-24-paradigm-transformers-scaling | Kinocomputing</title>
-    <meta name="description" content="The bet that a transformer’s loss falls smoothly as you add parameters, data and compute, so scale itself is the strategy.">
+    <meta name="description" content="The bet that a transformer’s loss falls smoothly as you add parameters, data and compute, so scale itself is the strategy; the live question is how cheaply the…">
     <meta property="og:title" content="lab-2026-11-24-paradigm-transformers-scaling">
-    <meta property="og:description" content="The bet that a transformer’s loss falls smoothly as you add parameters, data and compute, so scale itself is the strategy.">
+    <meta property="og:description" content="The bet that a transformer’s loss falls smoothly as you add parameters, data and compute, so scale itself is the strategy; the live question is how cheaply the…">
     <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-11-24-paradigm-transformers-scaling">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Kinocomputing">
-    <meta property="article:published_time" content="2026-12-18T02:30:31Z">
+    <meta property="article:published_time" content="2027-01-01T02:37:46Z">
     <meta name="twitter:card" content="summary">
     <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-11-24-paradigm-transformers-scaling">
     <link rel="webmention" href="/webmention">
     <link rel="stylesheet" href="/note.css">
-        <meta name="blyg:note" content="Added a December speech-only scaling study whose compute-optimal split differs sharply from text, and a method for estimating closed models' energy from open proxies; earlier results unchanged.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
+        <meta name="blyg:note" content="Added a Meta scaling-forecast method tested in advance at 4.5 billion parameters, an NVIDIA inference result where a slower number format wins by fitting more requests, and a pruning energy study; earlier results unchanged.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
     <meta name="kino:section" content="tracker">
 </head>
 <body>
 <main>
-<p><strong>Scaling laws: bigger still helps, but shape and energy matter</strong></p>
-<p>The bet that a transformer&#39;s loss falls smoothly as you add parameters, data and compute, so scale itself is the strategy.</p>
-<p><strong>Where it stands.</strong> The relationship holds in recent open experiments, with caveats about what to scale. <a href="https://arxiv.org/abs/2601.20994">The Depth Delusion</a> (30 designs, 17 million to 7 billion parameters) finds that past a critical depth extra layers raise loss. New in December: <a href="https://arxiv.org/abs/2612.24604">Scaling Laws for Speech-Only Language Models</a>, over 50 configurations trained on a 7-million-hour corpus, finds a &quot;capacity-hungry&quot; optimum: for compute <math><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math>, best model size grows as <math><semantics><msup><mi>C</mi><mn>0.70</mn></msup><annotation encoding="application/x-tex">C^{0.70}</annotation></semantics></math> but best data as only <math><semantics><msup><mi>C</mi><mn>0.34</mn></msup><annotation encoding="application/x-tex">C^{0.34}</annotation></semantics></math>, unlike the roughly even split of text models, with loss predicted within 0.25% up to 7B. Spoken models also needed orders of magnitude more compute than text models for comparable linguistic accuracy. On energy, <a href="https://arxiv.org/abs/2604.09048">Watt Counts</a> found the best GPU varies by model,. <a href="https://arxiv.org/abs/2612.15475">CLEER-Text</a> proposes estimating a closed model&#39;s energy range from pruned open models of similar shape; it is a method, and we read its abstract only. All figures are the authors&#39; own.</p>
-<p><strong>What an outsider can use.</strong> <a href="https://github.com/huggingface/transformers/">Hugging Face Transformers</a>, the OpenEuroLLM <a href="https://huggingface.co/openeurollm">checkpoints and logs</a>, and open inference-energy tools such as <a href="https://github.com/chenxuniu/TokenPowerBench">TokenPowerBench</a> (needs an NVIDIA GPU).</p>
-<p><strong>What the lab could test.</strong> Refit published scaling data with an energy term; check whether energy per answer tracks tokens or must be measured per task.</p>
-<p>Checked 18 December 2026.</p>
+<p><strong>Scaling laws: small runs now forecast big ones</strong></p>
+<p>The bet that a transformer&#39;s loss falls smoothly as you add parameters, data and compute, so scale itself is the strategy; the live question is how cheaply the curve can be trusted.</p>
+<p><strong>Where it stands.</strong> Meta&#39;s <a href="https://arxiv.org/abs/2612.31170">batched transformers</a> run several narrow transformer &quot;lanes&quot; side by side. In a test whose prediction was registered in advance, a two-lane slice forecast the final loss of a 4.5-billion-parameter run to within 1.3 milli-nats (a loss unit; smaller is better) using 2.4% of its training compute, after a 14% one-off calibration; 16-lane models matched or beat ordinary ones from 76 million to 4.5 billion parameters. On serving, NVIDIA&#39;s <a href="https://arxiv.org/abs/2612.32537">Admission Before Arithmetic</a> shows a smaller 4-bit checkpoint can beat a faster 8-bit one, because the freed GPU memory holds up to 28.5 times as many requests; a simple accounting relation predicted the admission ratios to 0.25% median error. Earlier: the <a href="https://arxiv.org/abs/2601.20994">Depth Delusion</a> on depth, and the speech-only study (<a href="https://arxiv.org/abs/2612.24604">arXiv 2612.24604</a>) whose best size grows as <math><semantics><msup><mi>C</mi><mn>0.70</mn></msup><annotation encoding="application/x-tex">C^{0.70}</annotation></semantics></math> against data&#39;s <math><semantics><msup><mi>C</mi><mn>0.34</mn></msup><annotation encoding="application/x-tex">C^{0.34}</annotation></semantics></math>. All from abstracts, the authors&#39; own; the Meta result is on their own architecture.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/microsoft/archscale">ArchScale</a>, the <a href="https://github.com/mcleish7/gemstone-scaling-laws">Gemstones</a> checkpoints (over 4,000, 50 million to 2 billion parameters) and the Delphi scaling suite on Hugging Face, for refitting laws without training.</p>
+<p><strong>What we could test.</strong> Fit a scaling law on Gemstones with the largest models held out: do intermediate checkpoints forecast better than final losses alone?</p>
+<p>Checked 1 January 2027. Rest-of-world search found nothing measured that we could verify.</p>
 </main>
 <footer class="notefoot">
 <nav class="adjacent">

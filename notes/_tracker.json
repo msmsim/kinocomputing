@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "source": "https://www.kinocomputing.com/alternative-paradigms",
   "groups": [
     {
@@ -32,13 +32,13 @@
         {
           "id": "connectionism",
           "name": "Connectionism and deep learning",
-          "last_checked": "2026-12-18",
+          "last_checked": "2027-01-01",
           "entry": "lab-2026-11-25-paradigm-connectionism"
         },
         {
           "id": "transformers-scaling",
           "name": "Transformers and the scaling hypothesis",
-          "last_checked": "2026-12-18",
+          "last_checked": "2027-01-01",
           "entry": "lab-2026-11-24-paradigm-transformers-scaling"
         }
       ]
@@ -49,7 +49,7 @@
         {
           "id": "analog-in-memory",
           "name": "Analog in-memory computing",
-          "last_checked": "2026-12-19",
+          "last_checked": "2027-01-01",
           "entry": "lab-2026-11-25-paradigm-analog-in-memory"
         },
         {

@@ -5,28 +5,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <base target="_blank">
     <title>lab-2026-11-25-paradigm-connectionism | Kinocomputing</title>
-    <meta name="description" content="Deep learning, the intelligence-as-many-simple-units-with-learned-connections design behind today’s neural networks, has an energy bill that parameter count…">
+    <meta name="description" content="Deep learning, the design of many simple units with learned connections behind today’s neural networks, has an energy bill that neither parameter count nor…">
     <meta property="og:title" content="lab-2026-11-25-paradigm-connectionism">
-    <meta property="og:description" content="Deep learning, the intelligence-as-many-simple-units-with-learned-connections design behind today’s neural networks, has an energy bill that parameter count…">
+    <meta property="og:description" content="Deep learning, the design of many simple units with learned connections behind today’s neural networks, has an energy bill that neither parameter count nor…">
     <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-11-25-paradigm-connectionism">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Kinocomputing">
-    <meta property="article:published_time" content="2026-12-18T02:30:31Z">
+    <meta property="article:published_time" content="2027-01-01T02:37:46Z">
     <meta name="twitter:card" content="summary">
     <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-11-25-paradigm-connectionism">
     <link rel="webmention" href="/webmention">
     <link rel="stylesheet" href="/note.css">
-        <meta name="blyg:note" content="Added a December FPGA accelerator for full-batch graph-network training; no other measured change since 7 December.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
+        <meta name="blyg:note" content="Added a December study of energy per correct answer under token pruning, and the first paper to build on the Wattribution meter work; earlier results unchanged.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
     <meta name="kino:section" content="tracker">
 </head>
 <body>
 <main>
-<p><strong>Deep learning: energy depends on more than model size</strong></p>
-<p>Deep learning, the intelligence-as-many-simple-units-with-learned-connections design behind today&#39;s neural networks, has an energy bill that parameter count alone doesn&#39;t predict, and recent studies can now say which layers, and which phase of a run, spend it.</p>
-<p><strong>Where it stands.</strong> <a href="https://arxiv.org/abs/2611.40821">Wattribution</a> reads a GPU&#39;s power meter every 20 milliseconds instead of once a second and attributes energy to each layer of a running language model: about 34 million per-layer values across 11 models (0.6 to 8 billion parameters). With long prompts, prefill (reading the prompt before any answer is written) can take two thirds of the energy; a small estimator predicts new configurations to a median error of 4.8%. A US national-laboratory study, <a href="https://doi.org/10.2172/3015048">BUTTER-E</a>, found training energy shaped by depth, cache behaviour and hardware, not size alone; <a href="https://arxiv.org/abs/2601.17654">Kareus</a> reports up to 28.3% less training energy at equal time. New in December, <a href="https://arxiv.org/abs/2612.12701">Gannet</a> is an FPGA accelerator (a reprogrammable chip) for training graph convolutional networks on a whole graph at once, aimed at the memory-bandwidth wall; we read its abstract and did not check any energy figure. All are the authors&#39; claims from abstracts.</p>
-<p><strong>What an outsider can use.</strong> <a href="https://github.com/ml-energy/zeus/">Zeus</a> (open-source GPU and CPU energy measurement), the <a href="https://ml.energy/data/">ML.ENERGY benchmark</a>, <a href="https://github.com/mlco2/codecarbon/">CodeCarbon</a>, <a href="https://github.com/pytorch/pytorch/">PyTorch</a>.</p>
-<p><strong>What the lab could test.</strong> Energy per correct answer across model sizes on an ordinary CPU: does a small quantised network (coarser stored numbers) keep its accuracy at a fraction of the energy?</p>
-<p>Checked 18 December 2026; new since 7 December: Gannet.</p>
+<p><strong>Deep learning: the fastest setting is not the greenest</strong></p>
+<p>Deep learning, the design of many simple units with learned connections behind today&#39;s neural networks, has an energy bill that neither parameter count nor speed predicts, and the newest studies measure it per correct answer.</p>
+<p><strong>Where it stands.</strong> <a href="https://arxiv.org/abs/2612.42553">Faster Is Not Always Greener</a> measured GPU energy per correct answer for a 7-billion-parameter multimodal model answering video questions. Squeezing the weights to 4 bits saved memory but used more energy per question than 16 bits; pruning input tokens in two stages cost some accuracy yet cut energy per correct answer by about 35%, and under 16 simultaneous requests on an H100 cut energy per request by 39.3%, though the fastest setting was not the most frugal. A <a href="https://arxiv.org/abs/2612.41490">study of how joules per token are metered</a> is the first paper we found citing Wattribution, the layer-by-layer energy meter below; we covered it in a separate note. <a href="https://arxiv.org/abs/2611.40821">Wattribution</a> (20 ms sampling, 11 models) finds prefill can take two thirds of the energy on long prompts; <a href="https://doi.org/10.2172/3015048">BUTTER-E</a> and <a href="https://arxiv.org/abs/2601.17654">Kareus</a> are unchanged. All abstract-level, the authors&#39; own.</p>
+<p><strong>What an outsider can use.</strong> <a href="https://github.com/ml-energy/zeus/">Zeus</a>, the <a href="https://ml.energy/data/">ML.ENERGY benchmark</a>, <a href="https://github.com/mlco2/codecarbon/">CodeCarbon</a>, <a href="https://github.com/pytorch/pytorch/">PyTorch</a>.</p>
+<p><strong>What we could test.</strong> Energy above idle per correct answer for a small CNN at 8-bit and 32-bit on a CPU runner: does the cheaper format still win once accuracy is counted?</p>
+<p>Checked 1 January 2027. Rest-of-world search: nothing we could verify.</p>
 </main>
 <footer class="notefoot">
 <nav class="adjacent">

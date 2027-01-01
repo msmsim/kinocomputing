@@ -6252,6 +6252,25 @@
       "seen": "16134c2ccb1cdf28",
       "page": "an-ai-essay-on-levin-the-citations-hold-the-odds-float"
     },
+    "lab-2027-01-01-brief": {
+      "id": "7mn8k4hx4n7gf5aj85vatszvnf",
+      "created": "2027-01-01T08:45:00Z",
+      "hash": "sha256:d60b423a5098afb8148ead5a432da2ac9e8945cf93b0d1756be1dfb8aec3b9f1",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2027-01-01T08:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2027-01-01T08:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "108960e9eb6c366f",
+      "page": "lab-brief-1-january-2027"
+    },
     "lab-2027-01-01-forecast-input-claim": {
       "id": "78gg18yfkprv6z6aym92mmn0br",
       "created": "2027-01-01T05:19:10Z",

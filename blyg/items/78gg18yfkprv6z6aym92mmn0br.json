@@ -1,0 +1,32 @@
+{
+  "blyg": "0.3",
+  "id": "78gg18yfkprv6z6aym92mmn0br",
+  "kind": "fragment",
+  "origin": "https://www.kinocomputing.com/",
+  "page": "adding-a-forecast-input-cut-a-learned-analysiss-error-13",
+  "author": {
+    "name": "Matthew McDowell-Sweet",
+    "url": "https://www.msweet.net/"
+  },
+  "created": "2027-01-01T05:19:10Z",
+  "updated": "2027-01-01T05:19:10Z",
+  "version": 1,
+  "content_md": "**Adding a forecast input cut a learned analysis's error 13%**\n\nIn a 40-site toy atmosphere, a learner given a physics filter's own forecast (from a model with the wrong forcing) and trained to predict independent readings scored 0.81 against the truth, against 0.93 for the filter, 1.17 for the same learner without the forecast, and 0.80 for a filter with the right physics. The result was 0.863 to 0.871 of the filter's error on five seeds, against a bar of 0.95 set in advance, and stayed within 0.3% of a learner trained on the truth. Simulated, one toy, linear learner; it does not beat a filter with the right model. [Evidence](https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e038-forecast-input/RESULTS.md).",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>Adding a forecast input cut a learned analysis&#39;s error 13%</strong></p>\n<p>In a 40-site toy atmosphere, a learner given a physics filter&#39;s own forecast (from a model with the wrong forcing) and trained to predict independent readings scored 0.81 against the truth, against 0.93 for the filter, 1.17 for the same learner without the forecast, and 0.80 for a filter with the right physics. The result was 0.863 to 0.871 of the filter&#39;s error on five seeds, against a bar of 0.95 set in advance, and stayed within 0.3% of a learner trained on the truth. Simulated, one toy, linear learner; it does not beat a filter with the right model. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e038-forecast-input/RESULTS.md\">Evidence</a>.</p>\n</div>",
+  "content_hash": "sha256:6e276a689c016e8122d1bbdd2220d90137b48f00df6854371c2279db9583c1de",
+  "media": [],
+  "generated": [
+    {
+      "sources": [],
+      "model": "claude-sonnet-5-5",
+      "at": "2027-01-01T05:19:10Z"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2027-01-01T05:19:10Z",
+      "note": null
+    }
+  ]
+}

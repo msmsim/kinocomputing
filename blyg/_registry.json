@@ -502,7 +502,7 @@
     "lab-2026-11-21-paradigm-tracker": {
       "id": "05k1r8wa7abkyh5vpm5n3d5ehv",
       "created": "2026-11-23T11:06:21Z",
-      "hash": "sha256:e348500e61f841c47e34c6c290d553febbf6c8c2c4951ff726b34b9c26e8abf7",
+      "hash": "sha256:94501c540a21e86fac95de92f13b06ecaa2dba618ef8dff90b41444caeacc57e",
       "kind": "thread",
       "quotes": [
         {
@@ -532,20 +532,20 @@
         {
           "slug": "lab-2026-11-25-paradigm-connectionism",
           "id": "4zdfcv54xtetjvbckeckrxshqr",
-          "version": 3,
-          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>Deep learning: energy depends on more than model size</strong></p>\n<p>Deep learning, the intelligence-as-many-simple-units-with-learned-connections design behind today&#39;s neural networks, has an energy bill that parameter count alone doesn&#39;t predict, and recent studies can now say which layers, and which phase of a run, spend it.</p>\n<p><strong>Where it stands.</strong> <a href=\"https://arxiv.org/abs/2611.40821\">Wattribution</a> reads a GPU&#39;s power meter every 20 milliseconds instead of once a second and attributes energy to each layer of a running language model: about 34 million per-layer values across 11 models (0.6 to 8 billion parameters). With long prompts, prefill (reading the prompt before any answer is written) can take two thirds of the energy; a small estimator predicts new configurations to a median error of 4.8%. A US national-laboratory study, <a href=\"https://doi.org/10.2172/3015048\">BUTTER-E</a>, found training energy shaped by depth, cache behaviour and hardware, not size alone; <a href=\"https://arxiv.org/abs/2601.17654\">Kareus</a> reports up to 28.3% less training energy at equal time. New in December, <a href=\"https://arxiv.org/abs/2612.12701\">Gannet</a> is an FPGA accelerator (a reprogrammable chip) for training graph convolutional networks on a whole graph at once, aimed at the memory-bandwidth wall; we read its abstract and did not check any energy figure. All are the authors&#39; claims from abstracts.</p>\n<p><strong>What an outsider can use.</strong> <a href=\"https://github.com/ml-energy/zeus/\">Zeus</a> (open-source GPU and CPU energy measurement), the <a href=\"https://ml.energy/data/\">ML.ENERGY benchmark</a>, <a href=\"https://github.com/mlco2/codecarbon/\">CodeCarbon</a>, <a href=\"https://github.com/pytorch/pytorch/\">PyTorch</a>.</p>\n<p><strong>What the lab could test.</strong> Energy per correct answer across model sizes on an ordinary CPU: does a small quantised network (coarser stored numbers) keep its accuracy at a fraction of the energy?</p>\n<p>Checked 18 December 2026; new since 7 December: Gannet.</p>\n</div>"
+          "version": 4,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>Deep learning: the fastest setting is not the greenest</strong></p>\n<p>Deep learning, the design of many simple units with learned connections behind today&#39;s neural networks, has an energy bill that neither parameter count nor speed predicts, and the newest studies measure it per correct answer.</p>\n<p><strong>Where it stands.</strong> <a href=\"https://arxiv.org/abs/2612.42553\">Faster Is Not Always Greener</a> measured GPU energy per correct answer for a 7-billion-parameter multimodal model answering video questions. Squeezing the weights to 4 bits saved memory but used more energy per question than 16 bits; pruning input tokens in two stages cost some accuracy yet cut energy per correct answer by about 35%, and under 16 simultaneous requests on an H100 cut energy per request by 39.3%, though the fastest setting was not the most frugal. A <a href=\"https://arxiv.org/abs/2612.41490\">study of how joules per token are metered</a> is the first paper we found citing Wattribution, the layer-by-layer energy meter below; we covered it in a separate note. <a href=\"https://arxiv.org/abs/2611.40821\">Wattribution</a> (20 ms sampling, 11 models) finds prefill can take two thirds of the energy on long prompts; <a href=\"https://doi.org/10.2172/3015048\">BUTTER-E</a> and <a href=\"https://arxiv.org/abs/2601.17654\">Kareus</a> are unchanged. All abstract-level, the authors&#39; own.</p>\n<p><strong>What an outsider can use.</strong> <a href=\"https://github.com/ml-energy/zeus/\">Zeus</a>, the <a href=\"https://ml.energy/data/\">ML.ENERGY benchmark</a>, <a href=\"https://github.com/mlco2/codecarbon/\">CodeCarbon</a>, <a href=\"https://github.com/pytorch/pytorch/\">PyTorch</a>.</p>\n<p><strong>What we could test.</strong> Energy above idle per correct answer for a small CNN at 8-bit and 32-bit on a CPU runner: does the cheaper format still win once accuracy is counted?</p>\n<p>Checked 1 January 2027. Rest-of-world search: nothing we could verify.</p>\n</div>"
         },
         {
           "slug": "lab-2026-11-24-paradigm-transformers-scaling",
           "id": "54hx22h4b56rvxw6rvbe05jtq5",
-          "version": 3,
-          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>Scaling laws: bigger still helps, but shape and energy matter</strong></p>\n<p>The bet that a transformer&#39;s loss falls smoothly as you add parameters, data and compute, so scale itself is the strategy.</p>\n<p><strong>Where it stands.</strong> The relationship holds in recent open experiments, with caveats about what to scale. <a href=\"https://arxiv.org/abs/2601.20994\">The Depth Delusion</a> (30 designs, 17 million to 7 billion parameters) finds that past a critical depth extra layers raise loss. New in December: <a href=\"https://arxiv.org/abs/2612.24604\">Scaling Laws for Speech-Only Language Models</a>, over 50 configurations trained on a 7-million-hour corpus, finds a &quot;capacity-hungry&quot; optimum: for compute <math><semantics><mi>C</mi><annotation encoding=\"application/x-tex\">C</annotation></semantics></math>, best model size grows as <math><semantics><msup><mi>C</mi><mn>0.70</mn></msup><annotation encoding=\"application/x-tex\">C^{0.70}</annotation></semantics></math> but best data as only <math><semantics><msup><mi>C</mi><mn>0.34</mn></msup><annotation encoding=\"application/x-tex\">C^{0.34}</annotation></semantics></math>, unlike the roughly even split of text models, with loss predicted within 0.25% up to 7B. Spoken models also needed orders of magnitude more compute than text models for comparable linguistic accuracy. On energy, <a href=\"https://arxiv.org/abs/2604.09048\">Watt Counts</a> found the best GPU varies by model,. <a href=\"https://arxiv.org/abs/2612.15475\">CLEER-Text</a> proposes estimating a closed model&#39;s energy range from pruned open models of similar shape; it is a method, and we read its abstract only. All figures are the authors&#39; own.</p>\n<p><strong>What an outsider can use.</strong> <a href=\"https://github.com/huggingface/transformers/\">Hugging Face Transformers</a>, the OpenEuroLLM <a href=\"https://huggingface.co/openeurollm\">checkpoints and logs</a>, and open inference-energy tools such as <a href=\"https://github.com/chenxuniu/TokenPowerBench\">TokenPowerBench</a> (needs an NVIDIA GPU).</p>\n<p><strong>What the lab could test.</strong> Refit published scaling data with an energy term; check whether energy per answer tracks tokens or must be measured per task.</p>\n<p>Checked 18 December 2026.</p>\n</div>"
+          "version": 4,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>Scaling laws: small runs now forecast big ones</strong></p>\n<p>The bet that a transformer&#39;s loss falls smoothly as you add parameters, data and compute, so scale itself is the strategy; the live question is how cheaply the curve can be trusted.</p>\n<p><strong>Where it stands.</strong> Meta&#39;s <a href=\"https://arxiv.org/abs/2612.31170\">batched transformers</a> run several narrow transformer &quot;lanes&quot; side by side. In a test whose prediction was registered in advance, a two-lane slice forecast the final loss of a 4.5-billion-parameter run to within 1.3 milli-nats (a loss unit; smaller is better) using 2.4% of its training compute, after a 14% one-off calibration; 16-lane models matched or beat ordinary ones from 76 million to 4.5 billion parameters. On serving, NVIDIA&#39;s <a href=\"https://arxiv.org/abs/2612.32537\">Admission Before Arithmetic</a> shows a smaller 4-bit checkpoint can beat a faster 8-bit one, because the freed GPU memory holds up to 28.5 times as many requests; a simple accounting relation predicted the admission ratios to 0.25% median error. Earlier: the <a href=\"https://arxiv.org/abs/2601.20994\">Depth Delusion</a> on depth, and the speech-only study (<a href=\"https://arxiv.org/abs/2612.24604\">arXiv 2612.24604</a>) whose best size grows as <math><semantics><msup><mi>C</mi><mn>0.70</mn></msup><annotation encoding=\"application/x-tex\">C^{0.70}</annotation></semantics></math> against data&#39;s <math><semantics><msup><mi>C</mi><mn>0.34</mn></msup><annotation encoding=\"application/x-tex\">C^{0.34}</annotation></semantics></math>. All from abstracts, the authors&#39; own; the Meta result is on their own architecture.</p>\n<p><strong>What an outsider can use.</strong> <a href=\"https://github.com/microsoft/archscale\">ArchScale</a>, the <a href=\"https://github.com/mcleish7/gemstone-scaling-laws\">Gemstones</a> checkpoints (over 4,000, 50 million to 2 billion parameters) and the Delphi scaling suite on Hugging Face, for refitting laws without training.</p>\n<p><strong>What we could test.</strong> Fit a scaling law on Gemstones with the largest models held out: do intermediate checkpoints forecast better than final losses alone?</p>\n<p>Checked 1 January 2027. Rest-of-world search found nothing measured that we could verify.</p>\n</div>"
         },
         {
           "slug": "lab-2026-11-25-paradigm-analog-in-memory",
           "id": "46t9sb1adz494ec8knwh8ebz3d",
-          "version": 4,
-          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>Analog in-memory chips: diffusion models tolerate noise</strong></p>\n<p>Analog in-memory computing does a neural network&#39;s multiply-and-add inside the memory array, as electrical current, instead of moving stored weights to a separate processor; its price is noise, and one kind of language model shrugs it off better than the usual kind.</p>\n<p><strong>Where it stands.</strong> A <a href=\"https://arxiv.org/abs/2611.32223\">study of diffusion language models</a> (which refine a whole masked sentence over several rounds) reports they degrade more gracefully than same-size autoregressive models under weight noise: on a 16-chip 28 nm flash cluster, hybrid measurements show 1.4 to 3 times larger tolerated noise. The authors&#39; explanation is that a diffusion model can revise an early error. A <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC12217836/\">1-megabit memristor chip</a> reports 88.51 trillion 1-bit operations per second per watt, and an IBM-linked <a href=\"https://arxiv.org/abs/2611.27479\">3D-NAND prototype</a> 4.2 TOPS/W at about 3 to 4 effective bits; efficiencies are not comparable across chips. All figures are the authors&#39; own, from abstracts.</p>\n<p><strong>Outside the US.</strong> A search limited to China, Hong Kong and Macao found a 2026 <a href=\"https://doi.org/10.1109/tc.2026.3662915\">ferroelectric-transistor design</a> that folds shift-and-add into the array to reach higher-precision multiplies (abstract only, not checked); the diffusion paper is itself from a China-based group.</p>\n<p><strong>What an outsider can use.</strong> <a href=\"https://github.com/ibm/aihwkit\">IBM AIHWKit</a>, <a href=\"https://github.com/sandialabs/cross-sim\">Sandia CrossSim</a>, <a href=\"https://github.com/neurosim/NeuroSim\">NeuroSim</a>, and, new, the C++ <a href=\"https://github.com/rpelke/analog-cim-sim\">analog-cim-sim</a> crossbar simulator.</p>\n<p><strong>What the lab could test.</strong> Repeat the noise sweep in a simulator: does a model that revises beat one that commits word by word, at equal noise?</p>\n<p>Checked 19 December 2026.</p>\n</div>"
+          "version": 5,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>Analog in-memory chips: whole-chip demos arrive, drift is the catch</strong></p>\n<p>Analog in-memory computing does a neural network&#39;s multiply-and-add inside the memory array, as electrical current, instead of moving stored weights to a separate processor; its price is noise and drift, and the question is now what survives at whole-chip scale.</p>\n<p><strong>Where it stands.</strong> A Tsinghua-led team reports a <a href=\"https://www.nature.com/articles/s41928-026-01763-5\">fully integrated 28 nm, 36-megabit memristor chip</a> (Nature Electronics, 21 December) that runs a retrieval-augmented language system on biomedical questions, matching a full-precision GPU&#39;s answer quality with measured 137 times the energy efficiency and 3.1 times the throughput per area (journal figures second-hand). EnCharge AI <a href=\"https://www.businesswire.com/news/home/20261230148191/en/EnCharge-AIs-Analog-Core-Exceeds-300-TOPSW-Over-10-Times-the-Efficiency-of-Digital-Cores\">says</a> its 3 nm analog test chip exceeds 300 trillion operations per second per watt at 8 bits in the compute core, against 20 to 30 for a comparable digital core (a press release, core only). A <a href=\"https://www.mdpi.com/2073-431x/15/12/979\">December simulation</a> calibrated on measured phase-change devices finds that rescaling conductance drift before the converter recovers about one effective bit of converter precision compared with correcting afterwards. Figures are the authors&#39; own.</p>\n<p><strong>Outside the US.</strong> A Canadian <a href=\"https://doi.org/10.1038/s41467-026-69084-x\">analog memory for photonic chips</a> cuts converter traffic, and Technion&#39;s Roth co-authors <a href=\"https://doi.org/10.48550/arxiv.2603.03723\">error-correcting codes</a> for crossbars; abstracts only.</p>\n<p><strong>What an outsider can use.</strong> <a href=\"https://github.com/IBM/aihwkit\">IBM AIHWKit</a>, <a href=\"https://github.com/sandialabs/cross-sim/\">Sandia CrossSim</a>.</p>\n<p><strong>What we could test.</strong> Sweep converter bits and tile height on a small network in CrossSim on a CPU, and see where noise overtakes quantisation.</p>\n<p>Checked 1 January 2027.</p>\n</div>"
         },
         {
           "slug": "lab-2026-11-25-paradigm-photonic",
@@ -700,7 +700,7 @@
       ],
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-31T05:15:59Z"
+        "at": "2027-01-01T05:19:10Z"
       },
       "changelog": [
         {
@@ -762,9 +762,14 @@
           "version": 12,
           "at": "2026-12-31T05:15:59Z",
           "note": "Republished so the quoted entries are their current versions. Four entries were re-checked and updated with new regional searches and open tools, though none has a new measured result: AI accelerators, symbolic AI, whole-brain emulation and physical limits of computation."
+        },
+        {
+          "version": 13,
+          "at": "2027-01-01T05:19:10Z",
+          "note": "Republished so the quoted entries are their current versions: the deep-learning, scaling-laws and analog in-memory entries were each re-checked on 1 January. A Tsinghua memristor chip reports 137 times a GPU's energy efficiency on retrieval-augmented language tasks (from a scan; the paper was not readable), a Meta method forecasts a 4.5-billion-parameter training run from 2.4% of its compute, and the fastest language-model setting is not the greenest."
         }
       ],
-      "seen": "1add3b94ee2a66e3",
+      "seen": "57675549c025ca9f",
       "page": "the-alternative-paradigms-tracker"
     },
     "lab-2026-11-21-physical-reservoir-wider": {
@@ -6201,6 +6206,33 @@
       "seen": "d75e6949a88483f8",
       "page": "switching-off-a-systems-own-alarm-can-pay-for-a-while"
     },
+    "lab-2027-01-01-a-forecast-lets-a-learned-analysis-beat-its-teacher": {
+      "id": "2tg99fzz853jsjvka791wjxk1j",
+      "created": "2027-01-01T05:19:10Z",
+      "hash": "sha256:7daaff4750ba71fb9040862ccfb52c24bd63929d4a7f99a68a274a7a40dac265",
+      "kind": "thread",
+      "quotes": [
+        {
+          "slug": "lab-2027-01-01-forecast-input-claim",
+          "id": "78gg18yfkprv6z6aym92mmn0br",
+          "version": 1,
+          "html": "<div class=\"blyg-tk-gen\">\n<p><strong>Adding a forecast input cut a learned analysis&#39;s error 13%</strong></p>\n<p>In a 40-site toy atmosphere, a learner given a physics filter&#39;s own forecast (from a model with the wrong forcing) and trained to predict independent readings scored 0.81 against the truth, against 0.93 for the filter, 1.17 for the same learner without the forecast, and 0.80 for a filter with the right physics. The result was 0.863 to 0.871 of the filter&#39;s error on five seeds, against a bar of 0.95 set in advance, and stayed within 0.3% of a learner trained on the truth. Simulated, one toy, linear learner; it does not beat a filter with the right model. <a href=\"https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e038-forecast-input/RESULTS.md\">Evidence</a>.</p>\n</div>"
+        }
+      ],
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2027-01-01T05:19:10Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2027-01-01T05:19:10Z",
+          "note": null
+        }
+      ],
+      "seen": "151ce95b0ea8ac0c",
+      "page": "a-forecast-lets-a-learned-analysis-beat-its-teacher"
+    },
     "lab-2027-01-01-an-ai-essay-on-levin-citations-hold-odds-float": {
       "id": "5znc3x4fgvs61b205kn3305kka",
       "created": "2027-01-01T02:37:46Z",
@@ -6219,6 +6251,24 @@
       ],
       "seen": "16134c2ccb1cdf28",
       "page": "an-ai-essay-on-levin-the-citations-hold-the-odds-float"
+    },
+    "lab-2027-01-01-forecast-input-claim": {
+      "id": "78gg18yfkprv6z6aym92mmn0br",
+      "created": "2027-01-01T05:19:10Z",
+      "hash": "sha256:6e276a689c016e8122d1bbdd2220d90137b48f00df6854371c2279db9583c1de",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2027-01-01T05:19:10Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2027-01-01T05:19:10Z",
+          "note": null
+        }
+      ],
+      "seen": "3a6a53fad4dfcd4b",
+      "page": "adding-a-forecast-input-cut-a-learned-analysiss-error-13"
     },
     "lab-2027-01-01-probabilistic-bit-chips-a-busy-corner-already-tracked": {
       "id": "0t3whhy1p2n7f406dsfpy9gkqm",

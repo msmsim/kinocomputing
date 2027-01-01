@@ -1318,10 +1318,10 @@
     "lab-2026-11-24-paradigm-transformers-scaling": {
       "id": "54hx22h4b56rvxw6rvbe05jtq5",
       "created": "2026-11-24T12:47:20Z",
-      "hash": "sha256:7cb3ba830ac40d0ec2c5541cd36ec9884cbbc3d2360cf952321445aa226dd738",
+      "hash": "sha256:1226be2f0e00c5dc2cdf78b260ce16204676f431832504ff07d8bcc4514a140c",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-18T02:30:31Z"
+        "at": "2027-01-01T02:37:46Z"
       },
       "changelog": [
         {
@@ -1338,10 +1338,18 @@
           "version": 3,
           "at": "2026-12-18T02:30:31Z",
           "note": "Added a December speech-only scaling study whose compute-optimal split differs sharply from text, and a method for estimating closed models' energy from open proxies; earlier results unchanged."
+        },
+        {
+          "version": 4,
+          "at": "2027-01-01T02:37:46Z",
+          "note": "Added a Meta scaling-forecast method tested in advance at 4.5 billion parameters, an NVIDIA inference result where a slower number format wins by fitting more requests, and a pruning energy study; earlier results unchanged."
         }
       ],
-      "seen": "68a8c448c1879113",
-      "page": "scaling-laws-bigger-still-helps-but-shape-and-energy-matter"
+      "seen": "abe8deb86d10913d",
+      "page": "scaling-laws-small-runs-now-forecast-big-ones",
+      "moved_from": [
+        "scaling-laws-bigger-still-helps-but-shape-and-energy-matter"
+      ]
     },
     "lab-2026-11-24-synapse-flash-memory-wall": {
       "id": "6yxwex5ba7fn017s33jvnas5vj",
@@ -1530,10 +1538,10 @@
     "lab-2026-11-25-paradigm-analog-in-memory": {
       "id": "46t9sb1adz494ec8knwh8ebz3d",
       "created": "2026-11-25T02:26:58Z",
-      "hash": "sha256:ab27cbdd531467622936570f267a82ddec640c929590b9ed34e5569c869a47f7",
+      "hash": "sha256:d34b8747388fd53339ba9cc94ce72e2378efece197089ee871d693374091e0de",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-19T02:28:25Z"
+        "at": "2027-01-01T02:37:46Z"
       },
       "changelog": [
         {
@@ -1555,21 +1563,27 @@
           "version": 4,
           "at": "2026-12-19T02:28:25Z",
           "note": "Cut to the essentials (it was over the length limit). Added a China-limited search and a new open simulator; no new measured hardware since 7 December."
+        },
+        {
+          "version": 5,
+          "at": "2027-01-01T02:37:46Z",
+          "note": "Added a Tsinghua memristor chip running retrieval-augmented generation, EnCharge's 3-nanometre test chip, and a December drift-compensation simulation; earlier figures unchanged."
         }
       ],
-      "seen": "f89e703ac0c5f374",
-      "page": "analog-in-memory-chips-diffusion-models-tolerate-noise",
+      "seen": "dbe50a7092f96d18",
+      "page": "analog-in-memory-chips-whole-chip-demos-arrive-drift-is-the",
       "moved_from": [
-        "analog-in-memory-computing-real-chips-hard-to-compare-number"
+        "analog-in-memory-computing-real-chips-hard-to-compare-number",
+        "analog-in-memory-chips-diffusion-models-tolerate-noise"
       ]
     },
     "lab-2026-11-25-paradigm-connectionism": {
       "id": "4zdfcv54xtetjvbckeckrxshqr",
       "created": "2026-11-25T02:26:58Z",
-      "hash": "sha256:ded9f455b27454254ddb35429f27b38703c3cecaaf3fc6a7cc374e1992dc5083",
+      "hash": "sha256:31d9bfcaf839a39be8ce9390d144a855d75542a882a2df56e527b9c0264c7e73",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-18T02:30:31Z"
+        "at": "2027-01-01T02:37:46Z"
       },
       "changelog": [
         {
@@ -1586,10 +1600,18 @@
           "version": 3,
           "at": "2026-12-18T02:30:31Z",
           "note": "Added a December FPGA accelerator for full-batch graph-network training; no other measured change since 7 December."
+        },
+        {
+          "version": 4,
+          "at": "2027-01-01T02:37:46Z",
+          "note": "Added a December study of energy per correct answer under token pruning, and the first paper to build on the Wattribution meter work; earlier results unchanged."
         }
       ],
-      "seen": "79d77374fe8ecb56",
-      "page": "deep-learning-energy-depends-on-more-than-model-size"
+      "seen": "4fba6894d6ad3fcb",
+      "page": "deep-learning-the-fastest-setting-is-not-the-greenest",
+      "moved_from": [
+        "deep-learning-energy-depends-on-more-than-model-size"
+      ]
     },
     "lab-2026-11-25-paradigm-photonic": {
       "id": "0bz0270vemqqxkh18fxz2qzcr2",
@@ -6178,6 +6200,44 @@
       ],
       "seen": "d75e6949a88483f8",
       "page": "switching-off-a-systems-own-alarm-can-pay-for-a-while"
+    },
+    "lab-2027-01-01-an-ai-essay-on-levin-citations-hold-odds-float": {
+      "id": "5znc3x4fgvs61b205kn3305kka",
+      "created": "2027-01-01T02:37:46Z",
+      "hash": "sha256:1834bfe738543a586db4742a12089392693c65a48c2d53d34b04ee0cf4ea410b",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2027-01-01T02:37:46Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2027-01-01T02:37:46Z",
+          "note": null
+        }
+      ],
+      "seen": "16134c2ccb1cdf28",
+      "page": "an-ai-essay-on-levin-the-citations-hold-the-odds-float"
+    },
+    "lab-2027-01-01-probabilistic-bit-chips-a-busy-corner-already-tracked": {
+      "id": "0t3whhy1p2n7f406dsfpy9gkqm",
+      "created": "2027-01-01T02:37:46Z",
+      "hash": "sha256:309b2a59194e0150a96efc9cc11ad484f4b2d04e5954091e7c598495ca717bff",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2027-01-01T02:37:46Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2027-01-01T02:37:46Z",
+          "note": null
+        }
+      ],
+      "seen": "8864a4a311fa7404",
+      "page": "probabilistic-bit-chips-a-busy-corner-we-already-track"
     }
   }
 }

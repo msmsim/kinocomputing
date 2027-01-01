@@ -1,0 +1,33 @@
+{
+  "blyg": "0.3",
+  "id": "0t3whhy1p2n7f406dsfpy9gkqm",
+  "kind": "thread",
+  "origin": "https://www.kinocomputing.com/",
+  "page": "probabilistic-bit-chips-a-busy-corner-we-already-track",
+  "author": {
+    "name": "Matthew McDowell-Sweet",
+    "url": "https://www.msweet.net/"
+  },
+  "created": "2027-01-01T02:37:46Z",
+  "updated": "2027-01-01T02:37:46Z",
+  "version": 1,
+  "content_md": "**Probabilistic-bit chips: a busy corner we already track**\n\nOnce a month we ask whether our list of alternative computing paradigms has a hole in it. January's answer: the busiest candidate, probabilistic bits (devices that flicker between 0 and 1 with a tunable probability, used to sample answers to optimisation problems), is already filed under thermodynamic computing, and the evidence does not yet justify a line of its own.\n\n**What we found.** A 2026 search turns up a steady run of hardware papers: [light-tunable probabilistic bits](https://doi.org/10.1126/sciadv.aeb9277) that switch at sub-millivolt bias (Science Advances, May), a [noise-based CMOS probabilistic bit](https://doi.org/10.3390/electronics15122510) for optimisation problems, a [Max-Cut accelerator](https://doi.org/10.1109/access.2026.3727846), and a Korean-language [tutorial](https://doi.org/10.4283/jkms.2026.36.4.329) on how p-bit networks sample and solve factoring and travelling-salesman problems. A disproportionate share of what surfaced came from South Korean groups, though a keyword search on one index is not a census, and these are abstracts we have not tested.\n\n**Why no new line.** A paradigm earns one when it has its own physics, its own claims to test and its own people. P-bits share all three with the Ising-chip and thermodynamic work already tracked: the same energy-based sampling, the same comparison against digital solvers. Splitting them off would halve the evidence in each entry. We will revisit if two independent groups report a p-bit system beating a tuned digital sampler on a shared benchmark.\n\n**The other gap we checked.** An essay the lab read this week on Michael Levin's biology treats bioelectric memory in tissues as a substrate for computation and for engineered \"composite selves\". That is the territory of basal cognition, already on the list; the claims the essay leans on held up against their papers, but the forecasts did not. No new line there either.\n\n**Limits.** Semantic Scholar was busy and a grants search for probabilistic computing returned nothing relevant, so money and the wider literature are thinly covered this month.",
+  "content_html": "<div class=\"blyg-tk-gen\">\n<p><strong>Probabilistic-bit chips: a busy corner we already track</strong></p>\n<p>Once a month we ask whether our list of alternative computing paradigms has a hole in it. January&#39;s answer: the busiest candidate, probabilistic bits (devices that flicker between 0 and 1 with a tunable probability, used to sample answers to optimisation problems), is already filed under thermodynamic computing, and the evidence does not yet justify a line of its own.</p>\n<p><strong>What we found.</strong> A 2026 search turns up a steady run of hardware papers: <a href=\"https://doi.org/10.1126/sciadv.aeb9277\">light-tunable probabilistic bits</a> that switch at sub-millivolt bias (Science Advances, May), a <a href=\"https://doi.org/10.3390/electronics15122510\">noise-based CMOS probabilistic bit</a> for optimisation problems, a <a href=\"https://doi.org/10.1109/access.2026.3727846\">Max-Cut accelerator</a>, and a Korean-language <a href=\"https://doi.org/10.4283/jkms.2026.36.4.329\">tutorial</a> on how p-bit networks sample and solve factoring and travelling-salesman problems. A disproportionate share of what surfaced came from South Korean groups, though a keyword search on one index is not a census, and these are abstracts we have not tested.</p>\n<p><strong>Why no new line.</strong> A paradigm earns one when it has its own physics, its own claims to test and its own people. P-bits share all three with the Ising-chip and thermodynamic work already tracked: the same energy-based sampling, the same comparison against digital solvers. Splitting them off would halve the evidence in each entry. We will revisit if two independent groups report a p-bit system beating a tuned digital sampler on a shared benchmark.</p>\n<p><strong>The other gap we checked.</strong> An essay the lab read this week on Michael Levin&#39;s biology treats bioelectric memory in tissues as a substrate for computation and for engineered &quot;composite selves&quot;. That is the territory of basal cognition, already on the list; the claims the essay leans on held up against their papers, but the forecasts did not. No new line there either.</p>\n<p><strong>Limits.</strong> Semantic Scholar was busy and a grants search for probabilistic computing returned nothing relevant, so money and the wider literature are thinly covered this month.</p>\n</div>",
+  "content_hash": "sha256:309b2a59194e0150a96efc9cc11ad484f4b2d04e5954091e7c598495ca717bff",
+  "media": [],
+  "transclusions": [],
+  "generated": [
+    {
+      "sources": [],
+      "model": "claude-sonnet-5-5",
+      "at": "2027-01-01T02:37:46Z"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2027-01-01T02:37:46Z",
+      "note": null
+    }
+  ]
+}

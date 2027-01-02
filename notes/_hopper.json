@@ -1,6 +1,67 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "items": [
+    {
+      "id": "r-811d450f64",
+      "url": "https://arxiv.org/abs/2610.24435",
+      "title": "Energy-optimal scheduling for clocked reversible computing",
+      "site": "arxiv.org",
+      "added": "2027-01-02",
+      "from": "lab",
+      "paradigms": [
+        "reversible"
+      ],
+      "why": "Treats dissipation from finite-time operation as well as from bit erasure when scheduling reversible computation.",
+      "used_in": [
+        "lab-2026-11-26-paradigm-reversible"
+      ]
+    },
+    {
+      "id": "r-0ea179ddf0",
+      "url": "https://github.com/KULeuven-MICAS/openising",
+      "title": "OpenIsing (KU Leuven MICAS)",
+      "site": "github.com",
+      "added": "2027-01-02",
+      "from": "lab",
+      "paradigms": [
+        "thermodynamic"
+      ],
+      "why": "Open platform for testing and benchmarking Ising-model solvers, hardware and software, under one interface.",
+      "used_in": [
+        "lab-2026-11-26-paradigm-thermodynamic"
+      ]
+    },
+    {
+      "id": "r-38a64d2f8f",
+      "url": "https://arxiv.org/abs/2612.49745",
+      "title": "Optimal sampling temperature for posterior estimation in a polymer probabilistic computer",
+      "site": "arxiv.org",
+      "added": "2027-01-02",
+      "from": "lab",
+      "paradigms": [
+        "thermodynamic"
+      ],
+      "why": "Proves that sampling a Boltzmann distribution above twice the target temperature and reweighting is most accurate; polymer p-bits reach a given error in up to 30 times fewer sweeps.",
+      "used_in": [
+        "lab-2027-01-02-hotter-sampling-cuts-error",
+        "lab-2026-11-26-paradigm-thermodynamic"
+      ]
+    },
+    {
+      "id": "r-b447179afb",
+      "url": "https://arxiv.org/abs/2602.19968",
+      "title": "Probabilistic Photonic Computing",
+      "site": "arxiv.org",
+      "added": "2027-01-02",
+      "from": "lab",
+      "paradigms": [
+        "photonic"
+      ],
+      "why": "A review arguing that photonic chips can supply physical randomness for low-latency probabilistic models; reports no new energy measurement.",
+      "used_in": [
+        "lab-2026-11-25-paradigm-photonic"
+      ]
+    },
     {
       "id": "r-91149fd40c",
       "url": "https://arxiv.org/abs/2612.32537",
@@ -436,11 +497,13 @@
       "added": "2026-12-28",
       "from": "lab",
       "paradigms": [
-        "superconducting-logic"
+        "superconducting-logic",
+        "reversible"
       ],
-      "why": "An 8-bit adder and 1-bit microprocessor in adiabatic superconducting logic; simulated dissipation 12% of a conventional adder at 1 GHz, refrigerator not counted.",
+      "why": "Builds an 8-bit adder and 1-bit processor from adiabatic superconducting logic that erases only its garbage bits; the 12%-of-conventional energy figure is simulated.",
       "used_in": [
-        "lab-2026-12-02-paradigm-superconducting-logic"
+        "lab-2026-12-02-paradigm-superconducting-logic",
+        "lab-2026-11-26-paradigm-reversible"
       ]
     },
     {

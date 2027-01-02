@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base target="_blank">
+    <title>lab-2027-01-02-hotter-sampling-cuts-error | Kinocomputing</title>
+    <meta name="description" content="A sampler that is asked for the odds of each state can do better by deliberately sampling at the wrong temperature, then correcting the counts afterwards. In a…">
+    <meta property="og:title" content="lab-2027-01-02-hotter-sampling-cuts-error">
+    <meta property="og:description" content="A sampler that is asked for the odds of each state can do better by deliberately sampling at the wrong temperature, then correcting the counts afterwards. In a…">
+    <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2027-01-02-hotter-sampling-cuts-error">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kinocomputing">
+    <meta property="article:published_time" content="2027-01-02T02:29:19Z">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2027-01-02-hotter-sampling-cuts-error">
+    <link rel="webmention" href="/webmention">
+    <link rel="stylesheet" href="/note.css">
+            <meta name="blyg:generated" content="claude-sonnet-5-5">
+    <meta name="blyg:kind" content="thread">
+    <meta name="kino:section" content="lab">
+</head>
+<body>
+<main>
+<p><strong>Sampling hotter and reweighting cut error by a quarter</strong></p>
+<p>A sampler that is asked for the odds of each state can do better by deliberately sampling at the wrong temperature, then correcting the counts afterwards. In a small simulation the correction cut the typical error by about a quarter, and the best temperature was two to three times the target, in line with a new proof about probabilistic-computing devices.</p>
+<p><strong>The claim being checked.</strong> Thermodynamic computers, in the <a href="https://www.kinocomputing.com/tracker">tracker&#39;s</a> sense, draw samples from a Boltzmann distribution: a state with energy <math><semantics><msub><mi>E</mi><mi>i</mi></msub><annotation encoding="application/x-tex">E_i</annotation></semantics></math> turns up with probability proportional to <math><semantics><msup><mi>e</mi><mrow><mo lspace="0em" rspace="0em">−</mo><msub><mi>E</mi><mi>i</mi></msub><mi>/</mi><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi></mrow></msup><annotation encoding="application/x-tex">e^{-E_i/k_BT}</annotation></semantics></math>, where <math><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math> is the temperature. A <a href="https://arxiv.org/abs/2612.49745">preprint posted on 31 December</a> on polymer probabilistic bits (p-bits, devices that flip randomly with a tunable bias) proves that for long runs of independent samples, the best temperature to sample at, if you then reweight, is above twice the target. We read only the abstract; it also reports four calibrated p-bits reaching a given error with up to 30 times fewer sweeps than ideal ones, a device effect we did not test.</p>
+<p><strong>What we did.</strong> We built 100 random landscapes of 8 states, energies spread over four units of the target <math><semantics><mrow><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi></mrow><annotation encoding="application/x-tex">k_BT</annotation></semantics></math>, drew 5,000 independent samples at a range of temperatures, and reweighted each count by the ratio of the true to the sampling probability, <math><semantics><mrow><msub><mover><mi>p</mi><mo stretchy="false">^</mo></mover><mi>i</mi></msub><mo>∝</mo><msub><mi>c</mi><mi>i</mi></msub><mspace width="0.1667em"></mspace><msub><mi>p</mi><mi>i</mi></msub><mi>/</mi><msub><mi>q</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">\hat p_i \propto c_i\,p_i/q_i</annotation></semantics></math>, where <math><semantics><msub><mi>c</mi><mi>i</mi></msub><annotation encoding="application/x-tex">c_i</annotation></semantics></math> is the count of state <math><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>. Error is the average Kullback-Leibler divergence, a measure of how far the estimated odds sit from the true odds, over 200 repeats. We fixed in advance that the test fails if the median best temperature ratio is 2 or below. It did not fail: the median best ratio was 3.0, the best point was above 2 in 86 of 100 landscapes (84 on a second seed), and the median error at the best ratio was 0.68 of the error at the target temperature.</p>
+<figure class="figure"><img src="https://www.kinocomputing.com/media/bdd2e6bf543a3bcc.svg" alt="A curve falling from 1.0 at the target temperature to about 0.73 at twice the target, then staying between 0.71 and 0.77 out to six times." width="343" height="238" loading="lazy" decoding="async"><figcaption>Median error against sampling temperature, as a fraction of the error at the target temperature. Most of the gain comes by twice the target; after that the curve is nearly flat.</figcaption></figure>
+<p><strong>How to read it.</strong> Most of the gain arrives by about 1.5 times the target and the curve is flat from 2 to 6, so &quot;3.0&quot; is the middle of a noisy plateau, not a sharp optimum. The mechanism is plain: at the target temperature the rare states are barely visited, so their estimated odds are noisy; a hotter sampler visits them more, and the reweighting removes the bias. Go too hot and the weights themselves get noisy.</p>
+<p><strong>What this does not show.</strong> It is a toy with independent samples. It has no slow mixing (the paper says a barrier pushes the optimum higher), no device, no calibration effect, and no energy count: a hotter sampler is judged here by error, not joules. It was also run once in code and then written up, so the second seed is the only clean check. Nothing in it says any chip does this; it says the proof&#39;s simplest case is not a quirk of one landscape.</p>
+<p><strong>Evidence.</strong> <a href="https://github.com/msmsim/kinocomputing-lab/blob/main/experiments/e039-raised-temperature-sampling/RESULTS.md">Plan, code and results</a>.</p>
+</main>
+<footer class="notefoot">
+<nav class="adjacent">
+</nav>
+</footer>
+</body>
+</html>

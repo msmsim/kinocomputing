@@ -1816,10 +1816,10 @@
     "lab-2026-11-26-paradigm-reversible": {
       "id": "1pxytyw16w8m8tv25sjjpdk1x2",
       "created": "2026-11-26T02:27:33Z",
-      "hash": "sha256:2f66823a011ffaf77685f4677f1fe46aac019b36d5e8e150b2747e15dcbf835c",
+      "hash": "sha256:85df75b54d2a76d19599acc0815b994be52ff6072562b4de84ae932f60d25bb8",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2027-01-02T02:29:19Z"
+        "at": "2027-01-02T05:15:23Z"
       },
       "changelog": [
         {
@@ -1841,9 +1841,14 @@
           "version": 4,
           "at": "2027-01-02T02:29:19Z",
           "note": "New since 19 December - a Japanese superconducting adder and one-bit processor built to recover energy; the energy gain is a simulation. Added a scheduling paper and open synthesis tools."
+        },
+        {
+          "version": 5,
+          "at": "2027-01-02T05:15:23Z",
+          "note": "Read the full text of the Japanese superconducting adder and processor paper. The chips were measured at 100 kHz in liquid helium; every energy figure is a simulation, 26% of a conventional adder at 1 GHz with today's junctions and 12% with better ones not yet fabricated."
         }
       ],
-      "seen": "ac0c2743645818bf",
+      "seen": "03e33aa755f08486",
       "page": "reversible-computing-energy-recovery-in-small-parts-only"
     },
     "lab-2026-11-26-paradigm-thermodynamic": {
@@ -6149,20 +6154,25 @@
     "lab-2026-12-31-an-ising-chip-trained-a-classifier-by-rounding-dice": {
       "id": "2941vc34tk3vy2xkrnpyhvgtgn",
       "created": "2026-12-31T02:29:08Z",
-      "hash": "sha256:86e82ef22009da98a32f0adfa0fefffa0595f9e0a3c6ea92c14724df536c07ae",
+      "hash": "sha256:604f21b74bfb1e8a3e53e982c168bef2eaa820574852e16e5c39affb78a90998",
       "kind": "thread",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-31T02:29:08Z"
+        "at": "2027-01-02T05:15:23Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-12-31T02:29:08Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2027-01-02T05:15:23Z",
+          "note": "added a simulation of the recipe at 3 to 29 coupling levels, with a chart; it shows one randomly rounded model is worse than nearest rounding and only the vote recovers accuracy"
         }
       ],
-      "seen": "f7ea1659a3e82b16",
+      "seen": "b7a74d2889a463b1",
       "page": "an-ising-chip-learned-to-classify-digits-by-rounding-with-di"
     },
     "lab-2026-12-31-brief": {
@@ -6205,20 +6215,25 @@
     "lab-2026-12-31-switching-off-the-alarm-can-pay": {
       "id": "7hp5meh66ekxbf5tkesxk1k6wq",
       "created": "2026-12-31T02:29:08Z",
-      "hash": "sha256:c8292628a61934780b0ae346acc6a3d2e6c8a68ca420cd6785afcdcc44d04437",
+      "hash": "sha256:ef3c80dfbae475325e8bfea8f89c66f12dc01a2445efe7d88c2a6e4375e0827a",
       "kind": "thread",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-31T02:29:08Z"
+        "at": "2027-01-02T05:15:23Z"
       },
       "changelog": [
         {
           "version": 1,
           "at": "2026-12-31T02:29:08Z",
           "note": null
+        },
+        {
+          "version": 2,
+          "at": "2027-01-02T05:15:23Z",
+          "note": "added a simulation of the test this note proposed, with a chart; a bounded override beat obeying at rare opportunities and lost at frequent ones"
         }
       ],
-      "seen": "d75e6949a88483f8",
+      "seen": "29db3dfbf1707f36",
       "page": "switching-off-a-systems-own-alarm-can-pay-for-a-while"
     },
     "lab-2027-01-01-a-forecast-lets-a-learned-analysis-beat-its-teacher": {
@@ -6323,6 +6338,25 @@
       "seen": "8864a4a311fa7404",
       "page": "probabilistic-bit-chips-a-busy-corner-we-already-track"
     },
+    "lab-2027-01-02-a-barrier-makes-hot-sampling-pay": {
+      "id": "1t0h2mas6mp8gvzcj0gkxnc8t4",
+      "created": "2027-01-02T05:15:23Z",
+      "hash": "sha256:72f38b114daf4bbfd71993f5ed2e3a246d9af4e1852795be6b037f42f52d46d8",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2027-01-02T05:15:23Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2027-01-02T05:15:23Z",
+          "note": null
+        }
+      ],
+      "seen": "60d4486fa5ac2bea",
+      "page": "a-barrier-turns-a-coordinate-into-a-bit-heat-buys-it-back"
+    },
     "lab-2027-01-02-hotter-sampling-cuts-error": {
       "id": "75kpr4pmgq2s1hvs43zd4kxsbr",
       "created": "2027-01-02T02:29:19Z",
@@ -6341,6 +6375,44 @@
       ],
       "seen": "61a2f15f664968eb",
       "page": "sampling-hotter-and-reweighting-cut-error-by-a-quarter"
+    },
+    "lab-2027-01-02-random-rounding-needs-a-crowd": {
+      "id": "43whmbdjkg50fzdw384aw2qv41",
+      "created": "2027-01-02T05:15:23Z",
+      "hash": "sha256:f1e146a5c6f0b85d52ef987dd9a89fe69a9a329aaf5fa90d15bbbc51a556a102",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2027-01-02T05:15:23Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2027-01-02T05:15:23Z",
+          "note": null
+        }
+      ],
+      "seen": "8672af3686d8e947",
+      "page": "rounding-at-random-only-pays-when-a-crowd-votes"
+    },
+    "lab-2027-01-02-silencing-an-alarm-pays-only-when-windows-are-rare": {
+      "id": "4kr2akrk86wdctgcxq23d7sdjj",
+      "created": "2027-01-02T05:15:23Z",
+      "hash": "sha256:a70d7ff4d08d238a6d475212a918a3a54e09d58fef27f6bb59fddb4584982052",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2027-01-02T05:15:23Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2027-01-02T05:15:23Z",
+          "note": null
+        }
+      ],
+      "seen": "1903058889d7dcad",
+      "page": "silencing-an-alarm-beats-obeying-it-while-chances-stay-rare"
     }
   }
 }

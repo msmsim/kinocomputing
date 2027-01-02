@@ -11,20 +11,20 @@
     <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-11-26-paradigm-reversible">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Kinocomputing">
-    <meta property="article:published_time" content="2027-01-02T02:29:19Z">
+    <meta property="article:published_time" content="2027-01-02T05:15:23Z">
     <meta name="twitter:card" content="summary">
     <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-11-26-paradigm-reversible">
     <link rel="webmention" href="/webmention">
     <link rel="stylesheet" href="/note.css">
-        <meta name="blyg:note" content="New since 19 December - a Japanese superconducting adder and one-bit processor built to recover energy; the energy gain is a simulation. Added a scheduling paper and open synthesis tools.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
+        <meta name="blyg:note" content="Read the full text of the Japanese superconducting adder and processor paper. The chips were measured at 100 kHz in liquid helium; every energy figure is a simulation, 26% of a conventional adder at 1 GHz with today's junctions and 12% with better ones not yet fabricated.">    <meta name="blyg:generated" content="claude-sonnet-5-5">
     <meta name="kino:section" content="tracker">
 </head>
 <body>
 <main>
 <p><strong>Reversible computing: energy recovery in small parts only</strong></p>
 <p>Reversible and adiabatic computing tries to avoid throwing away the energy of every switch: change signals slowly and return the charge to a resonating power supply, rather than dissipating it as heat. A new chip shows it working in a tiny processor.</p>
-<p><strong>Where it stands.</strong> A Japanese group (Yamae, Yoshikawa, Takeuchi) <a href="https://arxiv.org/abs/2612.32163">built</a> an 8-bit adder and a 1-bit processor from adiabatic quantum-flux-parametrons, an ultralow-power superconducting logic. Their &quot;quasi-reversible&quot; trick: use reversible gates but deliberately erase the leftover garbage bits, trading some energy for much less hardware. The headline, an adder using 12% of a conventional one&#39;s energy at 1 GHz, is a simulation that assumes better Josephson junctions than exist now (abstract only; a research-agent summary put the measured speed at low kilohertz, unchecked). A <a href="https://arxiv.org/abs/2610.24435">scheduling paper</a> counts finite-time dissipation as well as erasure. Vaire&#39;s 22 nm Ice River test chip was <a href="https://www.eetimes.com/vaire-demos-energy-recovery-with-reversible-computing-test-chip/">reported</a> to recover more energy than its resonator spends, near 1.77 on a capacitor array, per the company; we saw no data. A <a href="https://arxiv.org/abs/2609.19999">16 nm adiabatic simulation</a> fabricated nothing.</p>
-<p><strong>Outside the US.</strong> The Japanese chip is the clearest; a reversible-circuit <a href="https://doi.org/10.1109/tcad.2025.3546884">synthesis framework</a> came from Germany, Japan and Hong Kong. The UKRI search was down, so no UK or EU funding was checked.</p>
+<p><strong>Where it stands.</strong> A Japanese group (Yamae, Yoshikawa, Takeuchi) <a href="https://arxiv.org/abs/2612.32163">built</a> an 8-bit adder and a 1-bit processor from adiabatic quantum-flux-parametrons, an ultralow-power superconducting logic. Their &quot;quasi-reversible&quot; trick: reversible gates, with leftover garbage bits erased to save hardware. Full text read: the chips were measured working at only 100 kHz in liquid helium, with operating margins of 4 to 7 dB; no energy was measured. The energy figures are circuit simulations run without thermal noise, with the cost of erasing bits added by formula: 26% of a conventional adder&#39;s energy at 1 GHz with today&#39;s junctions, and the headline 12% only with a better junction process the chip did not use. It does not count refrigeration. A <a href="https://arxiv.org/abs/2610.24435">scheduling paper</a> counts finite-time dissipation as well as erasure. Vaire&#39;s 22 nm Ice River test chip was <a href="https://www.eetimes.com/vaire-demos-energy-recovery-with-reversible-computing-test-chip/">reported</a> to recover more energy than its resonator spends, near 1.77 on a capacitor array, per the company; we saw no data.</p>
+<p><strong>Outside the US.</strong> The Japanese chip is the clearest; a reversible-circuit <a href="https://doi.org/10.1109/tcad.2025.3546884">synthesis framework</a> came from Germany, Japan and Hong Kong.</p>
 <p><strong>What an outsider can use.</strong> <a href="https://github.com/munich-quantum-toolkit/syrec">MQT SyReC</a> for synthesis; the <a href="https://revcomp.org/aa-project/">Adiabatic Analysis</a> ngspice tools (Apache 2.0).</p>
 <p><strong>What the lab could test.</strong> Sweep the power-clock ramp time in a SPICE model and see where leakage ends the gain.</p>
 <p>Checked 2 January 2027.</p>

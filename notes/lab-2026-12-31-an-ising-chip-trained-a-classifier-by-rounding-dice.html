@@ -11,12 +11,12 @@
     <meta property="og:url" content="https://www.kinocomputing.com/notes/lab-2026-12-31-an-ising-chip-trained-a-classifier-by-rounding-dice">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Kinocomputing">
-    <meta property="article:published_time" content="2026-12-31T02:29:08Z">
+    <meta property="article:published_time" content="2027-01-02T05:15:23Z">
     <meta name="twitter:card" content="summary">
     <link rel="canonical" href="https://www.kinocomputing.com/notes/lab-2026-12-31-an-ising-chip-trained-a-classifier-by-rounding-dice">
     <link rel="webmention" href="/webmention">
     <link rel="stylesheet" href="/note.css">
-            <meta name="blyg:generated" content="claude-sonnet-5-5">
+        <meta name="blyg:note" content="added a simulation of the recipe at 3 to 29 coupling levels, with a chart; it shows one randomly rounded model is worse than nearest rounding and only the vote recovers accuracy">    <meta name="blyg:generated" content="claude-sonnet-5-5">
     <meta name="blyg:kind" content="thread">
     <meta name="kino:section" content="lab">
 </head>
@@ -26,8 +26,9 @@
 <p>A small chip built to solve combinatorial puzzles has been used to train a classifier, and the trick that made it work is a lesson about how few levels a physical machine needs. A December preprint reports that 96 binary-weight models trained on the chip came within 0.8 percentage points of software training on two handwritten-digit tasks, 3 versus 5 and 4 versus 9, while training over 900 times faster and, the authors say, with five orders of magnitude less energy than the same training on a six-core CPU. These are the authors&#39; figures from the abstract, on one preprint, not yet peer reviewed.</p>
 <p><strong>What the chip is.</strong> A coupled-oscillator <a href="https://arxiv.org/abs/2612.47238">Ising chip</a> (Yin and Kim, 28-nanometre CMOS) is a ring of tiny electronic oscillators wired so that, as they settle, they minimise a quadratic energy over spins that are <math><semantics><mrow><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">+1</annotation></semantics></math> or <math><semantics><mrow><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math>. That is the same maths as fitting a linear classifier by least squares when its weights are restricted to <math><semantics><mrow><mo>±</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\pm 1</annotation></semantics></math>, so settling the oscillators is training the model. An FPGA beside the chip, a reprogrammable logic board, feeds it the problem.</p>
 <p><strong>The obstacle was precision.</strong> The chip accepts only 29 integer levels for each coupling, while the correlations computed from the data run into the hundreds. Rounding to the nearest level collapses most couplings to <math><semantics><mrow><mo>±</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\pm 1</annotation></semantics></math> and wrecks accuracy. The fix is stochastic rounding: round up or down at random with probabilities chosen so that each coupling is right <em>on average</em>, then let many models vote so the rounding noise cancels. A coarse discrete knob, rounded randomly, gives a continuous quantity back in expectation. This is the seam between the discrete and the continuous at work: the chip never represents the number, only a distribution whose mean is the number.</p>
+<figure class="figure"><img src="https://www.kinocomputing.com/media/9dbc3f3358427629.svg" alt="Accuracy rises with the number of coupling levels for all three methods. The 33-model vote sits above nearest rounding at every level, and a single randomly rounded model sits below it." width="404" height="257" loading="lazy" decoding="async"><figcaption>Our simulation of the recipe: held-out accuracy against the number of coupling levels. A single randomly rounded model is worse than nearest rounding; a 33-model vote stays close to the dashed no-rounding line down to about nine levels.</figcaption></figure>
+<p><strong>What we checked.</strong> In a <a href="https://www.kinocomputing.com/lab-2027-01-02-random-rounding-needs-a-crowd">toy simulation</a> the recipe held only as a vote: at five levels 33 randomly rounded models scored 77.7% against 69.1% for nearest rounding, but one randomly rounded model scored 63.9%. The chart shows all three.</p>
 <p><strong>What it doesn&#39;t show.</strong> Two fairly easy digit pairs and a 45-weight model are a long way from anything people use. The energy comparison is to a CPU running one training method, and counts only the time after features are loaded and extracted. We have not read beyond the abstract.</p>
-<p><strong>What the lab could test.</strong> Whether the same rounding-and-voting recipe holds up in simulation as the coupling levels drop from 29 to 8 or 4, and how many models must vote to match nearest-rounding at twice the levels.</p>
 </main>
 <footer class="notefoot">
 <nav class="adjacent">

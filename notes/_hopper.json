@@ -34,17 +34,18 @@
     {
       "id": "r-38a64d2f8f",
       "url": "https://arxiv.org/abs/2612.49745",
-      "title": "Optimal sampling temperature for posterior estimation in a polymer probabilistic computer",
+      "title": "Polymer probabilistic bits and raised-temperature sampling (preprint)",
       "site": "arxiv.org",
       "added": "2027-01-02",
       "from": "lab",
       "paradigms": [
         "thermodynamic"
       ],
-      "why": "Proves that sampling a Boltzmann distribution above twice the target temperature and reweighting is most accurate; polymer p-bits reach a given error in up to 30 times fewer sweeps.",
+      "why": "A preprint on polymer p-bits proving that, reweighted, the best sampling temperature is above twice the target; it also reports calibrated devices needing up to 30 times fewer sweeps.",
       "used_in": [
         "lab-2027-01-02-hotter-sampling-cuts-error",
-        "lab-2026-11-26-paradigm-thermodynamic"
+        "lab-2026-11-26-paradigm-thermodynamic",
+        "lab-2027-01-02-a-barrier-makes-hot-sampling-pay"
       ]
     },
     {
@@ -500,7 +501,7 @@
         "superconducting-logic",
         "reversible"
       ],
-      "why": "Builds an 8-bit adder and 1-bit processor from adiabatic superconducting logic that erases only its garbage bits; the 12%-of-conventional energy figure is simulated.",
+      "why": "Japanese group builds an 8-bit adder and 1-bit processor from adiabatic superconducting gates, measured at 100 kHz at 4.2 K; the energy savings (26% at 1 GHz, 12% with better junctions) are simulated.",
       "used_in": [
         "lab-2026-12-02-paradigm-superconducting-logic",
         "lab-2026-11-26-paradigm-reversible"

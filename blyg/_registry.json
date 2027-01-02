@@ -6357,6 +6357,25 @@
       "seen": "60d4486fa5ac2bea",
       "page": "a-barrier-turns-a-coordinate-into-a-bit-heat-buys-it-back"
     },
+    "lab-2027-01-02-brief": {
+      "id": "5swraekz675wgpz2grvnd7wjfz",
+      "created": "2027-01-02T08:45:00Z",
+      "hash": "sha256:5f50be53d4fcd7c7e8ad7013c96eba17189517c9c6573af854d36754cc6f73d6",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2027-01-02T08:45:00Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2027-01-02T08:45:00Z",
+          "note": null
+        }
+      ],
+      "seen": "7d98c81caab87dab",
+      "page": "lab-brief-2-january-2027"
+    },
     "lab-2027-01-02-hotter-sampling-cuts-error": {
       "id": "75kpr4pmgq2s1hvs43zd4kxsbr",
       "created": "2027-01-02T02:29:19Z",

@@ -1621,10 +1621,10 @@
     "lab-2026-11-25-paradigm-photonic": {
       "id": "0bz0270vemqqxkh18fxz2qzcr2",
       "created": "2026-11-25T02:26:58Z",
-      "hash": "sha256:fd4c2c681915d00a5f25e4d8b9a051f8c3ea5317c88518a1fdeb6b2abcf9a43d",
+      "hash": "sha256:647e86d2d49d07d79b0c84a278424b3bf1a15cbfcf01c03dbd4730eb2ccbd789",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-19T02:28:25Z"
+        "at": "2027-01-02T02:29:19Z"
       },
       "changelog": [
         {
@@ -1646,9 +1646,14 @@
           "version": 4,
           "at": "2026-12-19T02:28:25Z",
           "note": "Cut to the essentials (it was over the length limit). Added a China-limited search; no new measured hardware since 7 December."
+        },
+        {
+          "version": 5,
+          "at": "2027-01-02T02:29:19Z",
+          "note": "Checked 2 January 2027; no new measured hardware since 19 December. Added a German-affiliated review of photonic chips as random-number sources, and two open kits outsiders can run."
         }
       ],
-      "seen": "fb00bc271b975ebf",
+      "seen": "ccd9c2dd5b9cbe2e",
       "page": "photonic-computing-an-outside-lab-tested-a-real-card",
       "moved_from": [
         "photonic-computing-tiny-optical-energy-bigger-system-bill"
@@ -1811,10 +1816,10 @@
     "lab-2026-11-26-paradigm-reversible": {
       "id": "1pxytyw16w8m8tv25sjjpdk1x2",
       "created": "2026-11-26T02:27:33Z",
-      "hash": "sha256:5a049a3e74af7c53bf556deaa18d177ae038ed26d161e8e6e1ae24280a402164",
+      "hash": "sha256:2f66823a011ffaf77685f4677f1fe46aac019b36d5e8e150b2747e15dcbf835c",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-19T02:28:25Z"
+        "at": "2027-01-02T02:29:19Z"
       },
       "changelog": [
         {
@@ -1831,18 +1836,23 @@
           "version": 3,
           "at": "2026-12-19T02:28:25Z",
           "note": "Checked; no new measured hardware since 8 December. Added a China-limited search and a funding and open-code check."
+        },
+        {
+          "version": 4,
+          "at": "2027-01-02T02:29:19Z",
+          "note": "New since 19 December - a Japanese superconducting adder and one-bit processor built to recover energy; the energy gain is a simulation. Added a scheduling paper and open synthesis tools."
         }
       ],
-      "seen": "77fddcb48f7ea73e",
+      "seen": "ac0c2743645818bf",
       "page": "reversible-computing-energy-recovery-in-small-parts-only"
     },
     "lab-2026-11-26-paradigm-thermodynamic": {
       "id": "3yk02tpwhg8bpm7e9cfnas4h9x",
       "created": "2026-11-26T02:27:33Z",
-      "hash": "sha256:52577c502a394bb1c2351f4d5a70a83380ea13df02bf0766917250c74c2c9a53",
+      "hash": "sha256:f112d0a0ec369f418c53938796984d81c29c455bd919df69436983b33d15a8fd",
       "generated": {
         "model": "claude-sonnet-5-5",
-        "at": "2026-12-21T02:27:40Z"
+        "at": "2027-01-02T02:29:19Z"
       },
       "changelog": [
         {
@@ -1869,9 +1879,14 @@
           "version": 5,
           "at": "2026-12-21T02:27:40Z",
           "note": "Cut from 2,800 to about 1,700 characters; checked 21 December, no new independent energy measurement; added Indian work on p-bit hardware."
+        },
+        {
+          "version": 6,
+          "at": "2027-01-02T02:29:19Z",
+          "note": "Checked 2 January 2027; still no independent joules-per-answer measurement. Added a theory-plus-device result on the best sampling temperature for polymer p-bits, and an open European Ising benchmarking platform."
         }
       ],
-      "seen": "2047271cf9380e87",
+      "seen": "9f8adc3b7741cff0",
       "page": "thermodynamic-computing-a-digital-chip-sets-the-energy-bar",
       "moved_from": [
         "thermodynamic-computing-a-million-p-bits-energy-unproven"
@@ -6307,6 +6322,25 @@
       ],
       "seen": "8864a4a311fa7404",
       "page": "probabilistic-bit-chips-a-busy-corner-we-already-track"
+    },
+    "lab-2027-01-02-hotter-sampling-cuts-error": {
+      "id": "75kpr4pmgq2s1hvs43zd4kxsbr",
+      "created": "2027-01-02T02:29:19Z",
+      "hash": "sha256:9da0da2e7aa1f66c122f7b040fafce7861e3097a2d92274172bb56653348a3b7",
+      "kind": "thread",
+      "generated": {
+        "model": "claude-sonnet-5-5",
+        "at": "2027-01-02T02:29:19Z"
+      },
+      "changelog": [
+        {
+          "version": 1,
+          "at": "2027-01-02T02:29:19Z",
+          "note": null
+        }
+      ],
+      "seen": "61a2f15f664968eb",
+      "page": "sampling-hotter-and-reweighting-cut-error-by-a-quarter"
     }
   }
 }
